@@ -1,0 +1,348 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: https://opencompass.org.cn/old-home?lang=zh-CN
+        - img "logo" [ref=e7]
+      - generic [ref=e8]:
+        - generic [ref=e9]: 大模型评测
+        - generic [ref=e10]: 科学智能评测
+        - generic [ref=e11]: 具身智能评测
+        - generic [ref=e12]: 安全评测
+        - generic [ref=e13]: AI 计算系统评测
+        - generic [ref=e14]: 垂类领域评测
+        - generic [ref=e19]: 登录
+    - banner [ref=e21]:
+      - generic [ref=e23]:
+        - link "项目介绍" [ref=e24] [cursor=pointer]:
+          - /url: https://opencompass.org.cn/large-model?lang=zh-CN
+        - link "评测集社区" [ref=e25] [cursor=pointer]:
+          - /url: https://hub.opencompass.org.cn?lang=zh-CN
+        - link "评测榜单" [ref=e26] [cursor=pointer]:
+          - /url: https://rank.opencompass.org.cn/old-home?lang=zh-CN
+        - link "榜单规则" [ref=e27] [cursor=pointer]:
+          - /url: https://opencompass.org.cn/old-rule?lang=zh-CN
+        - link "评测工具" [ref=e28] [cursor=pointer]:
+          - /url: "[object Object]"
+        - link "使用指南" [ref=e32] [cursor=pointer]:
+          - /url: "[object Object]"
+        - link "浦江科学评测共创计划" [ref=e36] [cursor=pointer]:
+          - /url: https://collaboration.opencompass.org.cn/old-home?lang=zh-CN
+        - link "大模型竞技场" [ref=e37] [cursor=pointer]:
+          - /url: https://opencompass.org.cn/arena?lang=zh-CN
+        - generic [ref=e39]: 年度评测集评选
+      - generic [ref=e44]:
+        - link "贡献评测集" [ref=e45] [cursor=pointer]:
+          - /url: https://hub.opencompass.org.cn/dataset-submit?lang=zh-CN
+        - generic [ref=e46]: 在线评测
+  - generic [ref=e47]: 
+  - generic [ref=e53]:
+    - generic [ref=e54]:
+      - generic [ref=e55]: 司南OpenCompass 大语言模型官方自建榜单
+      - generic [ref=e56]: 官方闭源评测集
+      - generic [ref=e57]: 26 年 07 月榜
+      - generic [ref=e64]:
+        - button "能力维度说明" [ref=e65] [cursor=pointer]
+        - button "申请榜单数据" [ref=e70] [cursor=pointer]
+        - button "榜单规则" [ref=e75] [cursor=pointer]
+    - generic [ref=e79]:
+      - generic [ref=e80]: 能力维度更新
+      - generic [ref=e81]: 大语言模型官方自建月度榜单（官方闭源评测集）自7月榜起能力维度更新查看详情
+      - button "知道了" [ref=e83] [cursor=pointer]
+    - generic [ref=e84]:
+      - tablist [ref=e85]:
+        - generic [ref=e87]:
+          - tab "综合评分" [selected] [ref=e89] [cursor=pointer]
+          - tab "知识" [ref=e91] [cursor=pointer]
+          - tab "推理" [ref=e93] [cursor=pointer]
+          - tab "数学" [ref=e95] [cursor=pointer]
+          - tab "代码" [ref=e97] [cursor=pointer]
+      - tabpanel "综合评分" [ref=e100]:
+        - generic [ref=e108]:
+          - table [ref=e110]:
+            - rowgroup [ref=e123]:
+              - row [ref=e124]:
+                - columnheader [ref=e125]
+                - columnheader "模型 filter" [ref=e126]:
+                  - generic [ref=e127]:
+                    - generic [ref=e128]: 模型
+                    - button [ref=e129] [cursor=pointer]:
+                      - img "filter" [ref=e130]
+                - columnheader "发布日期" [ref=e133]
+                - columnheader "类型 filter" [ref=e134]:
+                  - generic [ref=e135]:
+                    - generic [ref=e136]: 类型
+                    - button [ref=e137] [cursor=pointer]:
+                      - img "filter" [ref=e138]
+                - columnheader "参数量 filter" [ref=e141]:
+                  - generic [ref=e142]:
+                    - generic [ref=e143]: 参数量
+                    - button [ref=e144] [cursor=pointer]:
+                      - img "filter" [ref=e145]
+                - columnheader "均分" [ref=e148] [cursor=pointer]
+                - columnheader "知识" [ref=e159] [cursor=pointer]
+                - columnheader "推理" [ref=e170] [cursor=pointer]
+                - columnheader "数学" [ref=e181] [cursor=pointer]
+                - columnheader "代码" [ref=e192] [cursor=pointer]
+                - columnheader [ref=e203]
+          - table [ref=e205]:
+            - rowgroup [ref=e217]:
+              - generic:
+                - generic: 模型
+                - button
+              - generic:
+                - generic: 类型
+                - button
+              - generic:
+                - generic: 参数量
+                - button
+              - generic: 均分
+              - generic: 知识
+              - generic: 推理
+              - generic: 数学
+              - generic: 代码
+              - row [ref=e218]:
+                - cell "1" [ref=e219]
+                - cell "Claude Opus 5 (high) 闭源 · Anthropic" [ref=e222]:
+                  - generic [ref=e223]:
+                    - link "Claude Opus 5 (high)" [ref=e226] [cursor=pointer]:
+                      - /url: /model-detail-v2/Claude Opus 5 (high)
+                    - generic [ref=e227]: 闭源 · Anthropic
+                - cell "2026/7/24" [ref=e229]
+                - cell "对话" [ref=e231]
+                - cell "N/A" [ref=e233]
+                - cell "83.3" [ref=e234]
+                - cell "94.1" [ref=e235]
+                - cell "68.4" [ref=e236]
+                - cell "77.3" [ref=e237]
+                - cell "93.3" [ref=e238]
+              - row [ref=e239]:
+                - cell "2" [ref=e240]
+                - cell "GPT-5.6-Sol (high) 闭源 · OpenAI" [ref=e243]:
+                  - generic [ref=e244]:
+                    - link "GPT-5.6-Sol (high)" [ref=e247] [cursor=pointer]:
+                      - /url: /model-detail-v2/GPT-5.6-Sol (high)
+                    - generic [ref=e248]: 闭源 · OpenAI
+                - cell "2026/7/9" [ref=e250]
+                - cell "对话" [ref=e252]
+                - cell "N/A" [ref=e254]
+                - cell "80.8" [ref=e255]
+                - cell "88.5" [ref=e256]
+                - cell "66.8" [ref=e257]
+                - cell "71.4" [ref=e258]
+                - cell "96.3" [ref=e259]
+              - row [ref=e260]:
+                - cell "3" [ref=e261]
+                - cell "Qwen3.8-Max 开源 · Alibaba" [ref=e264]:
+                  - generic [ref=e265]:
+                    - link "Qwen3.8-Max" [ref=e268] [cursor=pointer]:
+                      - /url: /model-detail-v2/Qwen3.8-Max
+                    - generic [ref=e269]: 开源 · Alibaba
+                - cell "2026/8/2" [ref=e271]
+                - cell "对话" [ref=e273]
+                - cell "2.4T" [ref=e275]
+                - cell "80.6" [ref=e276]
+                - cell "86.8" [ref=e277]
+                - cell "65.2" [ref=e278]
+                - cell "75" [ref=e279]
+                - cell "95.5" [ref=e280]
+              - row [ref=e281]:
+                - cell "4" [ref=e282]
+                - cell "GPT-5.5 (high) 闭源 · OpenAI" [ref=e285]:
+                  - generic [ref=e286]:
+                    - link "GPT-5.5 (high)" [ref=e289] [cursor=pointer]:
+                      - /url: /model-detail-v2/GPT-5.5 (high)
+                    - generic [ref=e290]: 闭源 · OpenAI
+                - cell "2026/4/23" [ref=e292]
+                - cell "对话" [ref=e294]
+                - cell "N/A" [ref=e296]
+                - cell "80.6" [ref=e297]
+                - cell "87.7" [ref=e298]
+                - cell "66.9" [ref=e299]
+                - cell "71.4" [ref=e300]
+                - cell "96.5" [ref=e301]
+              - row [ref=e302]:
+                - cell "5" [ref=e303]
+                - cell "Gemini-3.7-Flash 闭源 · Google" [ref=e306]:
+                  - generic [ref=e307]:
+                    - link "Gemini-3.7-Flash" [ref=e310] [cursor=pointer]:
+                      - /url: /model-detail-v2/Gemini-3.7-Flash
+                    - generic [ref=e311]: 闭源 · Google
+                - cell "2026/8/13" [ref=e313]
+                - cell "对话" [ref=e315]
+                - cell "N/A" [ref=e317]
+                - cell "80.5" [ref=e318]
+                - cell "94" [ref=e319]
+                - cell "62.1" [ref=e320]
+                - cell "76.8" [ref=e321]
+                - cell "89.3" [ref=e322]
+              - row [ref=e323]:
+                - cell "6" [ref=e324]
+                - cell "Doubao-Seed-2.1-Pro-260628 (high) 闭源 · ByteDance" [ref=e327]:
+                  - generic [ref=e328]:
+                    - link "Doubao-Seed-2.1-Pro-260628 (high)" [ref=e331] [cursor=pointer]:
+                      - /url: /model-detail-v2/Doubao-Seed-2.1-Pro-260628 (high)
+                    - generic [ref=e332]: 闭源 · ByteDance
+                - cell "2026/6/28" [ref=e334]
+                - cell "对话" [ref=e336]
+                - cell "N/A" [ref=e338]
+                - cell "80.5" [ref=e339]
+                - cell "91.4" [ref=e340]
+                - cell "64.9" [ref=e341]
+                - cell "74.9" [ref=e342]
+                - cell "90.8" [ref=e343]
+              - row [ref=e344]:
+                - cell "7" [ref=e345]
+                - cell "Kimi-K3 (high) 开源 · Moonshot" [ref=e348]:
+                  - generic [ref=e349]:
+                    - link "Kimi-K3 (high)" [ref=e352] [cursor=pointer]:
+                      - /url: /model-detail-v2/Kimi-K3 (high)
+                    - generic [ref=e353]: 开源 · Moonshot
+                - cell "2026/7/16" [ref=e355]
+                - cell "对话" [ref=e357]
+                - cell "2.8T" [ref=e359]
+                - cell "79.1" [ref=e360]
+                - cell "90.3" [ref=e361]
+                - cell "63.9" [ref=e362]
+                - cell "74.1" [ref=e363]
+                - cell "88" [ref=e364]
+              - row [ref=e365]:
+                - cell "8" [ref=e366]
+                - cell "Grok-4.6 (high) 闭源 · xAI" [ref=e369]:
+                  - generic [ref=e370]:
+                    - link "Grok-4.6 (high)" [ref=e373] [cursor=pointer]:
+                      - /url: /model-detail-v2/Grok-4.6 (high)
+                    - generic [ref=e374]: 闭源 · xAI
+                - cell "2026/8/12" [ref=e376]
+                - cell "对话" [ref=e378]
+                - cell "N/A" [ref=e380]
+                - cell "78" [ref=e381]
+                - cell "93.8" [ref=e382]
+                - cell "60" [ref=e383]
+                - cell "73" [ref=e384]
+                - cell "85" [ref=e385]
+              - row [ref=e386]:
+                - cell "9" [ref=e387]
+                - cell "DeepSeek-V4-Pro 开源 · DeepSeek" [ref=e390]:
+                  - generic [ref=e391]:
+                    - link "DeepSeek-V4-Pro" [ref=e394] [cursor=pointer]:
+                      - /url: /model-detail-v2/DeepSeek-V4-Pro
+                    - generic [ref=e395]: 开源 · DeepSeek
+                - cell "2026/4/24" [ref=e397]
+                - cell "对话" [ref=e399]
+                - cell "1.6T" [ref=e401]
+                - cell "77.5" [ref=e402]
+                - cell "92.5" [ref=e403]
+                - cell "55.5" [ref=e404]
+                - cell "71.2" [ref=e405]
+                - cell "91" [ref=e406]
+              - row [ref=e407]:
+                - cell "10" [ref=e408]
+                - cell "Kimi-K2.6 (high) 开源 · Moonshot" [ref=e411]:
+                  - generic [ref=e412]:
+                    - link "Kimi-K2.6 (high)" [ref=e415] [cursor=pointer]:
+                      - /url: /model-detail-v2/Kimi-K2.6 (high)
+                    - generic [ref=e416]: 开源 · Moonshot
+                - cell "2026/4/20" [ref=e418]
+                - cell "对话" [ref=e420]
+                - cell "1T" [ref=e422]
+                - cell "75.7" [ref=e423]
+                - cell "89.8" [ref=e424]
+                - cell "62.9" [ref=e425]
+                - cell "75.7" [ref=e426]
+                - cell "74.5" [ref=e427]
+              - row [ref=e428]:
+                - cell "11" [ref=e429]
+                - cell "Claude Opus 4.8 (high) 闭源 · Anthropic" [ref=e432]:
+                  - generic [ref=e433]:
+                    - link "Claude Opus 4.8 (high)" [ref=e436] [cursor=pointer]:
+                      - /url: /model-detail-v2/Claude Opus 4.8 (high)
+                    - generic [ref=e437]: 闭源 · Anthropic
+                - cell "2026/5/28" [ref=e439]
+                - cell "对话" [ref=e441]
+                - cell "N/A" [ref=e443]
+                - cell "75.1" [ref=e444]
+                - cell "87.5" [ref=e445]
+                - cell "64.1" [ref=e446]
+                - cell "71.5" [ref=e447]
+                - cell "77.3" [ref=e448]
+              - row [ref=e449]:
+                - cell "12" [ref=e450]
+                - cell "GLM-5.3 闭源 · Zhipu AI" [ref=e453]:
+                  - generic [ref=e454]:
+                    - link "GLM-5.3" [ref=e457] [cursor=pointer]:
+                      - /url: /model-detail-v2/GLM-5.3
+                    - generic [ref=e458]: 闭源 · Zhipu AI
+                - cell "2026/8/14" [ref=e460]
+                - cell "对话" [ref=e462]
+                - cell "N/A" [ref=e464]
+                - cell "74.4" [ref=e465]
+                - cell "91.9" [ref=e466]
+                - cell "62" [ref=e467]
+                - cell "67.2" [ref=e468]
+                - cell "76.5" [ref=e469]
+              - row [ref=e470]:
+                - cell "13" [ref=e471]
+                - cell "DeepSeek-V4-Flash 开源 · DeepSeek" [ref=e474]:
+                  - generic [ref=e475]:
+                    - link "DeepSeek-V4-Flash" [ref=e478] [cursor=pointer]:
+                      - /url: /model-detail-v2/DeepSeek-V4-Flash
+                    - generic [ref=e479]: 开源 · DeepSeek
+                - cell "2026/4/24" [ref=e481]
+                - cell "对话" [ref=e483]
+                - cell "284B" [ref=e485]
+                - cell "73.7" [ref=e486]
+                - cell "84.5" [ref=e487]
+                - cell "61" [ref=e488]
+                - cell "70.4" [ref=e489]
+                - cell "79" [ref=e490]
+              - row [ref=e491]:
+                - cell "14" [ref=e492]
+                - cell "Hy3-preview (high) 开源 · Tencent" [ref=e495]:
+                  - generic [ref=e496]:
+                    - link "Hy3-preview (high)" [ref=e499] [cursor=pointer]:
+                      - /url: /model-detail-v2/Hy3-preview (high)
+                    - generic [ref=e500]: 开源 · Tencent
+                - cell "2026/4/23" [ref=e502]
+                - cell "对话" [ref=e504]
+                - cell "295B" [ref=e506]
+                - cell "73.6" [ref=e507]
+                - cell "85.6" [ref=e508]
+                - cell "54.6" [ref=e509]
+                - cell "72.2" [ref=e510]
+                - cell "82" [ref=e511]
+              - row [ref=e512]:
+                - cell "15" [ref=e513]
+                - cell "MiniMax-M3 开源 · MiniMax" [ref=e516]:
+                  - generic [ref=e517]:
+                    - link "MiniMax-M3" [ref=e520] [cursor=pointer]:
+                      - /url: /model-detail-v2/MiniMax-M3
+                    - generic [ref=e521]: 开源 · MiniMax
+                - cell "2026/6/1" [ref=e523]
+                - cell "对话" [ref=e525]
+                - cell "428B" [ref=e527]
+                - cell "69" [ref=e528]
+                - cell "86.6" [ref=e529]
+                - cell "54" [ref=e530]
+                - cell "63" [ref=e531]
+                - cell "72.5" [ref=e532]
+    - generic [ref=e533]:
+      - generic [ref=e534]:
+        - text: 本榜单基于 OpenCompass2.0
+        - generic [ref=e535] [cursor=pointer]: 了解更多
+      - generic [ref=e536]:
+        - text: "* OpenCompass1.0 开源评测集榜单由于内容升级已下架，最新开源评测集榜单请见"
+        - generic [ref=e537] [cursor=pointer]: 大语言模型公开学术榜单
+      - generic [ref=e538]:
+        - text: "* 若您在撰写学术论文、新闻稿件或自媒体文章时需引用榜单数据，敬请注明数据来源于司南官网平台"
+        - generic [ref=e539] [cursor=pointer]: https://opencompass.org.cn
+  - generic [ref=e540]:
+    - generic [ref=e541]:
+      - generic [ref=e542]: © 2023-2025 OpenCompass All Rights Reserved
+      - generic [ref=e544]: 沪ICP备2021009351号-23
+      - generic [ref=e546]: OpenCompass开放平台服务协议
+    - generic [ref=e547]:
+      - generic [ref=e548] [cursor=pointer]
+      - generic [ref=e549] [cursor=pointer]
+      - generic [ref=e550] [cursor=pointer]
+      - generic [ref=e551] [cursor=pointer]

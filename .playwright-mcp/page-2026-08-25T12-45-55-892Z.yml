@@ -1,0 +1,376 @@
+- generic [ref=f32e1]:
+  - generic [ref=f32e3]:
+    - generic [ref=f32e6]:
+      - link [ref=f32e9] [cursor=pointer]:
+        - /url: /
+        - img "Community Logo" [ref=f32e10]
+      - menubar [ref=f32e12]:
+        - menuitem "首页" [ref=f32e13] [cursor=pointer]
+        - menuitem "资源仓库" [ref=f32e14]
+        - menuitem "试用选型" [ref=f32e19]
+        - menuitem "供需对接" [ref=f32e24]
+        - menuitem "产业服务" [ref=f32e29]
+        - menuitem "AIIA联盟" [ref=f32e34] [cursor=pointer]
+      - generic [ref=f32e35]: 登录
+    - dialog [ref=f32e38]:
+      - generic [active] [ref=f32e39]:
+        - banner [ref=f32e40]:
+          - heading [level=2]
+          - button "关闭此对话框" [ref=f32e41] [cursor=pointer]
+        - generic [ref=f32e46]:
+          - generic [ref=f32e47]:
+            - heading "欢迎来到鲸智社区！" [level=2] [ref=f32e48]
+            - paragraph [ref=f32e49]: 您想做些什么？请选择一个方向开始探索
+          - generic [ref=f32e50]:
+            - generic [ref=f32e54]: 您尚未登录，部分功能需要登录后使用
+            - generic [ref=f32e55]:
+              - button "登录" [ref=f32e56] [cursor=pointer]
+              - button "注册" [ref=f32e58] [cursor=pointer]
+          - generic [ref=f32e60]:
+            - generic [ref=f32e61] [cursor=pointer]:
+              - heading "下载模型、数据集" [level=3] [ref=f32e66]
+              - paragraph [ref=f32e67]: 浏览和下载丰富的AI模型与数据集资源
+            - generic [ref=f32e68] [cursor=pointer]:
+              - heading "使用模型" [level=3] [ref=f32e72]
+              - paragraph [ref=f32e73]: 在模型广场在线试用和体验各类大模型
+          - generic [ref=f32e74]:
+            - generic [ref=f32e75] [cursor=pointer]:
+              - generic [ref=f32e76]:
+                - checkbox "24小时内不再显示"
+              - generic [ref=f32e78]: 24小时内不再显示
+            - button "自行探索" [ref=f32e79] [cursor=pointer]
+        - contentinfo [ref=f32e81]
+    - generic [ref=f32e92]:
+      - generic [ref=f32e95]:
+        - link [ref=f32e97] [cursor=pointer]:
+          - /url: https://mp.weixin.qq.com/s/zA_B1zTlgf6xxTJv8N4sUA
+          - img "中国人工智能产业发展联盟第十七次全体会议成功召开" [ref=f32e98]
+        - link [ref=f32e100] [cursor=pointer]:
+          - /url: https://mp.weixin.qq.com/s/dU_s7b2x2Il5GzkQUJ5gMQ
+          - img "春和景明，中国人工智能产业发展联盟第十七次全会邀您共赴江城" [ref=f32e101]
+        - link [ref=f32e103] [cursor=pointer]:
+          - /url: https://mp.weixin.qq.com/s/6YAwL_aqC4VkuJiw9Ko_Vw
+          - img "“数智鹭岛·供需融通”人工智能应用场景供需对接专场活动" [ref=f32e104]
+      - generic [ref=f32e106]:
+        - generic [ref=f32e107]:
+          - generic [ref=f32e108]:
+            - generic [ref=f32e109] [cursor=pointer]: 政策新闻
+            - generic [ref=f32e111] [cursor=pointer]: 鲸智动态
+          - link [ref=f32e113] [cursor=pointer]:
+            - /url: /docs#%E6%94%BF%E7%AD%96%E6%96%B0%E9%97%BB
+        - generic [ref=f32e117]:
+          - link "云南省教育厅等五部门关于印发云南省“人工智能+教育”行动方案的通知 2026-08-25" [ref=f32e119] [cursor=pointer]:
+            - /url: /docs?uuid=N4bp1r1m2Fvb
+            - generic [ref=f32e120]:
+              - generic [ref=f32e121]: 云南省教育厅等五部门关于印发云南省“人工智能+教育”行动方案的通知
+              - generic [ref=f32e122]: 2026-08-25
+          - link "北京经济技术开发区管理委员会关于印发《“AI4Chip”人工智能赋能集成电路产业跨越式发展行动计划（2026-2028）》的通知 2026-08-25" [ref=f32e124] [cursor=pointer]:
+            - /url: /docs?uuid=QXfGwipnMshT
+            - generic [ref=f32e125]:
+              - generic [ref=f32e126]: 北京经济技术开发区管理委员会关于印发《“AI4Chip”人工智能赋能集成电路产业跨越式发展行动计划（2026-2028）》的通知
+              - generic [ref=f32e127]: 2026-08-25
+          - link "重庆市人民政府关于印发《重庆市“十五五”人工智能发展规划（2026—2030年）》的通知 2026-08-25" [ref=f32e129] [cursor=pointer]:
+            - /url: /docs?uuid=yTJC5XFRs9jU
+            - generic [ref=f32e130]:
+              - generic [ref=f32e131]: 重庆市人民政府关于印发《重庆市“十五五”人工智能发展规划（2026—2030年）》的通知
+              - generic [ref=f32e132]: 2026-08-25
+          - link "促进网信企业高质量发展行动计划（2026-2030年） 2026-08-25" [ref=f32e134] [cursor=pointer]:
+            - /url: /docs?uuid=A7inRh7vmhQ3
+            - generic [ref=f32e135]:
+              - generic [ref=f32e136]: 促进网信企业高质量发展行动计划（2026-2030年）
+              - generic [ref=f32e137]: 2026-08-25
+          - link "湖南省人民政府办公厅关于加快智能机器人产业发展的实施意见 2026-08-17" [ref=f32e139] [cursor=pointer]:
+            - /url: /docs?uuid=oLXQxT3Gj2Lx
+            - generic [ref=f32e140]:
+              - generic [ref=f32e141]: 湖南省人民政府办公厅关于加快智能机器人产业发展的实施意见
+              - generic [ref=f32e142]: 2026-08-17
+          - link "北京经济技术开发区管理委员会关于印发《北京经济技术开发区关于支持词元驱动智能经济高质量发展的若干措施（试行）》的通知 2026-08-17" [ref=f32e144] [cursor=pointer]:
+            - /url: /docs?uuid=XMr8YBZHcesN
+            - generic [ref=f32e145]:
+              - generic [ref=f32e146]: 北京经济技术开发区管理委员会关于印发《北京经济技术开发区关于支持词元驱动智能经济高质量发展的若干措施（试行）》的通知
+              - generic [ref=f32e147]: 2026-08-17
+          - link "上海通信管理局印发《上海信息通信业加速赋能工业智能体建设 助力新型工业化的指导意见》 2026-08-17" [ref=f32e149] [cursor=pointer]:
+            - /url: /docs?uuid=erzMSnFL3H3Z
+            - generic [ref=f32e150]:
+              - generic [ref=f32e151]: 上海通信管理局印发《上海信息通信业加速赋能工业智能体建设 助力新型工业化的指导意见》
+              - generic [ref=f32e152]: 2026-08-17
+    - generic [ref=f32e154]:
+      - generic [ref=f32e155]:
+        - img "left decoration" [ref=f32e156]
+        - generic [ref=f32e157]: 热门AI资讯
+        - img "right decoration" [ref=f32e158]
+      - generic [ref=f32e160]:
+        - generic [ref=f32e162] [cursor=pointer]:
+          - generic [ref=f32e163]:
+            - img "【具身智能】HiTac-WAM：面向接触丰富机器人操作的分层触觉世界-动作模型" [ref=f32e164]
+            - generic [ref=f32e166]: 查看详情
+          - generic [ref=f32e171]:
+            - heading "【具身智能】HiTac-WAM：面向接触丰富机器人操作的分层触觉世界-动作模型" [level=3] [ref=f32e172]
+            - time [ref=f32e177]: 2026年8月25日
+        - generic [ref=f32e180] [cursor=pointer]:
+          - generic [ref=f32e181]:
+            - img "【具身智能】GigaBrain-WBC-0.5：面向环境交互的鲁棒全身控制行为世界模型" [ref=f32e182]
+            - generic [ref=f32e184]: 查看详情
+          - generic [ref=f32e189]:
+            - heading "【具身智能】GigaBrain-WBC-0.5：面向环境交互的鲁棒全身控制行为世界模型" [level=3] [ref=f32e190]
+            - time [ref=f32e195]: 2026年8月25日
+        - generic [ref=f32e198] [cursor=pointer]:
+          - generic [ref=f32e199]:
+            - img "【刚刚开源】SenseNova U1.5 Lite正式版发布！支持超长指令，解锁原生4K真实视觉创作流" [ref=f32e200]
+            - generic [ref=f32e202]: 查看详情
+          - generic [ref=f32e207]:
+            - heading "【刚刚开源】SenseNova U1.5 Lite正式版发布！支持超长指令，解锁原生4K真实视觉创作流" [level=3] [ref=f32e208]
+            - time [ref=f32e213]: 2026年8月25日
+        - generic [ref=f32e216] [cursor=pointer]:
+          - generic [ref=f32e217]:
+            - img "【刚刚开源】Motif 3：面向高效推理与长上下文的稀疏MoE模型" [ref=f32e218]
+            - generic [ref=f32e220]: 查看详情
+          - generic [ref=f32e225]:
+            - heading "【刚刚开源】Motif 3：面向高效推理与长上下文的稀疏MoE模型" [level=3] [ref=f32e226]
+            - time [ref=f32e231]: 2026年8月25日
+        - generic [ref=f32e234] [cursor=pointer]:
+          - generic [ref=f32e235]:
+            - img "【干货分享】Marmos：腾讯灯塔团队推出的 AI 原生数据分析平台" [ref=f32e236]
+            - generic [ref=f32e238]: 查看详情
+          - generic [ref=f32e243]:
+            - heading "【干货分享】Marmos：腾讯灯塔团队推出的 AI 原生数据分析平台" [level=3] [ref=f32e244]
+            - time [ref=f32e249]: 2026年8月25日
+        - generic [ref=f32e252] [cursor=pointer]:
+          - generic [ref=f32e253]:
+            - img "【干货分享】模兜：AI数据众包与专家服务平台" [ref=f32e254]
+            - generic [ref=f32e256]: 查看详情
+          - generic [ref=f32e261]:
+            - heading "【干货分享】模兜：AI数据众包与专家服务平台" [level=3] [ref=f32e262]
+            - time [ref=f32e267]: 2026年8月25日
+        - generic [ref=f32e270] [cursor=pointer]:
+          - generic [ref=f32e271]:
+            - img "【刚刚开源】MiniMax-Music3：面向完整歌曲创作的开放音乐生成模型" [ref=f32e272]
+            - generic [ref=f32e274]: 查看详情
+          - generic [ref=f32e279]:
+            - heading "【刚刚开源】MiniMax-Music3：面向完整歌曲创作的开放音乐生成模型" [level=3] [ref=f32e280]
+            - time [ref=f32e285]: 2026年8月21日
+        - generic [ref=f32e288] [cursor=pointer]:
+          - generic [ref=f32e289]:
+            - img "【刚刚开源】Qwen3.8-27B：面向多模态理解与智能体任务的高效大模型" [ref=f32e290]
+            - generic [ref=f32e292]: 查看详情
+          - generic [ref=f32e297]:
+            - heading "【刚刚开源】Qwen3.8-27B：面向多模态理解与智能体任务的高效大模型" [level=3] [ref=f32e298]
+            - time [ref=f32e303]: 2026年8月21日
+        - generic [ref=f32e306] [cursor=pointer]:
+          - generic [ref=f32e307]:
+            - img "【干货分享】Floatboat ：AOE Tech Labs 推出的 AI Agent 工作空间" [ref=f32e308]
+            - generic [ref=f32e310]: 查看详情
+          - generic [ref=f32e315]:
+            - heading "【干货分享】Floatboat ：AOE Tech Labs 推出的 AI Agent 工作空间" [level=3] [ref=f32e316]
+            - time [ref=f32e321]: 2026年8月21日
+        - generic [ref=f32e324] [cursor=pointer]:
+          - generic [ref=f32e325]:
+            - img "【干货分享】TipKay ：面向自媒体创作者和运营团队的多 Agent 桌面 AI 客户端" [ref=f32e326]
+            - generic [ref=f32e328]: 查看详情
+          - generic [ref=f32e333]:
+            - heading "【干货分享】TipKay ：面向自媒体创作者和运营团队的多 Agent 桌面 AI 客户端" [level=3] [ref=f32e334]
+            - time [ref=f32e339]: 2026年8月21日
+        - generic [ref=f32e342] [cursor=pointer]:
+          - generic [ref=f32e343]:
+            - img "【刚刚开源】微软开源Mage-VL：编解码器原生流式多模态大模型，砍掉75%视觉Token，推理提速3.5倍" [ref=f32e344]
+            - generic [ref=f32e346]: 查看详情
+          - generic [ref=f32e351]:
+            - heading "【刚刚开源】微软开源Mage-VL：编解码器原生流式多模态大模型，砍掉75%视觉Token，推理提速3.5倍" [level=3] [ref=f32e352]
+            - time [ref=f32e357]: 2026年8月17日
+        - generic [ref=f32e360] [cursor=pointer]:
+          - generic [ref=f32e361]:
+            - img "【刚刚开源】BigBang-v1：面向复杂推理与深度研究的自进化大模型" [ref=f32e362]
+            - generic [ref=f32e364]: 查看详情
+          - generic [ref=f32e369]:
+            - heading "【刚刚开源】BigBang-v1：面向复杂推理与深度研究的自进化大模型" [level=3] [ref=f32e370]
+            - time [ref=f32e375]: 2026年8月17日
+        - generic [ref=f32e378] [cursor=pointer]:
+          - generic [ref=f32e379]:
+            - img "【干货分享】Lawbot脱敏猫：面向法律从业者的 AI 法律文档脱敏工具" [ref=f32e380]
+            - generic [ref=f32e382]: 查看详情
+          - generic [ref=f32e387]:
+            - heading "【干货分享】Lawbot脱敏猫：面向法律从业者的 AI 法律文档脱敏工具" [level=3] [ref=f32e388]
+            - time [ref=f32e393]: 2026年8月17日
+        - generic [ref=f32e396] [cursor=pointer]:
+          - generic [ref=f32e397]:
+            - img "【干货分享】Cline：面向全流程软件开发的开源 AI 编程智能体" [ref=f32e398]
+            - generic [ref=f32e400]: 查看详情
+          - generic [ref=f32e405]:
+            - heading "【干货分享】Cline：面向全流程软件开发的开源 AI 编程智能体" [level=3] [ref=f32e406]
+            - time [ref=f32e411]: 2026年8月17日
+        - generic [ref=f32e414] [cursor=pointer]:
+          - generic [ref=f32e415]:
+            - img "【刚刚开源】MiniMax-H3：面向原生音视频生成的通用全模态模型" [ref=f32e416]
+            - generic [ref=f32e418]: 查看详情
+          - generic [ref=f32e423]:
+            - heading "【刚刚开源】MiniMax-H3：面向原生音视频生成的通用全模态模型" [level=3] [ref=f32e424]
+            - time [ref=f32e429]: 2026年8月11日
+        - generic [ref=f32e432] [cursor=pointer]:
+          - generic [ref=f32e433]:
+            - img "【刚刚开源】DeepSeek-V4-Flash量化版刚刚开源！128G内存就能跑顶配模型" [ref=f32e434]
+            - generic [ref=f32e436]: 查看详情
+          - generic [ref=f32e441]:
+            - heading "【刚刚开源】DeepSeek-V4-Flash量化版刚刚开源！128G内存就能跑顶配模型" [level=3] [ref=f32e442]
+            - time [ref=f32e447]: 2026年8月11日
+        - generic [ref=f32e450] [cursor=pointer]:
+          - generic [ref=f32e451]:
+            - img "【干货分享】青虎AI：面向电商行业的AI视觉内容与智能运营一站式平台" [ref=f32e452]
+            - generic [ref=f32e454]: 查看详情
+          - generic [ref=f32e459]:
+            - heading "【干货分享】青虎AI：面向电商行业的AI视觉内容与智能运营一站式平台" [level=3] [ref=f32e460]
+            - time [ref=f32e465]: 2026年8月11日
+        - generic [ref=f32e468] [cursor=pointer]:
+          - generic [ref=f32e469]:
+            - img "【干货分享】妙呀：大麦娱乐与阿里Token Foundry联合推出的全球首个潮玩创作者AI设计平台" [ref=f32e470]
+            - generic [ref=f32e472]: 查看详情
+          - generic [ref=f32e477]:
+            - heading "【干货分享】妙呀：大麦娱乐与阿里Token Foundry联合推出的全球首个潮玩创作者AI设计平台" [level=3] [ref=f32e478]
+            - time [ref=f32e483]: 2026年8月11日
+        - generic [ref=f32e486] [cursor=pointer]:
+          - generic [ref=f32e487]:
+            - img "【刚刚开源】】Maple-Preview：iPhone 上跑 120 tok/s 的 20B MoE 模型" [ref=f32e488]
+            - generic [ref=f32e490]: 查看详情
+          - generic [ref=f32e495]:
+            - heading "【刚刚开源】】Maple-Preview：iPhone 上跑 120 tok/s 的 20B MoE 模型" [level=3] [ref=f32e496]
+            - time [ref=f32e501]: 2026年8月10日
+        - generic [ref=f32e504] [cursor=pointer]:
+          - generic [ref=f32e505]:
+            - img "【刚刚开源】LFM2.5-2.6B：轻量化端侧 AI，手机本地全离线推理" [ref=f32e506]
+            - generic [ref=f32e508]: 查看详情
+          - generic [ref=f32e513]:
+            - heading "【刚刚开源】LFM2.5-2.6B：轻量化端侧 AI，手机本地全离线推理" [level=3] [ref=f32e514]
+            - time [ref=f32e519]: 2026年8月10日
+      - generic [ref=f32e521]:
+        - button [disabled] [ref=f32e522]
+        - generic [ref=f32e525]:
+          - button [ref=f32e526] [cursor=pointer]
+          - button [ref=f32e529] [cursor=pointer]
+          - button [ref=f32e531] [cursor=pointer]
+          - button [ref=f32e533] [cursor=pointer]
+        - button [ref=f32e535] [cursor=pointer]
+    - generic [ref=f32e540]:
+      - generic [ref=f32e541]:
+        - img "left decoration" [ref=f32e542]
+        - generic [ref=f32e543]: 平台最新数据
+        - img "right decoration" [ref=f32e544]
+      - generic [ref=f32e545]:
+        - generic [ref=f32e546]:
+          - link "1,340" [ref=f32e548] [cursor=pointer]:
+            - /url: /organizations/collection
+          - generic [ref=f32e549]: 组织入驻数量
+        - generic [ref=f32e550]:
+          - link "3,313" [ref=f32e552] [cursor=pointer]:
+            - /url: /models
+          - generic [ref=f32e553]: 托管模型数量
+        - generic [ref=f32e554]:
+          - link "1,015" [ref=f32e556] [cursor=pointer]:
+            - /url: /datasets
+          - generic [ref=f32e557]: 托管数据集数量
+        - generic [ref=f32e558]:
+          - link "376" [ref=f32e560] [cursor=pointer]:
+            - /url: /modelplaza
+          - generic [ref=f32e561]: 模型服务接入数量
+        - generic [ref=f32e562]:
+          - link "2,219" [ref=f32e564] [cursor=pointer]:
+            - /url: /rank_configurations?tab=benchmark&version=2025-12-01
+          - generic [ref=f32e565]: 模型评估测试数量
+    - generic [ref=f32e568]:
+      - generic [ref=f32e569]:
+        - img "left decoration" [ref=f32e570]
+        - generic [ref=f32e571]: 公共服务大厅
+        - img "right decoration" [ref=f32e572]
+      - generic [ref=f32e573]:
+        - navigation [ref=f32e574]:
+          - generic [ref=f32e575]:
+            - generic [ref=f32e576] [cursor=pointer]: 资源仓库
+            - generic [ref=f32e577] [cursor=pointer]: 试用选型
+            - generic [ref=f32e578] [cursor=pointer]: 供需对接
+            - generic [ref=f32e579] [cursor=pointer]: 安全治理
+            - generic [ref=f32e580] [cursor=pointer]: 合规咨询
+            - generic [ref=f32e581] [cursor=pointer]: 竞技赛场
+        - main [ref=f32e582]:
+          - generic [ref=f32e583]:
+            - generic [ref=f32e585]:
+              - img "Model Categories and Industry Grid" [ref=f32e586]
+              - generic [ref=f32e587]:
+                - heading "资源仓库--开源开放，资源汇聚" [level=2] [ref=f32e588]
+                - paragraph [ref=f32e589]: 以开源社区模式实现技术交流与协同创新，为用户提供大模型领域最新开源研究成果，同时提供丰富的数据和工具基础。
+                - link "开始资源托管" [ref=f32e590] [cursor=pointer]:
+                  - /url: /models
+            - generic [ref=f32e592]:
+              - generic [ref=f32e593]:
+                - generic [ref=f32e594]: 热门推荐
+                - generic [ref=f32e598]:
+                  - button "模型" [ref=f32e599] [cursor=pointer]
+                  - button "数据集" [ref=f32e600] [cursor=pointer]
+                - link "更多" [ref=f32e601] [cursor=pointer]:
+                  - /url: /models
+              - generic [ref=f32e604]:
+                - generic [ref=f32e606] [cursor=pointer]:
+                  - generic [ref=f32e607]: "#1"
+                  - img "Logo" [ref=f32e609]
+                  - generic [ref=f32e610]:
+                    - heading "MiniMax / MiniMax-M2.1" [level=2] [ref=f32e611]
+                    - paragraph [ref=f32e612]: 更新时间：2026年01月07日
+                  - generic [ref=f32e613]: 1.4K
+                - generic [ref=f32e620] [cursor=pointer]:
+                  - generic [ref=f32e621]: "#2"
+                  - img "Logo" [ref=f32e623]
+                  - generic [ref=f32e624]:
+                    - heading "深度求索 / DeepSeek-OCR" [level=2] [ref=f32e625]
+                    - paragraph [ref=f32e626]: 更新时间：2025年10月23日
+                  - generic [ref=f32e627]: 1.3K
+                - generic [ref=f32e634] [cursor=pointer]:
+                  - generic [ref=f32e635]: "#3"
+                  - img "Logo" [ref=f32e637]
+                  - generic [ref=f32e638]:
+                    - heading "月之暗面 / Kimi-K2-Thinking" [level=2] [ref=f32e639]
+                    - paragraph [ref=f32e640]: 更新时间：2025年11月19日
+                  - generic [ref=f32e641]: 1.1K
+                - generic [ref=f32e648] [cursor=pointer]:
+                  - generic [ref=f32e649]: "#4"
+                  - img "Logo" [ref=f32e651]
+                  - generic [ref=f32e652]:
+                    - heading "InclusionAI / Ling-2.6-flash" [level=2] [ref=f32e653]
+                    - paragraph [ref=f32e654]: 更新时间：2026年05月18日
+                  - generic [ref=f32e655]: 1.0K
+                - generic [ref=f32e662] [cursor=pointer]:
+                  - generic [ref=f32e663]: "#5"
+                  - img "Logo" [ref=f32e665]
+                  - generic [ref=f32e666]:
+                    - heading "商汤科技 / SenseNova-U1-8B-MoT" [level=2] [ref=f32e667]
+                    - paragraph [ref=f32e668]: 更新时间：2026年05月06日
+                  - generic [ref=f32e669]: "842"
+                - generic [ref=f32e676] [cursor=pointer]:
+                  - generic [ref=f32e677]: "#6"
+                  - img "Logo" [ref=f32e679]
+                  - generic [ref=f32e680]:
+                    - heading "北京智谱华章科技有限公司 / GLM-4.6V" [level=2] [ref=f32e681]
+                    - paragraph [ref=f32e682]: 更新时间：2025年12月12日
+                  - generic [ref=f32e683]: "791"
+  - generic [ref=f32e691]:
+    - generic [ref=f32e692]:
+      - generic [ref=f32e693]:
+        - img "Community Logo" [ref=f32e695]
+        - generic [ref=f32e696]: 项目来源：工业与信息化部-2023年产业技术基础公共服务平台-面向人工智能大模型工程化技术及应用的产业公共服务平台
+      - generic [ref=f32e698]:
+        - generic [ref=f32e699]:
+          - generic [ref=f32e700]: 关注我们
+          - link "公众号" [ref=f32e702] [cursor=pointer]:
+            - /url: javascript:;
+        - generic [ref=f32e703]:
+          - generic [ref=f32e704]: 联系我们
+          - link "邮箱" [ref=f32e706] [cursor=pointer]:
+            - /url: javascript:;
+        - generic [ref=f32e707]:
+          - generic [ref=f32e708]: 政府机构
+          - link "中华人民共和国工业和信息化部" [ref=f32e710] [cursor=pointer]:
+            - /url: https://wap.miit.gov.cn/index.html
+    - generic [ref=f32e712]:
+      - generic [ref=f32e713]:
+        - link "京公网安备11010802027721号" [ref=f32e715] [cursor=pointer]:
+          - /url: https://beian.mps.gov.cn/
+        - generic [ref=f32e716]: ｜
+        - link "京ICP备09013372号" [ref=f32e717] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn/
+      - generic [ref=f32e718]: Copyright © 2018-2026 中国信息通信研究院 版权所有

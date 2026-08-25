@@ -1,0 +1,1163 @@
+{
+  "axis": "A-open",
+  "as_of": "2026-08-25",
+  "cards": [
+    {
+      "id": "f-A-open-001",
+      "claim": "DeepSeek-V3 는 총 파라미터 671B, 토큰당 활성 파라미터 37B 의 MoE 모델이다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "aliases": ["深度求索 V3"],
+      "value": "671B total / 37B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V3", "tier": "A", "published": "2024-12-27", "quote": "671B total parameters with 37B activated for each token"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-002",
+      "claim": "DeepSeek-V3 의 컨텍스트 길이는 128K 토큰이다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "value": "128K",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V3", "tier": "A", "quote": "128K"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-003",
+      "claim": "DeepSeek-V3 는 코드 저장소에 MIT 라이선스를, 모델 가중치에는 별도의 DeepSeek 모델 라이선스(Model Agreement)를 적용하는 이중 라이선스 구조다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "value": "MIT (code) / DeepSeek Model License (weights)",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V3", "tier": "A", "quote": "Code: MIT License; Model: Model License (DeepSeek Model Agreement)"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "정확한 모델 라이선스 전문은 저장소 LICENSE-MODEL 파일 원문 대조 필요"
+    },
+    {
+      "id": "f-A-open-004",
+      "claim": "DeepSeek-V3 기술보고서는 2024년 12월 27일 arXiv 에 게시되었다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "value": "2024-12-27",
+      "unit": "date",
+      "sources": [
+        {"url": "https://arxiv.org/abs/2412.19437", "tier": "A", "published": "2024-12-27"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-005",
+      "claim": "DeepSeek-R1 은 DeepSeek-V3 와 동일하게 총 파라미터 671B, 활성 파라미터 37B 의 MoE 모델이다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-R1",
+      "value": "671B total / 37B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-R1", "tier": "A", "quote": "671B total params, 37B activated params"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-006",
+      "claim": "DeepSeek-R1 의 컨텍스트 길이는 128K 토큰이다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-R1",
+      "value": "128K",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-R1", "tier": "A", "quote": "128K context length"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-007",
+      "claim": "DeepSeek-R1 은 MIT 라이선스로, 증류를 포함한 파생 모델 제작과 상업적 이용을 명시적으로 허용한다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-R1",
+      "value": "MIT License",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-R1", "tier": "A", "quote": "support commercial use, allow for any modifications and derivative works, including, but not limited to, distillation for training other LLMs"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "Qwen 베이스 증류 모델은 Apache 2.0, Llama 베이스 증류 모델은 각 Llama 라이선스를 따로 적용"
+    },
+    {
+      "id": "f-A-open-008",
+      "claim": "DeepSeek-V3.2 HF 저장소는 총 685B 파라미터로 표기되며, 이는 핵심 671B 모델에 MTP(멀티토큰 예측) 모듈 파라미터가 더해진 값이라는 분석이 있다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3.2",
+      "value": "685B (incl. MTP module) / 671B core",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2", "tier": "A", "published": "2025-12", "quote": "685B params"},
+        {"url": "https://apxml.com/models/deepseek-v32", "tier": "C", "quote": "The 685B figure includes the 671B main model plus ~14B parameters for the MTP (multi-token prediction) module"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "총 파라미터 표기가 671B(V3/R1 계열 관행)와 685B(V3.2 저장소 표기) 로 갈려 두 값을 모두 남김"
+    },
+    {
+      "id": "f-A-open-009",
+      "claim": "DeepSeek-V3.2 는 MIT 라이선스로 공개되었다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3.2",
+      "value": "MIT License",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2", "tier": "A", "quote": "This repository and the model weights are licensed under the MIT License."}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-010",
+      "claim": "DeepSeek 는 2025년 9월 29일 DeepSeek-V3.2-Exp 발표를 통해 DeepSeek Sparse Attention(DSA) 을 처음 공개했다고 밝혔다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3.2-Exp",
+      "value": "2025-09-29",
+      "unit": "date",
+      "sources": [
+        {"url": "https://x.com/deepseek_ai/status/1972604768309871061", "tier": "A", "published": "2025-09-29", "quote": "Introducing DeepSeek-V3.2-Exp — our latest experimental model! Built on V3.1-Terminus, it debuts DeepSeek Sparse Attention(DSA) for faster, more efficient training & inference on long context."}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "공식 API 문서 발표 페이지는 https://api-docs.deepseek.com/news/news250929/ (직접 열람은 못했으나 동일 발표로 확인)"
+    },
+    {
+      "id": "f-A-open-011",
+      "claim": "DeepSeek-V4-Pro 는 프리뷰 발표 기준 총 1.6T, 활성 49B 파라미터의 MoE 모델이다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4-Pro",
+      "value": "1.6T total / 49B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://x.com/deepseek_ai/status/2047516922263285776", "tier": "A", "published": "2026-04-24", "quote": "DeepSeek-V4-Pro: 1.6T total / 49B active params. Performance rivaling the world's top closed-source models."}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-012",
+      "claim": "DeepSeek-V4-Flash 는 프리뷰 발표 기준 총 284B, 활성 13B 파라미터의 MoE 모델이다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4-Flash",
+      "value": "284B total / 13B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://x.com/deepseek_ai/status/2047516922263285776", "tier": "A", "published": "2026-04-24", "quote": "DeepSeek-V4-Flash: 284B total / 13B active params."}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "이후 정식 배포된 V4-Flash-0731 체크포인트의 HF 모델카드는 총 파라미터를 304B로 표기해 프리뷰 발표치(284B)와 차이가 있음 (f-A-open-013 참고). 활성 파라미터는 정식판 카드에 별도 명시 안 됨"
+    },
+    {
+      "id": "f-A-open-013",
+      "claim": "DeepSeek-V4-Flash-0731 HF 저장소는 총 파라미터를 304B 로 표기한다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4-Flash-0731",
+      "value": "304B",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731", "tier": "A", "published": "2026-07-31", "quote": "304B"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "활성 파라미터 수는 모델카드에 명시되어 있지 않음(공식 수치 미공개)"
+    },
+    {
+      "id": "f-A-open-014",
+      "claim": "DeepSeek-V4-Pro-0813 HF 저장소는 총 파라미터를 1.7T 로 표기한다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4-Pro-0813",
+      "value": "1.7T",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813", "tier": "A", "published": "2026-08-13"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "프리뷰 발표치(1.6T)와 근소하게 다름"
+    },
+    {
+      "id": "f-A-open-015",
+      "claim": "DeepSeek-V4-Pro 와 V4-Flash 는 공식 서비스 전반에서 100만(1M) 토큰 컨텍스트를 기본값으로 지원한다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4",
+      "value": "1M",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://api-docs.deepseek.com/news/news260424/", "tier": "A", "published": "2026-04-24", "quote": "1M context is now the default across all official DeepSeek services"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-016",
+      "claim": "DeepSeek-V4-Pro-0813, V4-Flash-0731 은 모두 MIT 라이선스로 공개되었다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4",
+      "value": "MIT License",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813", "tier": "A", "quote": "MIT License"},
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731", "tier": "A", "quote": "MIT License"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "V3(가중치 별도 라이선스)와 달리 V4 는 코드·가중치 모두 MIT 로 단순화됨"
+    },
+    {
+      "id": "f-A-open-017",
+      "claim": "DeepSeek 는 2026년 4월 24일 DeepSeek-V4 프리뷰(V4-Pro, V4-Flash)를 공식 발표하고 가중치를 HuggingFace 에 공개했다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4",
+      "value": "2026-04-24",
+      "unit": "date",
+      "sources": [
+        {"url": "https://api-docs.deepseek.com/news/news260424/", "tier": "A", "published": "2026-04-24", "quote": "DeepSeek V4 Preview Release"},
+        {"url": "https://x.com/deepseek_ai/status/2047516922263285776", "tier": "A", "published": "2026-04-24", "quote": "DeepSeek-V4 Preview is officially live & open-sourced!"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-018",
+      "claim": "DeepSeek-V4-Flash-0731 은 2026년 7월 31일, 프리뷰를 벗어난 정식 체크포인트로 공개되었다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4-Flash-0731",
+      "value": "2026-07-31",
+      "unit": "date",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731", "tier": "A", "quote": "the official release of DeepSeek-V4-Flash, superseding the preview version"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "날짜는 체크포인트 이름 표기(0731)와 HF 업데이트 시점을 근거로 함"
+    },
+    {
+      "id": "f-A-open-019",
+      "claim": "DeepSeek-V4-Pro-0813 은 2026년 8월 13일 프리뷰를 벗어나 API·Chat 서비스에 정식(GA) 공개되었다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4-Pro-0813",
+      "value": "2026-08-13",
+      "unit": "date",
+      "sources": [
+        {"url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813", "tier": "A", "quote": "the official release of DeepSeek-V4-Pro, superseding the preview version"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-020",
+      "claim": "DeepSeek API 가격은 2026년 8월 16일 재조정되었으며, V4-Flash 는 비피크 기준 100만 토큰당 입력 $0.22 / 출력 $0.66, 캐시 적중 시 입력 $0.007 이다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4-Flash",
+      "value": "$0.22 in / $0.66 out (off-peak); cache-hit $0.007",
+      "unit": "USD per 1M tokens",
+      "sources": [
+        {"url": "https://api-docs.deepseek.com/quick_start/pricing", "tier": "A", "quote": "Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday."}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "피크 시간대(위 quote 시간대)에는 입력 $0.44/출력 $1.32로 2배 적용"
+    },
+    {
+      "id": "f-A-open-021",
+      "claim": "DeepSeek API 가격표에서 V4-Pro 는 비피크 기준 100만 토큰당 입력 $0.66 / 출력 $1.98, 캐시 적중 시 입력 $0.022 이다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V4-Pro",
+      "value": "$0.66 in / $1.98 out (off-peak); cache-hit $0.022",
+      "unit": "USD per 1M tokens",
+      "sources": [
+        {"url": "https://api-docs.deepseek.com/quick_start/pricing", "tier": "A"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "피크 시간대에는 입력 $1.32/출력 $3.96 로 2배 적용"
+    },
+
+    {
+      "id": "f-A-open-022",
+      "claim": "Qwen3-235B-A22B 는 총 235B, 활성 22B 파라미터의 MoE 모델이다(전문가 128개 중 8개 활성화)",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3-235B-A22B",
+      "aliases": ["通义千问3"],
+      "value": "235B total / 22B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3-235B-A22B", "tier": "A", "quote": "235B in total and 22B activated"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-023",
+      "claim": "Qwen3-235B-A22B 의 컨텍스트 길이는 기본 32,768 토큰이며 YaRN 적용 시 131,072 토큰까지 확장된다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3-235B-A22B",
+      "value": "32,768 native / 131,072 with YaRN",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3-235B-A22B", "tier": "A", "quote": "32,768 natively and 131,072 tokens with YaRN"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-024",
+      "claim": "Qwen3-235B-A22B 는 Apache 2.0 라이선스로 공개되었다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3-235B-A22B",
+      "value": "Apache 2.0",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3-235B-A22B", "tier": "A"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-025",
+      "claim": "Qwen3 시리즈는 2025년 4월 28일 공식 블로그를 통해 공개되었고, 기술보고서는 2025년 5월 14일 arXiv 에 게시되었다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3-235B-A22B",
+      "value": "release 2025-04-28 / report 2025-05-14",
+      "unit": "date",
+      "sources": [
+        {"url": "https://qwenlm.github.io/blog/qwen3/", "tier": "A", "quote": "Qwen3: Think Deeper, Act Faster"},
+        {"url": "https://arxiv.org/abs/2505.09388", "tier": "A", "published": "2025-05-14"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "공개일(4/28)은 검색 요약을 통해 확인, 공식 블로그 원문의 정확한 날짜 재대조 권장"
+    },
+    {
+      "id": "f-A-open-026",
+      "claim": "Qwen3-Coder-480B-A35B-Instruct 는 총 480B, 활성 35B 파라미터의 MoE 코드 특화 모델이다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3-Coder-480B-A35B-Instruct",
+      "value": "480B total / 35B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct", "tier": "A"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "모델카드 원문은 검색 요약으로 확인, 직접 페이지 재조회로 quote 대조 권장"
+    },
+    {
+      "id": "f-A-open-027",
+      "claim": "Qwen3-Coder-480B-A35B-Instruct 의 컨텍스트 길이는 기본 262,144 토큰이며 YaRN 으로 최대 100만 토큰까지 확장 가능하다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3-Coder-480B-A35B-Instruct",
+      "value": "262,144 native / up to 1M with YaRN",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct", "tier": "A"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "검색 요약 기반, 직접 재조회 권장"
+    },
+    {
+      "id": "f-A-open-028",
+      "claim": "Qwen3-Coder-480B-A35B-Instruct 는 Apache 2.0 라이선스로 공개되었다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3-Coder-480B-A35B-Instruct",
+      "value": "Apache 2.0",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct", "tier": "A"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "검색 요약 기반, 직접 재조회 권장"
+    },
+    {
+      "id": "f-A-open-029",
+      "claim": "Qwen3.5 세대 첫 공개 모델인 Qwen3.5-397B-A17B 는 총 397B, 활성 17B 파라미터의 MoE 모델이며 2026년 2월 16일 공개되었다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3.5-397B-A17B",
+      "value": "397B total / 17B active; released 2026-02-16",
+      "unit": "parameters / date",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B", "tier": "A", "quote": "397 billion parameter Mixture-of-Experts model with only 17 billion active parameters per token"},
+        {"url": "https://huggingface.co/blog/mlabonne/qwen35", "tier": "C", "published": "2026-02-16"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "정확한 공개일은 커뮤니티 분석글(mlabonne, HF blog 플랫폼에 게시된 개인 분석) 기준이며 Qwen 공식 블로그 원문 재확인 필요"
+    },
+    {
+      "id": "f-A-open-030",
+      "claim": "Qwen3.6 세대(Qwen3.6-35B-A3B, Qwen3.6-27B 등)는 2026년 4월 중순 HuggingFace 와 GitHub 에 공개되었다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3.6",
+      "value": "2026-04 (mid)",
+      "unit": "date",
+      "sources": [
+        {"url": "https://github.com/QwenLM/Qwen3.6", "tier": "A"},
+        {"url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B", "tier": "A"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "Qwen3.6-35B-A3B 는 4/16, Qwen3.6-27B 는 4/22 공개라는 검색 요약이 있으나 공식 블로그 원문 재대조 필요. 정확한 총/활성 파라미터 수치는 이번 라운드에서 기술보고서 원문 대조 못함(coverage_gaps 참고)"
+    },
+    {
+      "id": "f-A-open-031",
+      "claim": "Qwen3.8-2.4T-A95B(오픈웨이트 체크포인트)는 총 2.4T, 활성 95B 파라미터의 MoE 모델이다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3.8-2.4T-A95B",
+      "value": "2.4T total / 95B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B", "tier": "A", "quote": "2.4T in total and 95B activated"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-032",
+      "claim": "Qwen3.8-2.4T-A95B 는 92개 레이어에서 Gated DeltaNet(선형 어텐션)과 Gated Attention 을 3:1 비율로 섞은 하이브리드 구조이며, 512개 전문가 중 라우팅 10개 + 공유 1개를 활성화한다",
+      "category": "tech",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3.8-2.4T-A95B",
+      "value": "23 × (3 × (Gated DeltaNet→MoE) → 1 × (Gated Attention→MoE)); 10 routed + 1 shared of 512 experts",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B", "tier": "A", "quote": "23 × (3 × (Gated DeltaNet → MoE) → 1 × (Gated Attention → MoE))"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-033",
+      "claim": "Qwen3.8-2.4T-A95B 오픈웨이트 체크포인트의 컨텍스트 길이는 기본 262,144 토큰이며 최대 1,010,000 토큰까지 확장된다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3.8-2.4T-A95B",
+      "value": "262,144 native / up to 1,010,000",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B", "tier": "A", "quote": "262,144 natively and extensible up to 1,010,000 tokens"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "API 전용 폐쇄형 Qwen3.8-Max 는 기본 100만(1M) 토큰 컨텍스트를 제공해 오픈웨이트판보다 넓음 (f-A-open-035 참고)"
+    },
+    {
+      "id": "f-A-open-034",
+      "claim": "Qwen3.8-2.4T-A95B 의 HF 모델카드 라이선스 태그는 Apache 2.0 이 아니라 \"qwen3.8-max\" 라는 커스텀 라이선스로 표기되어 있다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3.8-2.4T-A95B",
+      "value": "license tag: qwen3.8-max",
+      "sources": [
+        {"url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B", "tier": "A", "quote": "License: qwen3.8-max"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "Qwen3/Qwen3-Coder 계열(Apache 2.0)과 달리 최상위 모델에 커스텀 라이선스가 적용된 사례. 커뮤니티 분석(llm-stats.com, B/C급)에 따르면 월간 활성이용자 약 1억 또는 월매출 약 2000만 달러를 넘는 서비스, 연매출 약 5000만 달러 이상의 MaaS 사업자에 별도 조건이 붙는다고 하나 라이선스 전문 직접 대조는 못함"
+    },
+    {
+      "id": "f-A-open-035",
+      "claim": "폐쇄형 API 전용 모델인 Qwen3.8-Max 는 2026년 8월 3일 정식 출시되었으며, 알리바바 클라우드 공식 문서 기준 100만 토큰당 입력 $1.65~$2.00 / 출력 $4.951~$6.00(지역별 상이), 최대 컨텍스트 100만 토큰, 최대 출력 131,072 토큰이다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3.8-Max",
+      "value": "$1.65-2.00 in / $4.951-6.00 out per 1M tokens; 1M context; released 2026-08-03",
+      "unit": "USD per 1M tokens",
+      "sources": [
+        {"url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max", "tier": "A", "quote": "A 2.4-trillion-parameter MoE flagship with a major leap in coding and office productivity"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "Qwen3.8-Max 는 API 전용 폐쇄형 서비스이고 Qwen3.8-2.4T-A95B 가 그 오픈웨이트 대응판이라는 설명이 있으나(HF 저장소 토론 등 C급), 두 모델의 정확한 관계(동일 베이스 여부)는 공식 문서로 명시적 확인 못함"
+    },
+
+    {
+      "id": "f-A-open-036",
+      "claim": "Kimi K2-Instruct 는 총 1T, 활성 32B 파라미터의 MoE 모델이다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K2-Instruct",
+      "aliases": ["月之暗面 Kimi K2"],
+      "value": "1T total / 32B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct", "tier": "A", "quote": "1T total parameters, 32B activated parameters"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-037",
+      "claim": "Kimi K2-Instruct 의 컨텍스트 길이는 128K 토큰이다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K2-Instruct",
+      "value": "128K",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct", "tier": "A"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-038",
+      "claim": "Kimi K2 시리즈는 Modified MIT License 로 공개되며, 월간 활성 이용자 1억 명 또는 월 매출 2000만 달러를 넘는 서비스는 UI에 모델명을 표시해야 한다는 조항이 있다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K2-Instruct",
+      "value": "Modified MIT License",
+      "sources": [
+        {"url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct", "tier": "A", "quote": "License: modified-mit"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "구체적 임계값(1억 MAU/월 2000만 달러)은 검색 요약 기준이며 GitHub LICENSE 원문 직접 대조 못함. 동일 계열 Kimi K3 라이선스는 원문을 직접 확인함(f-A-open-048)"
+    },
+    {
+      "id": "f-A-open-039",
+      "claim": "Kimi K2.5 는 총 1T, 활성 32B 파라미터를 유지하며 K2 계열 최초로 비전 입력을 더한 멀티모달 모델이다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K2.5",
+      "value": "1T total / 32B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/moonshotai/Kimi-K2.5", "tier": "A", "quote": "1T\" total, \"32B\" activated"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-040",
+      "claim": "Kimi K2.5 의 컨텍스트 길이는 256K 토큰이다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K2.5",
+      "value": "256K",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/moonshotai/Kimi-K2.5", "tier": "A", "quote": "256K"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "K2/K2-Instruct(128K) 대비 두 배로 확장됨"
+    },
+    {
+      "id": "f-A-open-041",
+      "claim": "Kimi K2.5 는 2026년 1월 27일 공식 발표되었다(HF 저장소 변경 로그는 1월 29일)",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K2.5",
+      "value": "2026-01-27 (announce) / 2026-01-29 (HF changelog)",
+      "unit": "date",
+      "sources": [
+        {"url": "https://comfyui-wiki.com/en/news/2026-01-27-moonshot-ai-kimi-k2-5-release", "tier": "B", "published": "2026-01-27"},
+        {"url": "https://huggingface.co/moonshotai/Kimi-K2.5", "tier": "A", "quote": "changelog entry of 2026.1.29"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "발표일(보도 기준, 1/27)과 HF 저장소 갱신일(1/29) 이 이틀 차이남"
+    },
+    {
+      "id": "f-A-open-042",
+      "claim": "moonshotai/Kimi-K2.6 저장소는 이번 조사 시점(2026-08-25) 기준 HuggingFace 조직 페이지에서 2026년 5월 19일 갱신으로 표시된다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K2.6",
+      "value": "Updated 2026-05-19 (HF)",
+      "sources": [
+        {"url": "https://huggingface.co/moonshotai", "tier": "A", "published": "2026-08-25"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "HF 조직 페이지의 'Updated' 타임스탬프이며 공식 발표일과 다를 수 있음. K2.6 자체의 총/활성 파라미터는 조직 페이지 태그(1T) 로만 확인, 모델카드 본문 대조는 못함"
+    },
+    {
+      "id": "f-A-open-043",
+      "claim": "Kimi K2.7-Code 는 K2.6 을 기반으로 하며 총 1T, 활성 32B 파라미터, 컨텍스트 256K 로 K2.5·K2.6 과 동일한 규모를 유지한다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K2.7-Code",
+      "value": "1T total / 32B active; 256K context",
+      "unit": "parameters / tokens",
+      "sources": [
+        {"url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code", "tier": "A", "quote": "built upon Kimi K2.6"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-044",
+      "claim": "Kimi K3 는 총 2.8T, 활성 104B 파라미터의 MoE 모델로(전문가 896개 중 16개 활성화), Moonshot 이 지금까지 공개한 가장 큰 모델이다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K3",
+      "value": "2.8T total / 104B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/moonshotai/Kimi-K3", "tier": "A", "quote": "2.8T-parameter model"},
+        {"url": "https://github.com/MoonshotAI/Kimi-K3", "tier": "A", "quote": "104B"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-045",
+      "claim": "Kimi K3 의 컨텍스트 길이는 1,048,576 토큰(약 100만)이다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K3",
+      "value": "1,048,576",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://github.com/MoonshotAI/Kimi-K3", "tier": "A", "quote": "1048576"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-046",
+      "claim": "Kimi K3 는 Kimi Delta Attention(KDA)과 Attention Residuals(AttnRes)를 결합한 구조로, 93개 레이어 중 69개가 KDA, 24개가 Gated MLA 이며, K2 대비 스케일링 효율이 2.5배 향상되었다고 발표되었다",
+      "category": "tech",
+      "entity": "Moonshot AI",
+      "model": "Kimi K3",
+      "value": "69 KDA + 24 Gated MLA layers; 2.5x scaling efficiency vs K2",
+      "sources": [
+        {"url": "https://huggingface.co/moonshotai/Kimi-K3", "tier": "A", "quote": "Built on \"Kimi Delta Attention (KDA) and Attention Residuals (AttnRes)\""},
+        {"url": "https://github.com/MoonshotAI/Kimi-K3", "tier": "A", "quote": "2.5× improvement in overall scaling efficiency over Kimi K2"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "개발사 발표 기준 효율 수치"
+    },
+    {
+      "id": "f-A-open-047",
+      "claim": "Kimi K3 는 \"Kimi K3 License\" 라는 자체 라이선스를 쓰며, 12개월 누적 매출 2000만 달러를 넘는 MaaS 사업자는 별도 상업 계약이 필요하고, 월간 활성 이용자 1억 명 또는 월 매출 2000만 달러를 넘는 제품·서비스는 UI에 \"Kimi K3\"를 표시해야 한다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K3",
+      "value": "Kimi K3 License (custom)",
+      "sources": [
+        {"url": "https://github.com/MoonshotAI/Kimi-K3/blob/main/LICENSE", "tier": "A", "quote": "aggregate revenue of the Licensee and its affiliates exceeds 20 million US dollars ... more than 100 million monthly active users, or more than 20 million US dollars ... in monthly revenue"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "내부 사용이나 Moonshot 공식 제품·인증 추론 파트너 경유 이용은 해당 조항에서 면제됨(라이선스 4항)"
+    },
+    {
+      "id": "f-A-open-048",
+      "claim": "Kimi K3 는 2026년 7월 16일 공개 발표되었고, 전체 2.8T 가중치는 2026년 7월 27일 공개되었다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K3",
+      "value": "announce 2026-07-16 / full weights 2026-07-27",
+      "unit": "date",
+      "sources": [
+        {"url": "https://venturebeat.com/technology/chinas-moonshot-ai-releases-kimi-k3-the-largest-open-source-model-ever-rivaling-top-u-s-systems", "tier": "B", "published": "2026-07"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "보도 기준. 발표일과 전체 가중치 공개일이 다른 사례(약 열흘 차이)"
+    },
+    {
+      "id": "f-A-open-049",
+      "claim": "Kimi K3 API 가격은 100만 토큰당 입력 $3.00(캐시 미적중)/$0.30(캐시 적중), 출력 $15.00 이다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K3",
+      "value": "$3.00 in (cache miss) / $0.30 in (cache hit) / $15.00 out",
+      "unit": "USD per 1M tokens",
+      "sources": [
+        {"url": "https://platform.kimi.ai/docs/pricing/chat-k3.md", "tier": "A", "quote": "Input Price (Cache Miss): $3.00 per million tokens; Input Price (Cache Hit): $0.30 per million tokens; Output Price: $15.00 per million tokens"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "컨텍스트 윈도우 1,048,576 토큰(공식 가격 페이지 명시)"
+    },
+
+    {
+      "id": "f-A-open-050",
+      "claim": "GLM-4.5 는 총 355B, 활성 32B 파라미터이며, 경량판 GLM-4.5-Air 는 총 106B, 활성 12B 파라미터다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-4.5",
+      "aliases": ["智谱 GLM-4.5"],
+      "value": "GLM-4.5: 355B/32B; GLM-4.5-Air: 106B/12B",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/zai-org/GLM-4.5", "tier": "A", "quote": "355 billion total parameters with 32 billion active parameters"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-051",
+      "claim": "GLM-4.5 의 컨텍스트 길이는 128K 토큰이다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-4.5",
+      "value": "128K",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/zai-org/GLM-4.5", "tier": "A"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-052",
+      "claim": "GLM-4.5 는 MIT 라이선스로 공개되어 상업적 사용과 2차 개발을 무료로 허용한다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-4.5",
+      "value": "MIT License",
+      "sources": [
+        {"url": "https://huggingface.co/zai-org/GLM-4.5", "tier": "A"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-053",
+      "claim": "GLM-4.5 기술보고서는 2025년 8월 8일 arXiv 에 게시되었다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-4.5",
+      "value": "2025-08-08",
+      "unit": "date",
+      "sources": [
+        {"url": "https://arxiv.org/abs/2508.06471", "tier": "A", "published": "2025-08-08"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-054",
+      "claim": "GLM-5 는 총 744B, 활성 40B 파라미터의 MoE 모델로, GLM-4.5 대비 약 2배 규모다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5",
+      "value": "744B total / 40B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/zai-org/GLM-5", "tier": "A", "quote": "744B parameters (40B active)"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-055",
+      "claim": "GLM-5 는 학습 과정에서 컨텍스트를 32K(1T 토큰)→128K(500B 토큰)→200K(50B 토큰) 순으로 단계적으로 늘려 최종 200K 토큰 컨텍스트를 지원한다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5",
+      "value": "32K→128K→200K staged; final 200K",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://arxiv.org/abs/2602.15763", "tier": "A", "published": "2026-02-17"},
+        {"url": "https://thesalt.substack.com/p/a-review-of-glm-5-744b-parameter", "tier": "B", "quote": "GLM-5 progressively extends the context window across three stages: 32K (1T tokens), 128K (500B tokens), and 200K (50B tokens)"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "단계별 수치는 2차 리뷰(thesalt.substack, B급) 인용이며 arXiv 원문(2602.15763) 직접 대조는 못함"
+    },
+    {
+      "id": "f-A-open-056",
+      "claim": "GLM-5 는 MIT 라이선스로 공개되었다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5",
+      "value": "MIT",
+      "sources": [
+        {"url": "https://huggingface.co/zai-org/GLM-5", "tier": "A", "quote": "license: mit"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-057",
+      "claim": "GLM-5 는 2026년 2월 11일 공식 발표되었으며, 기술보고서는 2026년 2월 17일 arXiv 에 게시되었다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5",
+      "value": "announce 2026-02-11 / report 2026-02-17",
+      "unit": "date",
+      "sources": [
+        {"url": "https://huggingface.co/blog/mlabonne/glm-5", "tier": "C", "quote": "On February 11th, 2026, just days before the Lunar New Year, Z.ai officially released GLM-5"},
+        {"url": "https://arxiv.org/abs/2602.15763", "tier": "A", "published": "2026-02-17"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "발표일은 개인 분석 블로그(mlabonne, C급) 기준이며 Z.ai 공식 블로그 원문 재확인 필요"
+    },
+    {
+      "id": "f-A-open-058",
+      "claim": "GLM-5.2 는 총 753B 파라미터이며, IndexShare 기법으로 매 4개 희소 어텐션 레이어마다 동일 인덱서를 재사용해 100만 토큰 컨텍스트에서 토큰당 FLOPs 를 2.9배 줄였다고 발표했다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5.2",
+      "value": "753B total; IndexShare reduces per-token FLOPs 2.9x at 1M context",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/zai-org/GLM-5.2", "tier": "A", "quote": "IndexShare, which reuses the same indexer across every four sparse attention layers, reducing per-token FLOPs by 2.9× at a 1M context length"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "활성 파라미터 수는 모델카드에 명시되어 있지 않음(공식 수치 미공개). 개발사 발표 기준 효율 수치"
+    },
+    {
+      "id": "f-A-open-059",
+      "claim": "GLM-5.2 는 최대 100만(1M) 토큰 컨텍스트를 안정적으로 지원한다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5.2",
+      "value": "1M",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/zai-org/GLM-5.2", "tier": "A", "quote": "A solid 1M-token context that stably sustains long-horizon work"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "직전 버전 GLM-5.1 대비 컨텍스트가 확장된 것으로 보도됨(정확한 5.1 수치는 확인 못함)"
+    },
+    {
+      "id": "f-A-open-060",
+      "claim": "GLM-5.2 는 2026년 6월 16~17일 공개되었다(공식 블로그 게시 6/17, 언론 보도 6/16)",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5.2",
+      "value": "2026-06-16/17",
+      "unit": "date",
+      "sources": [
+        {"url": "https://huggingface.co/blog/zai-org/glm-52-blog", "tier": "A", "published": "2026-06-17", "quote": "GLM-5.2: Built for Long-Horizon Tasks"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-061",
+      "claim": "GLM-5.3 은 2026년 8월 14일 API 와 GLM 코딩 플랜을 통해 먼저 출시되었고, 조사 시점(2026-08-25)까지 오픈 가중치는 HuggingFace 조직 페이지에서 확인되지 않는다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5.3",
+      "value": "API-only since 2026-08-14; open weights not yet listed as of 2026-08-25",
+      "unit": "date",
+      "sources": [
+        {"url": "https://mlq.ai/news/zhipu-releases-glm-53-through-its-coding-service-with-weights-still-two-weeks-away/", "tier": "B", "published": "2026-08", "quote": "Zhipu releases GLM-5.3 through its coding service, with weights still two weeks away"},
+        {"url": "https://huggingface.co/zai-org", "tier": "A", "published": "2026-08-25", "note": "조직 페이지 스냅샷에 GLM-5.3 저장소가 나타나지 않음(zai-org/GLM-5.3 직접 fetch 시 401 오류)"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "개발사는 발표 약 2주 후(2026-08-28 경) 가중치 공개를 예고함 — 발표일과 공개일이 다른 대표 사례"
+    },
+    {
+      "id": "f-A-open-062",
+      "claim": "GLM-5.3 API 가격은 100만 토큰당 입력 $1.4/출력 $4.4로 GLM-5.2 와 동일하다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5.3",
+      "value": "$1.4 in / $4.4 out",
+      "unit": "USD per 1M tokens",
+      "sources": [
+        {"url": "https://docs.z.ai/guides/overview/pricing", "tier": "A", "quote": "GLM-5.3 | $1.4 | $4.4 | $0.26"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "캐시 입력 $0.26/1M. 공식 문서 기준"
+    },
+    {
+      "id": "f-A-open-063",
+      "claim": "GLM-5.1 은 총 754B 파라미터(GLM-5/5.2 표기치와 근소하게 다름)로 표기되며 MIT 라이선스로 공개되었고, 2026년 4월경 공개된 것으로 보도된다",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "GLM-5.1",
+      "value": "754B; MIT; ~2026-04",
+      "sources": [
+        {"url": "https://huggingface.co/zai-org/GLM-5.1", "tier": "A", "quote": "754B params"},
+        {"url": "https://presenc.ai/research/zhipu-glm-model-lineage-2026", "tier": "C", "published": "2026"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "활성 파라미터 수는 모델카드에 명시 안 됨. 정확한 공개일은 3차 정리 사이트(C급) 기준이라 재확인 필요"
+    },
+
+    {
+      "id": "f-A-open-064",
+      "claim": "MiniMax-M1(80k 변형)은 총 456B, 활성 45.9B 파라미터이며 네이티브 100만 토큰 컨텍스트를 지원한다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M1-80k",
+      "aliases": ["稀宇科技 MiniMax-M1"],
+      "value": "456B total / 45.9B active; 1M native context",
+      "unit": "parameters / tokens",
+      "sources": [
+        {"url": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k", "tier": "A", "quote": "456 billion parameters with 45.9 billion parameters activated per token", "quote2": "natively supports a context length of 1 million tokens"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-065",
+      "claim": "MiniMax-M1 은 Apache 2.0 라이선스로 공개되었다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M1-80k",
+      "value": "Apache 2.0",
+      "sources": [
+        {"url": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k", "tier": "A"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-066",
+      "claim": "MiniMax-M1 기술보고서는 2025년 6월 16일 arXiv 에 게시되었다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M1-80k",
+      "value": "2025-06-16",
+      "unit": "date",
+      "sources": [
+        {"url": "https://arxiv.org/abs/2506.13585", "tier": "A", "published": "2025-06-16"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-067",
+      "claim": "MiniMax-M2 는 총 230B, 활성 10B 파라미터이며 modified-mit 라이선스로 공개되었다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M2",
+      "value": "230B total / 10B active; modified-mit",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/MiniMaxAI/MiniMax-M2", "tier": "A", "quote": "230 billion total parameters with 10 billion active parameters"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-068",
+      "claim": "MiniMax-M2 컨텍스트 길이는 기술보고서 기준 네이티브 192K, API 문서 기준 204,800 토큰으로 서로 다르게 표기된다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M2",
+      "value": "192K (tech report) vs 204,800 (API docs)",
+      "unit": "tokens",
+      "sources": [
+        {"url": "https://huggingface.co/MiniMaxAI/MiniMax-M2", "tier": "A"},
+        {"url": "https://platform.minimax.io/docs/guides/text-generation", "tier": "A"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "두 수치를 모두 남김. 검색 요약을 통해 확인, 두 페이지 직접 대조는 못함"
+    },
+    {
+      "id": "f-A-open-069",
+      "claim": "MiniMax-M2 는 2025년 10월 27일 공식 출시(오픈소스화)되었다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M2",
+      "value": "2025-10-27",
+      "unit": "date",
+      "sources": [
+        {"url": "https://www.minimax.io/news/minimax-m2", "tier": "A", "published": "2025-10-27"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "공식 페이지 URL은 확인했으나 직접 fetch로 원문 재대조는 못함(검색 요약 기준)"
+    },
+    {
+      "id": "f-A-open-070",
+      "claim": "MiniMax-M3 는 약 428B 총 파라미터, 약 23B 활성 파라미터의 네이티브 멀티모달(텍스트·이미지·비디오 입력) 모델이다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M3",
+      "value": "~428B total / ~23B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/MiniMaxAI/MiniMax-M3", "tier": "A", "quote": "It has ~428B parameters and ~23B activated parameters."}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-A-open-071",
+      "claim": "MiniMax-M3 는 MiniMax Sparse Attention(MSA)을 도입해 M2 대비 100만 토큰 컨텍스트에서 프리필 9배, 디코드 15배 속도 향상과 토큰당 연산량 1/20 감소를 달성했다고 발표했다",
+      "category": "tech",
+      "entity": "MiniMax",
+      "model": "MiniMax-M3",
+      "value": "9x prefill / 15x decode speedup; 1/20 per-token compute vs M2 at 1M context",
+      "sources": [
+        {"url": "https://www.minimax.io/blog/minimax-m3", "tier": "A", "quote": "9× prefill and 15× decode speedups compared to M2 at 1M context"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "개발사 발표 기준 효율 수치"
+    },
+    {
+      "id": "f-A-open-072",
+      "claim": "MiniMax-M3 는 minimax-community 라는 자체 라이선스로 공개되었다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M3",
+      "value": "minimax-community",
+      "sources": [
+        {"url": "https://huggingface.co/MiniMaxAI/MiniMax-M3", "tier": "A", "quote": "License: minimax-community"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "라이선스 조건 세부 조항은 원문 대조 못함"
+    },
+    {
+      "id": "f-A-open-073",
+      "claim": "MiniMax 는 2026년 6월 1일 블로그를 통해 M3 공개를 발표했으며, 컨텍스트 길이는 100만(1M) 토큰이다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M3",
+      "value": "2026-06-01; 1M context",
+      "unit": "date / tokens",
+      "sources": [
+        {"url": "https://www.minimax.io/blog/minimax-m3", "tier": "A", "published": "2026-06-01", "quote": "1M tokens"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "블로그 발표 시점에는 '기술보고서와 가중치를 10일 내 공개' 예고였고, 실제 가중치는 HF 조직 페이지 기준 이후(늦어도 7/23) 반영됨 — 발표일과 가중치 공개일이 다른 사례"
+    },
+    {
+      "id": "f-A-open-074",
+      "claim": "MiniMax-M3 API 표준 요금은 51.2만 토큰 이하 입력 기준 100만 토큰당 입력 $0.30/출력 $1.20 이며, 이는 정가 $0.60/$2.40 대비 상시 50% 할인된 프로모션가로 안내된다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M3",
+      "value": "$0.30 in / $1.20 out (promo, ≤512K input); list $0.60/$2.40",
+      "unit": "USD per 1M tokens",
+      "sources": [
+        {"url": "https://platform.minimax.io/docs/guides/text-generation", "tier": "A"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "가격 세부는 검색 요약 기준이며 공식 요금 페이지 직접 재조회 권장. 51.2만 토큰 초과 입력은 별도 장문 컨텍스트 단가 적용"
+    }
+  ],
+  "coverage_gaps": [
+    "Qwen-Omni, Qwen-Audio 계열 최신 플래그십 모델의 사양(파라미터/컨텍스트/라이선스)은 이번 라운드에서 조사하지 못함 — 시간 제약으로 우선순위에서 밀림",
+    "독립 벤치마크 리더보드(LMArena, OpenCompass, Artificial Analysis, SuperCLUE) 상의 각 모델 순위·점수는 이번 라운드에서 검색 예산(WebSearch 200회) 소진으로 조회하지 못함 — '벤치마크 위치' 항목이 전반적으로 비어 있어 다음 라운드에서 반드시 보강 필요",
+    "GLM-5.3 은 오픈 가중치가 아직 공개되지 않아(조사 시점 기준) 정확한 총/활성 파라미터·컨텍스트 길이를 모델카드로 확인할 수 없음 — 공개 후(예상 2026-08-28경) 재조사 필요",
+    "Qwen3.6 의 정확한 총/활성 파라미터 수치는 기술보고서 원문을 직접 대조하지 못해 비워 둠(HF 조직 페이지의 모델명 A3B/27B 표기만 확인)",
+    "Kimi K2 기술보고서(tech_report.pdf) 원문을 직접 열람하지 못해 MuonClip 옵티마이저·15.5T 토큰 학습 등 세부 수치는 2차 검색 요약에 의존함 — 원문 대조 필요",
+    "MiniMax-M2 공식 발표 페이지(minimax.io/news/minimax-m2)를 직접 fetch 하지 못해 발표일 등은 검색 요약 기준임",
+    "구 THUDM(智谱 GLM 초기 조직) HuggingFace 페이지가 zai-org 로 완전히 이관되었는지, 별도로 남아있는 저장소가 있는지 별도 확인하지 못함",
+    "MiniMax-H3(영상), MiniMax-Music3(음악) 등은 텍스트 LLM이 아니어서 이 축(A-open)에서 제외함 — C-multimodal 축에서 다뤄야 함",
+    "DeepSeek-V4-Pro-0813 / V4-Flash-0731 정식 체크포인트의 활성 파라미터 수는 모델카드에 명시되지 않아 프리뷰 발표치만 확보함(정식판 재공시 여부 후속 확인 필요)",
+    "Qwen3-Coder, Qwen3-VL 관련 카드(f-A-open-026~028, 036 해당 없음)는 HF 모델카드 직접 fetch가 아닌 검색 요약을 근거로 해 confidence를 medium으로 낮춤 — 직접 재조회로 quote 원문 대조 필요",
+    "각 랩의 API 가격 중 중국 내수용(위안화) 요금표는 별도로 조사하지 못함 — 본 카드는 모두 달러(USD) 국제 요금 기준"
+  ],
+  "searched_queries": [
+    "DeepSeek V4 release 2026",
+    "Qwen3.5 release huggingface 2026",
+    "Kimi K2.5 Moonshot AI release 2026",
+    "GLM-5 Zhipu Z.ai release 2026",
+    "MiniMax M2 release 2026",
+    "DeepSeek API pricing V4 platform.deepseek.com",
+    "Qwen API pricing dashscope Qwen3.8",
+    "Moonshot AI Kimi K3 API pricing",
+    "Z.ai GLM-5.3 API pricing open.bigmodel.cn",
+    "MiniMax M3 API pricing platform.minimax.io",
+    "Qwen3.6 official blog qwenlm release",
+    "DeepSeek-R1 technical report arxiv total parameters",
+    "Qwen3-235B-A22B official blog release",
+    "Kimi K2 Moonshot official technical report license",
+    "GLM-4.5 Zhipu official blog parameters license",
+    "Qwen3.8-max vs Qwen3.8-2.4T-A95B open weight",
+    "DeepSeek-V3.1 DeepSeek-V3.2 release date DSA",
+    "Kimi K2.5 technical report parameters context license",
+    "Qwen3-Coder-480B-A35B release context license",
+    "DeepSeek V4 official announcement date github",
+    "Kimi K3 official release Moonshot AI blog github",
+    "Qwen3.5 official blog 397B",
+    "Qwen3-VL-235B-A22B release context license",
+    "DeepSeek-V3.2 685B active parameters technical report",
+    "MiniMax-M3 huggingface license field (미완료, 세션 검색 예산 소진)",
+    "Kimi K3 License terms revenue threshold (미완료, 세션 검색 예산 소진)",
+    "LMArena leaderboard 2026 DeepSeek Qwen Kimi GLM MiniMax (미완료, 세션 검색 예산 소진)"
+  ]
+}

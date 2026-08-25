@@ -1,0 +1,46 @@
+{
+  "chart_id": "ch-meta-counters",
+  "title": "검증 규모",
+  "source": "이 페이지의 조사 산출물 집계 — _workspace/12_verified/verified_facts.json 의 메타데이터(counts·as_of), refuted.json, salvageable.json 을 센 값이다. 조회 2026-08-25",
+  "as_of": "2026-08-25",
+  "fact_ids": [],
+  "method_note": "사실 하나를 팩트카드 한 장으로 만들고, 카드마다 근거 URL을 열어 인용문이 원문에 그대로 있는지 대조했다. 재인용에 기댄 낮은 등급 출처부터 먼저 검증했고, 조사는 축 15개로 나눠 여러 라운드에 걸쳐 돌리며 라운드마다 축별 검증 건수에 상한을 뒀다.",
+  "counters": [
+    {
+      "key": "verified",
+      "label": "검증 통과",
+      "value": 433,
+      "unit": "장",
+      "note": "근거 URL의 인용문이 원문과 일치한 카드. 그 출처가 그렇게 적어 두었다는 확인이지 값이 참이라는 보증은 아니다."
+    },
+    {
+      "key": "refuted",
+      "label": "기각",
+      "value": 88,
+      "unit": "장",
+      "note": "인용문이 원문에 없거나 주장을 뒷받침하지 못한 카드. 본문 근거로 쓰지 않았다."
+    },
+    {
+      "key": "unverified",
+      "label": "확인 못 함",
+      "value": 113,
+      "unit": "장",
+      "note": "축별 검증 상한에 걸려 이번에 대조하지 못한 카드. 틀렸다는 뜻이 아니다."
+    },
+    {
+      "key": "salvaged",
+      "label": "정정값 확보",
+      "value": 84,
+      "unit": "장",
+      "note": "기각됐지만 검증자가 올바른 값을 함께 찾아낸 카드. 이 경우 정정값만 본문에 썼다."
+    }
+  ],
+  "entity_count": {
+    "value": 33,
+    "label": "카드에 이름이 오른 중국 기업",
+    "note": "모델 개발사와 칩 업체를 합친 수(entity_kind 기준 cn-lab · cn-bigtech · cn-chip)."
+  },
+  "caption": "조사 기준일 2026년 8월 25일. 통과·기각·미확인 건수를 그대로 공개하는 것이 이 페이지가 내놓을 수 있는 신뢰 장치다.",
+  "fact_ids_note": "조사 규모 자체를 세는 값이라 뒷받침할 개별 팩트카드가 없다. 근거는 카드가 아니라 위 source 가 가리키는 검증 산출물 파일이다.",
+  "axis_count": 15
+}

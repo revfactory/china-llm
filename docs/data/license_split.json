@@ -1,0 +1,26 @@
+{
+  "chart_id": "ch-license-split",
+  "title": "200억 파라미터 초과 공개 모델의 라이선스 구성",
+  "source": "허깅페이스 「State of Open Models, Summer 2026」 리포트(2026-08-14). 측정 창은 2026년 1~7월",
+  "as_of": "2026-08-25",
+  "fact_ids": ["f-F-outlook-025", "f-F-outlook-026"],
+  "cn": {
+    "label": "중국 모델",
+    "population": 178,
+    "apache": 59,
+    "mit": 22,
+    "other": 19,
+    "note": "비상업 제한이 붙은 것은 거의 없다고 리포트가 적었다.",
+    "fact_id": "f-F-outlook-025"
+  },
+  "us": {
+    "label": "미국 모델",
+    "population": null,
+    "apache_mit": 29,
+    "custom": 41,
+    "none": 30,
+    "note": "미국 쪽 모집단 건수는 리포트에 나오지 않는다.",
+    "fact_id": "f-F-outlook-026"
+  },
+  "caption": "저장소에 붙은 라이선스 태그를 센 값이고 약관 본문을 읽어 분류한 것이 아니다. 중국 쪽 모집단은 178건이고, 미국 쪽 건수는 리포트에 없다."
+}

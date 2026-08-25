@@ -1,0 +1,584 @@
+- generic [ref=f7e4]:
+  - banner [ref=f7e5]:
+    - generic [ref=f7e6]:
+      - link "Back to Home" [ref=f7e7] [cursor=pointer]:
+        - /url: /homepage
+        - img "SuperCLUE" [ref=f7e8]
+      - navigation [ref=f7e9]:
+        - link "Home" [ref=f7e10] [cursor=pointer]:
+          - /url: /homepage
+        - generic [ref=f7e12] [cursor=pointer]:
+          - link "Chinese Arena" [ref=f7e13]:
+            - /url: /arena?type=coding&tab=webcodingarena
+          - generic [ref=f7e14]: ▼
+        - link "General Leaderboard" [ref=f7e15] [cursor=pointer]:
+          - /url: /generalpage
+        - generic [ref=f7e17] [cursor=pointer]:
+          - link "Specialized Benchmarks" [ref=f7e18]:
+            - /url: /benchmarkselection?category=specialized
+          - generic [ref=f7e19]: ▼
+        - generic [ref=f7e21] [cursor=pointer]:
+          - link "Multimodal Benchmarks" [ref=f7e22]:
+            - /url: /benchmarkselection?category=multimodal
+          - generic [ref=f7e23]: ▼
+        - generic [ref=f7e25] [cursor=pointer]:
+          - link "Agent Benchmarks" [ref=f7e26]:
+            - /url: /benchmarkselection?category=agent
+          - generic [ref=f7e27]: ▼
+        - generic [ref=f7e29] [cursor=pointer]:
+          - link "Embodied AI Benchmarks" [ref=f7e30]:
+            - /url: /benchmarkselection?category=embodied
+          - generic [ref=f7e31]: ▼
+        - generic [ref=f7e33] [cursor=pointer]:
+          - link "OpenClaw Benchmarks" [ref=f7e34]:
+            - /url: /benchmarkselection?category=openclaw
+          - generic [ref=f7e35]: ▼
+        - link "Benchmarks" [ref=f7e36] [cursor=pointer]:
+          - /url: /benchmark-list
+        - link "About" [ref=f7e37] [cursor=pointer]:
+          - /url: /aboutpage
+        - button "Search benchmarks" [ref=f7e39] [cursor=pointer]:
+          - img "Search benchmarks" [ref=f7e40]
+        - button [ref=f7e41] [cursor=pointer]:
+          - img "Join Us" [ref=f7e42]
+          - text: Join Us
+        - button "中" [ref=f7e43] [cursor=pointer]
+  - generic [ref=f7e44]:
+    - generic [ref=f7e45]:
+      - generic [ref=f7e47]:
+        - generic [ref=f7e48]:
+          - heading "SuperCLUE Intelligence Index" [level=1] [ref=f7e50]
+          - paragraph [ref=f7e52]:
+            - text: "The SuperCLUE July 2026 evaluation covers six task categories: Mathematical Reasoning, Scientific Reasoning, Agentic Coding, Precise Instruction Following, Hallucination Control, and Agentic Task Planning - the first three as reasoning capabilities and the last three as application capabilities. A total of 12 domestic and international LLMs were evaluated. Click to view"
+            - link "the full evaluation report" [ref=f7e53] [cursor=pointer]:
+              - /url: https://mp.weixin.qq.com/s/DxbQqdENH-PNjUE0CIk3cw
+            - text: 。For supplementary results, please visit
+            - link "WeChat Account" [ref=f7e54] [cursor=pointer]:
+              - /url: /aboutpage
+            - text: view。
+        - generic [ref=f7e56]:
+          - strong [ref=f7e58]: 📢 Latest Update：Aug 21, 2026
+          - generic [ref=f7e59]:
+            - paragraph [ref=f7e60]:
+              - text: • The SuperCLUE-OnDevice August leaderboard has been updated,
+              - link "Click to view" [ref=f7e61] [cursor=pointer]:
+                - /url: /specialized/Ondevice
+              - text: 。
+            - paragraph [ref=f7e62]:
+              - text: • The AgentCLUE-Mobile August leaderboard has been updated,
+              - link "Click to view" [ref=f7e63] [cursor=pointer]:
+                - /url: /agent/AgentCLUE-Mobile
+              - text: 。
+            - paragraph [ref=f7e64]:
+              - text: • The Chinese General LLM Evaluation Benchmark has been updated with the official DeepSeek-V4-Pro model,
+              - link "Click to view" [ref=f7e65] [cursor=pointer]:
+                - /url: https://mp.weixin.qq.com/s/CtK0hL6-gSXDLx_dAT8how
+              - text: 。
+            - paragraph [ref=f7e66]:
+              - text: • The SuperCLUE-Terminal August leaderboard has been updated with revised prices for Qwen3.8 and the DeepSeek series,
+              - link "Click to view" [ref=f7e67] [cursor=pointer]:
+                - /url: https://mp.weixin.qq.com/s/bkO_VO7W2Y_Wre8KAyCEcA
+              - text: 。
+            - paragraph [ref=f7e68]:
+              - text: • All seven AI Arena leaderboards have been updated to Aug 11, 2026, covering image, video, audio, and web coding tracks,
+              - link "Click to view" [ref=f7e69] [cursor=pointer]:
+                - /url: /arena?type=image&tab=board
+              - text: 。
+            - paragraph [ref=f7e70]:
+              - text: • We are recruiting expert talent — remote, flexible hours, generous compensation!
+              - link "Join Us" [ref=f7e71] [cursor=pointer]:
+                - /url: https://mp.weixin.qq.com/s/oyTcvXAkDfogaypbRiN59w
+      - generic [ref=f7e73]:
+        - generic [ref=f7e74]:
+          - heading "Intelligence Index" [level=3] [ref=f7e76]
+          - generic [ref=f7e77]: Scored out of 100; higher scores indicate stronger overall capability.
+        - generic [ref=f7e82]:
+          - heading "Reasoning Efficiency" [level=3] [ref=f7e84]
+          - generic [ref=f7e85]: Shorter reasoning time indicates higher reasoning efficiency.
+        - generic [ref=f7e90]:
+          - heading "Model Pricing" [level=3] [ref=f7e92]
+          - generic [ref=f7e93]: CNY per million tokens, estimated by combining input and output costs; all prices in RMB.
+    - generic [ref=f7e103]:
+      - table [ref=f7e104]:
+        - rowgroup [ref=f7e105]:
+          - row [ref=f7e106]:
+            - columnheader [ref=f7e107]
+            - columnheader "Model" [ref=f7e108]
+            - columnheader "Organization" [ref=f7e111]
+            - columnheader "Open/Closed Source" [ref=f7e114]
+            - columnheader "Total Score" [ref=f7e117]
+            - columnheader "Mathematical Reasoning" [ref=f7e120]
+            - columnheader "Hallucination Control" [ref=f7e123]
+            - columnheader "Scientific Reasoning" [ref=f7e126]
+            - columnheader "Precise Instruction Following" [ref=f7e129]
+            - columnheader "Agentic Coding" [ref=f7e132]
+            - columnheader "Agentic Task Planning" [ref=f7e135]
+            - columnheader "Region" [ref=f7e138]
+            - columnheader "Access Method" [ref=f7e141]
+            - columnheader "Reasoning Model" [ref=f7e144]
+            - columnheader "Evaluation Date" [ref=f7e147]
+        - rowgroup [ref=f7e150]:
+          - row [ref=f7e151]:
+            - cell [ref=f7e152]
+            - cell "Qwen3.8-Max(max)" [ref=f7e153]
+            - cell "Alibaba" [ref=f7e154]
+            - cell "Open Source" [ref=f7e155]
+            - cell "71.48" [ref=f7e157]
+            - cell "77.19" [ref=f7e159]
+            - cell "86.08" [ref=f7e161]
+            - cell "71.93" [ref=f7e163]
+            - cell "43.81" [ref=f7e165]
+            - cell "68.42" [ref=f7e167]
+            - cell "90.94" [ref=f7e169]
+            - cell "Domestic" [ref=f7e171]
+            - cell "API" [ref=f7e173]
+            - cell "Yes" [ref=f7e175]
+            - cell "2026.8.6" [ref=f7e177]
+          - row [ref=f7e178]:
+            - cell [ref=f7e179]
+            - cell "Kimi-K3(max)" [ref=f7e180]
+            - cell "Moonshot AI" [ref=f7e181]
+            - cell "Open Source" [ref=f7e182]
+            - cell "70.68" [ref=f7e184]
+            - cell "71.93" [ref=f7e186]
+            - cell "83.85" [ref=f7e188]
+            - cell "70.17" [ref=f7e190]
+            - cell "40.95" [ref=f7e192]
+            - cell "75.79" [ref=f7e194]
+            - cell "84.35" [ref=f7e196]
+            - cell "Domestic" [ref=f7e198]
+            - cell "API" [ref=f7e200]
+            - cell "Yes" [ref=f7e202]
+            - cell "2026.8.6" [ref=f7e204]
+          - row [ref=f7e205]:
+            - cell [ref=f7e206]
+            - cell "DeepSeek-V4-Pro(max)" [ref=f7e207]
+            - cell "DeepSeek" [ref=f7e208]
+            - cell "Open Source" [ref=f7e209]
+            - cell "70.10" [ref=f7e211]
+            - cell "77.19" [ref=f7e213]
+            - cell "89.73" [ref=f7e215]
+            - cell "71.93" [ref=f7e217]
+            - cell "42.86" [ref=f7e219]
+            - cell "63.16" [ref=f7e221]
+            - cell "85.48" [ref=f7e223]
+            - cell "Domestic" [ref=f7e225]
+            - cell "API" [ref=f7e227]
+            - cell "Yes" [ref=f7e229]
+            - cell "-" [ref=f7e231]
+          - row [ref=f7e232]:
+            - cell [ref=f7e233]
+            - cell "Doubao-Seed-2.1-pro(high)" [ref=f7e234]
+            - cell "ByteDance" [ref=f7e235]
+            - cell "Closed Source" [ref=f7e236]
+            - cell "65.94" [ref=f7e238]
+            - cell "75.44" [ref=f7e240]
+            - cell "78.85" [ref=f7e242]
+            - cell "77.19" [ref=f7e244]
+            - cell "42.86" [ref=f7e246]
+            - cell "51.58" [ref=f7e248]
+            - cell "84.95" [ref=f7e250]
+            - cell "Domestic" [ref=f7e252]
+            - cell "API" [ref=f7e254]
+            - cell "Yes" [ref=f7e256]
+            - cell "2026.8.6" [ref=f7e258]
+          - row [ref=f7e259]:
+            - cell [ref=f7e260]
+            - cell "DeepSeek-V4-Flash(max)" [ref=f7e261]
+            - cell "DeepSeek" [ref=f7e262]
+            - cell "Open Source" [ref=f7e263]
+            - cell "65.60" [ref=f7e265]
+            - cell "78.95" [ref=f7e267]
+            - cell "78.25" [ref=f7e269]
+            - cell "70.17" [ref=f7e271]
+            - cell "35.24" [ref=f7e273]
+            - cell "58.95" [ref=f7e275]
+            - cell "80.72" [ref=f7e277]
+            - cell "Domestic" [ref=f7e279]
+            - cell "API" [ref=f7e281]
+            - cell "Yes" [ref=f7e283]
+            - cell "2026.8.6" [ref=f7e285]
+      - button "Click to view the full leaderboard at the bottom of the page ↓" [ref=f7e287] [cursor=pointer]
+    - generic [ref=f7e288]:
+      - generic [ref=f7e289]:
+        - generic [ref=f7e290]: Intelligence Index
+        - generic [ref=f7e291]:
+          - generic [ref=f7e294]:
+            - generic [ref=f7e295]:
+              - generic [ref=f7e296]: SuperCLUE Intelligence Index (Jul 2026)
+              - button "Download Image" [ref=f7e297] [cursor=pointer]
+              - generic [ref=f7e298]: SuperCLUE is the evolution and continuation of the CLUE benchmark in the era of large models — an independent and leading comprehensive evaluation benchmark for general LLMs. The SuperCLUE Intelligence Index is the total score of the SuperCLUE general evaluation, combining Hallucination Control, Mathematical Reasoning, Scientific Reasoning, Precise Instruction Following, Agentic Coding, and Agentic Task Planning, providing an intuitive view of each model's overall performance.
+            - generic [ref=f7e302]:
+              - generic [ref=f7e303]:
+                - generic [ref=f7e304]: Selected 13/13 Models
+                - button "Select Models ▼" [ref=f7e306] [cursor=pointer]:
+                  - generic [ref=f7e307]: Select Models
+                  - generic [ref=f7e308]: ▼
+              - generic [ref=f7e309]: CLUE (The Chinese Language Understanding Evaluation) is a benchmark dedicated to scientific, objective, and neutral evaluation of language models, launched in 2019. It has successively released widely cited benchmarks including CLUE, FewCLUE, KgCLUE, and DataCLUE.SuperCLUE is the evolution and continuation of the CLUE benchmark in the era of large models, focusing on comprehensive evaluation of general LLMs. Drawing on years of evaluation experience and the broad applications of general LLMs across academia, industry, and end users, SuperCLUE has built a multi-layered, multi-dimensional comprehensive evaluation benchmark.
+          - generic [ref=f7e311]:
+            - generic [ref=f7e312]: Six Task Leaderboards
+            - generic [ref=f7e313]: Based on LLM technology trends and professional benchmark experience, SuperCLUE has built a multi-domain, multi-level comprehensive evaluation framework. This evaluation focuses on general capabilities across six dimensions — Mathematical Reasoning, Scientific Reasoning, Agentic Coding, Precise Instruction Following, Hallucination Control, and Agentic Task Planning — to reveal strengths and weaknesses across scenarios. All 702 questions are original, newly created open-answer tasks.
+            - generic [ref=f7e314]:
+              - generic [ref=f7e315]: Selected 13/13 Models
+              - button "Select Models ▼" [ref=f7e317] [cursor=pointer]:
+                - generic [ref=f7e318]: Select Models
+                - generic [ref=f7e319]: ▼
+            - generic [ref=f7e320]:
+              - generic [ref=f7e321]:
+                - generic [ref=f7e322]:
+                  - heading "Mathematical Reasoning" [level=4] [ref=f7e323]
+                  - generic [ref=f7e324] [cursor=pointer]: Download Image
+                - generic [ref=f7e325]: Mathematical Reasoning assesses the model's ability to apply mathematical concepts and logic in multi-step reasoning and problem solving, covering competition-level datasets in geometry, algebra, probability, and statistics. Evaluated against human-verified reference answers (0-1 scoring).
+              - generic [ref=f7e328]:
+                - generic [ref=f7e329]:
+                  - heading "Scientific Reasoning" [level=4] [ref=f7e330]
+                  - generic [ref=f7e331] [cursor=pointer]: Download Image
+                - generic [ref=f7e332]: Scientific Reasoning assesses the model's ability to understand and derive causal relationships in interdisciplinary contexts, using graduate-level datasets in physics, chemistry, and biology. Evaluated against human-verified reference answers (0-1 scoring).
+              - generic [ref=f7e335]:
+                - generic [ref=f7e336]:
+                  - heading "Agentic Coding" [level=4] [ref=f7e337]
+                  - generic [ref=f7e338] [cursor=pointer]: Download Image
+                - generic [ref=f7e339]: "Agentic coding tasks fall into two types: standalone function generation covering data structures and algorithms, and web application generation requiring complete interactive websites such as travel booking, e-commerce, and social media. Standalone functions are scored 0/1 via unit tests; web apps are scored 0/1 via functional tests simulating user interaction."
+              - generic [ref=f7e342]:
+                - generic [ref=f7e343]:
+                  - heading "Agentic Task Planning" [level=4] [ref=f7e344]
+                  - generic [ref=f7e345] [cursor=pointer]: Download Image
+                - generic [ref=f7e346]: Agentic Task Planning assesses the model's ability to formulate structured action plans in complex scenarios, including life services, work collaboration, learning, and healthcare. Given goals and constraints, the model must produce coherent, clear, and executable plans. A judge model scores checkpoint completion discretely (0/1) or overall plan quality continuously (0-100).
+              - generic [ref=f7e349]:
+                - generic [ref=f7e350]:
+                  - heading "Precise Instruction Following" [level=4] [ref=f7e351]
+                  - generic [ref=f7e352] [cursor=pointer]: Download Image
+                - generic [ref=f7e353]: "Precise Instruction Following assesses the model's ability to follow instructions, including generating responses in defined formats and presenting required data accurately. Chinese scenarios cover at least 4 constraint types: structural, quantitative, semantic, and compound. Evaluated via rule-based scripts (0-1 scoring)."
+              - generic [ref=f7e356]:
+                - generic [ref=f7e357]:
+                  - heading "Hallucination Control" [level=4] [ref=f7e358]
+                  - generic [ref=f7e359] [cursor=pointer]: Download Image
+                - generic [ref=f7e360]: Hallucination Control assesses the model's ability to resist faithfulness hallucination in Chinese generation tasks, including text summarization, reading comprehension, multi-document QA, and dialogue completion. Evaluated against human-verified references with binary judgment per sentence.
+      - generic [ref=f7e363]:
+        - generic [ref=f7e364]: Reasoning Efficiency
+        - generic [ref=f7e365]:
+          - generic [ref=f7e368]:
+            - generic [ref=f7e369]:
+              - generic [ref=f7e370]: Reasoning Efficiency - Reasoning Time
+              - button "Download Image" [ref=f7e371] [cursor=pointer]
+              - generic [ref=f7e372]: Reasoning time reflects the average time a model takes to complete one response. Based on real SuperCLUE evaluation runs, we measure and average the reasoning time per question — shorter reasoning time means faster response efficiency and a better interactive experience.
+            - generic [ref=f7e374]:
+              - generic [ref=f7e375]:
+                - generic [ref=f7e376]: Selected 0/0 Models
+                - button "Select Models ▼" [ref=f7e378] [cursor=pointer]:
+                  - generic [ref=f7e379]: Select Models
+                  - generic [ref=f7e380]: ▼
+              - generic [ref=f7e381]: In Chinese general LLM evaluation, reasoning time is the average duration of one complete response. Based on real SuperCLUE tasks, we average the time from start to completion of reasoning per question, measuring response efficiency and interaction experience.
+          - generic [ref=f7e383]:
+            - generic [ref=f7e384]: Reasoning Time by Task
+            - generic [ref=f7e385]: Across the six task scenarios, we measure and average the generation time per question to evaluate response efficiency in each capability direction, providing a reference for experience optimization in real-world applications.
+            - generic [ref=f7e386]:
+              - generic [ref=f7e387]: Selected 12/12 Models
+              - button "Select Models ▼" [ref=f7e389] [cursor=pointer]:
+                - generic [ref=f7e390]: Select Models
+                - generic [ref=f7e391]: ▼
+            - generic [ref=f7e392]:
+              - generic [ref=f7e394]:
+                - heading "Agentic Coding" [level=4] [ref=f7e395]
+                - generic [ref=f7e396] [cursor=pointer]: Download Image
+              - generic [ref=f7e400]:
+                - heading "Mathematical Reasoning" [level=4] [ref=f7e401]
+                - generic [ref=f7e402] [cursor=pointer]: Download Image
+              - generic [ref=f7e406]:
+                - heading "Scientific Reasoning" [level=4] [ref=f7e407]
+                - generic [ref=f7e408] [cursor=pointer]: Download Image
+              - generic [ref=f7e412]:
+                - heading "Precise Instruction Following" [level=4] [ref=f7e413]
+                - generic [ref=f7e414] [cursor=pointer]: Download Image
+              - generic [ref=f7e418]:
+                - heading "Hallucination Control" [level=4] [ref=f7e419]
+                - generic [ref=f7e420] [cursor=pointer]: Download Image
+              - generic [ref=f7e424]:
+                - heading "Agentic Task Planning" [level=4] [ref=f7e425]
+                - generic [ref=f7e426] [cursor=pointer]: Download Image
+      - generic [ref=f7e429]:
+        - generic [ref=f7e430]: Model Pricing
+        - generic [ref=f7e431]:
+          - generic [ref=f7e434]:
+            - generic [ref=f7e435]:
+              - generic [ref=f7e436]: Overall Model Price (CNY/M tokens)
+              - button "Download Image" [ref=f7e437] [cursor=pointer]
+              - generic [ref=f7e438]: Prices are official list prices (excluding discounts). We estimate overall usage cost with a 3:1 input-to-output token ratio. This metric measures cost-effectiveness beyond performance, helping with cost optimization and model selection.
+            - generic [ref=f7e440]:
+              - generic [ref=f7e441]:
+                - generic [ref=f7e442]: Selected 0/0 Models
+                - button "Select Models ▼" [ref=f7e444] [cursor=pointer]:
+                  - generic [ref=f7e445]: Select Models
+                  - generic [ref=f7e446]: ▼
+              - generic [ref=f7e447]: Cost is equally critical in real-world LLM deployment. Some models price API calls separately by input and output tokens. We estimate the overall price (CNY per million tokens) using a 3:1 input-to-output weight, based on official list prices (excluding discounts), for objective cost comparison and selection.
+          - generic [ref=f7e449]:
+            - generic [ref=f7e450]: Model Pricing - Details (CNY/M tokens)
+            - generic [ref=f7e451]: The pricing dimension further splits Input and Output costs, enabling finer cost assessment under different call patterns and more realistic model selection combined with the overall price.
+            - generic [ref=f7e452]:
+              - generic [ref=f7e453]: Selected 12/12 Models
+              - button "Select Models ▼" [ref=f7e455] [cursor=pointer]:
+                - generic [ref=f7e456]: Select Models
+                - generic [ref=f7e457]: ▼
+            - generic [ref=f7e458]:
+              - generic [ref=f7e459]:
+                - generic [ref=f7e460]:
+                  - heading "Input Price" [level=4] [ref=f7e461]
+                  - generic [ref=f7e462] [cursor=pointer]: Download Image
+                - generic [ref=f7e463]: Input price reflects the cost of processing input text, typically billed per million tokens, and is a key indicator of model affordability.
+              - generic [ref=f7e466]:
+                - generic [ref=f7e467]:
+                  - heading "Output Price" [level=4] [ref=f7e468]
+                  - generic [ref=f7e469] [cursor=pointer]: Download Image
+                - generic [ref=f7e470]: Output price measures the cost of generating content, typically higher than the input price, and is a key component of total usage cost.
+      - generic [ref=f7e473]:
+        - generic [ref=f7e474]: Digital Rankings
+        - generic [ref=f7e477]:
+          - generic [ref=f7e478]:
+            - button "Open/Closed Source 2 ▼" [ref=f7e480] [cursor=pointer]:
+              - text: Open/Closed Source
+              - generic [ref=f7e481]: "2"
+              - generic [ref=f7e482]: ▼
+            - button "Access Method 1 ▼" [ref=f7e484] [cursor=pointer]:
+              - text: Access Method
+              - generic [ref=f7e485]: "1"
+              - generic [ref=f7e486]: ▼
+          - generic [ref=f7e487]: SuperCLUE General Leaderboard - Overall - Jul 2026
+          - generic [ref=f7e488]: To reduce score fluctuations, models within a 1-point difference are treated as tied in ranking. International models and some domestic models are excluded from ranking and shown for reference only.
+          - table [ref=f7e493]:
+            - rowgroup [ref=f7e494]:
+              - row [ref=f7e495]:
+                - columnheader [ref=f7e496] [cursor=pointer]
+                - columnheader "Rank" [ref=f7e497] [cursor=pointer]
+                - columnheader "Model" [ref=f7e503] [cursor=pointer]
+                - columnheader "Organization" [ref=f7e509] [cursor=pointer]
+                - columnheader "Open/Closed Source" [ref=f7e515] [cursor=pointer]
+                - columnheader "Total Score" [ref=f7e521] [cursor=pointer]
+                - columnheader "Mathematical Reasoning" [ref=f7e527] [cursor=pointer]
+                - columnheader "Hallucination Control" [ref=f7e533] [cursor=pointer]
+                - columnheader "Scientific Reasoning" [ref=f7e539] [cursor=pointer]
+                - columnheader "Precise Instruction Following" [ref=f7e545] [cursor=pointer]
+                - columnheader "Agentic Coding" [ref=f7e551] [cursor=pointer]
+                - columnheader "Agentic Task Planning" [ref=f7e557] [cursor=pointer]
+                - columnheader "Region" [ref=f7e563] [cursor=pointer]
+                - columnheader "Access Method" [ref=f7e569] [cursor=pointer]
+                - columnheader "Reasoning Model" [ref=f7e575] [cursor=pointer]
+                - columnheader "Evaluation Date" [ref=f7e581] [cursor=pointer]
+            - rowgroup [ref=f7e587]:
+              - row [ref=f7e588]:
+                - cell [ref=f7e589]
+                - cell "1" [ref=f7e590]
+                - cell "Qwen3.8-Max(max)" [ref=f7e591]
+                - cell "Alibaba" [ref=f7e592]
+                - cell "Open Source" [ref=f7e593]
+                - cell "71.48" [ref=f7e595]
+                - cell "77.19" [ref=f7e597]
+                - cell "86.08" [ref=f7e599]
+                - cell "71.93" [ref=f7e601]
+                - cell "43.81" [ref=f7e603]
+                - cell "68.42" [ref=f7e605]
+                - cell "90.94" [ref=f7e607]
+                - cell "Domestic" [ref=f7e609]
+                - cell "API" [ref=f7e611]
+                - cell "Yes" [ref=f7e613]
+                - cell "2026.8.6" [ref=f7e615]
+              - row [ref=f7e616]:
+                - cell [ref=f7e617]
+                - cell "1" [ref=f7e618]
+                - cell "Kimi-K3(max)" [ref=f7e619]
+                - cell "Moonshot AI" [ref=f7e620]
+                - cell "Open Source" [ref=f7e621]
+                - cell "70.68" [ref=f7e623]
+                - cell "71.93" [ref=f7e625]
+                - cell "83.85" [ref=f7e627]
+                - cell "70.17" [ref=f7e629]
+                - cell "40.95" [ref=f7e631]
+                - cell "75.79" [ref=f7e633]
+                - cell "84.35" [ref=f7e635]
+                - cell "Domestic" [ref=f7e637]
+                - cell "API" [ref=f7e639]
+                - cell "Yes" [ref=f7e641]
+                - cell "2026.8.6" [ref=f7e643]
+              - row [ref=f7e644]:
+                - cell [ref=f7e645]
+                - cell "2" [ref=f7e646]
+                - cell "Doubao-Seed-2.1-pro(high)" [ref=f7e647]
+                - cell "ByteDance" [ref=f7e648]
+                - cell "Closed Source" [ref=f7e649]
+                - cell "65.94" [ref=f7e651]
+                - cell "75.44" [ref=f7e653]
+                - cell "78.85" [ref=f7e655]
+                - cell "77.19" [ref=f7e657]
+                - cell "42.86" [ref=f7e659]
+                - cell "51.58" [ref=f7e661]
+                - cell "84.95" [ref=f7e663]
+                - cell "Domestic" [ref=f7e665]
+                - cell "API" [ref=f7e667]
+                - cell "Yes" [ref=f7e669]
+                - cell "2026.8.6" [ref=f7e671]
+              - row [ref=f7e672]:
+                - cell [ref=f7e673]
+                - cell "2" [ref=f7e674]
+                - cell "DeepSeek-V4-Flash(max)" [ref=f7e675]
+                - cell "DeepSeek" [ref=f7e676]
+                - cell "Open Source" [ref=f7e677]
+                - cell "65.60" [ref=f7e679]
+                - cell "78.95" [ref=f7e681]
+                - cell "78.25" [ref=f7e683]
+                - cell "70.17" [ref=f7e685]
+                - cell "35.24" [ref=f7e687]
+                - cell "58.95" [ref=f7e689]
+                - cell "80.72" [ref=f7e691]
+                - cell "Domestic" [ref=f7e693]
+                - cell "API" [ref=f7e695]
+                - cell "Yes" [ref=f7e697]
+                - cell "2026.8.6" [ref=f7e699]
+              - row [ref=f7e700]:
+                - cell [ref=f7e701]
+                - cell "3" [ref=f7e702]
+                - cell "DeepSeek-V4-Pro(max) 预览版" [ref=f7e703]
+                - cell "DeepSeek" [ref=f7e704]
+                - cell "Open Source" [ref=f7e705]
+                - cell "64.40" [ref=f7e707]
+                - cell "73.68" [ref=f7e709]
+                - cell "79.70" [ref=f7e711]
+                - cell "71.93" [ref=f7e713]
+                - cell "49.52" [ref=f7e715]
+                - cell "47.37" [ref=f7e717]
+                - cell "79.00" [ref=f7e719]
+                - cell "Domestic" [ref=f7e721]
+                - cell "API" [ref=f7e723]
+                - cell "Yes" [ref=f7e725]
+                - cell "2026.8.6" [ref=f7e727]
+              - row [ref=f7e728]:
+                - cell [ref=f7e729]
+                - cell "4" [ref=f7e730]
+                - cell "GLM-5.2(max)" [ref=f7e731]
+                - cell "Zhipu AI" [ref=f7e732]
+                - cell "Open Source" [ref=f7e733]
+                - cell "63.27" [ref=f7e735]
+                - cell "70.18" [ref=f7e737]
+                - cell "80.66" [ref=f7e739]
+                - cell "68.42" [ref=f7e741]
+                - cell "30.48" [ref=f7e743]
+                - cell "64.13" [ref=f7e745]
+                - cell "65.27" [ref=f7e747]
+                - cell "Domestic" [ref=f7e749]
+                - cell "API" [ref=f7e751]
+                - cell "Yes" [ref=f7e753]
+                - cell "2026.8.6" [ref=f7e755]
+              - row [ref=f7e756]:
+                - cell [ref=f7e757]
+                - cell "5" [ref=f7e758]
+                - cell "Hy3(high)" [ref=f7e759]
+                - cell "Tencent" [ref=f7e760]
+                - cell "Open Source" [ref=f7e761]
+                - cell "62.13" [ref=f7e763]
+                - cell "77.19" [ref=f7e765]
+                - cell "79.20" [ref=f7e767]
+                - cell "75.44" [ref=f7e769]
+                - cell "35.24" [ref=f7e771]
+                - cell "47.37" [ref=f7e773]
+                - cell "66.82" [ref=f7e775]
+                - cell "Domestic" [ref=f7e777]
+                - cell "API" [ref=f7e779]
+                - cell "Yes" [ref=f7e781]
+                - cell "2026.8.6" [ref=f7e783]
+              - row [ref=f7e784]:
+                - cell [ref=f7e785]
+                - cell "6" [ref=f7e786]
+                - cell "MiniMax-M3" [ref=f7e787]
+                - cell "MiniMax" [ref=f7e788]
+                - cell "Open Source" [ref=f7e789]
+                - cell "56.90" [ref=f7e791]
+                - cell "70.18" [ref=f7e793]
+                - cell "70.44" [ref=f7e795]
+                - cell "70.17" [ref=f7e797]
+                - cell "20.00" [ref=f7e799]
+                - cell "46.32" [ref=f7e801]
+                - cell "77.68" [ref=f7e803]
+                - cell "Domestic" [ref=f7e805]
+                - cell "API" [ref=f7e807]
+                - cell "Yes" [ref=f7e809]
+                - cell "2026.8.6" [ref=f7e811]
+              - row [ref=f7e812]:
+                - cell [ref=f7e813]
+                - cell "7" [ref=f7e814]
+                - cell "ERNIE 5.1(max)" [ref=f7e815]
+                - cell "Baidu" [ref=f7e816]
+                - cell "Closed Source" [ref=f7e817]
+                - cell "54.56" [ref=f7e819]
+                - cell "64.91" [ref=f7e821]
+                - cell "83.02" [ref=f7e823]
+                - cell "59.65" [ref=f7e825]
+                - cell "41.90" [ref=f7e827]
+                - cell "27.37" [ref=f7e829]
+                - cell "72.21" [ref=f7e831]
+                - cell "Domestic" [ref=f7e833]
+                - cell "API" [ref=f7e835]
+                - cell "Yes" [ref=f7e837]
+                - cell "2026.8.6" [ref=f7e839]
+              - row [ref=f7e840]:
+                - cell [ref=f7e841]
+                - cell "7" [ref=f7e842]
+                - cell "LongCat-2.0" [ref=f7e843]
+                - cell "Meituan" [ref=f7e844]
+                - cell "Open Source" [ref=f7e845]
+                - cell "54.22" [ref=f7e847]
+                - cell "70.18" [ref=f7e849]
+                - cell "70.02" [ref=f7e851]
+                - cell "64.91" [ref=f7e853]
+                - cell "19.05" [ref=f7e855]
+                - cell "42.11" [ref=f7e857]
+                - cell "71.32" [ref=f7e859]
+                - cell "Domestic" [ref=f7e861]
+                - cell "API" [ref=f7e863]
+                - cell "Yes" [ref=f7e865]
+                - cell "2026.8.6" [ref=f7e867]
+              - row [ref=f7e868]:
+                - cell [ref=f7e869]
+                - cell "8" [ref=f7e870]
+                - cell "MiMo-V2.5-Pro" [ref=f7e871]
+                - cell "Xiaomi" [ref=f7e872]
+                - cell "Open Source" [ref=f7e873]
+                - cell "53.01" [ref=f7e875]
+                - cell "66.67" [ref=f7e877]
+                - cell "63.17" [ref=f7e879]
+                - cell "68.42" [ref=f7e881]
+                - cell "15.24" [ref=f7e883]
+                - cell "49.47" [ref=f7e885]
+                - cell "57.25" [ref=f7e887]
+                - cell "Domestic" [ref=f7e889]
+                - cell "API" [ref=f7e891]
+                - cell "Yes" [ref=f7e893]
+                - cell "2026.8.6" [ref=f7e895]
+              - row [ref=f7e896]:
+                - cell [ref=f7e897]
+                - cell "9" [ref=f7e898]
+                - cell "Step-3.7-Flash(high)" [ref=f7e899]
+                - cell "StepFun" [ref=f7e900]
+                - cell "Open Source" [ref=f7e901]
+                - cell "48.16" [ref=f7e903]
+                - cell "64.91" [ref=f7e905]
+                - cell "63.51" [ref=f7e907]
+                - cell "56.14" [ref=f7e909]
+                - cell "13.33" [ref=f7e911]
+                - cell "36.84" [ref=f7e913]
+                - cell "66.54" [ref=f7e915]
+                - cell "Domestic" [ref=f7e917]
+                - cell "API" [ref=f7e919]
+                - cell "Yes" [ref=f7e921]
+                - cell "2026.8.6" [ref=f7e923]
+  - contentinfo [ref=f7e924]:
+    - generic [ref=f7e925]:
+      - generic [ref=f7e927]:
+        - link "FAQ" [ref=f7e928] [cursor=pointer]:
+          - /url: /faq
+        - link "Feedback" [ref=f7e929] [cursor=pointer]:
+          - /url: /feedback
+        - link "Contact Us" [ref=f7e930] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=f7e932]:
+        - heading "Cooperation" [level=4] [ref=f7e933]
+        - link "Apply for Evaluation" [ref=f7e934] [cursor=pointer]:
+          - /url: /evaluation
+      - paragraph [ref=f7e936]: © 2023-2026 SuperCLUE. All rights reserved.

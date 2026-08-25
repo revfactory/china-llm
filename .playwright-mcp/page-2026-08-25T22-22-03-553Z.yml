@@ -1,0 +1,1230 @@
+- generic [active] [ref=f8e1]:
+  - link "본문 바로가기" [ref=f8e2] [cursor=pointer]:
+    - /url: "#main"
+  - navigation "섹션 이동" [ref=f8e5]:
+    - link "중국 LLM" [ref=f8e6] [cursor=pointer]:
+      - /url: "#hero"
+    - list [ref=f8e7]:
+      - listitem [ref=f8e8]:
+        - link "흐름" [ref=f8e9] [cursor=pointer]:
+          - /url: "#timeline"
+      - listitem [ref=f8e10]:
+        - link "선수들" [ref=f8e11] [cursor=pointer]:
+          - /url: "#players"
+      - listitem [ref=f8e12]:
+        - link "성적표" [ref=f8e13] [cursor=pointer]:
+          - /url: "#position"
+      - listitem [ref=f8e14]:
+        - link "동력" [ref=f8e15] [cursor=pointer]:
+          - /url: "#why"
+      - listitem [ref=f8e16]:
+        - link "기술" [ref=f8e17] [cursor=pointer]:
+          - /url: "#tech"
+      - listitem [ref=f8e18]:
+        - link "칩" [ref=f8e19] [cursor=pointer]:
+          - /url: "#chips"
+      - listitem [ref=f8e20]:
+        - link "앞으로" [ref=f8e21] [cursor=pointer]:
+          - /url: "#outlook"
+      - listitem [ref=f8e22]:
+        - link "조사 노트" [ref=f8e23] [cursor=pointer]:
+          - /url: "#method"
+  - banner [ref=f8e24]:
+    - generic [ref=f8e26]:
+      - paragraph [ref=f8e27]: 조사 기준일 2026년 8월 25일
+      - heading "중국 LLM, 지금 무슨 일이 벌어지고 있나" [level=1] [ref=f8e28]
+      - paragraph [ref=f8e29]: 공개된 중국 AI 모델은 3년 만에 32개에서 337개가 됐고, 지능지수 최상위와의 격차는 3점까지 좁혀졌다.
+      - generic [ref=f8e30]:
+        - paragraph [ref=f8e31]: 누구나 내려받아 쓸 수 있게 공개된 중국 AI 모델은 2022년 32개에서 2025년 337개로 늘었다(Epoch AI 집계).
+        - paragraph [ref=f8e32]: 2026년 8월 25일 조회 기준 Artificial Analysis 지능지수 1위는 Claude Opus 5(max) 63점이고, 중국 최고는 Kimi K3(max)·GLM-5.3(max)의 60점이다. 여러 벤치마크를 합친 지표에서 3점 차다. 같은 날 허깅페이스에서 최근 30일 좋아요가 가장 많은 저장소 20개 중 17개는 중국 모델이거나 그 파생본이었다.
+      - list [ref=f8e33]:
+        - listitem [ref=f8e34]:
+          - generic [ref=f8e35]: 32 → 337
+          - generic [ref=f8e36]: 공개(오픈) 모델 수, 2022년에서 2025년
+          - generic [ref=f8e37]: Epoch AI 집계 · f-D-factors-015
+        - listitem [ref=f8e38]:
+          - generic [ref=f8e39]: 3점
+          - generic [ref=f8e40]: 지능지수 1위 63점과 중국 최고 60점의 격차
+          - generic [ref=f8e41]: Artificial Analysis · 2026-08-25 조회 · f-F-outlook-014
+        - listitem [ref=f8e42]:
+          - generic [ref=f8e43]: 17 / 20
+          - generic [ref=f8e44]: 허깅페이스 최근 30일 좋아요 상위 20개 중 중국 모델 계열
+          - generic [ref=f8e45]: 허깅페이스 API · 2026-08-25 조회 · f-F-outlook-007
+      - paragraph [ref=f8e47]: "무슨 일이 있었고 왜 그랬는지를 검증 통과 사실 {{VERIFIED_COUNT}}건으로 따라간다. 조사 기준일은 2026년 8월 25일이다."
+      - paragraph [ref=f8e48]: 아래로 내려가며 읽으세요 ↓
+  - main [ref=f8e49]:
+    - generic [ref=f8e50]:
+      - generic [ref=f8e51]:
+        - generic [ref=f8e52]: "02"
+        - heading "4년의 흐름 — 통제, 가격 전쟁, 그리고 공개" [level=2] [ref=f8e53]
+        - paragraph [ref=f8e54]: 2022년부터 2026년까지 무슨 일이 있었나?
+        - paragraph [ref=f8e55]: 미국의 수출 통제로 시작해 가격이 무너지고 가중치가 풀리기까지, 사건은 뒤로 갈수록 촘촘해진다.
+      - generic [ref=f8e56]:
+        - generic [ref=f8e57]:
+          - figure "1막과 2막 — 통제 아래에서 모델이 쏟아져 나오던 시기." [ref=f8e58]:
+            - img "좁은 입구 하나에서 수십 개의 작은 모듈 도형이 한꺼번에 쏟아져 나와 흩어지고, 그중 셋만 청록빛으로 빛나는 모습" [ref=f8e59]
+          - figure "3막 — 2025년 1월 20일, DeepSeek-R1의 가중치가 MIT로 풀렸다." [ref=f8e61]:
+            - img "고요한 검은 수면에 돌 하나가 떨어져 동심원 파문이 화면 끝까지 번지고 안쪽 두 겹만 청록으로 빛나는 순간" [ref=f8e62]
+        - generic [ref=f8e64]:
+          - paragraph [ref=f8e66]:
+            - strong [ref=f8e67]: 원고 집필 중
+            - text: — 이 자리에
+            - code [ref=f8e68]: _workspace/21_copy/timeline.md
+            - text: 본문이 들어간다. 아래 타임라인과 근거 데이터는 완성돼 있다.
+          - list [ref=f8e69]:
+            - listitem [ref=f8e70]:
+              - heading "1막 · 통제와 규정2022–2023" [level=3] [ref=f8e71]
+              - paragraph [ref=f8e72]: 미국의 수출 통제로 시작해 중국의 생성형 AI 규정이 자리를 잡는 사이, 1세대 공개 모델이 줄줄이 나왔다.
+            - listitem [ref=f8e73]:
+              - paragraph [ref=f8e74]:
+                - time [ref=f8e75]: 2022-10-07
+                - generic [ref=f8e76]: US BIS
+              - paragraph [ref=f8e77]: 미국, 고성능 칩 수출 통제 시작
+              - paragraph [ref=f8e78]: 연산 성능과 상호연결 대역폭 두 기준을 함께 넘는 집적회로를 통제 대상으로 삼았다. 당시 대역폭 기준은 초당 600기가바이트였다.
+            - listitem [ref=f8e79]:
+              - paragraph [ref=f8e80]:
+                - time [ref=f8e81]: 2023-03-13
+                - generic [ref=f8e82]: Zhipu AI
+              - paragraph [ref=f8e83]: ChatGLM-6B 공개
+              - paragraph [ref=f8e84]: Zhipu AI가 GitHub 저장소 첫 커밋으로 공개했다.
+            - listitem [ref=f8e85]:
+              - paragraph [ref=f8e86]:
+                - time [ref=f8e87]: 2023-06-15
+                - generic [ref=f8e88]: Baichuan AI
+              - paragraph [ref=f8e89]: Baichuan-7B 공개
+              - paragraph [ref=f8e90]: Baichuan AI가 GitHub 저장소 첫 커밋으로 공개했다.
+            - listitem [ref=f8e91]:
+              - paragraph [ref=f8e92]:
+                - time [ref=f8e93]: 2023-06-25
+                - generic [ref=f8e94]: Zhipu AI
+              - paragraph [ref=f8e95]: ChatGLM2-6B 공개
+              - paragraph [ref=f8e96]: 석 달 만에 나온 업그레이드판이다.
+            - listitem [ref=f8e97]:
+              - paragraph [ref=f8e98]:
+                - time [ref=f8e99]: 2023-07-06
+                - generic [ref=f8e100]: Shanghai AI Laboratory
+              - paragraph [ref=f8e101]: InternLM-7B 공개
+              - paragraph [ref=f8e102]: 상하이 AI 연구소가 GitHub 저장소 첫 커밋으로 공개했다.
+            - listitem [ref=f8e103]:
+              - paragraph [ref=f8e104]:
+                - time [ref=f8e105]: 2023-07-10
+                - generic [ref=f8e106]: 중국 국가인터넷정보판공실(CAC)
+              - paragraph [ref=f8e107]: 생성형 AI 잠정 관리방법 공포
+              - paragraph [ref=f8e108]: 「生成式人工智能服务管理暂行办法」이 7개 부처 서명으로 공포되고 8월 15일 시행됐다. 같은 날부터 알고리즘 등록(备案) 의무가 발효했다.
+            - listitem [ref=f8e109]:
+              - paragraph [ref=f8e110]:
+                - time [ref=f8e111]: 2023-08-03
+                - generic [ref=f8e112]: Alibaba Qwen
+              - paragraph [ref=f8e113]: Qwen-7B 공개
+              - paragraph [ref=f8e114]: Alibaba Qwen이 ModelScope와 허깅페이스에 함께 올렸다.
+            - listitem [ref=f8e115]:
+              - paragraph [ref=f8e116]:
+                - time [ref=f8e117]: 2023-09-06
+                - generic [ref=f8e118]: Baichuan AI
+              - paragraph [ref=f8e119]: Baichuan 2 (7B·13B) 공개
+            - listitem [ref=f8e120]:
+              - paragraph [ref=f8e121]:
+                - time [ref=f8e122]: 2023-09-20
+                - generic [ref=f8e123]: Shanghai AI Laboratory
+              - paragraph [ref=f8e124]: InternLM-20B 공개
+              - paragraph [ref=f8e125]: 베이스와 채팅 두 버전으로 나왔다.
+            - listitem [ref=f8e126]:
+              - paragraph [ref=f8e127]:
+                - time [ref=f8e128]: 2023-10-17
+                - generic [ref=f8e129]: US BIS
+              - paragraph [ref=f8e130]: 수출 통제 개정 — A800·H800도 허가 대상
+              - paragraph [ref=f8e131]: 새 잠정 최종 규칙이 A100·A800·H100·H800·L40·L40S·RTX 4090을 허가 대상에 넣었다. 10월 23일 즉시 발효 통보가 있었고 규칙 시행일은 11월 17일이다.
+            - listitem [ref=f8e132]:
+              - paragraph [ref=f8e133]:
+                - time [ref=f8e134]: 2023-11-29
+                - generic [ref=f8e135]: DeepSeek
+              - paragraph [ref=f8e136]: DeepSeek LLM 7B·67B 공개
+              - paragraph [ref=f8e137]: DeepSeek의 첫 공개 모델이다.
+            - listitem [ref=f8e138]:
+              - heading "2막 · 가격 전쟁2024 상반기" [level=3] [ref=f8e139]
+              - paragraph [ref=f8e140]: 2024년 5월, 보름 사이에 네 회사가 연달아 값을 내렸다.
+            - listitem [ref=f8e141]:
+              - paragraph [ref=f8e142]:
+                - time [ref=f8e143]: 2024-05-06
+                - generic [ref=f8e144]: DeepSeek
+              - paragraph [ref=f8e145]: DeepSeek-V2 — 100만 토큰당 1위안
+              - paragraph [ref=f8e146]: 입력 1위안, 출력 2위안을 매기며 가격 경쟁의 방아쇠를 당겼다. 같은 기사가 당시 바이두 원신 4.0-8K는 100만 토큰당 120위안이었다고 적었다.
+            - listitem [ref=f8e147]:
+              - paragraph [ref=f8e148]:
+                - time [ref=f8e149]: 2024-05-11
+                - generic [ref=f8e150]: Zhipu AI
+              - paragraph [ref=f8e151]: GLM-3-Turbo 5위안 → 1위안
+              - paragraph [ref=f8e152]: 닷새 만의 대응이다.
+            - listitem [ref=f8e153]:
+              - paragraph [ref=f8e154]:
+                - time [ref=f8e155]: 2024-05-15
+                - generic [ref=f8e156]: ByteDance Seed
+              - paragraph [ref=f8e157]: 두바오 100만 토큰당 0.8위안
+              - paragraph [ref=f8e158]: 입력과 출력을 나눠 적지 않은 보도 기준 값이다.
+            - listitem [ref=f8e159]:
+              - paragraph [ref=f8e160]:
+                - time [ref=f8e161]: 2024-05-21
+                - generic [ref=f8e162]: Alibaba Qwen
+              - paragraph [ref=f8e163]: Qwen-Long 20위안 → 0.5위안 (−97%)
+              - paragraph [ref=f8e164]: 약 네 시간 뒤 바이두가 Ernie Speed와 Ernie Lite를 무료로 전환했다.
+            - listitem [ref=f8e165]:
+              - heading "3막 · 전환점2024-12 – 2025-01" [level=3] [ref=f8e166]
+              - paragraph [ref=f8e167]: V3 기술보고서와 R1의 MIT 가중치 공개가 바깥의 시선을 바꿨다.
+            - listitem [ref=f8e168]:
+              - paragraph [ref=f8e169]:
+                - time [ref=f8e170]: 2024-12-02
+                - generic [ref=f8e171]: US BIS
+              - paragraph [ref=f8e172]: 고대역폭메모리(HBM)도 통제 품목으로
+              - paragraph [ref=f8e173]: BIS는 당시 양산 중인 모든 HBM 스택이 기준을 넘는다고 밝혔다.
+            - listitem [ref=f8e174]:
+              - paragraph [ref=f8e175]:
+                - time [ref=f8e176]: 2024-12-27
+                - generic [ref=f8e177]: DeepSeek
+              - paragraph [ref=f8e178]: DeepSeek-V3 기술보고서 공개
+              - paragraph [ref=f8e179]: H800 2,048장 클러스터에서 학습했고 레시피를 함께 적었다.
+            - listitem [ref=f8e180]:
+              - paragraph [ref=f8e181]:
+                - time [ref=f8e182]: 2025-01-20
+                - generic [ref=f8e183]: DeepSeek
+              - paragraph [ref=f8e184]: DeepSeek-R1, MIT로 가중치 공개
+              - paragraph [ref=f8e185]: 추론 모델의 가중치를 조건 없이 풀었다. 상업적 사용과 증류를 라이선스 조항에 명시해 허용했다.
+            - listitem [ref=f8e186]:
+              - heading "4막 · 릴리스가 이어진다2025" [level=3] [ref=f8e187]
+              - paragraph [ref=f8e188]: 텍스트를 넘어 영상·이미지까지, 릴리스 간격이 눈에 띄게 좁아졌다.
+            - listitem [ref=f8e189]:
+              - paragraph [ref=f8e190]:
+                - time [ref=f8e191]: 2025-04-09
+                - generic [ref=f8e192]: NVIDIA / US BIS
+              - paragraph [ref=f8e193]: H20까지 허가 대상으로
+              - paragraph [ref=f8e194]: H20뿐 아니라 그 대역폭에 도달하는 다른 회로까지 허가 대상이 됐고, 4월 14일 무기한 적용이 통보됐다. NVIDIA는 약 55억 달러의 분기 비용을 계상했다.
+            - listitem [ref=f8e195]:
+              - paragraph [ref=f8e196]:
+                - time [ref=f8e197]: 2025-04-29
+                - generic [ref=f8e198]: Alibaba Qwen
+                - generic [ref=f8e199]: 정정값
+              - paragraph [ref=f8e200]: Qwen3 시리즈 공개
+              - paragraph [ref=f8e201]: 공식 블로그 게시일 기준. 원래 카드의 4월 28일은 기각됐고 정정값을 쓴다.
+            - listitem [ref=f8e202]:
+              - paragraph [ref=f8e203]:
+                - time [ref=f8e204]: 2025-06-16
+                - generic [ref=f8e205]: MiniMax
+              - paragraph [ref=f8e206]: MiniMax-M1 기술보고서
+              - paragraph [ref=f8e207]: 강화학습 전체를 H800 512장·3주·임대 환산 53만 4,700달러로 끝냈다고 보고했다.
+            - listitem [ref=f8e208]:
+              - paragraph [ref=f8e209]:
+                - time [ref=f8e210]: 2025-07-11
+                - generic [ref=f8e211]: Moonshot AI
+              - paragraph [ref=f8e212]: Kimi K2 공개
+              - paragraph [ref=f8e213]: 베이스와 인스트럭트 두 버전이다.
+            - listitem [ref=f8e214]:
+              - paragraph [ref=f8e215]:
+                - time [ref=f8e216]: 2025-08-04
+                - generic [ref=f8e217]: Alibaba Qwen
+              - paragraph [ref=f8e218]: Qwen-Image 가중치 공개
+              - paragraph [ref=f8e219]: Apache 2.0으로 허깅페이스·ModelScope에 배포됐다.
+            - listitem [ref=f8e220]:
+              - paragraph [ref=f8e221]:
+                - time [ref=f8e222]: 2025-08-08
+                - generic [ref=f8e223]: Zhipu AI
+              - paragraph [ref=f8e224]: GLM-4.5 기술보고서
+              - paragraph [ref=f8e225]: 베이스·추론·FP8 버전 모두 MIT로 공개됐다.
+            - listitem [ref=f8e226]:
+              - paragraph [ref=f8e227]:
+                - time [ref=f8e228]: 2025-09-01
+                - generic [ref=f8e229]: 중국 국가인터넷정보판공실(CAC)
+              - paragraph [ref=f8e230]: AI 생성물 표식 의무 시행
+              - paragraph [ref=f8e231]: 「人工智能生成合成内容标识办法」이 3월 7일 공포돼 이날 시행됐다.
+            - listitem [ref=f8e232]:
+              - paragraph [ref=f8e233]:
+                - time [ref=f8e234]: 2025-09-18
+                - generic [ref=f8e235]: Huawei
+              - paragraph [ref=f8e236]: 화웨이, 2028년까지의 Ascend 로드맵 공개
+              - paragraph [ref=f8e237]: Ascend 950PR·950DT·960·970 네 종을 발표했다. 960과 970은 계획 단계다.
+            - listitem [ref=f8e238]:
+              - paragraph [ref=f8e239]:
+                - time [ref=f8e240]: 2025-09-28
+                - generic [ref=f8e241]: Tencent Hunyuan
+              - paragraph [ref=f8e242]: HunyuanImage-3.0 오픈소스 공개
+              - paragraph [ref=f8e243]: 총 800억·활성 130억 이미지 생성 모델이다.
+            - listitem [ref=f8e244]:
+              - paragraph [ref=f8e245]:
+                - time [ref=f8e246]: 2025-09-29
+                - generic [ref=f8e247]: DeepSeek
+              - paragraph [ref=f8e248]: DeepSeek-V3.2-Exp — 희소 어텐션 DSA 공개
+              - paragraph [ref=f8e249]: 쿼리 하나가 상위 2,048개 키·값만 보게 했고, 같은 공지에서 API 호출 비용이 50% 이상 낮아진다고 발표했다.
+            - listitem [ref=f8e250]:
+              - paragraph [ref=f8e251]:
+                - time [ref=f8e252]: 2025-10-27
+                - generic [ref=f8e253]: MiniMax
+              - paragraph [ref=f8e254]: MiniMax-M2 공개
+              - paragraph [ref=f8e255]: 총 2,300억·활성 100억. 효율 어텐션을 버리고 전 층을 원래의 어텐션으로 되돌린 반례다.
+            - listitem [ref=f8e256]:
+              - paragraph [ref=f8e257]:
+                - time [ref=f8e258]: 2025-12-03
+                - generic [ref=f8e259]: Kuaishou Kling
+              - paragraph [ref=f8e260]: Kling 2.6 — 음성과 영상을 한 번에
+              - paragraph [ref=f8e261]: 계열에서 처음으로 음성과 영상을 함께 생성했다.
+            - listitem [ref=f8e262]:
+              - paragraph [ref=f8e263]:
+                - time [ref=f8e264]: 2025-12-05
+                - generic [ref=f8e265]: Moore Threads
+              - paragraph [ref=f8e266]: 무어스레드 상하이 커촹반 상장
+              - paragraph [ref=f8e267]: 종목코드 688795.
+            - listitem [ref=f8e268]:
+              - paragraph [ref=f8e269]:
+                - time [ref=f8e270]: 2025-12-17
+                - generic [ref=f8e271]: MetaX
+              - paragraph [ref=f8e272]: 무시(MetaX) 상장
+              - paragraph [ref=f8e273]: 종목코드 688802, 공모가 104.66위안.
+            - listitem [ref=f8e274]:
+              - heading "5막 · 프론티어 경쟁2026" [level=3] [ref=f8e275]
+              - paragraph [ref=f8e276]: 조 단위 파라미터 모델과 국산 칩 상장이 같은 해에 몰렸다.
+            - listitem [ref=f8e277]:
+              - paragraph [ref=f8e278]:
+                - time [ref=f8e279]: 2026-01-02
+                - generic [ref=f8e280]: Biren
+              - paragraph [ref=f8e281]: 비런테크놀로지 홍콩 상장
+              - paragraph [ref=f8e282]: 06082.HK. 칩 3사 상장이 한 달 사이에 몰렸다.
+            - listitem [ref=f8e283]:
+              - paragraph [ref=f8e284]:
+                - time [ref=f8e285]: 2026-01-22
+                - generic [ref=f8e286]: Baidu ERNIE
+              - paragraph [ref=f8e287]: ERNIE 5.0 정식 출시
+              - paragraph [ref=f8e288]: 총 2.4조 파라미터의 네이티브 풀모달 모델이다. 폐쇄형이다.
+            - listitem [ref=f8e289]:
+              - paragraph [ref=f8e290]:
+                - time [ref=f8e291]: 2026-01-27
+                - generic [ref=f8e292]: Moonshot AI
+              - paragraph [ref=f8e293]: Kimi K2.5 발표
+              - paragraph [ref=f8e294]: 허깅페이스 저장소 변경 로그는 1월 29일이다.
+            - listitem [ref=f8e295]:
+              - paragraph [ref=f8e296]:
+                - time [ref=f8e297]: 2026-02-11
+                - generic [ref=f8e298]: Zhipu AI
+              - paragraph [ref=f8e299]: GLM-5 발표
+              - paragraph [ref=f8e300]: 총 7,440억·활성 400억. 기술보고서는 2월 17일에 올라왔다.
+            - listitem [ref=f8e301]:
+              - paragraph [ref=f8e302]:
+                - time [ref=f8e303]: 2026-02-16
+                - generic [ref=f8e304]: Alibaba Qwen
+              - paragraph [ref=f8e305]: Qwen3.5-397B-A17B 공개
+              - paragraph [ref=f8e306]: 선형 어텐션과 원래의 어텐션을 3:1로 섞은 세대다.
+            - listitem [ref=f8e307]:
+              - paragraph [ref=f8e308]:
+                - time [ref=f8e309]: 2026-04-24
+                - generic [ref=f8e310]: DeepSeek
+              - paragraph [ref=f8e311]: DeepSeek-V4 프리뷰 — 가중치도 함께
+              - paragraph [ref=f8e312]: V4-Pro와 V4-Flash를 발표하고 허깅페이스에 가중치를 올렸다. 총 1.6조·활성 490억이다.
+            - listitem [ref=f8e313]:
+              - paragraph [ref=f8e314]:
+                - time [ref=f8e315]: 2026-05-09
+                - generic [ref=f8e316]: Baidu ERNIE
+              - paragraph [ref=f8e317]: ERNIE 5.1 출시
+              - paragraph [ref=f8e318]: 폐쇄형 플래그십이다. 가중치 공개는 확인되지 않는다.
+            - listitem [ref=f8e319]:
+              - paragraph [ref=f8e320]:
+                - time [ref=f8e321]: 2026-06-01
+                - generic [ref=f8e322]: MiniMax
+              - paragraph [ref=f8e323]: MiniMax-M3 공개
+              - paragraph [ref=f8e324]: 텍스트·이미지·영상 입력을 함께 받고 컨텍스트는 100만 토큰이다.
+            - listitem [ref=f8e325]:
+              - paragraph [ref=f8e326]:
+                - time [ref=f8e327]: 2026-06-16
+                - generic [ref=f8e328]: Zhipu AI
+              - paragraph [ref=f8e329]: GLM-5.2 공개
+              - paragraph [ref=f8e330]: 공식 블로그 게시는 6월 17일, 언론 보도는 6월 16일이다. IndexShare를 넣었다.
+            - listitem [ref=f8e331]:
+              - paragraph [ref=f8e332]:
+                - time [ref=f8e333]: 2026-06-23
+                - generic [ref=f8e334]: ByteDance Seed
+              - paragraph [ref=f8e335]: Doubao 2.1 Pro 정식 출시
+              - paragraph [ref=f8e336]: 같은 자리에서 일일 토큰 호출량 180조 건을 발표했다(자체 발표).
+            - listitem [ref=f8e337]:
+              - paragraph [ref=f8e338]:
+                - time [ref=f8e339]: 2026-07-06
+                - generic [ref=f8e340]: Tencent Hunyuan
+              - paragraph [ref=f8e341]: Hunyuan Hy3 정식 출시
+              - paragraph [ref=f8e342]: 총 2,950억·활성 210억, 256K, Apache 2.0. 프리뷰는 4월 23일에 나왔다.
+            - listitem [ref=f8e343]:
+              - paragraph [ref=f8e344]:
+                - time [ref=f8e345]: 2026-07-16
+                - generic [ref=f8e346]: Moonshot AI
+              - paragraph [ref=f8e347]: Kimi K3 발표 — 2.8조 가중치는 7월 27일 공개
+              - paragraph [ref=f8e348]: 총 2조 8천억 중 1,040억을 켠다. 전문가 896개 중 16개다. Moonshot이 지금까지 공개한 가장 큰 모델이다.
+            - listitem [ref=f8e349]:
+              - paragraph [ref=f8e350]:
+                - time [ref=f8e351]: 2026-07-31
+                - generic [ref=f8e352]: 중국 국가발전개혁위원회
+              - paragraph [ref=f8e353]: 첫 전량 국산 10만 카드 슈퍼클러스터 가동
+              - paragraph [ref=f8e354]: 국가발전개혁위원회 기자회견 발표다. 어느 사업자의 어떤 칩인지는 밝히지 않았다.
+            - listitem [ref=f8e355]:
+              - paragraph [ref=f8e356]:
+                - time [ref=f8e357]: 2026-08-03
+                - generic [ref=f8e358]: Alibaba Qwen
+              - paragraph [ref=f8e359]: Qwen3.8-Max 정식 출시
+              - paragraph [ref=f8e360]: API 전용 폐쇄형이다. 오픈웨이트 대응판 Qwen3.8-2.4T-A95B에는 Apache 2.0이 아닌 자체 라이선스가 붙었다.
+            - listitem [ref=f8e361]:
+              - paragraph [ref=f8e362]:
+                - time [ref=f8e363]: 2026-08-13
+                - generic [ref=f8e364]: DeepSeek
+              - paragraph [ref=f8e365]: DeepSeek-V4-Pro-0813 정식 공개
+              - paragraph [ref=f8e366]: 프리뷰를 벗어나 API와 Chat 서비스에 올랐다.
+            - listitem [ref=f8e367]:
+              - paragraph [ref=f8e368]:
+                - time [ref=f8e369]: 2026-08-14
+                - generic [ref=f8e370]: Zhipu AI
+              - paragraph [ref=f8e371]: GLM-5.3 발표 — 가중치는 확인되지 않음
+              - paragraph [ref=f8e372]: 8월 25일 조회 시점에 허깅페이스 공개 저장소로 확인되지 않는다. 가중치 공개가 한 방향 신호가 아니라는 사례다.
+          - paragraph [ref=f8e373]:
+            - text: 날짜는 공식 저장소 커밋일·기술보고서 게시일·공식 발표일 가운데 검증 카드가 확인한 것을 썼다. 전체 데이터는
+            - link "data/timeline.json" [ref=f8e374] [cursor=pointer]:
+              - /url: ./data/timeline.json
+            - text: 에 있다.
+    - generic [ref=f8e375]:
+      - generic [ref=f8e376]:
+        - generic [ref=f8e377]: "03"
+        - heading "선수 소개 — 누가 무엇을 내놓았나" [level=2] [ref=f8e378]
+        - paragraph [ref=f8e379]: 어떤 회사들이 어떤 모델을 만들고 있나?
+        - paragraph [ref=f8e380]: 모델만 만드는 전업 랩, 자기 서비스에 태우는 빅테크, 좁은 자리를 잡은 특화 기업이 나란히 프론티어급을 낸다.
+      - generic [ref=f8e381]:
+        - generic [ref=f8e382]:
+          - figure "카드마다 같은 항목을 같은 자리에 두었다. 회사끼리 비교하기 위해서다." [ref=f8e383]:
+            - img "어두운 탁자 위에 같은 크기의 카드 여덟 장이 부채꼴로 펼쳐지고 각 카드에는 꺾은선·칩·파형 같은 작은 도형만 그려진 위에서 내려다본 장면" [ref=f8e384]
+          - figure "텍스트 밖 — 영상·이미지·음성·임베딩도 같은 회사들이 만든다." [ref=f8e386]:
+            - img "필름 스트립과 청록빛 음파, 빈 사진 프레임이 한 줄로 번갈아 이어지며 화면을 가로지르는 띠" [ref=f8e387]
+        - generic [ref=f8e389]:
+          - paragraph [ref=f8e390]: 중국에서 프론티어급 모델을 내는 곳은 크게 세 갈래다.
+          - paragraph [ref=f8e391]: 첫째는 모델만 만드는 전업 랩이다. DeepSeek(深度求索), Moonshot AI(月之暗面), Zhipu AI(Z.ai, 智谱), MiniMax(稀宇科技). 팔 서비스가 따로 없으니 가중치 공개 자체가 유통 경로다.
+          - paragraph [ref=f8e392]: 둘째는 빅테크다. Alibaba Qwen(通义千问), ByteDance Seed(字节跳动), Baidu ERNIE(百度文心), Tencent Hunyuan(腾讯混元), Ant Group(蚂蚁集团), Huawei(华为), Xiaomi(小米). 태울 서비스와 굴릴 하드웨어를 이미 갖고 있다는 점이 다르다.
+          - paragraph [ref=f8e393]: 셋째는 좁은 자리를 잡은 곳들이다. 의료, 기기에서 직접 돌리는 소형 모델, 통신사 자체 모델이 그렇다. 영상·이미지·음성, 검색의 밑단에 깔리는 임베딩까지 같은 회사들이 낸다.
+          - heading "카드에 두 숫자가 나란히 적힌 이유" [level=3] [ref=f8e394]
+          - paragraph [ref=f8e395]: 모델이 커질수록 답 하나를 만드는 계산도 늘어난다. 그래서 부품을 여러 묶음으로 나눠 두고 질문마다 필요한 몇 묶음만 깨우는 구조가 나왔다. 이것을 전문가 혼합, 줄여서 MoE라고 부른다. 카드에 "총 2.8조 · 활성 1,040억"처럼 두 숫자가 붙은 것은 그래서다. 앞은 전체 크기, 뒤는 한 번에 쓰는 양이다.
+          - paragraph [ref=f8e396]: 라이선스도 한 덩어리가 아니다. Alibaba Qwen은 Qwen3-Coder를 Apache 2.0으로 풀었지만 최상위 Qwen3.8-2.4T-A95B는 자체 라이선스다. 가중치를 공개했다는 말과 조건 없이 쓸 수 있다는 말은 다르다.
+          - paragraph [ref=f8e397]: "카드의 가격은 모두 2026-08-25 조회 기준이고, \"자체 발표\"는 개발사가 낸 수치라는 뜻이다. 영상·이미지 모델은 사양까지만 적었다. 세계에서 어느 위치인지는 검증된 제3자 평가가 없어 말하지 않는다. {{VIDEO_POSITION}}"
+      - generic [ref=f8e398]:
+        - group "개발사 그룹 고르기" [ref=f8e399]:
+          - listitem [ref=f8e400]:
+            - button "전체" [pressed] [ref=f8e401] [cursor=pointer]
+          - listitem [ref=f8e402]:
+            - button "전업 랩" [ref=f8e403] [cursor=pointer]
+          - listitem [ref=f8e404]:
+            - button "빅테크" [ref=f8e405] [cursor=pointer]
+          - listitem [ref=f8e406]:
+            - button "특화·중견" [ref=f8e407] [cursor=pointer]
+          - listitem [ref=f8e408]:
+            - button "텍스트 밖" [ref=f8e409] [cursor=pointer]
+        - paragraph [ref=f8e410]: 카드 12장 전체
+        - generic [ref=f8e411]:
+          - generic [ref=f8e412]:
+            - group "1 / 12" [ref=f8e413]:
+              - paragraph [ref=f8e414]: 1 · 전업 랩
+              - heading "DeepSeek 深度求索" [level=3] [ref=f8e415]
+              - generic [ref=f8e416]:
+                - term [ref=f8e417]: 대표
+                - definition [ref=f8e418]: DeepSeek-V4-Pro (2026-04-24 프리뷰 공개)
+                - term [ref=f8e419]: 규모
+                - definition [ref=f8e420]: 총 1.6조 · 활성 490억 (발표 기준)
+                - term [ref=f8e421]: 컨텍스트
+                - definition [ref=f8e422]: 100만 토큰
+                - term [ref=f8e423]: 라이선스
+                - definition [ref=f8e424]: MIT
+                - term [ref=f8e425]: 가격
+                - definition [ref=f8e426]: 100만 토큰당 입력 $0.66 · 출력 $1.98 (오프피크)
+              - paragraph [ref=f8e427]: 가격 경쟁의 방아쇠를 당긴 곳. 코드와 가중치를 함께 MIT로 푼다.
+            - group "2 / 12" [ref=f8e428]:
+              - paragraph [ref=f8e429]: 2 · 전업 랩
+              - heading "Moonshot AI 月之暗面" [level=3] [ref=f8e430]
+              - generic [ref=f8e431]:
+                - term [ref=f8e432]: 대표
+                - definition [ref=f8e433]: Kimi K3 (2026-07-16 발표, 가중치 07-27 공개)
+                - term [ref=f8e434]: 규모
+                - definition [ref=f8e435]: 총 2.8조 · 활성 1,040억
+                - term [ref=f8e436]: 컨텍스트
+                - definition [ref=f8e437]: 1,048,576 토큰
+                - term [ref=f8e438]: 라이선스
+                - definition [ref=f8e439]: Kimi K3 License(자체)
+                - term [ref=f8e440]: 가격
+                - definition [ref=f8e441]: 입력 $3.00 / 캐시 적중 $0.30 · 출력 $15.00
+              - paragraph [ref=f8e442]: Moonshot이 공개한 가장 큰 모델이다.
+            - group "3 / 12" [ref=f8e443]:
+              - paragraph [ref=f8e444]: 3 · 전업 랩
+              - heading "Zhipu AI Z.ai, 智谱" [level=3] [ref=f8e445]
+              - generic [ref=f8e446]:
+                - term [ref=f8e447]: 대표
+                - definition [ref=f8e448]: GLM-5 (2026-02-11) · GLM-5.2 (2026-06-16)
+                - term [ref=f8e449]: 규모
+                - definition [ref=f8e450]: 총 7,440억 · 활성 400억 (GLM-5, 개발사 발표)
+                - term [ref=f8e451]: 컨텍스트
+                - definition [ref=f8e452]: 100만 토큰 (GLM-5.2)
+                - term [ref=f8e453]: 가격
+                - definition [ref=f8e454]: GLM-5.3 입력 $1.4 · 출력 $4.4
+              - paragraph [ref=f8e455]: GLM-5.3은 API가 먼저 열렸고 공개 가중치 저장소는 확인되지 않았다.
+            - group "4 / 12" [ref=f8e456]:
+              - paragraph [ref=f8e457]: 4 · 전업 랩
+              - heading "MiniMax 稀宇科技" [level=3] [ref=f8e458]
+              - generic [ref=f8e459]:
+                - term [ref=f8e460]: 대표
+                - definition [ref=f8e461]: MiniMax-M3 (2026-06-01) — 텍스트·이미지·영상 입력을 함께 받는다
+                - term [ref=f8e462]: 규모
+                - definition [ref=f8e463]: 총 약 4,280억 · 활성 약 230억
+                - term [ref=f8e464]: 컨텍스트
+                - definition [ref=f8e465]: 100만 토큰
+                - term [ref=f8e466]: 라이선스
+                - definition [ref=f8e467]: "minimax-community(표준 오픈소스가 아니다). M2는 표기가 엇갈려 {{M2_LICENSE}}"
+              - paragraph [ref=f8e468]: 긴 입력을 싸게 처리하는 쪽에 매달렸다. M1도 네이티브 100만 토큰이었다.
+            - group "5 / 12" [ref=f8e469]:
+              - paragraph [ref=f8e470]: 5 · 빅테크
+              - heading "Alibaba Qwen 通义千问" [level=3] [ref=f8e471]
+              - generic [ref=f8e472]:
+                - term [ref=f8e473]: 대표
+                - definition [ref=f8e474]: Qwen3.8-2.4T-A95B(오픈웨이트) / Qwen3.8-Max(API 전용, 2026-08-03)
+                - term [ref=f8e475]: 규모
+                - definition [ref=f8e476]: 총 2.4조 · 활성 950억
+                - term [ref=f8e477]: 컨텍스트
+                - definition [ref=f8e478]: 기본 262,144, 최대 1,010,000 토큰
+                - term [ref=f8e479]: 라이선스
+                - definition [ref=f8e480]: 최상위는 자체, Qwen3-Coder 등은 Apache 2.0
+                - term [ref=f8e481]: 가격
+                - definition [ref=f8e482]: Qwen3.8-Max 입력 $1.65~$2.00 · 출력 $4.951~$6.00 (리전별 상이)
+              - paragraph [ref=f8e483]: 라인업이 가장 넓다. 코드·비전·음성·임베딩을 같은 이름으로 낸다.
+            - group "6 / 12" [ref=f8e484]:
+              - paragraph [ref=f8e485]: 6 · 빅테크
+              - heading "ByteDance Seed 字节跳动" [level=3] [ref=f8e486]
+              - generic [ref=f8e487]:
+                - term [ref=f8e488]: 대표
+                - definition [ref=f8e489]: Doubao 2.1 Pro (2026-06-23 Volcano Engine FORCE 출시)
+                - term [ref=f8e490]: 규모
+                - definition [ref=f8e491]: 총 2,300억 · 활성 230억 (Seed 1.6 사전학습)
+                - term [ref=f8e492]: 컨텍스트
+                - definition [ref=f8e493]: 32K에서 256K로 늘렸다
+                - term [ref=f8e494]: 사용 규모
+                - definition [ref=f8e495]: 일일 토큰 호출 180조 건 (자체 발표)
+              - paragraph [ref=f8e496]: Seed 2.0-Code의 SWE-bench Verified 76.5점은 3자 리뷰 기준이고 측정 조건이 없다.
+            - group "7 / 12" [ref=f8e497]:
+              - paragraph [ref=f8e498]: 7 · 빅테크
+              - heading "Baidu ERNIE 百度文心 · Tencent Hunyuan 腾讯混元" [level=3] [ref=f8e499]
+              - generic [ref=f8e500]:
+                - term [ref=f8e501]: Baidu
+                - definition [ref=f8e502]: ERNIE 5.0(2026-01-22) 총 2.4조, 활성 미공개. ERNIE 5.1(2026-05-09)은 가중치 공개가 확인되지 않는다. 어시스턴트 월간 활성 2억 명(자체 발표)
+                - term [ref=f8e503]: Tencent
+                - definition [ref=f8e504]: Hunyuan Hy3(2026-07-06) 총 2,950억 · 활성 210억, 256K, Apache 2.0
+              - paragraph [ref=f8e505]: 바이두는 ERNIE X1이 DeepSeek-R1과 같은 성능을 절반 값에 낸다고 자체 발표했지만 벤치마크는 없다.
+            - group "8 / 12" [ref=f8e506]:
+              - paragraph [ref=f8e507]: 8 · 빅테크
+              - heading "Ant Group 蚂蚁集团 · Huawei 华为 · Xiaomi 小米" [level=3] [ref=f8e508]
+              - generic [ref=f8e509]:
+                - term [ref=f8e510]: Ant
+                - definition [ref=f8e511]: Ling-2.6-1T 총 1조, 배포 설정 262,144 토큰, 코드는 MIT
+                - term [ref=f8e512]: Huawei
+                - definition [ref=f8e513]: openPangu-2.0-Pro 총 약 5,050억 · 활성 약 180억, 512K. Ascend NPU로 학습했고 라이선스는 자체 제정한 openPangu 2.0
+                - term [ref=f8e514]: Xiaomi
+                - definition [ref=f8e515]: MiMo-V2.5-Pro 총 1.02조 · 활성 420억, MIT. 100만 토큰은 확장값이다
+              - paragraph [ref=f8e516]: 세 곳 다 자기 결제·통신·기기 위에 모델을 얹는다.
+            - group "9 / 12" [ref=f8e517]:
+              - paragraph [ref=f8e518]: 9 · 특화·중견
+              - heading "StepFun 阶跃星辰 외" [level=3] [ref=f8e519]
+              - generic [ref=f8e520]:
+                - term [ref=f8e521]: StepFun
+                - definition [ref=f8e522]: Step-3.7-Flash(2026-05-29) 활성 약 110억, 256K, Apache 2.0
+                - term [ref=f8e523]: Baichuan
+                - definition [ref=f8e524]: 百川智能. 의료 특화. HealthBench 계열 1위는 자체 발표이고 측정 조건이 없다
+                - term [ref=f8e525]: 상하이 AI 랩
+                - definition [ref=f8e526]: 上海人工智能实验室. InternVL3.5 총 2,410억 · 활성 280억
+                - term [ref=f8e527]: ModelBest
+                - definition [ref=f8e528]: 面壁智能. 기기에서 직접 돌리는 쪽. MiniCPM-o 4.5는 텍스트·이미지·영상·음성을 함께 다루는 90억 옴니모달
+                - term [ref=f8e529]: China Telecom
+                - definition [ref=f8e530]: 中国电信. TeleChat3를 Ascend 910B와 MindSpore로만 학습했다고 발표
+            - group "10 / 12" [ref=f8e531]:
+              - paragraph [ref=f8e532]: 10 · 텍스트 밖 ① 영상
+              - heading "Kling · Seedance · Wan · HunyuanVideo · Vidu" [level=3] [ref=f8e533]
+              - generic [ref=f8e534]:
+                - term [ref=f8e535]: Kuaishou
+                - definition [ref=f8e536]: 快手可灵. Kling 2.6(2025-12-03경). 음성과 영상을 한 번에 만든다(계열 최초)
+                - term [ref=f8e537]: ByteDance
+                - definition [ref=f8e538]: Seedance 2.5. API 2026-08-07 개방, 레퍼런스 자산 최대 50개
+                - term [ref=f8e539]: Alibaba
+                - definition [ref=f8e540]: Wan2.2-T2V-A14B 총 270억 · 활성 140억, 480P·720P 5초
+                - term [ref=f8e541]: Tencent
+                - definition [ref=f8e542]: HunyuanVideo-1.5(2025-11-20) 본체 83억. 자체 라이선스에 EU 제한
+                - term [ref=f8e543]: Shengshu
+                - definition [ref=f8e544]: 生数科技. Vidu Q2. 레퍼런스 이미지 최대 7장까지
+              - paragraph [ref=f8e545]: 사양과 출시일까지만 적었다. 세계에서 어느 위치인지는 검증된 제3자 평가가 없다.
+            - group "11 / 12" [ref=f8e546]:
+              - paragraph [ref=f8e547]: 11 · 텍스트 밖 ② 이미지·음성
+              - heading "Seedream · HunyuanImage · Qwen-Image · MiniMax Speech · Qwen3-Omni" [level=3] [ref=f8e548]
+              - generic [ref=f8e549]:
+                - term [ref=f8e550]: 이미지
+                - definition [ref=f8e551]: Tencent HunyuanImage-3.0 총 800억 · 활성 130억 · Qwen-Image Apache 2.0 · Seedream 4.0 1,000장당 $30(2025-09 기준)
+                - term [ref=f8e552]: 음성
+                - definition [ref=f8e553]: MiniMax Speech는 6초 샘플로 목소리를 복제한다(API 기준) · Step-Audio 2 mini Apache 2.0 · GLM-4-Voice는 1초 음성을 12.5개 토큰으로 바꾼다
+                - term [ref=f8e554]: 옴니모달
+                - definition [ref=f8e555]: Qwen3-Omni는 119개 언어로 글을 주고받고 19개를 듣고 10개로 말한다
+            - group "12 / 12" [ref=f8e556]:
+              - paragraph [ref=f8e557]: 12 · 텍스트 밖 ③ 임베딩
+              - heading "검색의 밑단 — BGE · Qwen3-Embedding" [level=3] [ref=f8e558]
+              - generic [ref=f8e559]:
+                - term [ref=f8e560]: BAAI
+                - definition [ref=f8e561]: 北京智源. BGE-M3. 100개 넘는 언어, 최대 8,192 토큰, MIT. 월 다운로드 3,643만 회. 소형 bge-small-en-v1.5는 7,132만 회로 이번 조사 목록 최다
+                - term [ref=f8e562]: Alibaba
+                - definition [ref=f8e563]: Qwen3-Embedding-8B. 80억 파라미터, 최대 4,096차원, 32K, Apache 2.0
+              - paragraph [ref=f8e564]: 글을 숫자 목록으로 바꿔 비슷한 정도를 재는 모델을 임베딩이라 부른다. 눈에 띄지 않는 자리에서 가장 많이 쓰인다. 파이프라인에 박히면 계속 호출되기 때문이다.
+          - generic [ref=f8e565]:
+            - button "1번 슬라이드로 이동" [ref=f8e566] [cursor=pointer]
+            - button "2번 슬라이드로 이동" [ref=f8e567] [cursor=pointer]
+            - button "3번 슬라이드로 이동" [ref=f8e568] [cursor=pointer]
+            - button "4번 슬라이드로 이동" [ref=f8e569] [cursor=pointer]
+            - button "5번 슬라이드로 이동" [ref=f8e570] [cursor=pointer]
+            - button "6번 슬라이드로 이동" [ref=f8e571] [cursor=pointer]
+            - button "7번 슬라이드로 이동" [ref=f8e572] [cursor=pointer]
+            - button "8번 슬라이드로 이동" [ref=f8e573] [cursor=pointer]
+            - button "9번 슬라이드로 이동" [ref=f8e574] [cursor=pointer]
+            - button "10번 슬라이드로 이동" [ref=f8e575] [cursor=pointer]
+          - generic [ref=f8e576]:
+            - button "이전 슬라이드" [disabled] [ref=f8e577]: ‹
+            - button "다음 슬라이드" [ref=f8e578] [cursor=pointer]: ›
+      - group [ref=f8e579]:
+        - generic "이 섹션에 나온 말" [ref=f8e580] [cursor=pointer]
+    - generic [ref=f8e581]:
+      - generic [ref=f8e582]:
+        - generic [ref=f8e583]: "04"
+        - heading "성적표 — 얼마나 따라잡았고, 얼마나 싸고, 얼마나 쓰이나" [level=2] [ref=f8e584]
+        - paragraph [ref=f8e585]: 중국 모델은 지금 세계 시장에서 어느 위치인가?
+        - paragraph [ref=f8e586]: 최상위 격차는 좁지만 남아 있고, 가격은 몇 배 차이가 나며, 확산은 지표마다 다른 답을 준다.
+      - paragraph [ref=f8e588]:
+        - strong [ref=f8e589]: 원고 집필 중
+        - text: — 이 자리에
+        - code [ref=f8e590]: _workspace/21_copy/position.md
+        - text: 의 리드 문단이 들어간다. 아래 스탯 타일과 차트 세 개, 근거 데이터는 완성돼 있다.
+      - list [ref=f8e591]:
+        - listitem [ref=f8e592]:
+          - generic [ref=f8e593]: 2.7%
+          - generic [ref=f8e594]: 최상위 미국 모델과 최상위 중국 모델의 성능 차이
+          - generic [ref=f8e595]: Stanford HAI AI Index 2026 · 2026-03어느 벤치마크 묶음에서 나온 값인지는 보고서에서 확인하지 못했다.
+        - listitem [ref=f8e596]:
+          - generic [ref=f8e597]: 3점
+          - generic [ref=f8e598]: 지능지수 1위(63)와 중국 최고(60)의 격차
+          - generic [ref=f8e599]: Artificial Analysis · 2026-08-25 조회여러 벤치마크를 합친 합성 지표다.
+        - listitem [ref=f8e600]:
+          - generic [ref=f8e601]: 약 8개월
+          - generic [ref=f8e602]: DeepSeek V4 Pro가 선두 미국 모델보다 뒤처진 정도
+          - generic [ref=f8e603]: CAISI 평가를 CSIS가 인용 · 2026-07-02점수 차와 시간 차는 서로 다른 자다. 2.7%와 같은 표에 올릴 수 없다.
+        - listitem [ref=f8e604]:
+          - generic [ref=f8e605]: 3.3%
+          - generic [ref=f8e606]: 폐쇄형 최상위와 오픈웨이트 최상위의 격차 (2024-08 0.5%에서 확대)
+          - generic [ref=f8e607]: Stanford HAI AI Index 2026 · 2026미국과 중국의 비교가 아니라 폐쇄형과 오픈웨이트의 비교다.
+        - listitem [ref=f8e608]:
+          - generic [ref=f8e609]: 23배
+          - generic [ref=f8e610]: 미국 민간 AI 투자가 중국의 몇 배인가
+          - generic [ref=f8e611]: Stanford HAI AI Index 2026 · 2026절대 금액은 2차 보도에서만 확인돼 카드에 넣지 않았다.
+      - generic [ref=f8e612]:
+        - generic [ref=f8e613]:
+          - 'figure "지능지수는 Artificial Analysis, 가격은 OpenRouter 카탈로그다. 둘 다 2026-08-25 조회이고, 가격은 같은 마켓플레이스·같은 시점의 정가라 측정 조건이 같다. 지능지수 카드가 없는 모델은 산점도에 넣지 않았다. 근거 카드: f-F-outlook-013, f-F-outlook-014, f-F-outlook-056" [ref=f8e614]':
+            - paragraph [ref=f8e615]: 출력 단가와 지능지수
+            - img "출력 단가(가로, 로그 눈금)와 Artificial Analysis 지능지수(세로)의 산점도. 중국 모델 세 개와 비교군 Claude Opus 5 하나를 별도 색과 형태로 표시했다." [ref=f8e617]
+            - generic [ref=f8e618]:
+              - text: 지능지수는 Artificial Analysis, 가격은 OpenRouter 카탈로그다. 둘 다 2026-08-25 조회이고, 가격은 같은 마켓플레이스·같은 시점의 정가라 측정 조건이 같다. 지능지수 카드가 없는 모델은 산점도에 넣지 않았다.
+              - generic [ref=f8e619]: "근거 카드: f-F-outlook-013, f-F-outlook-014, f-F-outlook-056"
+            - group [ref=f8e620]:
+              - generic "수치 보기" [ref=f8e621] [cursor=pointer]
+          - generic [ref=f8e622]:
+            - heading "같은 점수, 네 배 값" [level=4] [ref=f8e623]
+            - paragraph [ref=f8e624]: 2026년 1월 기준 Kimi K2.5와 GPT-5.2는 Artificial Analysis 지능지수가 47로 같았지만 블렌디드 단가는 각각 1.2달러와 4.81달러였다. 블렌디드 단가는 출력과 입력을 3:1로 섞은 값이라 위 산점도의 출력 단가와 축이 다르다.
+            - paragraph [ref=f8e625]: "근거 카드: f-D-factors-035 · USCC 보고서(2026-03-23)"
+          - 'figure "목록마다 모집단과 집계 규칙이 달라 비율끼리 직접 비교하면 안 된다. OpenRouter 행은 기각된 카드의 정정값(125/419)을 썼다. 근거 카드: f-F-outlook-007, f-F-outlook-002, f-G1-003, f-F-outlook-023, f-F-outlook-022(정정값), f-F-outlook-018" [ref=f8e626]':
+            - paragraph [ref=f8e627]: 플랫폼별 목록에서 중국 모델이 차지한 자리
+            - img "여섯 개 플랫폼 목록에서 중국 모델이 차지한 비율을 나타낸 가로 막대. 허깅페이스 좋아요 상위 20개 중 17개가 가장 높고, Cloudflare 카탈로그 82개 중 13개가 가장 낮다." [ref=f8e629]
+            - generic [ref=f8e630]:
+              - text: 목록마다 모집단과 집계 규칙이 달라 비율끼리 직접 비교하면 안 된다. OpenRouter 행은 기각된 카드의 정정값(125/419)을 썼다.
+              - generic [ref=f8e631]: "근거 카드: f-F-outlook-007, f-F-outlook-002, f-G1-003, f-F-outlook-023, f-F-outlook-022(정정값), f-F-outlook-018"
+            - group [ref=f8e632]:
+              - generic "수치 보기" [ref=f8e633] [cursor=pointer]
+          - 'figure "같은 리포트가 파생 모델 수도 집계했다 — Qwen 151,448개, 구글 82,506개로 약 1.8배 차이다. 단위가 달라 위 축에 함께 얹지 않았다. Llama 계열 GGUF 저장소 수는 Qwen보다 오히려 조금 많은데 트래픽은 5분의 1이다. 공급이 아니라 수요 쪽 차이라는 뜻이다. 근거 카드: f-F-outlook-009, f-F-outlook-008 · 허깅페이스 리포트(2026-08-14)" [ref=f8e634]':
+            - paragraph [ref=f8e635]: GGUF 월 다운로드
+            - img "계열별 GGUF 월 다운로드 가로 막대. Qwen 3,960만 회, Gemma 2,080만 회, Llama 750만 회." [ref=f8e637]
+            - generic [ref=f8e638]:
+              - text: 같은 리포트가 파생 모델 수도 집계했다 — Qwen 151,448개, 구글 82,506개로 약 1.8배 차이다. 단위가 달라 위 축에 함께 얹지 않았다. Llama 계열 GGUF 저장소 수는 Qwen보다 오히려 조금 많은데 트래픽은 5분의 1이다. 공급이 아니라 수요 쪽 차이라는 뜻이다.
+              - generic [ref=f8e639]: "근거 카드: f-F-outlook-009, f-F-outlook-008 · 허깅페이스 리포트(2026-08-14)"
+            - group [ref=f8e640]:
+              - generic "수치 보기" [ref=f8e641] [cursor=pointer]
+        - paragraph [ref=f8e644]:
+          - strong [ref=f8e645]: 원고 집필 중
+          - text: — 이 자리에
+          - code [ref=f8e646]: _workspace/21_copy/position.md
+          - text: 본문이 들어간다. 성능·가격·확산 세 축과, 코딩·에이전트 성능은 검증된 수치가 한 건뿐이라는 한계 서술이 여기 온다.
+    - generic [ref=f8e647]:
+      - generic [ref=f8e648]:
+        - generic [ref=f8e649]: "05"
+        - heading "왜 이렇게 빨랐나 — 다섯 개의 동력" [level=2] [ref=f8e650]
+        - paragraph [ref=f8e651]: 중국 LLM이 빠르게 올라온 원인은 무엇인가?
+        - paragraph [ref=f8e652]: 가중치를 공개해 유통을 잡은 전략, 보름 사이에 무너진 토큰 가격, 좋은 칩을 못 쓰게 된 제약이 서로 맞물렸다.
+      - generic [ref=f8e653]:
+        - generic [ref=f8e654]:
+          - 'figure "증가율은 중국이 높지만 절대 수는 여전히 미국이 많다. 중국 국무원 신문판공실은 2025년 7월 브리핑에서 1,509개라고 발표했는데, 집계 기준이 공개되지 않아 337개와 나란히 놓을 수 없는 값이다. 근거 카드: f-D-factors-015, f-D-factors-016, f-D-factors-017 · Epoch AI 집계를 USCC 보고서가 인용" [ref=f8e655]':
+            - paragraph [ref=f8e656]: 동력 1 · 공개 모델 수 — 2022년과 2025년
+            - img "2022년과 2025년의 공개 모델 수를 중국과 미국으로 나눈 묶음 막대. 중국은 32개에서 337개로, 미국은 213개에서 622개로 늘었다." [ref=f8e658]
+            - generic [ref=f8e659]:
+              - text: 증가율은 중국이 높지만 절대 수는 여전히 미국이 많다. 중국 국무원 신문판공실은 2025년 7월 브리핑에서 1,509개라고 발표했는데, 집계 기준이 공개되지 않아 337개와 나란히 놓을 수 없는 값이다.
+              - generic [ref=f8e660]: "근거 카드: f-D-factors-015, f-D-factors-016, f-D-factors-017 · Epoch AI 집계를 USCC 보고서가 인용"
+            - group [ref=f8e661]:
+              - generic "수치 보기" [ref=f8e662] [cursor=pointer]
+          - figure "동력 2 — 2024년 5월, 보름 만에 값이 바닥을 쳤다." [ref=f8e663]:
+            - img "빈 가격표 다섯 장이 왼쪽 위에서 오른쪽 아래로 계단처럼 점점 낮고 흐리게 떨어지는 모습" [ref=f8e664]
+          - 'figure "회색이 인하 전, 청록이 인하 후다. DeepSeek-V2와 두바오는 인하가 아니라 진입가여서 청록 막대만 있다. 네 값 모두 보도 기준이고, 입력과 출력을 나눠 적은 곳과 그러지 않은 곳이 섞여 있어 회사끼리 곧바로 어느 쪽이 싸다고 가릴 수 없다. 근거 카드: f-D-factors-031, f-D-factors-032, f-D-factors-033, f-D-factors-034" [ref=f8e666]':
+            - paragraph [ref=f8e667]: 동력 2 · 2024년 5월의 가격 인하
+            - img "네 회사의 100만 토큰당 가격을 인하 전과 인하 후로 나눈 가로 막대. Qwen-Long은 20위안에서 0.5위안으로, GLM-3-Turbo는 5위안에서 1위안으로 내렸고 DeepSeek-V2와 두바오는 진입가다." [ref=f8e669]
+            - generic [ref=f8e670]:
+              - text: 회색이 인하 전, 청록이 인하 후다. DeepSeek-V2와 두바오는 인하가 아니라 진입가여서 청록 막대만 있다. 네 값 모두 보도 기준이고, 입력과 출력을 나눠 적은 곳과 그러지 않은 곳이 섞여 있어 회사끼리 곧바로 어느 쪽이 싸다고 가릴 수 없다.
+              - generic [ref=f8e671]: "근거 카드: f-D-factors-031, f-D-factors-032, f-D-factors-033, f-D-factors-034"
+            - group [ref=f8e672]:
+              - generic "수치 보기" [ref=f8e673] [cursor=pointer]
+        - generic [ref=f8e674]:
+          - heading "하나. 가중치를 공개하면 왜 후발주자에게 유리한가" [level=3] [ref=f8e675]
+          - paragraph [ref=f8e676]: 후발주자가 폐쇄형 API로 앞선 회사와 정면으로 붙으면 이길 방법이 마땅치 않다. 그래서 중국 주요 랩은 학습을 마친 모델의 수치 뭉치, 곧 가중치를 통째로 풀었다. 내려받아 각자 고쳐 쓸 수 있게 공개하는 이 방식을 오픈웨이트라고 부른다.
+          - paragraph [ref=f8e677]: 가중치가 공개되면 개발자가 자기 서버에서 미세조정해 쓸 수 있다. 그렇게 만들어진 파생 모델이 쌓일수록 그 계열의 도구와 배포 방법도 함께 쌓이고, 다음 사람의 진입 비용이 또 내려간다. DeepSeek(深度求索) 창업자 량원펑은 이 선택을 이념이 아니라 경쟁 판단으로 설명했다. 파괴적 기술 앞에서 폐쇄형이 만드는 해자는 일시적이라는 것이다(36Kr 인터뷰 영역본, 2024년 7월).
+          - paragraph [ref=f8e678]: 숫자로 보면 이렇다. 중국의 공개 모델은 2022년 32개에서 2025년 337개로 열 배 넘게 늘었다(Epoch AI 집계, USCC 보고서 인용). 같은 기간 미국은 213개에서 622개로 세 배 미만 늘었다. 증가율은 중국이 높지만 절대 수는 여전히 미국이 많다. 중국 국무원 신문판공실은 2025년 7월 브리핑에서 1,509개라고 발표했는데, 집계 기준이 공개되지 않아 337개와 나란히 놓을 수 없는 값이다.
+          - heading "둘. 보름 사이에 가격이 무너졌다" [level=3] [ref=f8e679]
+          - paragraph [ref=f8e680]: 2024년 5월, 중국의 모델 사용료는 보름 만에 바닥을 쳤다. 방아쇠는 5월 6일 DeepSeek-V2였다. 100만 토큰당 입력 1위안, 출력 2위안을 매겼다. 토큰은 모델이 글을 잘라 세는 단위다.
+          - paragraph [ref=f8e681]: 닷새 뒤 Zhipu AI(Z.ai, 智谱)가 GLM-3-Turbo를 100만 토큰당 5위안에서 1위안으로 내렸다. 5월 15일에는 ByteDance Seed(字节跳动)가 두바오를 100만 토큰당 0.8위안에 내놓았고, 5월 21일 Alibaba Qwen(通义千问)이 Qwen-Long을 20위안에서 0.5위안으로 97% 깎았다. 다만 이 값들은 보도 기준이고, 입력과 출력을 나눠 적은 곳과 그러지 않은 곳이 섞여 있다. 회사끼리 곧바로 어느 쪽이 싸다고 가릴 수는 없다.
+          - paragraph [ref=f8e682]: 가격을 내리려면 원가를 내려야 한다. DeepSeek는 2024년 8월 반복되는 프롬프트 앞부분을 값싼 디스크에 저장해 두고 재사용하는 캐시를 도입했다. 앞서 읽은 내용을 적어 두는 이 메모를 KV 캐시라고 부르는데, V2에서 메모 크기를 줄이는 구조를 넣은 덕에 디스크에 얹을 수 있었다는 것이 회사 설명이다. 그 구조가 무엇인지는 뒤 기술 섹션에서 다룬다. DeepSeek는 이를 전 세계 LLM 제공사 가운데 처음일 것이라고 적었다. 원문 자신이 단정을 피한 표현이고, 제3자 검증은 없다.
+          - paragraph [ref=f8e683]: 이 우위는 오래가지 않았다. 2026년 현재 Anthropic도 캐시 읽기를 기본 입력 단가의 10%로 매긴다. 남은 차이는 할인 폭이 아니라 자동 적용 여부와 캐시 유지 시간 쪽이다. 원가를 깎는 장치는 계속 나왔다. DeepSeek API는 한산한 시간대의 단가를 피크의 절반으로 매긴다(2026년 8월 25일 조회). 인하도 이어졌다. 2026년 5월 22일 DeepSeek가 V4-Pro 가격을 75% 내렸고, 닷새 뒤 Xiaomi(小米)가 MiMo-V2.5 계열을 최대 99% 내렸다(둘 다 보도 기준). 반대 방향도 있다. 2026년 6월 30일 보도 시점에 DeepSeek는 피크 시간대 요금을 올렸다.
+          - heading "셋. 못 쓰게 된 대역폭이 설계를 바꿨다" [level=3] [ref=f8e684]
+          - paragraph [ref=f8e685]: 2022년 10월 7일 미국 수출 통제는 두 기준을 함께 넘는 칩을 막았다. 연산 성능이 높고, 칩끼리 데이터를 주고받는 통로인 대역폭도 넓어야 대상이 됐다. 당시 대역폭 기준은 초당 600기가바이트였다(2023년 10월 개정으로 기준 자체가 바뀌었으므로 지금 기준은 아니다). 조건을 둘 다 걸었더니 대역폭만 깎은 파생 칩이 나왔다. H800이다.
+          - paragraph [ref=f8e686]: DeepSeek는 논문에 이렇게 적었다. H800의 NVLink 대역폭은 규제 대응으로 초당 900기가바이트에서 400기가바이트로 줄었다. 그래서 학습에서는 모델 한 층을 여러 GPU에 쪼개 얹는 방식, 곧 텐서 병렬화를 쓰지 않았다. 노드 안 통로가 좁아지면 이 방식부터 무너지기 때문이다. 모델을 돌려 답을 낼 때는 지연을 줄이려고 선택적으로 쓴다고 같은 문단에 적혀 있다.
+          - paragraph [ref=f8e687]: 노드 사이 통신은 다른 방법으로 줄였다. 토큰 하나가 최대 4개 노드까지만 가도록 라우팅을 제한했다. 통신 커널은 NVIDIA가 공개해 둔 하위 명령어인 PTX로 직접 짰다. PTX 자체는 NVIDIA의 공개 규격이므로 CUDA를 우회한 것은 아니다. 그 통신 전략 아래에서는 GPU 안의 연산 유닛 20개만으로 대역폭을 다 쓸 수 있었고, 통신에 뺏기던 자원이 계산으로 돌아왔다. 숫자를 더 적은 자릿수로 저장해 계산하는 FP8 방식도 초대규모 모델에서 처음 검증했다고 논문은 주장한다.
+          - paragraph [ref=f8e688]: 여기서 유명한 숫자 하나를 짚고 간다. DeepSeek-V3 학습에 555.76만 달러가 들었다는 값은 H800 GPU 시간 278만 8천 시간에 시간당 2달러라는 가정 단가를 곱해 환산한 것이다. 논문 자신이 선행 연구와 아키텍처·데이터 실험 비용은 빠졌다고 같은 문단에 적었다. SemiAnalysis는 DeepSeek의 총 서버 자본지출을 약 16억 달러로 추정했다. 두 숫자는 서로를 반박하지 않는다. 재는 대상이 다르다.
+          - paragraph [ref=f8e689]: 칩이 없어서 똑똑해졌다는 이야기로 읽으면 곤란하다. Epoch AI는 2024년 12월 분석에서 수출 통제가 학습 가격 대비 성능에서 미국에 약 4년 우위를 주었다고 봤다. 그리고 제약이 설계를 바꾼 이 경로는 지금까지 DeepSeek 한 곳의 논문에서만 확인된다.
+          - heading "넷. 인재는 대부분 밖에 있었고, 데이터는 만들어 썼다" [level=3] [ref=f8e690]
+          - paragraph [ref=f8e691]: 최상위 AI 학회 발표 연구자 4,622명 가운데 38%가 중국에서 학부를 마쳤다(MacroPolo Global AI Talent Tracker 3.0). 그런데 중국에서 교육받은 최상위 연구자 중 중국에서 일하는 비율은 11%로, 2019년 16%보다 오히려 낮아졌다. 최상위 학회 발표자라는 좁은 모집단 기준이므로 중국 AI 인력 전체의 잔류율로 읽으면 안 된다.
+          - paragraph [ref=f8e692]: 그런 상태에서도 결과가 나왔다. 량원펑은 DeepSeek-V2 팀에 해외에서 돌아온 사람이 없고 전원 국내 인력이라고 말했다. 창업자 본인의 진술이고 인사 기록으로 확인된 값은 아니다. 산출 총량은 또 다르게 읽힌다. Stanford AI Index 2026 집계로 2025년 주목할 만한 모델은 미국 59개, 중국 35개다.
+          - paragraph [ref=f8e693]: 데이터 쪽 핵심어는 중국어가 아니라 합성과 선별이다. Qwen 팀은 자사 모델로 수조 토큰 규모의 텍스트를 새로 만들어 넣고, 30조 토큰이 넘는 데이터에 교육적 가치·분야·안전성 같은 라벨을 붙였다. Moonshot AI(月之暗面)는 고품질 인간 데이터가 줄어드는 상황을 근거로 토큰 하나당 학습 신호를 키우는 쪽을 택해, 같은 토큰을 반복해 학습시키는 대신 문장을 다시 써서 넣는 파이프라인을 만들었다. 다만 Zhipu AI는 GLM-5의 수학·과학 사전학습 데이터에서는 합성 데이터를 엄격히 배제했다고 적었다. 도메인마다 선택이 갈린다. 중국어 말뭉치의 규모나 품질을 다룬 자료는 이번 조사에서 확보하지 못했다.
+          - heading "다섯. 정책은 성능이 아니라 보급률을 겨눴다" [level=3] [ref=f8e694]
+          - paragraph [ref=f8e695]: 중국 정부 문서에는 모델 성능 목표가 없다. 국무원이 2025년 8월 26일 공개한 「인공지능+ 행동 심화 실시에 관한 의견」은 차세대 스마트 단말·에이전트 등의 응용 보급률을 2027년 70% 초과, 2030년 90% 초과로 적었다. 달성치가 아니라 목표치다.
+          - paragraph [ref=f8e696]: 돈은 원가 쪽으로 갔다. 선전시는 2024년 12월 기준 연 5억 위안 규모의 컴퓨팅 바우처로 AI 학습용 컴퓨팅 임대료의 50~60%를 대 주었다. 간쑤·구이저우·네이멍구는 AI 학습·추론용 클라우드 사업자의 전기요금을 최대 50%까지 깎아 주었다. 다만 같은 보고서 각주는 해당 지역 데이터센터 가동률이 20~30%에 그쳤다고 지적한다. 보조금이 그대로 활용으로 이어지지는 않았다.
+          - paragraph [ref=f8e697]: 수요는 실제로 커졌다. CNNIC 집계로 2025년 12월 기준 중국의 생성형 AI 이용자는 6억 200만 명, 인구 대비 보급률 42.8%로 2024년 말보다 141.7% 늘었다. 서비스를 내놓으려면 등록을 마쳐야 하는 구조라 규제가 진입 장벽이자 정식 유통 경로로 함께 작동한다. 국가인터넷정보판공실 공고 기준 2025년 12월 31일까지 누적 748건이 등록을 마쳤고, 그중 446건이 2025년 한 해에 몰려 있다. 기업이 내놓은 수치도 있다. ByteDance Seed는 2026년 6월 23일 두바오의 일일 토큰 호출량을 180조 건이라고 발표했고, Baidu ERNIE(百度文心)는 2026년 1월 AI 어시스턴트 월간 활성 사용자 2억 명을 밝혔다. 둘 다 개발사 자체 발표치다.
+          - heading "다섯 개는 따로 놀지 않는다" [level=3] [ref=f8e698]
+          - paragraph [ref=f8e699]: 가격 전쟁이 원가에 집착하게 만들었고, 원가를 깎으려 만든 기술이 다시 값싼 공개 모델을 유통시켰다. 칩 제약은 그 원가 압박과 같은 방향으로 밀었다. 정책은 셋 중 어느 것도 만들지 않았지만, 쓰는 쪽과 굴리는 쪽의 비용을 낮춰 판을 넓혔다. 다섯 가지는 원인의 목록이지 순위가 아니다. 어느 하나를 빼도 나머지가 그대로 굴러갔을지는 이번 조사로 답할 수 없다.
+      - group [ref=f8e700]:
+        - generic "이 섹션에 나온 말" [ref=f8e701] [cursor=pointer]
+    - generic [ref=f8e702]:
+      - generic [ref=f8e703]:
+        - generic [ref=f8e704]: "06"
+        - heading "기술적으로 뭐가 다른가 — 아껴 쓰는 설계" [level=2] [ref=f8e705]
+        - paragraph [ref=f8e706]: 중국 프론티어 모델의 설계는 서구와 무엇이 같고 무엇이 다른가?
+        - paragraph [ref=f8e707]: 부품은 대체로 밖에서 먼저 나왔다. 중국 랩이 한 일은 그 부품을 아껴 쓰는 쪽으로 조합하고, 조합법까지 함께 공개한 것이다.
+      - figure "전부 켜지 않는다 — 이 섹션의 한 줄 요약이다." [ref=f8e708]:
+        - img "수많은 스위치가 격자로 늘어선 커다란 배전반에서 단 세 개만 청록빛으로 켜져 있는 정면 장면" [ref=f8e709]
+      - generic [ref=f8e711]:
+        - generic [ref=f8e712]:
+          - 'figure "모델 전체를 키우면서 한 번에 쓰는 계산량은 적게 유지하는 설계다. 토큰이 바뀌면 켜지는 전문가도 바뀐다. 실제 수치는 위 «총 파라미터와 그중 켜지는 비율» 차트에 있다. 근거 카드: f-E-tech-001, f-E-tech-003" [ref=f8e713]':
+            - paragraph [ref=f8e714]: 전문가 혼합 — 전부 켜지 않는다
+            - img "토큰 세 개가 라우터를 지나 전문가 16칸 격자로 들어가고, 토큰마다 두 칸만 켜지는 그림. 아래 막대는 총 파라미터 전체 대비 한 토큰이 켜는 부분이 얼마나 작은지를 보여 준다." [ref=f8e715]:
+              - generic [ref=f8e716]: 토큰 하나가 켜는 전문가는 일부다
+              - generic [ref=f8e717]: 토큰
+              - generic [ref=f8e721]: "1"
+              - generic [ref=f8e722]: "2"
+              - generic [ref=f8e723]: "3"
+              - generic [ref=f8e725]: 라우터
+              - generic [ref=f8e726]: 누굴 켤까
+              - generic [ref=f8e730]: 전문가 16개 — 청록으로 켜진 칸만 계산에 참여한다
+              - generic [ref=f8e748]: 토큰 1 — 전문가 16개 중 2개만 켠다
+              - generic [ref=f8e749]: 칸 수와 켜는 개수는 설명을 위한 예시다. 실제 모델의 전문가 수는 훨씬 많다.
+            - generic [ref=f8e750]:
+              - text: 모델 전체를 키우면서 한 번에 쓰는 계산량은 적게 유지하는 설계다. 토큰이 바뀌면 켜지는 전문가도 바뀐다. 실제 수치는 위 «총 파라미터와 그중 켜지는 비율» 차트에 있다.
+              - generic [ref=f8e751]: "근거 카드: f-E-tech-001, f-E-tech-003"
+            - list [ref=f8e752]:
+              - listitem [ref=f8e753]: 토큰이 들어오면 라우터가 점수를 매겨 켤 전문가를 고른다.
+              - listitem [ref=f8e754]: 고른 전문가만 계산에 참여하고 나머지는 그대로 잠들어 있다.
+              - listitem [ref=f8e755]: 전문가마다 바이어스 값을 두고 최근 부하로 갱신하면, 손실 함수를 건드리지 않고도 쏠림을 잡을 수 있다. 이것을 보조 손실 없는 부하 분산이라고 부른다.
+          - 'figure "오른쪽 격자는 스크롤에 따라 칸이 지워지며 왼쪽과 같은 모양에서 희소한 모양으로 바뀐다. 어떤 칸을 남길지는 랩마다 다르다 — DeepSeek 의 NSA·DSA, Moonshot 의 MoBA, MiniMax 의 MSA, GLM-5.2 의 IndexShare 가 서로 다른 고르는 방식이다. 근거 카드: f-E-tech-006, f-E-tech-002" [ref=f8e756]':
+            - paragraph [ref=f8e757]: 희소 어텐션 — 다 보지 않고 골라 본다
+            - img "왼쪽은 완전 어텐션으로 아래 삼각형 칸이 모두 채워져 있고, 오른쪽은 희소 어텐션으로 각 행에서 맨 앞 토큰과 최근 세 토큰만 남고 나머지가 비워진 그림. 채워진 칸 수가 78개에서 42개로 줄어든다." [ref=f8e758]:
+              - generic [ref=f8e759]: 같은 길이의 글을 읽는 두 가지 방법
+              - generic [ref=f8e760]: 가로는 훑어보는 앞 토큰, 세로는 지금 만들고 있는 토큰이다. 채워진 칸 하나가 계산 한 번이다.
+              - generic [ref=f8e761]: 완전 어텐션 — 앞 토큰을 전부 본다
+              - generic [ref=f8e906]: 글이 길어지면 계산이 제곱으로 는다 · O(L²)
+              - generic [ref=f8e907]: 희소 어텐션 — 관련 높은 몇 개만 본다
+              - generic [ref=f8e1052]: 행마다 k개만 본다 · O(L·k)
+              - generic [ref=f8e1053]: 칸 수는 설명을 위한 예시다. 실제 DSA 는 쿼리 하나가 상위 2,048개 키·값만 본다.
+            - generic [ref=f8e1054]:
+              - text: 오른쪽 격자는 스크롤에 따라 칸이 지워지며 왼쪽과 같은 모양에서 희소한 모양으로 바뀐다. 어떤 칸을 남길지는 랩마다 다르다 — DeepSeek 의 NSA·DSA, Moonshot 의 MoBA, MiniMax 의 MSA, GLM-5.2 의 IndexShare 가 서로 다른 고르는 방식이다.
+              - generic [ref=f8e1055]: "근거 카드: f-E-tech-006, f-E-tech-002"
+            - list [ref=f8e1056]:
+              - listitem [ref=f8e1057]: 글이 길어지면 훑어야 할 앞 토큰이 제곱으로 늘고, 적어 둔 메모(KV 캐시)도 같이 커진다.
+              - listitem [ref=f8e1058]: 관련 점수가 높은 토큰 몇 개만 골라 보면 행마다 계산이 일정 개수로 묶인다.
+              - listitem [ref=f8e1059]: 다만 한 방향만 있는 것은 아니다. MiniMax-M2 는 효율 어텐션을 버리고 전 층을 원래의 어텐션으로 되돌린 반례다.
+          - 'figure "막대 길이는 총 파라미터(로그 눈금), 막대 끝 숫자는 그중 한 토큰에 켜지는 비율이다. 총과 활성을 같은 축에 겹치면 활성이 보이지 않아 이렇게 나눴다. ERNIE 5.0은 상한(3% 미만)만 발표돼 확정 수치와 나란히 놓을 수 없다. 근거 카드: f-A-open-044, f-A-open-031, f-E-tech-029, f-A-open-011, f-A-open-054, f-A-open-070, f-E-tech-031, f-E-tech-030" [ref=f8e1060]':
+            - paragraph [ref=f8e1061]: 총 파라미터와 그중 켜지는 비율
+            - img "여덟 모델의 총 파라미터를 로그 눈금 가로 막대로 나타내고 막대 끝에 활성 비율을 적었다. 활성 비율은 중국 모델과 서구 공개 모델이 3~5%로 비슷하고 총 규모만 다르다." [ref=f8e1063]
+            - generic [ref=f8e1064]:
+              - text: 막대 길이는 총 파라미터(로그 눈금), 막대 끝 숫자는 그중 한 토큰에 켜지는 비율이다. 총과 활성을 같은 축에 겹치면 활성이 보이지 않아 이렇게 나눴다. ERNIE 5.0은 상한(3% 미만)만 발표돼 확정 수치와 나란히 놓을 수 없다.
+              - generic [ref=f8e1065]: "근거 카드: f-A-open-044, f-A-open-031, f-E-tech-029, f-A-open-011, f-A-open-054, f-A-open-070, f-E-tech-031, f-E-tech-030"
+            - group [ref=f8e1066]:
+              - generic "수치 보기" [ref=f8e1067] [cursor=pointer]
+          - heading "절감 수치와 그 기준선" [level=3] [ref=f8e1068]
+          - paragraph [ref=f8e1069]: 네 값은 기준선과 모델 규모가 서로 달라 하나의 축으로 묶을 수 없다. 그래서 차트가 아니라 카드로 두고, 카드마다 무엇 대비인지를 함께 적었다. 넷 다 개발사 자체 측정이다.
+          - generic [ref=f8e1070]:
+            - generic [ref=f8e1071]:
+              - heading "DeepSeek-V4-Pro" [level=4] [ref=f8e1072]
+              - generic [ref=f8e1073]: 연산 27% · KV 캐시 10%
+              - generic [ref=f8e1074]:
+                - term [ref=f8e1075]: 기준
+                - definition [ref=f8e1076]: 같은 개발사의 DeepSeek-V3.2 대비
+                - term [ref=f8e1077]: 조건
+                - definition [ref=f8e1078]: 100만 토큰 컨텍스트에서 토큰 1개 생성, 개발사 발표
+            - generic [ref=f8e1079]:
+              - heading "Kimi Linear" [level=4] [ref=f8e1080]
+              - generic [ref=f8e1081]: KV 캐시 −75% · 디코딩 처리량 최대 6배
+              - generic [ref=f8e1082]:
+                - term [ref=f8e1083]: 기준
+                - definition [ref=f8e1084]: 동일 레시피로 학습한 full-MLA 대조군 대비
+                - term [ref=f8e1085]: 조건
+                - definition [ref=f8e1086]: 총 48B · 활성 3B 연구 규모 모델, 100만 토큰 컨텍스트, 개발사 발표. 프로덕션 모델의 절감폭이 아니다
+            - generic [ref=f8e1087]:
+              - heading "MiniMax MSA" [level=4] [ref=f8e1088]
+              - generic [ref=f8e1089]: 토큰당 어텐션 연산 28.4배 감소
+              - generic [ref=f8e1090]:
+                - term [ref=f8e1091]: 기준
+                - definition [ref=f8e1092]: GQA 대비
+                - term [ref=f8e1093]: 조건
+                - definition [ref=f8e1094]: 1,090억 파라미터 실험 모델, 100만 토큰 컨텍스트, 개발사 발표
+            - generic [ref=f8e1095]:
+              - heading "GLM-5.2 IndexShare" [level=4] [ref=f8e1096]
+              - generic [ref=f8e1097]: 토큰당 연산 2.9배 감소
+              - generic [ref=f8e1098]:
+                - term [ref=f8e1099]: 기준
+                - definition [ref=f8e1100]: 비교 기준선을 밝히지 않았다
+                - term [ref=f8e1101]: 조건
+                - definition [ref=f8e1102]: 100만 토큰 컨텍스트, 개발사 발표
+          - paragraph [ref=f8e1103]: "근거 카드: f-E-tech-012, f-E-tech-016, f-E-tech-021, f-E-tech-023"
+        - generic [ref=f8e1104]:
+          - heading "하나. 크게 만들고 조금만 켠다" [level=3] [ref=f8e1105]
+          - paragraph [ref=f8e1106]: 모델이 커질수록 답 하나를 만드는 데 드는 계산도 같이 커진다. 부품을 매번 다 돌려야 하기 때문이다. 그래서 부품을 여러 묶음으로 나눠 두고 질문마다 필요한 몇 묶음만 깨우는 설계가 나왔다. 이것을 전문가 혼합, 줄여서 MoE라고 부른다. 전체 크기는 키우면서 한 번에 쓰는 계산량은 적게 유지할 수 있다.
+          - paragraph [ref=f8e1107]: 숫자로 보면 이렇다. DeepSeek-V3는 공식 표기 기준 총 6,710억 파라미터 가운데 토큰 하나당 370억을 켠다. 약 5.5%다. 이후 모델은 더 희소해졌다. Kimi K3는 총 2조 8천억 중 1,040억(약 3.7%), Qwen3.8-2.4T-A95B는 총 2조 4천억 중 950억(약 4%)이다. GLM-5는 개발사 발표 기준 총 7,440억 중 400억이고, MiniMax(稀宇科技)의 MiniMax-M3는 약 4,280억 중 약 230억이다. 뒤 두 값은 자료마다 표기가 조금씩 달라 소수점까지 비교할 수 없다.
+          - paragraph [ref=f8e1108]: 이 비율 자체는 중국 고유가 아니다. OpenAI가 공개한 gpt-oss-120b는 총 1,170억 중 51억(약 4.4%), Meta의 Llama 4 Maverick은 총 4,000억 중 170억(약 4.3%)이다. 비율은 같은 수준이고 총 규모가 다르다. 갈리는 지점은 얼마나 켜느냐가 아니라 얼마나 크게 만들어 통째로 공개하느냐 쪽이다. 폐쇄형인 Baidu ERNIE 5.0은 총 2조 4천억에 추론당 활성 3% 미만이라고 발표했는데, 상한만 밝힌 값이라 확정 수치와 나란히 놓을 수 없다. Meituan(美团)의 LongCat-Flash는 토큰마다 활성 파라미터가 186억에서 313억 사이로 달라진다.
+          - paragraph [ref=f8e1109]: 전문가를 나눠 두면 새 문제가 생긴다. 특정 전문가에만 토큰이 몰린다. 원래는 손실 함수에 균형을 맞추라는 항을 하나 더 붙여 해결했는데, 그 항이 학습 신호에 간섭을 만든다는 것이 다음 방식을 제안한 논문의 문제의식이다. 그래서 나온 것이 전문가마다 바이어스 값을 하나씩 두고 라우팅 점수에 더한 뒤, 그 값을 최근 부하에 따라 갱신하는 방식이다. 손실 함수는 그대로 둔다. 이것을 보조 손실 없는 부하 분산이라고 부른다.
+          - paragraph [ref=f8e1110]: 여기서 조심할 것이 있다. 보조 손실 없이 균형을 맞춘다는 발상 자체는 앞선 연구가 있다. Meta의 BASE Layers(2021년 3월)와 Google의 Expert Choice Routing(2022년 2월)이 그렇다. 2024년 8월 arXiv 논문이 새로 내놓은 것은 범주가 아니라 바이어스를 최근 부하로 갱신하는 구체적 방식이고, DeepSeek-V3 기술 리포트가 그 논문을 인용한다.
+          - paragraph [ref=f8e1111]: 같은 문제에 다른 답도 있다. Huawei(华为)는 전문가를 그룹으로 묶고 토큰이 그룹마다 같은 수의 전문가를 켜도록 구조로 강제했다. MoGE라고 부른다. 사후에 균형을 맞추는 대신 불균형이 생기지 못하게 막는 쪽이다. 라우팅 자유도가 줄어드는 대가가 있는데, 그 손실을 잰 수치는 논문에 없다.
+          - heading "둘. 긴 글을 싸게 읽는 세 갈래" [level=3] [ref=f8e1112]
+          - paragraph [ref=f8e1113]: 다음 문제는 어텐션이다. 모델은 다음 토큰을 고를 때 앞에 나온 토큰을 모두 훑어본다. 이 계산을 어텐션이라고 하는데, 글이 길어지면 훑는 양이 길이의 제곱으로 늘고 KV 캐시도 같이 커진다. 답이 세 갈래로 갈렸다.
+          - paragraph [ref=f8e1114]: 첫째는 메모를 압축하는 쪽이다. 키와 값을 낮은 차원으로 눌러 저장했다가 쓸 때 되살린다. DeepSeek가 V2에서 넣은 이 구조를 MLA라고 부른다. 앞에서 미룬 그 구조다. 회사는 V2가 자사 이전 세대인 DeepSeek 67B 대비 KV 캐시를 93.3% 줄이고 최대 생성 처리량을 5.76배로 올렸다고 논문 초록에 적었다. 자체 측정이고, 비교 대상은 자사 밀집 모델이며, MLA 하나가 아니라 MoE 구조까지 합친 결과다.
+          - paragraph [ref=f8e1115]: 둘째는 다 보지 말고 골라 보는 쪽이다. 관련이 높은 토큰 몇 개만 고른다. 희소 어텐션이라고 부른다. 2025년 2월 이틀 사이에 두 편이 나왔다. DeepSeek의 NSA는 2월 16일 논문으로 공개됐고, Moonshot AI의 MoBA는 2월 18일 논문 시점에 이미 Kimi 서비스의 긴 요청에 쓰이고 있었다고 밝혔다. 서비스 투입이 문장으로 확인되는 쪽은 MoBA다. DeepSeek는 이후 V3.2에 DSA를 넣어 쿼리 하나가 상위 2,048개 키·값만 보게 했다. 회사는 중국어 공지에서 잘게 쪼갠 단위의 희소 어텐션을 처음 구현했다고 적었다. 개발사 자신의 표현이다. 같은 공지에서 API 호출 비용이 50% 이상 낮아진다고 발표했다(2025년 9월 29일 시점).
+          - paragraph [ref=f8e1116]: 셋째는 층마다 다른 어텐션을 섞는 쪽이다. 계산량이 길이에 비례하는 선형 어텐션을 대부분의 층에 깔고, 원래의 어텐션을 일정 간격으로 끼워 넣는다. 비율은 랩마다 다르다. Qwen3.5-397B-A17B는 3:1, MiniMax-01은 7:1이고, Kimi K3는 93개 층 중 69개가 KDA, 24개가 Gated MLA다. Ant Group(蚂蚁集团)은 Ling-2.6에서 Lightning Attention과 MLA를 함께 썼다. 개발사와 무관한 연구팀은 3:1에서 6:1 사이를 권했는데, 3억~13억 파라미터 규모 실험이라 수천억 규모로 그대로 옮길 수는 없다.
+          - paragraph [ref=f8e1117]: 이 발상도 중국 밖이 먼저다. AI21 Labs의 Jamba가 2024년 3월, NVIDIA의 Nemotron-H가 2025년 4월에 나왔다. 다만 이쪽 선형 성분은 Mamba 계열이고 중국 랩은 Lightning Attention·Gated DeltaNet·KDA 계열이라 부품이 같지는 않다.
+          - paragraph [ref=f8e1118]: 한 방향으로만 가지도 않는다. MiniMax-M2는 효율 어텐션을 버리고 전 층을 원래의 어텐션으로 되돌렸다. 그다음 M3에서는 GQA 위에 블록 단위 희소를 얹은 MSA로 옮겼고, 1,090억 파라미터 실험 모델 기준 100만 토큰 조건에서 토큰당 어텐션 연산을 28.4배 줄였다고 보고했다(비교 대상은 GQA다).
+          - paragraph [ref=f8e1119]: 절감 수치는 조건을 함께 읽어야 한다. DeepSeek-V4-Pro는 100만 토큰에서 토큰 하나를 만들 때 연산이 V3.2 대비 27%, KV 캐시가 10%라고 발표했다. GLM-5.2는 인덱서를 네 층마다 재사용하는 IndexShare로 같은 컨텍스트에서 토큰당 연산을 2.9배 줄였다고 적었는데 비교 기준선을 밝히지 않았다. 둘 다 개발사 자체 측정이고 기준이 서로 달라 나란히 놓을 수 없다.
+          - heading "셋. 자릿수를 줄여 학습한다" [level=3] [ref=f8e1120]
+          - paragraph [ref=f8e1121]: 숫자를 몇 자리로 저장하느냐도 비용이다. DeepSeek-V3는 FP8로 학습하면서 텐서 전체에 스케일 하나를 쓰지 않았다. 순전파 기준으로 활성값은 1×128 타일, 가중치는 128×128 블록으로 잘게 나눠 각각 스케일을 뒀다. 값이 크게 튀는 지점을 작은 묶음 안에 가둬 두는 설계다. 논문은 이 방식을 약 160억, 약 2,300억 파라미터 두 규모에서 BF16과 비교해 상대 손실 오차가 0.25% 미만이었다고 보고했다. 6,710억 본 학습에서 잰 값이 아니다.
+          - paragraph [ref=f8e1122]: 초대규모에서 FP8 학습의 타당성을 처음 검증했다는 것은 DeepSeek 자신의 표현이다. FP8 포맷 자체는 2022년 9월 논문에서 제안됐고 최대 1,750억 규모 학습 실험이 그때 이미 포함돼 있었다. Meta도 Llama 4 Behemoth 사전학습에 FP8과 GPU 3만 2천 장을 썼다고 밝혔다(그 모델은 결국 공개되지 않았다). 남는 것은 프론티어급 모델을 FP8로 돌리고 레시피를 공개했다는 부분이다.
+          - paragraph [ref=f8e1123]: Ant Group의 Ling-1T는 전 구간을 FP8로 학습해 1조 토큰 구간에서 BF16 대비 손실 편차 0.1% 이하, 학습 15% 이상 가속을 보고했다. DeepSeek-V4는 라우팅 전문가 파라미터를 FP4로 한 단계 더 내렸다. 다만 같은 논문이 현재 하드웨어에서는 FP4와 FP8을 섞은 연산의 최대 성능이 FP8끼리의 연산과 같다고 적었다. 자릿수를 줄였다고 지금 곧바로 싸지는 것은 아니다.
+          - heading "넷. 정답만 채점하고 푸는 법은 맡긴다" [level=3] [ref=f8e1124]
+          - paragraph [ref=f8e1125]: 푸는 과정을 일일이 가르치는 대신 결과만 채점하고 방법은 모델이 찾게 두는 훈련이 있다. 강화학습이다. 중국 랩들은 여기에 자원을 몰았다. Tencent Hunyuan(腾讯混元)은 Hunyuan-T1의 후위 학습 연산 가운데 96.7%를 강화학습에 배분했다고 밝혔다(2025년 3월, 자체 발표를 매체가 옮긴 값).
+          - paragraph [ref=f8e1126]: 비용도 공개됐다. MiniMax는 M1의 강화학습 전체를 H800 512장으로 3주, 임대 환산 53만 4,700달러에 끝냈다고 보고했다. 사전학습이 빠진 값이라 다른 모델의 사전학습 비용과 나란히 놓으면 안 된다.
+          - paragraph [ref=f8e1127]: 학습 재료도 바뀌었다. DeepSeek-V3.2는 에이전트를 훈련하려고 환경 1,827개, 과제 4,417개, 복잡한 프롬프트 8만 5천 건을 합성 파이프라인으로 만들어 썼다. 문장을 만드는 것이 아니라 모델이 움직일 무대를 만드는 쪽이다.
+          - heading "다섯. 절반은 서빙에서 나온다" [level=3] [ref=f8e1128]
+          - paragraph [ref=f8e1129]: 모델을 바꾸지 않고도 단가를 깎을 수 있다. 학습을 마친 모델을 실제 요청에 맞춰 돌리는 일, 곧 서빙을 손보는 것이다. StepFun(阶跃星辰)의 Step-3는 어텐션 계산과 나머지 계산을 서로 다른 장비에 나눠 돌려 GPU당 초당 4,039 토큰을 디코딩했다고 보고했다. 같은 조건에서 잰 DeepSeek-V3는 2,324였다. 두 값 모두 StepFun이 Hopper GPU에서 잰 것이고, 조건은 토큰 간 지연 50밀리초·4K 컨텍스트·FP8·MTP 미적용이다.
+          - paragraph [ref=f8e1130]: MTP는 다음 토큰 하나만 맞히는 대신 몇 개 앞을 함께 예측하게 하는 학습 방식이다. 멀티 토큰 예측이라고 부른다. DeepSeek-V3는 한 토큰만 더 보는 설정을 썼다. 이것도 중국에서 시작한 것이 아니다. Meta가 2024년 4월 논문으로 정식화했고, 그 앞에 2018년 Blockwise Parallel Decoding과 2020년 ProphetNet이 있다.
+          - paragraph [ref=f8e1131]: Huawei는 다른 쪽을 겨눴다. Pangu Pro MoE는 총 720억·활성 160억이고, 구성을 Ascend 가속기에 맞춰 시뮬레이션으로 골랐다고 논문에 적었다. Ascend 800I A2에서 수백 배치·100밀리초 지연 조건 아래 카드당 초당 1,148 토큰을 냈다고 보고한다. 논문은 아센드에 맞췄다고만 적고 그 이유는 말하지 않는다.
+          - heading "그래서 무엇이 중국 고유인가" [level=3] [ref=f8e1132]
+          - paragraph [ref=f8e1133]: 부품을 하나씩 떼어 보면 대부분 앞선 연구가 있다. 보조 손실 없는 부하 분산, 멀티 토큰 예측, FP8 학습, 선형 어텐션 하이브리드가 모두 그렇다. 이 페이지의 검증에서도 어떤 기법을 처음 만들었다고 적은 카드 두 장이 서구 선행 논문 때문에 기각됐다.
+          - paragraph [ref=f8e1134]: 남는 것은 세 가지다. 각 랩이 직접 만든 구체적 구현(바이어스를 최근 부하로 갱신하는 방식, MLA, DSA, MoGE), 그것을 밀어붙인 규모, 그리고 레시피 공개다. 조합을 논문과 가중치로 함께 내놓으면 다음 사람이 그 자리에서 시작한다.
+          - paragraph [ref=f8e1135]: 한 가지는 덧붙여야 한다. 이 섹션의 수치는 거의 다 개발사 논문과 모델 카드에서 나왔다. 개발사 밖에서 같은 조건으로 다시 재 확인한 값은 많지 않다.
+      - group [ref=f8e1136]:
+        - generic "이 섹션에 나온 말" [ref=f8e1137] [cursor=pointer]
+    - generic [ref=f8e1138]:
+      - generic [ref=f8e1139]:
+        - generic [ref=f8e1140]: "07"
+        - heading "칩이라는 병목 — 통제와 국산화" [level=2] [ref=f8e1141]
+        - paragraph [ref=f8e1142]: 엔비디아 없이도 되는가? 국산 칩은 어디까지 왔나?
+        - paragraph [ref=f8e1143]: 국산 칩은 학습이 아니라 배포에서 먼저 자리를 잡았다. 매출은 세 자릿수로 늘었지만 적자가 함께 커진 곳도 있다.
+      - figure "통제가 조여질수록 국산 칩 쪽 자금과 상장이 몰렸다." [ref=f8e1144]:
+        - img "원형 실리콘 웨이퍼 표면이 똑같은 사각 다이 격자로 나뉘어 있고 굽은 가장자리에 청록 간섭빛이 도는 근접 장면" [ref=f8e1145]
+      - 'figure "2022년 10월 통제는 연산 성능과 상호연결 대역폭 두 기준을 함께 넘는 칩을 막았고, 2023년 10월 개정은 A100·A800·H100·H800 등을 허가 대상에 넣었다. 2025년 4월에는 H20까지 허가 대상이 되면서 NVIDIA가 약 55억 달러의 분기 비용을 계상했다. 마지막 지점은 어느 사업자의 어떤 칩인지 밝히지 않은 정부 발표다. 근거 카드: f-D-factors-036, f-H4-003, f-H4-005, f-D-factors-048, f-D-factors-049, f-G3-001, f-G3-013, f-G3-016, f-G3-009, f-G3-025" [ref=f8e1147]':
+        - paragraph [ref=f8e1148]: 통제에서 국산화로 — 여섯 개의 지점
+        - img "2022년 10월 미국 수출 통제 시작부터 2026년 7월 전량 국산 10만 카드 클러스터 가동까지 여섯 개 지점을 왼쪽에서 오른쪽으로 잇는 가로 타임라인." [ref=f8e1149]:
+          - generic [ref=f8e1150]: 통제가 조여질 때마다 국산 쪽이 한 칸씩 움직였다
+          - generic [ref=f8e1151]: 왼쪽 세 지점은 미국 수출 통제, 오른쪽 세 지점은 중국 쪽 대응이다.
+          - generic [ref=f8e1152]: 2022-10
+          - generic [ref=f8e1153]: 미국, 고성능 칩
+          - generic [ref=f8e1154]: 수출 통제 시작
+          - generic [ref=f8e1157]: 2023-10
+          - generic [ref=f8e1158]: 개정 — A800·H800도
+          - generic [ref=f8e1159]: 허가 대상
+          - generic [ref=f8e1160]: 2025-04
+          - generic [ref=f8e1161]: H20까지 허가 대상
+          - generic [ref=f8e1162]: NVIDIA 55억 달러 비용
+          - generic [ref=f8e1165]: 2025-09
+          - generic [ref=f8e1166]: 화웨이 Ascend
+          - generic [ref=f8e1167]: 2028년 로드맵 공개
+          - generic [ref=f8e1168]: 2025-12 – 2026-01
+          - generic [ref=f8e1169]: 칩 3사 잇달아 상장
+          - generic [ref=f8e1170]: 무어스레드 · 무시 · 비런
+          - generic [ref=f8e1173]: 2026-07
+          - generic [ref=f8e1174]: 첫 전량 국산
+          - generic [ref=f8e1175]: 10만 카드 클러스터 가동
+          - generic [ref=f8e1176]: 여섯 지점은 검증 카드가 날짜를 확인한 것만 골랐다. 그 사이에도 다른 조치가 있었다.
+        - generic [ref=f8e1177]:
+          - text: 2022년 10월 통제는 연산 성능과 상호연결 대역폭 두 기준을 함께 넘는 칩을 막았고, 2023년 10월 개정은 A100·A800·H100·H800 등을 허가 대상에 넣었다. 2025년 4월에는 H20까지 허가 대상이 되면서 NVIDIA가 약 55억 달러의 분기 비용을 계상했다. 마지막 지점은 어느 사업자의 어떤 칩인지 밝히지 않은 정부 발표다.
+          - generic [ref=f8e1178]: "근거 카드: f-D-factors-036, f-H4-003, f-H4-005, f-D-factors-048, f-D-factors-049, f-G3-001, f-G3-013, f-G3-016, f-G3-009, f-G3-025"
+      - generic [ref=f8e1179]:
+        - 'figure "기간이 회사마다 다르다. 비런과 하이광정보는 2025년 연간, 무어스레드와 캄브리콘은 2026년 상반기 기준이다. 매출액끼리 직접 비교하지 않는다. 비런은 매출이 세 배 넘게 늘었지만 조정 후 연간 손실도 8.74억 위안으로 커졌다. 근거 카드: f-G3-010, f-G3-014, f-D-factors-052, f-G3-020" [ref=f8e1181]':
+          - paragraph [ref=f8e1182]: 국산 칩 4개사의 매출 성장률
+          - img "국산 칩 네 회사의 전년 동기 대비 매출 성장률 가로 막대. 비런 207.2%, 무어스레드 147.42%, 캄브리콘 108%, 하이광정보 56.92%이며 기간은 회사마다 다르다." [ref=f8e1184]
+          - generic [ref=f8e1185]:
+            - text: 기간이 회사마다 다르다. 비런과 하이광정보는 2025년 연간, 무어스레드와 캄브리콘은 2026년 상반기 기준이다. 매출액끼리 직접 비교하지 않는다. 비런은 매출이 세 배 넘게 늘었지만 조정 후 연간 손실도 8.74억 위안으로 커졌다.
+            - generic [ref=f8e1186]: "근거 카드: f-G3-010, f-G3-014, f-D-factors-052, f-G3-020"
+          - group [ref=f8e1187]:
+            - generic "수치 보기" [ref=f8e1188] [cursor=pointer]
+        - paragraph [ref=f8e1191]:
+          - strong [ref=f8e1192]: 원고 집필 중
+          - text: — 이 자리에
+          - code [ref=f8e1193]: _workspace/21_copy/chips.md
+          - text: 본문이 들어간다. 위 미니 타임라인과 매출 성장률 차트, 근거 데이터는 완성돼 있다.
+    - generic [ref=f8e1194]:
+      - generic [ref=f8e1195]:
+        - generic [ref=f8e1196]: "08"
+        - heading "앞으로 어떻게 되나 — 그리고 한국에서 쓴다면" [level=2] [ref=f8e1197]
+        - paragraph [ref=f8e1198]: 이 흐름은 어디로 가고, 한국 독자가 실제로 쓸 때 무엇을 확인해야 하나?
+        - paragraph [ref=f8e1199]: 라이선스는 대체로 넓게 열려 있지만 최상위 모델부터 조건이 붙기 시작했고, 한국을 적용 지역에서 빼 둔 약관도 있다.
+      - figure "가중치 공개, 라이선스 문턱, 국산 칩 학습 — 갈림길은 이 셋에서 갈린다." [ref=f8e1200]:
+        - img "안개 낀 평원에서 길 하나가 두 갈래로 갈라져 지평선 쪽으로 사라지고, 그중 한 갈래에만 옅은 빛이 남은 장면" [ref=f8e1201]
+      - generic [ref=f8e1203]:
+        - 'figure "허깅페이스 「State of Open Models, Summer 2026」 리포트(2026-08-14) 집계이며 측정 창은 2026년 1~7월이다. 저장소에 붙은 라이선스 태그를 센 값이고 약관 본문을 읽어 분류한 것이 아니다. 중국 쪽 모집단은 178건이고 미국 쪽 건수는 리포트에 나오지 않는다. 근거 카드: f-F-outlook-025, f-F-outlook-026" [ref=f8e1205]':
+          - paragraph [ref=f8e1206]: 200억 파라미터 초과 공개 모델의 라이선스 구성
+          - img "중국 모델과 미국 모델의 라이선스 구성을 100% 누적 가로 막대로 비교했다. 중국은 Apache 2.0 59%, MIT 22%이고 미국은 Apache와 MIT 합계 29%, 개발사 자체 약관 41%, 미표기 30%다." [ref=f8e1208]
+          - generic [ref=f8e1209]:
+            - text: 허깅페이스 「State of Open Models, Summer 2026」 리포트(2026-08-14) 집계이며 측정 창은 2026년 1~7월이다. 저장소에 붙은 라이선스 태그를 센 값이고 약관 본문을 읽어 분류한 것이 아니다. 중국 쪽 모집단은 178건이고 미국 쪽 건수는 리포트에 나오지 않는다.
+            - generic [ref=f8e1210]: "근거 카드: f-F-outlook-025, f-F-outlook-026"
+          - group [ref=f8e1211]:
+            - generic "수치 보기" [ref=f8e1212] [cursor=pointer]
+        - generic [ref=f8e1213]:
+          - heading "하나. 라이선스는 생각보다 열려 있다" [level=3] [ref=f8e1214]
+          - paragraph [ref=f8e1215]: 허깅페이스가 2026년 8월 14일 낸 리포트를 보면, 2026년에 공개된 200억 파라미터 초과 중국 모델 178건 가운데 59%가 Apache 2.0, 22%가 MIT다. 출처만 밝히면 상업적 사용과 수정·재배포를 폭넓게 허용하는 표준 오픈소스 라이선스다. 같은 규모대 미국 모델은 Apache와 MIT를 합쳐 29%뿐이고, 41%가 개발사 자체 약관, 30%는 라이선스 표기가 아예 없다.
+          - paragraph [ref=f8e1216]: 다만 이 집계는 저장소에 붙은 라이선스 태그를 센 것이지 약관 본문을 읽고 분류한 것이 아니다. 그리고 표본이 중국 쪽은 178건인데 미국 쪽 건수는 리포트에 나오지 않는다.
+          - heading "둘. 그런데 최상위 모델부터 조건이 붙는다" [level=3] [ref=f8e1217]
+          - paragraph [ref=f8e1218]: Qwen3.8-2.4T-A95B의 가중치에 붙은 것은 Apache 2.0이 아니라 Qwen3.8-Max License다. 모델 자체를 API로 빌려주는 사업(MaaS)이나 약관이 정의한 'AI Work Assistant' 사업을 하면서 12개월 누적 매출이 5,000만 달러를 넘으면 별도 라이선스를 받아야 한다. 여기서 매출은 그 사업의 매출이 아니라 라이선시와 계열사를 합친 총매출이다. 월간 활성 이용자 1억 명이나 월 매출 2,000만 달러를 넘으면 화면에 모델명을 표기해야 한다.
+          - paragraph [ref=f8e1219]: Kimi K3도 자체 약관을 쓴다. MaaS 사업의 12개월 누적 매출이 2,000만 달러를 넘으면 Moonshot AI와 따로 계약해야 한다. 월간 활성 이용자 1억 명이나 월 매출 2,000만 달러를 넘는 제품은 화면에 'Kimi K3'를 표시해야 한다. 문턱 금액은 Qwen보다 낮지만 적용 범위는 좁다. Kimi는 MaaS만 대상으로 하고, 사내 전용 사용과 Moonshot 공식 API·인증 파트너 경유 이용은 이 조항에서 빠진다.
+          - paragraph [ref=f8e1220]: MiniMax-M3는 방향이 다르다. 기본 허가 자체가 비상업이다. 상업적으로 쓰려면 'Built with MiniMax M3'를 표기해야 하고, 연매출 2,000만 달러를 넘으면 사전 서면 허가를 받아야 한다. 그 아래면 한 번 통지하는 것으로 갈음한다.
+          - paragraph [ref=f8e1221]: 라이선스는 나중에 바뀌기도 한다. MiniMax-M2의 라이선스 파일은 2025년 10월 25일 Apache 2.0으로 시작해 이틀 뒤 MIT로 바뀌었고, 11월 13일 커밋에서야 연환산 매출 3,000만 달러 초과 시 화면 표기 조항이 붙었다. 같은 모델이라도 언제 받았느냐에 따라 약관 문안이 다르다.
+          - paragraph [ref=f8e1222]: 중소형은 여전히 넓게 열려 있다. Qwen3-235B-A22B와 Qwen3-Coder-480B-A35B-Instruct는 Apache 2.0, DeepSeek-V4-Pro와 GLM-4.5는 MIT, Ant Group의 Ring-1T도 MIT, Shanghai AI Laboratory(上海人工智能实验室)의 InternLM3는 Apache 2.0이다.
+          - heading "셋. 한국이 적용 지역에서 빠진 약관이 있다" [level=3] [ref=f8e1223]
+          - paragraph [ref=f8e1224]: 여기부터는 한국에서 쓸 때 직접 걸리는 대목이다.
+          - paragraph [ref=f8e1225]: Tencent Hunyuan Community License는 1조에서 적용 지역을 '유럽연합·영국·대한민국을 제외한 전 세계'로 정의한다. 2조의 권리 부여는 그 지역 안에서만 유효하고, 서두는 이 라이선스가 유럽연합·영국·한국에 적용되지 않는다고 먼저 밝혀 둔다. 5조는 Hunyuan의 산출물로 다른 AI 모델을 개선하는 행위를 금지한다(Hunyuan과 그 파생 모델은 예외다). 같은 약관은 릴리스 시점 월간 활성 이용자가 1억 명을 넘는 사업자에게 텐센트의 별도 라이선스를 요구하는데, 승인 여부는 텐센트 재량이다. 이번 조사에서 조문을 직접 읽은 것은 Hunyuan-A13B와 HunyuanOCR 두 저장소다.
+          - paragraph [ref=f8e1226]: MiniMax H3는 더 넓다. 2026년 8월 2일 공개된 이 영상 생성 모델의 약관은 유럽연합·영국·대한민국·미국을 적용 지역에서 뺀다. 제외 지역 사업자는 따로 문의해 라이선스를 받으라고 안내하며, 준거법은 홍콩법이다. 같은 랩의 MiniMax-M3에는 지역 제외 조항이 없다.
+          - paragraph [ref=f8e1227]: Huawei의 openPangu는 유럽연합만 막는다. openPangu-Ultra-MoE-718B-V1.1이 쓰는 VERSION 1.0 약관은 유럽연합 안에서의 내려받기·설치·실행·배포를 전면 금지하고, 한국은 배제 대상에 없다. 대신 이 모델을 파인튜닝하거나 증류해 만든 모델을 배포할 때 'Powered by openPangu' 표기를 요구한다.
+          - paragraph [ref=f8e1228]: 반대쪽도 있다. Qwen3.8-Max License 전문에는 지역이나 국가를 배제하는 문구가 없다. GLM-5.2 모델 카드는 스스로를 '지역 제한 없음'이라고 소개하는데, 이는 약관 조문이 아니라 카드의 소개 문구다.
+          - paragraph [ref=f8e1229]: 여기까지가 약관에 적힌 내용이다. 이 조항이 한국에서 실제로 어떻게 작동하는지는 법률 검토가 답할 몫이고, 이 페이지는 판단하지 않는다.
+          - heading "넷. 보안·컴플라이언스 쪽에서 함께 볼 것" [level=3] [ref=f8e1230]
+          - paragraph [ref=f8e1231]: 각국의 조치는 가중치가 아니라 서비스와 앱을 겨눴다. 호주 내무부는 정부 시스템과 장비에서 DeepSeek 제품·애플리케이션·웹서비스를 쓰거나 설치하지 못하게 하고 이미 깔린 것을 지우도록 지시했다(원문 지침을 이번에 열지 못해 발령일은 확인하지 못했다).
+          - paragraph [ref=f8e1232]: 미국 상무부 산하 CAISI는 2025년 9월 30일 평가에서, DeepSeek R1-0528이 흔한 탈옥 기법에 노출됐을 때 명백히 악의적인 요청의 94%에 응답했다고 보고했다. 같은 평가에서 가장 안전했던 미국 모델은 8%였다. 평가 주체가 미국 정부 기관이라는 점은 함께 알아 둘 필요가 있다.
+          - paragraph [ref=f8e1233]: 중국 안에서 쓰는 경우라면 표시 의무가 하나 더 있다. 「인공지능 생성·합성 콘텐츠 표식 방법」이 2025년 3월 7일 공포돼 9월 1일 시행됐다.
+          - heading "다섯. 무엇을 보면 다음 변화를 알 수 있나" [level=3] [ref=f8e1234]
+          - paragraph [ref=f8e1235]: 먼저 격차 지표부터 엇갈린다. Stanford AI Index 2026은 2026년 3월 기준 최상위 미국 모델과 최상위 중국 모델의 성능 차이를 2.7%로 적었다. 반면 CAISI 평가를 인용한 CSIS는 DeepSeek V4 Pro가 선두 미국 모델보다 약 8개월 뒤에 있다고 봤다. 점수 차와 시간 차는 다른 자다. 둘을 같은 표에 올릴 수 없다. 한편 폐쇄형 최상위 모델과 오픈웨이트 최상위 모델의 격차는 2024년 8월 0.5%에서 3.3%로 오히려 벌어졌다. 이것은 미국과 중국의 비교가 아니라 폐쇄형과 오픈웨이트의 비교다. 다만 2.7%와 3.3%가 어느 벤치마크 묶음에서 나온 값인지는 보고서에서 확인하지 못했다.
+          - paragraph [ref=f8e1236]: 돈과 사용자 수도 반대 방향을 가리킨다. 같은 보고서 집계로 미국의 민간 AI 투자는 중국의 23배다. 그런데 CNNIC 집계로 2025년 12월 기준 중국의 생성형 AI 이용자는 6억 200만 명이다.
+          - paragraph [ref=f8e1237]: 그래서 세 가지를 보면 된다.
+          - list [ref=f8e1238]:
+            - listitem [ref=f8e1239]:
+              - generic [ref=f8e1240]: 가중치를 계속 푸는가.
+              - text: Moonshot AI는 Kimi K3의 가중치를 공개하겠다고 예고했고, 저장소는 2026년 8월 25일 조회 시점에 열려 있다. 반면 Z.ai의 GLM-5.3은 2026년 8월 14일 발표됐지만 8월 25일 조회 시점에 허깅페이스 공개 저장소로 확인되지 않는다. 신호가 한 방향이 아니다.
+            - listitem [ref=f8e1241]:
+              - generic [ref=f8e1242]: 라이선스 문턱이 내려오는가 올라가는가.
+              - text: 매출·이용자 임계와 지역 조항은 조용히 커밋 하나로 바뀐다.
+            - listitem [ref=f8e1243]:
+              - generic [ref=f8e1244]: 국산 칩으로 학습한 프론티어 모델이 나오는가.
+              - text: 지금까지 확인된 학습 사례는 앞
+              - link "칩 섹션" [ref=f8e1245] [cursor=pointer]:
+                - /url: "#chips"
+              - text: 에 정리해 두었다.
+      - heading "모델별 라이선스 조건" [level=3] [ref=f8e1246]
+      - paragraph [ref=f8e1247]: 행마다 «상세»를 누르면 조문 요약과 근거 카드가 펼쳐진다. 라이선스는 같은 브랜드라도 저장소마다 다를 수 있으므로, 각 행은 근거에 적힌 저장소에서 확인한 조문에 한한다. Tencent Hunyuan의 지역 제외 조항은 Hunyuan-A13B와 HunyuanOCR 두 저장소에서만 조문을 읽었고, Huawei openPangu 행은 VERSION 1.0 약관 한정이다.
+      - generic [ref=f8e1248]:
+        - button "지역 제외 조항이 있는 행만 보기" [ref=f8e1249] [cursor=pointer]
+        - generic [ref=f8e1250]: 전체 25행
+      - table [ref=f8e1252]:
+        - caption [ref=f8e1253]: 모델별 라이선스 조건. 각 행의 «상세» 단추를 누르면 조문 요약과 근거 카드가 펼쳐진다.
+        - rowgroup [ref=f8e1254]:
+          - row [ref=f8e1255]:
+            - columnheader "모델" [ref=f8e1256]
+            - columnheader "개발사" [ref=f8e1257]
+            - columnheader "라이선스" [ref=f8e1258]
+            - columnheader "상업 조건" [ref=f8e1259]
+            - columnheader "지역 제외" [ref=f8e1260]
+            - columnheader "상세 보기" [ref=f8e1261]
+        - rowgroup [ref=f8e1263]:
+          - row [ref=f8e1264]:
+            - rowheader "DeepSeek-V4-Pro / V4-Flash" [ref=f8e1265]
+            - cell "DeepSeek" [ref=f8e1266]
+            - cell "MIT" [ref=f8e1267]
+            - cell "조건 없음" [ref=f8e1268]
+            - cell "없음" [ref=f8e1269]
+            - cell [ref=f8e1271]:
+              - button "상세" [ref=f8e1272] [cursor=pointer]
+          - row [ref=f8e1273]:
+            - rowheader "DeepSeek-R1" [ref=f8e1274]
+            - cell "DeepSeek" [ref=f8e1275]
+            - cell "MIT" [ref=f8e1276]
+            - cell "상업적 사용과 증류를 포함한 파생물 제작을 조항에 명시해 허용" [ref=f8e1277]
+            - cell "없음" [ref=f8e1278]
+            - cell [ref=f8e1280]:
+              - button "상세" [ref=f8e1281] [cursor=pointer]
+          - row [ref=f8e1282]:
+            - rowheader "DeepSeek-V3.2-Exp" [ref=f8e1283]
+            - cell "DeepSeek" [ref=f8e1284]
+            - cell "MIT" [ref=f8e1285]
+            - cell "조건 없음" [ref=f8e1286]
+            - cell "없음" [ref=f8e1287]
+            - cell [ref=f8e1289]:
+              - button "상세" [ref=f8e1290] [cursor=pointer]
+          - row [ref=f8e1291]:
+            - rowheader "DeepSeek-V3 (가중치)" [ref=f8e1292]
+            - cell "DeepSeek" [ref=f8e1293]
+            - cell "DeepSeek License Agreement v1.0 (코드는 MIT)" [ref=f8e1294]
+            - cell "상업적 사용 명시 허용. 파생 모델 정의에 증류를 넣어 증류도 허용하고, 조건부로 재배포와 서비스형 호스팅도 허용" [ref=f8e1295]
+            - cell "없음 (준거법·관할은 항저우 법원)" [ref=f8e1296]
+            - cell [ref=f8e1298]:
+              - button "상세" [ref=f8e1299] [cursor=pointer]
+          - row [ref=f8e1300]:
+            - rowheader "Qwen3-235B-A22B" [ref=f8e1301]
+            - cell "Alibaba Qwen" [ref=f8e1302]
+            - cell "Apache 2.0" [ref=f8e1303]
+            - cell "조건 없음" [ref=f8e1304]
+            - cell "없음" [ref=f8e1305]
+            - cell [ref=f8e1307]:
+              - button "상세" [ref=f8e1308] [cursor=pointer]
+          - row [ref=f8e1309]:
+            - rowheader "Qwen3-Coder-480B-A35B-Instruct" [ref=f8e1310]
+            - cell "Alibaba Qwen" [ref=f8e1311]
+            - cell "Apache 2.0" [ref=f8e1312]
+            - cell "조건 없음" [ref=f8e1313]
+            - cell "없음" [ref=f8e1314]
+            - cell [ref=f8e1316]:
+              - button "상세" [ref=f8e1317] [cursor=pointer]
+          - row [ref=f8e1318]:
+            - rowheader "Qwen3-VL 시리즈" [ref=f8e1319]
+            - cell "Alibaba Qwen" [ref=f8e1320]
+            - cell "Apache-2.0" [ref=f8e1321]
+            - cell "조건 없음" [ref=f8e1322]
+            - cell "없음" [ref=f8e1323]
+            - cell [ref=f8e1325]:
+              - button "상세" [ref=f8e1326] [cursor=pointer]
+          - row [ref=f8e1327]:
+            - rowheader "Qwen3.8-2.4T-A95B" [ref=f8e1328]
+            - cell "Alibaba Qwen" [ref=f8e1329]
+            - cell "Qwen3.8-Max License (자체)" [ref=f8e1330]
+            - cell "MaaS 또는 'AI Work Assistant' 사업의 12개월 누적 매출이 5,000만 달러를 넘으면 별도 라이선스. 월간 활성 이용자 1억 명 또는 월 매출 2,000만 달러를 넘으면 UI에 모델명 표기" [ref=f8e1331]
+            - cell "없음 (전문에 지역·국가 배제 문구가 없음을 직접 확인)" [ref=f8e1332]
+            - cell [ref=f8e1334]:
+              - button "상세" [ref=f8e1335] [cursor=pointer]
+          - row [ref=f8e1336]:
+            - rowheader "Kimi K2 시리즈" [ref=f8e1337]
+            - cell "Moonshot AI" [ref=f8e1338]
+            - cell "Modified MIT" [ref=f8e1339]
+            - cell "월간 활성 이용자 1억 명 또는 월 매출 2,000만 달러를 넘으면 UI에 모델명 표기" [ref=f8e1340]
+            - cell "없음" [ref=f8e1341]
+            - cell [ref=f8e1343]:
+              - button "상세" [ref=f8e1344] [cursor=pointer]
+          - row [ref=f8e1345]:
+            - rowheader "Kimi K3" [ref=f8e1346]
+            - cell "Moonshot AI" [ref=f8e1347]
+            - cell "Kimi K3 License (자체)" [ref=f8e1348]
+            - cell "MaaS 사업의 12개월 누적 매출이 2,000만 달러를 넘으면 별도 계약. 월간 활성 이용자 1억 명 또는 월 매출 2,000만 달러를 넘으면 UI에 'Kimi K3' 표기" [ref=f8e1349]
+            - cell "없음" [ref=f8e1350]
+            - cell [ref=f8e1352]:
+              - button "상세" [ref=f8e1353] [cursor=pointer]
+          - row [ref=f8e1354]:
+            - rowheader "GLM-4.5 / GLM-4.5-Air" [ref=f8e1355]
+            - cell "Zhipu AI" [ref=f8e1356]
+            - cell "MIT" [ref=f8e1357]
+            - cell "상업적 사용과 2차 개발 허용" [ref=f8e1358]
+            - cell "없음" [ref=f8e1359]
+            - cell [ref=f8e1361]:
+              - button "상세" [ref=f8e1362] [cursor=pointer]
+          - row [ref=f8e1363]:
+            - rowheader "GLM-5.2" [ref=f8e1364]
+            - cell "Zhipu AI" [ref=f8e1365]
+            - cell "MIT" [ref=f8e1366]
+            - cell "조건 없음" [ref=f8e1367]
+            - cell "없음" [ref=f8e1368]
+            - cell [ref=f8e1370]:
+              - button "상세" [ref=f8e1371] [cursor=pointer]
+          - row [ref=f8e1372]:
+            - rowheader "GLM-Z1 (9B·32B)" [ref=f8e1373]
+            - cell "Zhipu AI" [ref=f8e1374]
+            - cell "MIT" [ref=f8e1375]
+            - cell "조건 없음" [ref=f8e1376]
+            - cell "없음" [ref=f8e1377]
+            - cell [ref=f8e1379]:
+              - button "상세" [ref=f8e1380] [cursor=pointer]
+          - row [ref=f8e1381]:
+            - rowheader "MiniMax-M2" [ref=f8e1382]
+            - cell "MiniMax" [ref=f8e1383]
+            - cell "modified-mit (시점에 따라 문안이 다름)" [ref=f8e1384]
+            - cell "월간 활성 이용자 1억 명 또는 연환산매출 3,000만 달러를 넘으면 'MiniMax M2' UI 표기" [ref=f8e1385]
+            - cell "없음" [ref=f8e1386]
+            - cell [ref=f8e1388]:
+              - button "상세" [ref=f8e1389] [cursor=pointer]
+          - row [ref=f8e1390]:
+            - rowheader "MiniMax-M3" [ref=f8e1391]
+            - cell "MiniMax" [ref=f8e1392]
+            - cell "MINIMAX COMMUNITY LICENSE" [ref=f8e1393]
+            - cell "기본 허가가 비상업. 상업적으로 쓰려면 'Built with MiniMax M3' 표기, 연매출 2,000만 달러를 넘으면 사전 서면 허가" [ref=f8e1394]
+            - cell "없음" [ref=f8e1395]
+            - cell [ref=f8e1397]:
+              - button "상세" [ref=f8e1398] [cursor=pointer]
+          - row [ref=f8e1399]:
+            - rowheader "MiniMax H3 (영상)" [ref=f8e1400]
+            - cell "MiniMax" [ref=f8e1401]
+            - cell "MiniMax H3 Community License" [ref=f8e1402]
+            - cell "제외 지역 사업자는 따로 문의해 라이선스를 받으라고 안내. 준거법은 홍콩법" [ref=f8e1403]
+            - cell "유럽연합 · 영국 · 대한민국 · 미국 제외" [ref=f8e1404]
+            - cell [ref=f8e1406]:
+              - button "상세" [ref=f8e1407] [cursor=pointer]
+          - row [ref=f8e1408]:
+            - rowheader "Hunyuan-A13B-Instruct" [ref=f8e1409]
+            - cell "Tencent Hunyuan" [ref=f8e1410]
+            - cell "Tencent Hunyuan Community License" [ref=f8e1411]
+            - cell "릴리스 시점 월간 활성 이용자 1억 명 초과 시 텐센트의 별도 라이선스 필요(승인은 텐센트 재량). Hunyuan 산출물로 다른 AI 모델을 개선하는 행위 금지(Hunyuan과 그 파생 모델은 예외)" [ref=f8e1412]
+            - cell "유럽연합 · 영국 · 대한민국 제외" [ref=f8e1413]
+            - cell [ref=f8e1415]:
+              - button "상세" [ref=f8e1416] [cursor=pointer]
+          - row [ref=f8e1417]:
+            - rowheader "HunyuanOCR" [ref=f8e1418]
+            - cell "Tencent Hunyuan" [ref=f8e1419]
+            - cell "Tencent Hunyuan Community License" [ref=f8e1420]
+            - cell "월간 활성 이용자 1억 명 초과 시 텐센트에 별도 라이선스 요청" [ref=f8e1421]
+            - cell "유럽연합 · 영국 · 대한민국 제외" [ref=f8e1422]
+            - cell [ref=f8e1424]:
+              - button "상세" [ref=f8e1425] [cursor=pointer]
+          - row [ref=f8e1426]:
+            - rowheader "openPangu-Ultra-MoE-718B-V1.1" [ref=f8e1427]
+            - cell "Huawei" [ref=f8e1428]
+            - cell "OPENPANGU MODEL LICENSE AGREEMENT VERSION 1.0" [ref=f8e1429]
+            - cell "상업적 사용 금지 조항 없음(로열티 없음). 파생·증류 모델을 배포할 때 'Powered by openPangu' 표기와 상표 고지 의무" [ref=f8e1430]
+            - cell "유럽연합 제외 (대한민국은 배제 대상이 아니다)" [ref=f8e1431]
+            - cell [ref=f8e1433]:
+              - button "상세" [ref=f8e1434] [cursor=pointer]
+          - row [ref=f8e1435]:
+            - rowheader "openPangu-2.0 확인 중" [ref=f8e1436]:
+              - text: openPangu-2.0
+              - generic [ref=f8e1437]: 확인 중
+            - cell "Huawei" [ref=f8e1438]
+            - cell "OPENPANGU MODEL LICENSE AGREEMENT VERSION 2.0 (표준 OSI 라이선스가 아님)" [ref=f8e1439]
+            - cell "확인 중" [ref=f8e1440]
+            - cell "확인 중" [ref=f8e1441]
+            - cell [ref=f8e1443]:
+              - button "상세" [ref=f8e1444] [cursor=pointer]
+          - row [ref=f8e1445]:
+            - rowheader "Ring-1T" [ref=f8e1446]
+            - cell "Ant Group" [ref=f8e1447]
+            - cell "MIT" [ref=f8e1448]
+            - cell "조건 없음" [ref=f8e1449]
+            - cell "없음" [ref=f8e1450]
+            - cell [ref=f8e1452]:
+              - button "상세" [ref=f8e1453] [cursor=pointer]
+          - row [ref=f8e1454]:
+            - rowheader "Ling-2.6-1T" [ref=f8e1455]
+            - cell "Ant Group" [ref=f8e1456]
+            - cell "MIT (코드 저장소)" [ref=f8e1457]
+            - cell "조건 없음" [ref=f8e1458]
+            - cell "없음" [ref=f8e1459]
+            - cell [ref=f8e1461]:
+              - button "상세" [ref=f8e1462] [cursor=pointer]
+          - row [ref=f8e1463]:
+            - rowheader "InternLM3 (8B-Instruct)" [ref=f8e1464]
+            - cell "Shanghai AI Laboratory" [ref=f8e1465]
+            - cell "Apache-2.0" [ref=f8e1466]
+            - cell "조건 없음" [ref=f8e1467]
+            - cell "없음" [ref=f8e1468]
+            - cell [ref=f8e1470]:
+              - button "상세" [ref=f8e1471] [cursor=pointer]
+          - row [ref=f8e1472]:
+            - rowheader "Baichuan2 (7B·13B)" [ref=f8e1473]
+            - cell "Baichuan AI" [ref=f8e1474]
+            - cell "자체 커뮤니티 라이선스" [ref=f8e1475]
+            - cell "상업적 사용은 승인 신청이 필요하다. 신청 조건에 서비스·제품의 일간 활성 사용자 100만 명 미만이 포함된다" [ref=f8e1476]
+            - cell "없음" [ref=f8e1477]
+            - cell [ref=f8e1479]:
+              - button "상세" [ref=f8e1480] [cursor=pointer]
+          - row [ref=f8e1481]:
+            - rowheader "Yi / Yi-1.5" [ref=f8e1482]
+            - cell "01.AI" [ref=f8e1483]
+            - cell "Apache 2.0" [ref=f8e1484]
+            - cell "별도 등록 없이 개인·학술·상업적 사용 자유" [ref=f8e1485]
+            - cell "없음" [ref=f8e1486]
+            - cell [ref=f8e1488]:
+              - button "상세" [ref=f8e1489] [cursor=pointer]
+      - paragraph [ref=f8e1490]:
+        - text: 전체 데이터는
+        - link "data/licenses_table.json" [ref=f8e1491] [cursor=pointer]:
+          - /url: ./data/licenses_table.json
+        - text: 에 있다. 실제 도입 전에는 내려받는 시점의 라이선스 원문을 다시 확인해야 한다.
+      - group [ref=f8e1492]:
+        - generic "이 섹션에 나온 말" [ref=f8e1493] [cursor=pointer]
+    - generic [ref=f8e1494]:
+      - generic [ref=f8e1495]:
+        - generic [ref=f8e1496]: "09"
+        - heading "이 조사에 대하여 — 무엇을 확인했고, 무엇을 확인하지 못했나" [level=2] [ref=f8e1497]
+        - paragraph [ref=f8e1498]: 이 페이지의 내용은 얼마나 믿을 수 있나?
+        - paragraph [ref=f8e1499]: 팩트카드 한 장마다 근거 URL을 열어 인용문을 원문과 대조했다. 통과한 것과 기각한 것, 끝내 확인하지 못한 것을 그대로 공개한다.
+      - list [ref=f8e1500]:
+        - listitem [ref=f8e1501]:
+          - generic [ref=f8e1502]: 426장
+          - generic [ref=f8e1503]: 검증 통과
+          - generic [ref=f8e1504]: 근거 URL의 인용문이 원문과 일치한 카드. 그 출처가 그렇게 적어 두었다는 확인이지 값이 참이라는 보증은 아니다.
+        - listitem [ref=f8e1505]:
+          - generic [ref=f8e1506]: 86장
+          - generic [ref=f8e1507]: 기각
+          - generic [ref=f8e1508]: 인용문이 원문에 없거나 주장을 뒷받침하지 못한 카드. 본문 근거로 쓰지 않았다.
+        - listitem [ref=f8e1509]:
+          - generic [ref=f8e1510]: 113장
+          - generic [ref=f8e1511]: 확인 못 함
+          - generic [ref=f8e1512]: 축별 검증 상한에 걸려 이번에 대조하지 못한 카드. 틀렸다는 뜻이 아니다.
+        - listitem [ref=f8e1513]:
+          - generic [ref=f8e1514]: 82장
+          - generic [ref=f8e1515]: 정정값 확보
+          - generic [ref=f8e1516]: 기각됐지만 검증자가 올바른 값을 함께 찾아낸 카드. 이 경우 정정값만 본문에 썼다.
+      - paragraph [ref=f8e1517]:
+        - text: "검증 방법: 1차 출처 재추적, 조사 축당 40건 상한. 근거는 개별 팩트카드가 아니라"
+        - code [ref=f8e1518]: verified_facts.json
+        - text: 의 메타데이터(counts, as_of)다. 조사 기준일 2026-08-25.
+      - generic [ref=f8e1519]:
+        - figure "통과·보류·기각 — 세 무더기를 그대로 보여 주는 것이 이 페이지의 신뢰 장치다." [ref=f8e1521]:
+          - img "어두운 책상 위에서 백지 카드 더미가 높이가 다른 세 무더기로 갈리고 각 무더기 위에 동그라미·세모·가위표가 떠 있으며 옆에 돋보기 하나가 놓인 위에서 내려다본 장면" [ref=f8e1522]
+        - generic [ref=f8e1524]:
+          - paragraph [ref=f8e1525]: 조사 기준일은 2026년 8월 25일이다. 중국 LLM은 몇 주 단위로 바뀌므로, 이 페이지의 내용은 그날까지 확인한 것에 한한다.
+          - heading "어떻게 확인했나" [level=3] [ref=f8e1526]
+          - paragraph [ref=f8e1527]: 사실 하나를 팩트카드 한 장으로 만들었다. 사실에 근거 URL과 인용문을 붙여 놓은 기록이다. 카드마다 그 URL을 실제로 열어, 적어 둔 인용문이 원문에 그대로 있는지 글자 단위로 대조했다. 인용문이 없거나 그 문장이 주장을 뒷받침하지 못하면 기각했다. 재인용에 기댄 낮은 등급의 출처부터 먼저 검증했고, 조사 축마다 검증 건수에 상한을 두고 돌렸다.
+          - paragraph [ref=f8e1528]: "결과는 이렇다. 검증 통과 {{VERIFIED_COUNT}}장, 기각 {{REFUTED_COUNT}}장, 상한에 걸려 확인하지 못한 카드 {{UNVERIFIED_COUNT}}장. 기각됐지만 검증자가 올바른 값을 함께 찾아낸 카드가 {{SALVAGED_COUNT}}장이고, 그 경우 정정값만 본문에 썼다. 카드에 이름이 오른 중국 기업은 모델 개발사와 칩 업체를 합쳐 {{ENTITY_COUNT}}곳이다."
+          - paragraph [ref=f8e1529]: 미확인 카드는 틀렸다는 뜻이 아니라 이번에 확인하지 못했다는 뜻이다. 그리고 검증 통과는 그 출처가 그렇게 적어 두었다는 확인이지, 그 값이 참이라는 보증이 아니다. 개발사 자체 발표는 발표했다는 사실까지만 확인된다.
+          - heading "검증이 실제로 잡아낸 것" [level=3] [ref=f8e1530]
+          - paragraph [ref=f8e1531]: 기각 사유에서 가장 많았던 것은 카드가 인용한 문장이 그 출처에 아예 없는 경우였다. 그다음이 출처 URL을 열 수 없어 대조가 불가능한 경우, 수치가 원문과 어긋난 경우, 날짜나 버전이 특정되지 않은 경우 순이다. 구체적으로는 이런 것들이 걸렸다.
+          - list [ref=f8e1532]:
+            - listitem [ref=f8e1533]: 어느 모델의 현재 API 가격으로 적혀 있던 값이 1년여 전 출시 프로모션 가격이었다. 검증자가 인용된 출처의 요금표를 직접 열어 다른 값을 확인했다.
+            - listitem [ref=f8e1534]: 한 중국 리더보드에서 1위라고 적힌 주장을 두고 원본 엑셀 파일을 받아 열었다. 상위 세 모델의 순위 칸이 모두 같은 금메달 기호였다. 그 리더보드는 점수 차 1점 이내를 동순위로 처리한다.
+            - listitem [ref=f8e1535]: 어떤 기법을 처음 제안했다고 적은 카드 두 장은 2018년에서 2022년 사이 서구 연구팀의 선행 논문이 나와 기각됐다.
+          - paragraph [ref=f8e1536]: 셋 다 누가 거짓말을 했다는 이야기가 아니다. 이 분야의 숫자는 발표에서 보도로, 다시 요약 사이트로 옮겨지는 사이에 측정 조건이 떨어져 나가고 값이 낡는다. 그래서 본문에서는 개발사 자체 발표인지 제3자 평가인지를 문장마다 구분해 적었다.
+          - heading "확인하지 못한 것" [level=3] [ref=f8e1537]
+          - list [ref=f8e1538]:
+            - listitem [ref=f8e1539]: 영상·이미지 생성 모델이 세계 시장에서 어느 위치인지
+            - listitem [ref=f8e1540]: 모델별 코딩·에이전트 벤치마크 점수. 검증을 통과한 것이 한 건뿐이다
+            - listitem [ref=f8e1541]: 중국 랩들의 수익 구조와 자금 조달
+            - listitem [ref=f8e1542]: 한국 AI 기본법과의 관계
+            - listitem [ref=f8e1543]: 2023년부터 2024년 상반기까지의 타임라인 일부
+          - paragraph [ref=f8e1544]: 이 다섯 가지에 대해 이 페이지는 결론을 말하지 않는다.
+          - heading "숫자를 읽을 때 두 가지" [level=3] [ref=f8e1545]
+          - paragraph [ref=f8e1546]: 첫째, 학습 비용은 좁은 정의다. DeepSeek-V3의 555.76만 달러는 최종 학습 구간의 GPU 시간에 가정 단가를 곱해 환산한 값이고, 선행 연구와 실험, 인건비는 빠져 있다.
+          - paragraph [ref=f8e1547]: 둘째, 다운로드 수는 확산 지표이지 최신 모델의 채택 지표가 아니다. 허깅페이스 리포트는 2026년 다운로드 상위 25개 저장소에 2026년 공개 모델이 하나도 들지 못했다고 적었다. 상위권은 파이프라인에 박혀 반복 호출되는 오래된 저장소가 차지한다.
+      - group [ref=f8e1548]:
+        - generic "이 섹션에 나온 말" [ref=f8e1549] [cursor=pointer]
+  - contentinfo [ref=f8e1550]:
+    - paragraph [ref=f8e1551]:
+      - text: "조사 기준일:"
+      - time [ref=f8e1552]: 2026년 8월 25일
+      - text: . 본문의 수치와 날짜는 모두 검증을 통과한 팩트카드로 추적할 수 있다.
+    - paragraph [ref=f8e1553]:
+      - text: 차트와 표의 원본 수치는
+      - link "data/" [ref=f8e1554] [cursor=pointer]:
+        - /url: ./data/
+      - text: 아래 JSON 파일에 있고, 파일마다 출처와 근거 카드 목록(
+      - code [ref=f8e1555]: fact_ids
+      - text: )이 들어 있다.
+    - paragraph [ref=f8e1556]: 이 페이지의 그림은 전부 추상 일러스트이며 실제 로고·국기·인물이 아니다. 다이어그램은 이미지가 아니라 SVG로 그렸다.

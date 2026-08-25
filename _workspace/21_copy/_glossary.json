@@ -1,0 +1,338 @@
+[
+  {
+    "term": "오픈 모델",
+    "gloss": "누구나 내려받아 쓸 수 있게 공개된 모델. Epoch AI·허깅페이스가 세는 단위이며, 방식을 가리킬 때는 '오픈웨이트'를 쓴다",
+    "first_section": "hero",
+    "first_use_ok": true,
+    "first_use_section": "hero"
+  },
+  {
+    "term": "지능지수(Artificial Analysis Intelligence Index)",
+    "gloss": "여러 벤치마크 점수를 합쳐 하나로 매긴 지표",
+    "first_section": "hero",
+    "first_use_ok": true,
+    "first_use_section": "hero"
+  },
+  {
+    "term": "HBM(고대역폭 메모리)",
+    "gloss": "칩 옆에 붙여 데이터를 빠르게 주고받는 고속 메모리",
+    "first_section": "timeline",
+    "first_use_ok": true,
+    "first_use_section": "timeline"
+  },
+  {
+    "term": "备案(등록)",
+    "gloss": "서비스를 내놓기 전 당국에 알고리즘을 신고해 두는 절차",
+    "first_section": "timeline",
+    "first_use_ok": true,
+    "first_use_section": "timeline"
+  },
+  {
+    "term": "기준일 표기",
+    "gloss": "timeline 섹션의 날짜 표기 규칙. 발표=공식 블로그·보도, 공개=가중치를 실제로 내려받게 된 날, 보고서=arXiv 게시일. 중국 기업은 베이징 시간, 미국 규정은 관보·공시 기준",
+    "first_section": "timeline",
+    "first_use_ok": true,
+    "first_use_section": "timeline"
+  },
+  {
+    "term": "옴니모달",
+    "gloss": "텍스트·이미지·영상·음성을 한 모델이 함께 다루는 것",
+    "first_section": "players",
+    "first_use_ok": true,
+    "first_use_section": "players"
+  },
+  {
+    "term": "임베딩",
+    "gloss": "글을 숫자 목록으로 바꿔 서로 얼마나 비슷한지 재게 해 주는 모델",
+    "first_section": "players",
+    "first_use_ok": true,
+    "first_use_section": "players"
+  },
+  {
+    "term": "전문가 혼합(MoE)",
+    "gloss": "부품을 여러 묶음으로 나눠 두고 질문마다 필요한 몇 묶음만 깨우는 설계",
+    "first_section": "players",
+    "first_use_ok": true,
+    "first_use_section": "players"
+  },
+  {
+    "term": "총 파라미터 / 활성 파라미터",
+    "gloss": "총은 모델 전체 크기, 활성은 토큰 하나를 처리할 때 실제로 켜지는 양",
+    "first_section": "players",
+    "first_use_ok": true,
+    "first_use_section": "players"
+  },
+  {
+    "term": "컨텍스트",
+    "gloss": "한 번에 넣고 볼 수 있는 글의 길이",
+    "first_section": "players",
+    "first_use_ok": true,
+    "first_use_section": "players"
+  },
+  {
+    "term": "GGUF",
+    "gloss": "개인 컴퓨터에서 모델을 돌릴 때 쓰는 파일 형식",
+    "first_section": "position",
+    "first_use_ok": true,
+    "first_use_section": "position"
+  },
+  {
+    "term": "블렌디드 단가",
+    "gloss": "입력 요금과 출력 요금을 3대 1로 섞어 하나로 만든 값",
+    "first_section": "position",
+    "first_use_ok": true,
+    "first_use_section": "position"
+  },
+  {
+    "term": "사고 강도(reasoning effort)",
+    "gloss": "답하기 전에 얼마나 오래 생각하게 할지 정하는 설정",
+    "first_section": "position",
+    "first_use_ok": true,
+    "first_use_section": "position"
+  },
+  {
+    "term": "신뢰구간",
+    "gloss": "같은 것을 여러 번 재도 값이 오르내리는 폭",
+    "first_section": "position",
+    "first_use_ok": true,
+    "first_use_section": "position"
+  },
+  {
+    "term": "캐시 적중",
+    "gloss": "앞서 보낸 것과 같은 앞부분을 다시 보낼 때 싸게 매기는 요금",
+    "first_section": "position",
+    "first_use_ok": false,
+    "first_use_section": "players"
+  },
+  {
+    "term": "하네스",
+    "gloss": "모델에 도구를 쥐여 주고 여러 단계를 시키는 껍데기 프로그램",
+    "first_section": "position",
+    "first_use_ok": true,
+    "first_use_section": "position"
+  },
+  {
+    "term": "FP8",
+    "gloss": "숫자를 더 적은 자릿수로 저장해 계산하는 방식",
+    "first_section": "why",
+    "first_use_ok": true,
+    "first_use_section": "why"
+  },
+  {
+    "term": "KV 캐시",
+    "gloss": "앞서 읽은 내용을 적어 두는 메모. 매번 다시 읽지 않아도 된다",
+    "first_section": "why",
+    "first_use_ok": true,
+    "first_use_section": "why"
+  },
+  {
+    "term": "가중치",
+    "gloss": "모델이 학습으로 얻어 안에 담고 있는 수치 뭉치",
+    "first_section": "why",
+    "first_use_ok": false,
+    "first_use_section": "timeline"
+  },
+  {
+    "term": "대역폭",
+    "gloss": "칩끼리 데이터를 주고받는 통로의 넓이",
+    "first_section": "why",
+    "first_use_ok": false,
+    "first_use_section": "timeline"
+  },
+  {
+    "term": "미세조정",
+    "gloss": "공개된 모델을 자기 데이터로 조금 더 학습시켜 용도에 맞추는 일(파인튜닝)",
+    "first_section": "why",
+    "first_use_ok": true,
+    "first_use_section": "why"
+  },
+  {
+    "term": "오픈웨이트",
+    "gloss": "가중치를 통째로 공개해 누구나 내려받아 고쳐 쓸 수 있게 하는 방식. 그렇게 공개된 상태를 가리키는 수식어로도 쓴다",
+    "first_section": "why",
+    "first_use_ok": false,
+    "first_use_section": "players"
+  },
+  {
+    "term": "텐서 병렬화",
+    "gloss": "모델 한 층을 여러 GPU에 쪼개 얹는 방식",
+    "first_section": "why",
+    "first_use_ok": true,
+    "first_use_section": "why"
+  },
+  {
+    "term": "토큰",
+    "gloss": "모델이 글을 잘라 세는 단위",
+    "first_section": "why",
+    "first_use_ok": false,
+    "first_use_section": "timeline"
+  },
+  {
+    "term": "파생 모델",
+    "gloss": "공개된 모델을 남이 고쳐 새로 올린 모델",
+    "first_section": "why",
+    "first_use_ok": false,
+    "first_use_section": "position"
+  },
+  {
+    "term": "FP4",
+    "gloss": "FP8보다 자릿수를 더 줄여 저장하는 방식",
+    "first_section": "tech",
+    "first_use_ok": true,
+    "first_use_section": "tech"
+  },
+  {
+    "term": "MLA",
+    "gloss": "키와 값을 낮은 차원으로 눌러 저장했다가 쓸 때 되살리는 구조",
+    "first_section": "tech",
+    "first_use_ok": true,
+    "first_use_section": "tech"
+  },
+  {
+    "term": "MTP(멀티 토큰 예측)",
+    "gloss": "다음 토큰 하나가 아니라 몇 개 앞을 함께 예측하게 하는 학습 방식",
+    "first_section": "tech",
+    "first_use_ok": true,
+    "first_use_section": "tech"
+  },
+  {
+    "term": "강화학습",
+    "gloss": "결과만 채점하고 푸는 방법은 모델이 스스로 찾게 두는 훈련",
+    "first_section": "tech",
+    "first_use_ok": true,
+    "first_use_section": "tech"
+  },
+  {
+    "term": "보조 손실 없는 부하 분산",
+    "gloss": "손실 함수를 건드리지 않고 전문가 쏠림을 잡는 방식",
+    "first_section": "tech",
+    "first_use_ok": true,
+    "first_use_section": "tech"
+  },
+  {
+    "term": "서빙",
+    "gloss": "학습을 마친 모델을 실제 요청에 맞춰 돌리는 일",
+    "first_section": "tech",
+    "first_use_ok": true,
+    "first_use_section": "tech"
+  },
+  {
+    "term": "선형 어텐션",
+    "gloss": "계산량이 글 길이의 제곱이 아니라 길이에 비례하게 만든 어텐션",
+    "first_section": "tech",
+    "first_use_ok": true,
+    "first_use_section": "tech"
+  },
+  {
+    "term": "어텐션",
+    "gloss": "다음 토큰을 고를 때 앞에 나온 토큰을 훑어보는 계산",
+    "first_section": "tech",
+    "first_use_ok": true,
+    "first_use_section": "tech"
+  },
+  {
+    "term": "희소 어텐션",
+    "gloss": "앞 토큰을 다 보지 않고 관련 높은 것 몇 개만 골라 보는 방식",
+    "first_section": "tech",
+    "first_use_ok": true,
+    "first_use_section": "tech"
+  },
+  {
+    "term": "Day 0 적응",
+    "gloss": "새 모델이 나오면 곧바로 자사 칩에서 돌아가게 맞추는 작업",
+    "first_section": "chips",
+    "first_use_ok": true,
+    "first_use_section": "chips"
+  },
+  {
+    "term": "PFLOPS",
+    "gloss": "1초에 1,000조 번 계산하는 성능 단위",
+    "first_section": "chips",
+    "first_use_ok": true,
+    "first_use_section": "chips"
+  },
+  {
+    "term": "상호연결 대역폭",
+    "gloss": "칩끼리 데이터를 주고받는 통로의 넓이",
+    "first_section": "chips",
+    "first_use_ok": false,
+    "first_use_section": "timeline"
+  },
+  {
+    "term": "슈퍼노드",
+    "gloss": "칩 수백 장을 묶어 한 대처럼 쓰게 만든 장비",
+    "first_section": "chips",
+    "first_use_ok": true,
+    "first_use_section": "chips"
+  },
+  {
+    "term": "커촹반(科創板)",
+    "gloss": "상하이증권거래소의 기술기업 전용 시장",
+    "first_section": "chips",
+    "first_use_ok": true,
+    "first_use_section": "chips"
+  },
+  {
+    "term": "Apache 2.0",
+    "gloss": "출처만 밝히면 상업적 사용과 수정·재배포를 폭넓게 허용하는 표준 오픈소스 라이선스",
+    "first_section": "outlook",
+    "first_use_ok": false,
+    "first_use_section": "players"
+  },
+  {
+    "term": "MaaS",
+    "gloss": "모델 자체를 API로 빌려주는 사업",
+    "first_section": "outlook",
+    "first_use_ok": true,
+    "first_use_section": "outlook"
+  },
+  {
+    "term": "적용 지역(Territory)",
+    "gloss": "라이선스가 권리를 부여하는 범위로 약관이 직접 정의한 지역",
+    "first_section": "outlook",
+    "first_use_ok": true,
+    "first_use_section": "outlook"
+  },
+  {
+    "term": "탈옥",
+    "gloss": "모델이 거부하도록 설정된 답을 우회 질문으로 끌어내는 시도",
+    "first_section": "outlook",
+    "first_use_ok": true,
+    "first_use_section": "outlook"
+  },
+  {
+    "term": "출처 등급",
+    "gloss": "근거 출처에 1차 자료인지 재인용인지로 매긴 A·B·C 등급. 본문에는 이 이름 그대로 나오지 않고 '재인용에 기댄 낮은 등급의 출처'처럼 풀려 있다",
+    "first_section": "method",
+    "first_use_ok": true,
+    "first_use_section": "method"
+  },
+  {
+    "term": "팩트카드",
+    "gloss": "사실 하나에 근거 URL과 인용문을 붙여 한 장으로 만든 기록",
+    "first_section": "method",
+    "first_use_ok": true,
+    "first_use_section": "method"
+  },
+  {
+    "term": "양자화",
+    "gloss": "모델의 수치를 더 적은 자릿수로 눌러 작은 파일로 만드는 일",
+    "first_section": "(미정의)",
+    "first_use_ok": false,
+    "first_use_section": "position"
+  },
+  {
+    "term": "증류",
+    "gloss": "큰 모델의 답안을 교재 삼아 작은 모델을 가르치는 것",
+    "first_section": "(미정의)",
+    "first_use_ok": false,
+    "first_use_section": "outlook"
+  },
+  {
+    "term": "추론",
+    "gloss": "영어 inference, 곧 모델을 돌려 답을 내는 일에만 쓴다. reasoning 쪽은 '사고 강도'·'강화학습'으로 따로 부른다",
+    "first_section": "(용어 규칙)",
+    "first_use_ok": true,
+    "first_use_section": "why"
+  }
+]

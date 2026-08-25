@@ -1,0 +1,325 @@
+{
+ "results": [
+  {
+   "axis": "H1-arch",
+   "verdicts": [
+    {
+     "id": "f-H1-001",
+     "refuted": false,
+     "reason": "arxiv.org/abs/2405.04434 초록을 직접 받아 문자열 대조한 결과 인용문이 한 글자도 다르지 않게 존재한다(\"Compared with DeepSeek 67B, DeepSeek-V2 achieves significantly stronger performance, and meanwhile saves 42.5% of training costs, reduces the KV cache by 93.3%, and boosts the maximum generation throughput to 5.76 times.\"). 제출일도 2024-05-07(v1, 최종 개정 2024-06-19 v5)로 published 값과 일치한다. 세 수치가 MLA 단독 효과가 아니라는 점을 note 가 이미 스스로 제한하고 있어 과장 소지도 차단돼 있다.",
+     "corrected_value": "",
+     "residual_risk": "세 수치 모두 개발사 자체 측정이고 기준선이 자사 밀집 모델(DeepSeek 67B)이다. 처리량 5.76배의 하드웨어·배치·시퀀스 길이 조건은 초록에 없고 본문에 있으므로, 웹페이지에서 다른 모델과 나란히 놓는 비교표에 이 수치를 넣으면 조건이 다른 값끼리 붙는다. '자사 이전 세대 대비'라는 꼬리표를 문장 안에 남길 것."
+    },
+    {
+     "id": "f-H1-002",
+     "refuted": false,
+     "reason": "arxiv.org/html/2405.04434v5 전문을 받아 대조했고 2.1.4절에 인용문이 축자 일치로 존재한다. published 2024-05-07 도 맞다.",
+     "corrected_value": "",
+     "residual_risk": "바로 앞 문단이 조건을 달고 있다 — \"For DeepSeek-V2, d_c is set to 4d_h and d_h^R is set to d_h/2. So, its KV cache is equal to GQA with only 2.25 groups\". 즉 2.25 그룹은 MLA 라는 기법의 고유값이 아니라 DeepSeek-V2 의 하이퍼파라미터 선택에서 나온 값이다. 원고에서 'MLA 는 GQA 2.25 그룹 수준의 캐시만 쓴다'는 일반 명제로 옮기면 틀린다. '이 논문이 택한 설정에서'를 붙여야 한다. 'MHA 보다 강한 성능' 역시 같은 논문의 자체 어블레이션 결과다."
+    },
+    {
+     "id": "f-H1-003",
+     "refuted": false,
+     "reason": "같은 v5 전문에서 인용문 \"Equipped with low-rank key-value joint compression, MLA achieves better performance than MHA, but requires a significantly smaller amount of KV cache.\" 를 축자 일치로 확인했다. 정량치를 붙이지 말라는 note 의 제한도 적절하다.",
+     "corrected_value": "",
+     "residual_risk": "개발사 자체 서술이며 3자 재현이 없다. f-H1-002 와 같은 논문·같은 절 근처의 문장이라 두 카드를 한 문단에 나란히 인용하면 근거가 둘인 것처럼 보인다. 원고에서는 한쪽만 인용하거나 '같은 논문의 두 문장'임을 드러낼 것."
+    },
+    {
+     "id": "f-H1-004",
+     "refuted": false,
+     "reason": "arxiv.org/abs/2606.15079 초록에 인용문이 축자 일치로 존재하고 제출일 2026-06-13 도 일치한다. HTML 전문 본문에도 \"Ling-2.6 and Ring-2.6 adopt a unified hybrid linear attention architecture that integrates Lightning Attention (Qin et al., 2024) and MLA (DeepSeek...)\" 로 재확인된다. 소속 문제는 별도로 확인했다 — 논문은 inclusionAI 조직명만 쓰지만 huggingface.co/inclusionAI 가 \"home for Ant Group's Artificial General Intelligence (AGI) initiative\" 라고 명시하므로 Ant Group 귀속은 성립한다.",
+     "corrected_value": "",
+     "residual_risk": "arXiv 페이지 어디에도 'Ant Group' 문자열이 없다. 소속 근거로 https://huggingface.co/inclusionAI 를 sources 에 한 줄 추가해 둘 것. 또 '중국 랩끼리 부품을 돌려 쓴다'는 서술로 확장할 때 Lightning Attention 의 원저작(Qin et al., 2024 · TransNormer 계열)이 별개 카드로 잡혀 있는지 확인해야 한다. 효율 개선 정량치는 초록에 없다."
+    },
+    {
+     "id": "f-H1-005",
+     "refuted": true,
+     "reason": "인용문 자체는 초록에 축자 일치로 존재하고 저자·날짜도 맞다. 그러나 '처음 제안했다'가 반례에 걸린다. 보조 손실을 쓰지 않고 전문가 부하를 맞추는 접근은 이 논문보다 앞선다 — BASE Layers(arXiv 2103.16716, 2021-03-30)는 초록에서 \"simplifies training by not requiring any new hyperparameters or auxiliary losses\" 라고 명시하고, Expert Choice Routing(arXiv 2202.09368, 2022-02-18)은 전문가가 토큰을 고르게 해 고정 버킷 크기로 균형을 보장한다. 둘 다 서구 랩(Meta FAIR, Google) 산출물이므로 이 카드의 is_china_specific:yes 도 '개념 최초'로 읽힐 경우 무너진다. 원논문 고유한 것은 '보조 손실 없는 부하 분산'이라는 범주가 아니라 '라우팅 점수에 전문가별 바이어스를 더하고 최근 부하로 갱신하는' 구체 기법이다.",
+     "corrected_value": "claim 을 '전문가별 바이어스를 동적으로 갱신하는 보조 손실 없는 부하 분산 기법 Loss-Free Balancing 은 2024-08-28 arXiv 2408.15664 에서 Lean Wang 외 4인이 제안했다'로 좁힐 것. note 에 '보조 손실 없이 균형을 맞추는 접근 자체는 BASE Layers(2021-03-30, arXiv 2103.16716)·Expert Choice Routing(2022-02-18, arXiv 2202.09368) 등 서구 랩 선행이 있다'를 명시하고 is_china_specific 을 partly 로 내릴 것.",
+     "residual_risk": "기법 귀속을 좁히더라도 저자 소속(DeepSeek)은 abs 페이지에 표기가 없어 여전히 미확정이다. 다만 DeepSeek-V3 기술 리포트가 (Wang et al., 2024a)로 인용한다는 점은 별도 근거가 된다."
+    },
+    {
+     "id": "f-H1-006",
+     "refuted": false,
+     "reason": "두 인용문 모두 arXiv 2408.15664 초록에 축자 일치로 존재함을 문자열 대조로 확인했다(\"To be specific, before the top-K routing decision...\", \"By dynamically updating the bias of each expert according to its recent load...\"). claim 은 동작 설명에 국한돼 있고 최초 주장이 없어 f-H1-005 의 문제를 공유하지 않는다.",
+     "corrected_value": "",
+     "residual_risk": "note 의 '바이어스는 손실 함수에 들어가지 않는다'는 서술은 초록의 \"does not produce any interference gradients\" 에서 추론한 것이지 인용된 두 문장에 직접 있지 않다. 원고에 이 설명을 쓰려면 세 번째 문장을 인용에 추가하는 편이 안전하다. 바이어스 갱신 규칙(부호 기반, 갱신률)은 초록에 없다."
+    },
+    {
+     "id": "f-H1-007",
+     "refuted": false,
+     "reason": "초록 마지막 문단의 \"We validate the performance of Loss-Free Balancing on MoE models with up to 3B parameters trained on up to 200B tokens.\" 와 축자 일치한다. 검증 규모를 스스로 제한하는 카드라 과장 위험이 낮고, 반대 해석 여지까지 note 에 적혀 있다.",
+     "corrected_value": "",
+     "residual_risk": "'671B 규모 검증은 DeepSeek-V3 리포트가 맡았다'는 note 의 후속 서술은 이 카드의 근거로는 뒷받침되지 않는다. 원고에서 두 문장을 이을 때 V3 리포트 쪽 별도 카드를 함께 달 것."
+    },
+    {
+     "id": "f-H1-008",
+     "refuted": false,
+     "reason": "arXiv 2608.17402 초록에 인용문이 축자 일치로 존재하고 제출일 2026-08-18 도 맞다. 나아가 note 가 미확정으로 남긴 소속을 내가 확인했다 — HTML 전문(arxiv.org/html/2608.17402v1) 저자 블록에 \"Bonan Zhang Affiliation: Meta\", \"Shiyu Dong Affiliation: Meta\" 등 Meta 표기가 명시돼 있다. entity:Meta 는 성립한다.",
+     "corrected_value": "소속 근거로 https://arxiv.org/html/2608.17402v1 을 sources 에 추가하면 confidence 를 medium → high 로 올릴 수 있다.",
+     "residual_risk": "확산 근거로서의 한계는 그대로다 — 대상이 LLM 이 아니라 CLIP 계열 비전 인코더이고, 여기서 말하는 auxiliary-loss-free 변형이 DeepSeek 의 바이어스 갱신 방식과 같은 구현인지는 초록만으로 알 수 없다. '메타가 DeepSeek 기법을 채택했다'로 격상하지 말 것."
+    },
+    {
+     "id": "f-H1-009",
+     "refuted": true,
+     "reason": "인용문은 arXiv 2404.19737 초록과 축자 일치하고 날짜·저자도 맞다. 그러나 '멀티 토큰 예측(MTP)은 이 논문에서 제안했다'는 원조 서술이 반례에 걸린다. Stern et al., Blockwise Parallel Decoding(arXiv 1811.03115, 2018-11-07)은 공유 모델 위에 예측 헤드를 여럿 개 붙여 여러 시점을 동시에 예측하는 방식을 이미 제시했고, ProphetNet(arXiv 2001.04063, 2020-01-13)은 \"n-step ahead prediction that predicts the next n tokens simultaneously\" 를 사전학습 목적함수로 삼았다. Gloeckle 논문 자신도 이들을 선행으로 인용한다. 반례 카드가 정작 자기 안에 원조 오귀속을 담고 있으면 페이지 신뢰도를 깎는다.",
+     "corrected_value": "claim 을 '공유 트렁크 위에 n개의 독립 출력 헤드를 두는 멀티 토큰 예측을 LLM 사전학습의 보조 과제로 정식화하고 13B 규모까지 검증한 것은 2024-04-30 arXiv 2404.19737(Gloeckle 외 4인)이다'로 고칠 것. note 에 선행 연구 ProphetNet(2020-01-13, arXiv 2001.04063)·Blockwise Parallel Decoding(2018-11-07, arXiv 1811.03115)을 병기하면 '중국 고유 기법이 아니다'라는 카드 취지는 오히려 강해진다.",
+     "residual_risk": "저자 소속(Meta AI)은 abs 페이지에 표기가 없어 미확정 상태 그대로다. DeepSeek-V3 의 순차 모듈형 MTP 와 구현이 다르다는 note 의 지적은 유지할 것."
+    },
+    {
+     "id": "f-H1-010",
+     "refuted": false,
+     "reason": "초록 마지막 문장 \"As an additional benefit, models trained with 4-token prediction are up to 3 times faster at inference, even with large batch sizes.\" 와 축자 일치한다. claim 이 '원논문이 보고했다'로 귀속돼 있고 '최대'라는 상한 표현도 유지돼 있다.",
+     "corrected_value": "",
+     "residual_risk": "note 가 붙인 '자기추측 디코딩 상한' 조건은 초록에 없고 본문 근거다. 초록만 인용한 상태로 조건을 서술하면 근거와 문장이 어긋나므로 본문 절을 추가 인용하거나 조건 서술을 빼야 한다. 3배는 특정 모델 규모(13B급)·과제 기준이므로 다른 모델로 옮겨 쓰지 말 것."
+    },
+    {
+     "id": "f-H1-011",
+     "refuted": false,
+     "reason": "arXiv 2512.02556 초록을 직접 받아 대조했고 인용문이 항목 (1) 전체와 축자 일치한다. 제목도 'DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models', 제출일 2025-12-02 로 published 와 일치한다. 정량 조건을 중복 생성하지 않고 기존 카드로 넘긴 판단도 타당하다.",
+     "corrected_value": "",
+     "residual_risk": "개발사 자체 서술이며 'substantially'의 정도를 뒷받침할 수치가 이 문장에는 없다. 같은 초록에 있는 GPT-5·Gemini-3.0-Pro 비교와 IMO/IOI 금메달 서술은 훨씬 강한 주장이므로, 이 카드를 근거로 그 문장까지 끌어오면 안 된다(별도 검증 필요)."
+    },
+    {
+     "id": "f-H1-012",
+     "refuted": false,
+     "reason": "api-docs.deepseek.com/zh-cn/news/news250929 를 직접 받아 본문에서 해당 중문 문장을 확인했다. 내용은 완전히 일치하며, 원문에서는 'DeepSeek Sparse Attention（DSA）' 부분이 볼드 처리돼 있어 렌더링 텍스트상 '（DSA） 首次' 사이에 공백 한 칸이 들어가는 차이만 있다(마크업 산물이지 문구 차이가 아니다). '首次'를 개발사 자체 표현으로 귀속하고 MoBA·NSA 반례까지 note 에 적어 둔 점도 확인했다.",
+     "corrected_value": "",
+     "residual_risk": "볼드 태그로 생긴 공백을 note 에 한 줄 적어 두면 재검증 때 불필요한 기각을 막는다. 이 페이지는 정적 아카이브가 아니라 갱신되는 API 문서다(현재 사이드바에 DeepSeek-V4-Pro 2026/08/13 등 후속 공지가 올라와 있다). 원고에서 '首次'를 한국어로 옮길 때 반드시 '개발사 표현'임을 문장 안에 남길 것 — 따옴표 없이 서술하면 검증되지 않은 최초 주장이 된다."
+    },
+    {
+     "id": "f-H1-013",
+     "refuted": false,
+     "reason": "같은 공지 페이지 'API 支持' 절에서 \"在新的价格政策下，开发者调用 DeepSeek API 的成本将降低 50% 以上。\" 를 축자 일치로 확인했다. 앞 문장 \"得益于新模型服务成本的大幅降低，官方 API 价格也相应下调\" 도 아키텍처 변경과 가격 인하를 잇는 카드의 취지를 뒷받침한다.",
+     "corrected_value": "",
+     "residual_risk": "시점 위험이 크다. 같은 페이지 사이드바에 DeepSeek-V4 예약판·V4-Pro(2026/08/13)·V4-Flash-Vision-Exp(2026/08/21) 공지가 이미 올라와 있어 2025-09-29 가격 정책은 현행이 아닐 가능성이 높다. 원고에서는 반드시 '2025년 9월 29일 발표 시점'을 문장 안에 박아 넣고 현재형('싸다')으로 쓰지 말 것. 인하율이지 절대 단가가 아니라는 제한도 유지."
+    },
+    {
+     "id": "f-H1-014",
+     "refuted": false,
+     "reason": "arxiv.org/html/2412.19437v1 전문을 받아 3.3.2절에서 인용문 전체를 축자 일치로 확인했다(구두점·괄호·'1x128'/'128x128' 표기까지 동일). is_china_specific 을 partly 로 두고 선행 연구 카드(f-H1-016)와 묶어 둔 판단도 정확하다.",
+     "corrected_value": "",
+     "residual_risk": "같은 논문이 곧이어 \"these activations will be converted from an 1x128 quantization tile to an 128x1 tile in the backward pass\" 라고 적는다. 즉 1x128 은 순전파 기준이고 역전파에서는 128x1 로 바뀐다. '활성값은 항상 1x128'로 단정하면 부정확하므로 원고에 '순전파 기준'을 넣을 것."
+    },
+    {
+     "id": "f-H1-015",
+     "refuted": true,
+     "reason": "인용문 자체는 v1 전문과 축자 일치한다. 그러나 바로 앞 문장이 측정 조건을 규정하는데 카드가 그것을 빠뜨렸다 — \"We validate the proposed FP8 mixed precision framework on two model scales similar to DeepSeek-V2-Lite and DeepSeek-V2, training for approximately 1 trillion tokens (see more details in Appendix B.1). Notably, compared with the BF16 baseline, the relative loss error ... below 0.25%\". 부록 B.1 은 그 두 규모를 '약 16B 총 파라미터/1.33T 토큰', '약 230B 총 파라미터/0.9T 토큰'으로 명시한다. 즉 0.25% 는 DeepSeek-V3 본 학습(671B/14.8T)에서 측정된 값이 아니라 소규모 대조 실험값이다. claim 이 'DeepSeek-V3 는 FP8 학습 모델의 상대 손실 오차가…'로 시작하면 671B 본 학습 수치로 읽히므로 측정 조건이 어긋난 서술이 된다.",
+     "corrected_value": "claim 을 'DeepSeek-V3 기술 리포트는 FP8 혼합정밀도 프레임워크를 약 16B(1.33T 토큰)·약 230B(0.9T 토큰) 두 규모에서 BF16 기준선과 비교했고 상대 손실 오차가 일관되게 0.25% 미만이었다고 보고했다'로 고칠 것. value 도 'relative loss error < 0.25% vs BF16 (ablation at ~16B/1.33T and ~230B/0.9T, not the 671B run)' 로 조건을 넣을 것. 보강 근거는 같은 URL 내 부록 B.1 의 \"At the small scale, we train a baseline MoE model comprising approximately 16B total parameters on 1.33T tokens. At the large scale, we train a baseline MoE model comprising approximately 230B total parameters on around 0.9T tokens.\"",
+     "residual_risk": "조건을 바로잡아도 개발사 자체 측정이라는 점, 손실 오차이지 벤치마크 점수 차이가 아니라는 점은 남는다. 앤트 Ling-1T 의 0.1% 수치와 나란히 놓는 순간 규모·토큰·측정 방식이 다른 값을 병치하게 되므로 표로 만들지 말 것."
+    },
+    {
+     "id": "f-H1-016",
+     "refuted": false,
+     "reason": "두 인용문 모두 arXiv 2209.05433 초록과 축자 일치하고 제출일 2022-09-12(v1)도 맞다. claim 문장 자체에 소속 주장이 없어 저자 소속 미확인이 claim 을 무너뜨리지 않는다. DeepSeek 의 FP8 '최초 검증' 주장을 좁히는 반례 재료로서의 쓸모도 성립한다.",
+     "corrected_value": "entity 필드의 'NVIDIA' 단독 표기는 부정확하다. 저자 명단(Micikevicius, Burgess, Grisenthwaite, Heinecke, Dubey 등 15인)이 NVIDIA·Arm·Intel 에 걸쳐 있으므로 'NVIDIA·Arm·Intel 공동'으로 적거나 entity 를 비워 둘 것.",
+     "residual_risk": "반례로 쓸 때 조건을 흐리면 반대 방향의 과장이 된다. 이 논문의 175B 실험은 FP8 포맷의 유효성 검증이지 프론티어 모델 전체 사전학습을 FP8 로 돌린 사례가 아니며, 초록도 16비트 대비 '품질 일치'까지만 말한다. 'FP8 은 2022년에 이미 다 끝난 얘기'로 옮기면 틀린다."
+    },
+    {
+     "id": "f-H1-017",
+     "refuted": false,
+     "reason": "arxiv.org/html/2501.08313v1 전문에서 해당 문장을 확인했다. 원문 오타 'transformber' 가 실재하고, 링크 마크업 부분도 렌더링 텍스트로는 '( Qin et al., 2022a )' 로 note 의 설명과 일치한다. 7:1 이 MiniMax 의 선택값일 뿐 표준값이 아니라는 제한도 정확하다.",
+     "corrected_value": "",
+     "residual_risk": "같은 논문 앞 절에 오타 없는 동일 취지 문장이 따로 있다 — \"In the architecture, one transformer block with softmax attention follows every seven transnormer blocks (Qin et al., 2022a) with lightning attention.\" 오타 문장을 그대로 인용하면 독자가 오식으로 오해할 수 있으니 이쪽으로 교체하는 편이 낫다(80층은 원래 문장에만 있으므로 두 문장을 함께 인용). HTML v1 기준이라 판번호가 바뀌면 위치가 달라진다."
+    },
+    {
+     "id": "f-H1-018",
+     "refuted": false,
+     "reason": "arXiv 2403.19887 초록에 인용문이 축자 일치로 존재하고 제출일 2024-03-28(v1)도 맞다. 저자 명단(Opher Lieber, Barak Lenz 등)은 AI21 로 알려진 구성과 부합하고, MiniMax-01(2025-01-14)보다 앞선다는 시점 비교도 성립한다.",
+     "corrected_value": "",
+     "residual_risk": "소속은 abs 페이지에서 확인되지 않아 medium 유지가 타당하다(논문 PDF 표지에는 AI21 Labs 표기가 있다). 더 큰 위험은 다른 쪽이다 — Jamba 를 '하이브리드의 최초'로 격상하면 반례에 걸린다(H3·Mamba 계열 하이브리드 선행 연구가 더 있다). 이 카드는 '중국 랩 고유가 아니다'라는 반례로만 쓰고 최초 서술은 붙이지 말 것. 선형 성분이 Mamba 계열이라 구성 요소가 다르다는 note 의 단서는 반드시 원고에 남겨야 한다."
+    },
+    {
+     "id": "f-H1-019",
+     "refuted": false,
+     "reason": "두 인용문 모두 arXiv 2507.06457 초록과 축자 일치한다. published 2025-07-08 이 v1 제출일과 맞고, 현재 abs 는 v2(2026-06-24 개정)인데 v1 초록을 따로 받아 대조한 결과 두 문장 모두 v1 에도 동일하게 존재하므로 개정에 따른 문구 변동 위험도 해소됐다. 340M(20B 토큰)·1.3B(100B 토큰) 72개 모델을 직접 학습한 구성도 초록에서 확인된다.",
+     "corrected_value": "",
+     "residual_risk": "규모 외삽이 최대 약점이다. 수백 B 규모 모델의 비율 선택을 이 권고로 평가하면 근거를 넘어선다. '제3자'라는 표현도 조심할 것 — 저자 일부는 중국계 오픈소스 연구 그룹 소속이며, 여기서 제3자는 '비교 대상 모델의 개발사가 아니다'라는 뜻에 한정된다. MiniMax 7:1 이 권고 구간 밖이라는 대조를 쓸 때 '틀린 선택'으로 읽히지 않게 쓸 것(권고는 recall 기준이고 MiniMax 는 다른 목표를 최적화했다)."
+    },
+    {
+     "id": "f-H1-020",
+     "refuted": false,
+     "reason": "arXiv 2505.21411 초록에서 두 인용문을 모두 축자 일치로 확인했다. 제출일 2025-05-27(v1, v2 는 2025-05-28)도 맞고, 저자 구성(Yehui Tang, Kai Han, Yunhe Wang 등 화웨이 연구진)과 Pangu 브랜드로 보아 화웨이 귀속도 문제없다. 최초 주장이 없어 반례 위험도 낮다.",
+     "corrected_value": "",
+     "residual_risk": "개발사 자체 서술이며 '균형이 더 낫다'의 비교 기준선(어떤 MoE 라우팅과 비교했는지)이 초록에 없다. 라우팅 자유도 감소의 대가를 정량화한 수치가 없다는 note 의 지적을 원고에서도 유지할 것. DeepSeek 접근과의 대비는 해석이므로 '두 접근의 우열'로 쓰지 말 것."
+    },
+    {
+     "id": "f-H1-021",
+     "refuted": true,
+     "reason": "두 인용문은 abs 페이지 초록과 축자 일치하고 72B/16B 도 맞다. 그러나 카드가 붙인 측정 조건이 원문과 어긋난다. 논문 HTML(arxiv.org/html/2505.21411v2)의 같은 문장은 \"...improved to 1528 tokens/s per card by speculative decoding on Ascend 800I A2\" 로 하드웨어를 명시한다. 본문은 더 분명하다 — \"For high concurrency scenarios with hundreds of batch size, meeting a typical 100 ms latency constraint, Pangu Pro MoE achieves an average output throughput of 1148 tokens/s per card, outperforming 72B Dense and 32B Dense by 97% and 18%\", 그리고 1528 은 \"when incorporating multi-token prediction (MTP)\" 조건이다. 초록에서 300I Duo 가 나오는 대목은 비용 대비 성능 문장이지 처리량 수치가 아니다. 따라서 note 의 'Ascend 300I Duo 기준으로 서술된 값'은 오류이고, '배치 크기·시퀀스 길이 조건이 특정되지 않는다'는 서술도 본문에 조건이 있으므로 사실과 다르다. 잘못된 조건이 붙은 수치는 그대로 페이지에 실릴 위험이 크다.",
+     "corrected_value": "note 를 다음으로 교체할 것 — '1148 tokens/s per card 는 Ascend 800I A2 에서 수백 배치의 고동시성·100ms 지연 제약 조건 하 평균 출력 처리량이며, 같은 조건에서 72B/32B 밀집 모델 대비 각각 97%·18% 높다고 보고했다. 1528 tokens/s per card 는 멀티 토큰 예측(MTP) 기반 추측 디코딩을 얹었을 때의 값이다. Ascend 300I Duo 는 비용 대비 성능 문단에 등장하는 별개 하드웨어다. 모두 개발사 자체 측정이다.' 근거는 https://arxiv.org/html/2505.21411v2 본문과 Table 6.",
+     "residual_risk": "abs 페이지 초록('speculative acceleration')과 논문 HTML 초록('speculative decoding on Ascend 800I A2')의 문구가 서로 다르다. 어느 쪽을 인용하든 출처 URL 과 문구를 짝지어 둘 것. 비교 대상 32B·72B 밀집 모델의 이름이 없다는 지적은 유효하며, GLM-Z1-32B·Qwen3-32B 비교는 개발사 발표이므로 중립 수치로 쓰지 말 것."
+    },
+    {
+     "id": "f-H1-022",
+     "refuted": false,
+     "reason": "arXiv 2505.21411 초록에서 \"The configuration of Pangu Pro MoE is optimized for Ascend 300I Duo and 800I A2 through extensive system simulation studies.\" 를 축자 일치로 확인했다. claim 이 초록 서술 범위를 넘지 않고, 인과(수출 통제 → MoGE)를 단정하지 말라는 note 의 자기 제한도 정확하다.",
+     "corrected_value": "",
+     "residual_risk": "이 카드는 '발전 요인'과 '기술 차별성'을 잇는 고리로 쓰기 쉬운 만큼 인과 과장의 유혹이 가장 크다. 초록은 '아센드에 맞춰 최적화했다'까지만 말하고 그 이유는 말하지 않는다. 원고에서 '엔비디아를 못 써서 아키텍처를 바꿨다'로 옮기면 이 근거를 넘어선다. 수출 통제 맥락은 별도 factor 카드로 받쳐야 한다."
+    }
+   ]
+  },
+  {
+   "axis": "H3-license",
+   "verdicts": [
+    {
+     "id": "f-H3-001",
+     "refuted": false,
+     "reason": "HF README(deepseek-ai/DeepSeek-V3/raw/main/README.md) 322-323행 '## 7. License' 절에서 인용문이 한 글자도 다르지 않게 확인됨. HF API createdAt=2024-12-25T12:52:23Z 로 published 일치. LICENSE-MODEL 원문 첫 3줄이 'DEEPSEEK LICENSE AGREEMENT / Version 1.0, 23 October 2023'이므로 value의 버전·날짜도 정확.",
+     "corrected_value": "",
+     "residual_risk": "note의 '원래 V2용으로 제정됨'은 틀렸다. 동일한 v1.0(2023-10-23) 문서가 deepseek-ai/DeepSeek-LLM 저장소 LICENSE-MODEL에도 그대로 있어(직접 확인) V2(2024-05)보다 반년 앞선 DeepSeek-LLM/Coder 시절 제정본이다 — 이 note를 그대로 웹페이지에 옮기면 안 된다. 또 모델 라이선스 §5+Attachment A에 용도 기반 금지 목록이 있어 '무조건 상업 허용'은 아니다."
+    },
+    {
+     "id": "f-H3-002",
+     "refuted": false,
+     "reason": "raw.githubusercontent.com/deepseek-ai/DeepSeek-V3/main/LICENSE-MODEL 26행과 축자 일치(원문은 곧은 따옴표, 카드는 굽은 따옴표 — 활자 차이뿐 어휘·어순 동일). gh api 로 LICENSE-MODEL 커밋일 2024-12-26T11:01:57Z 확인, published 일치. note의 §4 재배포·SaaS 호스팅 문구(44행)와 §14 준거법·항저우 전속관할(71행)도 원문 확인.",
+     "corrected_value": "",
+     "residual_risk": "'증류 허용'이 무조건은 아니다. §4.a는 파생물 재배포 시 §5 용도 기반 제한(Attachment A)을 하위 계약에 강제 삽입하도록 요구하므로 MIT식 자유 재라이선스는 불가능하다. 서술 시 '증류·파생 허용, 단 용도 제한 조항 승계 의무'로 함께 적어야 한다."
+    },
+    {
+     "id": "f-H3-003",
+     "refuted": false,
+     "reason": "HF README 217-219행에서 인용문 두 문장 모두 축자 일치(원문은 뒤에 'Please note that:'이 이어지지만 인용은 문장 경계에서 끊겨 왜곡 없음). createdAt=2025-01-20T03:46:07Z 로 published 일치. Distill-Qwen 4종의 Apache 2.0 승계도 220행에서 확인.",
+     "corrected_value": "",
+     "residual_risk": "claim의 '라이선스 조항에 직접 기술'은 부정확하다. github.com/deepseek-ai/DeepSeek-R1/blob/main/LICENSE 원문을 직접 받아 보면 표준 MIT 전문뿐이고 commercial·distillation 언급이 없다. 상업·증류 허용 문장은 '모델 카드 License 절의 공식 서술'이므로 원고에서는 그렇게 표현해야 한다."
+    },
+    {
+     "id": "f-H3-004",
+     "refuted": false,
+     "reason": "HF README 140행 'This repository and the model weights are licensed under the [MIT License](LICENSE).' 축자 일치. YAML 2행 license: mit, HF 태그 license:mit, createdAt=2025-09-29T06:07:26Z 로 published 일치.",
+     "corrected_value": "",
+     "residual_risk": "V3.2-Exp는 실험판이며 후속 정식판의 라이선스는 이 카드로 담보되지 않는다."
+    },
+    {
+     "id": "f-H3-005",
+     "refuted": false,
+     "reason": "LICENSE 전문 15줄을 직접 내려받아 대조: 제목이 실제로 'Qwen3.8-Max License'이고 인용한 permission 문단이 축자 일치(따옴표 활자만 차이). 'territory'·'European Union'·국가명 배제 문구가 파일 어디에도 없음을 전문으로 확인. HF createdAt=2026-08-08T01:50:52Z, cardData license_name='qwen3.8-max' 로 published·명칭 일치.",
+     "corrected_value": "",
+     "residual_risk": "모델명 표기 주의 — 이 라이선스가 붙은 공개 가중치 저장소는 Qwen/Qwen3.8-2.4T-A95B이고, README 21행은 'Qwen3.8-Max is the official version based on Qwen3.8-2.4T-A95B with more features'라며 Qwen Cloud 서비스판으로 구분한다. model 필드를 'Qwen3.8-Max'로 두면 API 전용 모델 가중치가 공개된 것처럼 읽힌다. 또 §2(MaaS·AI Work Assistant 12개월 매출 5천만 달러 초과 시 별도 계약)가 있어 '지역 제한 없음'이 '조건 없음'은 아니다."
+    },
+    {
+     "id": "f-H3-006",
+     "refuted": false,
+     "reason": "huggingface.co/moonshotai/Kimi-K2-Instruct/raw/main/LICENSE 전문 대조: 제목 'Modified MIT License', 표준 MIT 3문단 뒤에 'Our only modification part is that...' 한 문단만 추가돼 있고 인용문이 축자 일치. 파생·증류 제한 조항이 파일 내에 없음을 전문 확인. createdAt=2025-07-11T00:55:12Z 로 published 일치.",
+     "corrected_value": "",
+     "residual_risk": "Kimi-K2-Instruct 저장소의 현재 LICENSE 기준이다. 후속 저장소(K2-Instruct-0905, K2-Thinking 등)가 다른 문안을 쓸 가능성은 별도 확인이 필요하고, K3에서는 MaaS 매출 조항이 추가돼 '수정 하나뿐' 구조가 깨진다."
+    },
+    {
+     "id": "f-H3-007",
+     "refuted": false,
+     "reason": "huggingface.co/moonshotai/Kimi-K3/raw/main/LICENSE §3과 축자 일치(따옴표 활자만 차이). createdAt=2026-06-13T06:42:57Z 로 published 일치, cardData license_name='kimi-k3'. note가 말한 §2(MaaS 12개월 누적 2천만 달러 → 별도 계약)와 §4(내부 사용·공식 제품/인증 파트너 경유 예외)도 원문에서 확인.",
+     "corrected_value": "",
+     "residual_risk": "저장소 lastModified가 2026-08-20으로 최근이라 LICENSE 문안이 다시 갱신될 여지가 있다. 게시 직전 재확인 권장."
+    },
+    {
+     "id": "f-H3-008",
+     "refuted": false,
+     "reason": "huggingface.co/zai-org/GLM-4.5/raw/main/README.md 31행과 축자 일치. YAML 6행 license: mit, HF 태그 license:mit, createdAt=2025-07-20T03:25:36Z 로 published 일치.",
+     "corrected_value": "",
+     "residual_risk": "'MIT'는 모델 카드 서술 + YAML/HF 태그 교차 확인이고, 저장소 LICENSE 파일 원문까지 대조하진 않았다."
+    },
+    {
+     "id": "f-H3-009",
+     "refuted": false,
+     "reason": "huggingface.co/zai-org/GLM-5.2/raw/main/README.md 36행 '- **Pure Open**: An MIT open-source license — no regional limits, technical access without borders' 축자 일치. YAML license: mit, createdAt=2026-06-16T07:39:20Z 로 published 일치.",
+     "corrected_value": "",
+     "residual_risk": "note가 스스로 밝힌 대로 'no regional limits'는 조문이 아닌 모델 카드의 자기소개 문구다. Hunyuan·openPangu의 실제 조문상 지역 배제와 나란히 놓을 때는 '조문 vs 홍보 문구'라는 성격 차이를 명시해야 한다. LICENSE 파일 전문은 미대조."
+    },
+    {
+     "id": "f-H3-010",
+     "refuted": false,
+     "reason": "raw.githubusercontent.com/MiniMax-AI/MiniMax-M2/main/LICENSE 말미와 축자 일치(줄바꿈 위치만 다름). HF API로 cardData가 license: other / license_name: modified-mit / license_link=해당 GitHub LICENSE 임을 확인. gh api 결과 LICENSE 최종 커밋일 2025-11-13T07:56:04Z 로 published도 근거 있음.",
+     "corrected_value": "",
+     "residual_risk": "시점 함정 있음. 커밋 diff를 직접 확인한 결과 LICENSE는 초기 커밋(2025-10-25) Apache-2.0 → 2025-10-27 순수 MIT → 2025-11-13 커밋에서야 ARR 3천만 달러 UI 표기 조항이 추가됐다. 즉 M2 공개 시점에는 수정 조항이 없었으므로 '출시부터 modified-MIT'로 쓰면 틀린다. HF 저장소 createdAt은 2025-10-22."
+    },
+    {
+     "id": "f-H3-011",
+     "refuted": true,
+     "reason": "인용문 자체는 LICENSE 12행과 축자 일치하나(끝의 'For clarity, Outputs by themselves are not deemed Model Derivatives.'를 말없이 잘라냄), claim의 '허용 범위에 넣는다'는 같은 라이선스의 두 조항을 빠뜨려 오독을 만든다. §2는 'We grant You, for the Territory only ... create derivative works of (including Model Derivatives)'로 지역 한정 부여이고, §5(b)는 'You must not use the Tencent Hunyuan Works or any Output or results of the Tencent Hunyuan Works to improve any other AI model (other than Tencent Hunyuan or Model Derivatives thereof)'로 명시 금지한다. 정의 조항만 떼어 '증류 허용'이라 쓰면 DeepSeek의 무조건 허용과 같은 층위로 읽히고, 한국 독자에게는 Territory 밖이라 그 허용 자체가 성립하지 않는다는 사실이 가려진다.",
+     "corrected_value": "Model Derivatives 정의에 distillation 포함 — 단 §2 권리부여는 Territory(EU·영국·한국 제외) 한정, §5(b)는 Hunyuan 산출물로 '다른 AI 모델을 개선'하는 행위 금지(Hunyuan 및 그 Model Derivatives는 예외). 근거: raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/LICENSE 21행(§2), 33행(§5(b)), 12행(정의)",
+     "residual_risk": "재제출 시 §2·§5(b) 인용을 추가하면 통과 가능. '텐센트 공통 약관'이라는 교차 확인 주장 자체는 서두 예고문·Territory 정의 일치로 타당하다."
+    },
+    {
+     "id": "f-H3-012",
+     "refuted": false,
+     "reason": "LICENSE 34행 §5(c)와 축자 일치. Territory 정의는 17행 §1(l) 'the worldwide territory, excluding the territory of the European Union, United Kingdom and South Korea'로 note와 일치하고 3행 서두 예고문도 동일 3개 지역을 배제한다. 2행 'Tencent Hunyuan A13B Release Date: June 27, 2025'로 published 일치.",
+     "corrected_value": "",
+     "residual_risk": "note에 적힌 Hunyuan-Large·Hy3의 Apache 2.0 여부는 이번 축에서 대조하지 않았다. 한국 배제는 조문상 사실이나 실제 법적 효력·집행 가능성 해석까지 담보하지는 않으므로 원고에서 법률 조언처럼 단정하지 말 것."
+    },
+    {
+     "id": "f-H3-013",
+     "refuted": false,
+     "reason": "LICENSE 30행 §4 ADDITIONAL COMMERCIAL TERMS 와 축자 일치. 'on the Tencent Hunyuan version release date', 'in the preceding calendar month', 'in its sole discretion'까지 원문 그대로다.",
+     "corrected_value": "",
+     "residual_risk": "Hunyuan-A13B 문안 기준이며 모델별로 'version release date' 표기가 달라 기준일이 바뀐다."
+    },
+    {
+     "id": "f-H3-014",
+     "refuted": false,
+     "reason": "huggingface.co/openpangu/openPangu-Ultra-MoE-718B-V1.1/raw/main/LICENSE (HTTP 200) 전문을 받아 §3과 축자 일치 확인. 문서 제목도 'OPENPANGU MODEL LICENSE AGREEMENT VERSION 1.0'로 claim과 일치. HF createdAt=2026-03-30T06:12:59Z 로 published 일치. 전문에 한국·영국 등 다른 국가 배제 문구는 없고 EU만 명시된다.",
+     "corrected_value": "",
+     "residual_risk": "note가 밝힌 대로 openPangu-2.0의 VERSION 2.0 약관은 미대조다. '화웨이는 EU 배제'로 브랜드 전체를 일반화하지 말고 V1.1/VERSION 1.0 한정으로 써야 한다."
+    },
+    {
+     "id": "f-H3-015",
+     "refuted": false,
+     "reason": "같은 LICENSE 파일 §2와 축자 일치('(except as stated in Section 3)' 포함). 전문 검색 결과 'commercial'·'monthly active'·'revenue' 단어가 한 번도 나오지 않아 상업 금지 조항 및 MAU/매출 임계값 부재 주장도 원문으로 확인.",
+     "corrected_value": "",
+     "residual_risk": "부재 증명이라 문안 개정에 취약하다. 또 §7은 '§3 위반 등'에 대한 면책·배상 의무를 이용자에게 지우고 감독당국까지 third party에 포함시키므로, EU 배제를 단순 선언이 아닌 배상 리스크와 연결된 조항으로 서술하는 편이 정확하다."
+    },
+    {
+     "id": "f-H3-021",
+     "refuted": false,
+     "reason": "openPangu LICENSE §4.2와 축자 일치('(including another AI model)' 괄호, 두 가지 표기 의무 문구, 적용 매체 열거까지 원문 그대로). 조 번호 4.2도 일치.",
+     "corrected_value": "",
+     "residual_risk": "§4.1(라이선스 사본·저작권 고지 유지)을 함께 지켜야 재배포 요건이 완성된다. §6에 따라 상표 사용은 §4.2 준수 목적 외에는 허용되지 않는다."
+    },
+    {
+     "id": "f-H3-016",
+     "refuted": false,
+     "reason": "huggingface.co/inclusionAI/Ring-1T/raw/main/README.md 236행과 축자 일치. YAML 3행 license: mit, createdAt=2025-10-10T16:39:04Z 로 published 일치. README가 가리키는 github.com/inclusionAI/Ring-V2 LICENSE도 직접 받아 'MIT License / Copyright (c) 2025 inclusionAI' 확인.",
+     "corrected_value": "",
+     "residual_risk": "README 문장은 '코드 저장소' 한정 표현이고 가중치 라이선스는 YAML 태그(license: mit)로만 뒷받침된다. 원고에서 '가중치까지 MIT'로 확장하려면 별도 근거가 필요하다."
+    },
+    {
+     "id": "f-H3-017",
+     "refuted": false,
+     "reason": "huggingface.co/internlm/internlm3-8b-instruct/raw/main/README.md 440-442행 '## Open Source License / Code and model weights are licensed under Apache-2.0.'와 축자 일치(끝 공백만 차이). YAML 2행 license: apache-2.0, createdAt=2025-01-13T12:25:43Z 로 published 일치.",
+     "corrected_value": "",
+     "residual_risk": "InternLM 계열 전체가 Apache-2.0인지는 이 카드로 담보되지 않는다(InternLM2는 과거 별도 상용 신청 절차를 둔 이력이 있어 세대별 확인 필요)."
+    },
+    {
+     "id": "f-H3-018",
+     "refuted": true,
+     "reason": "인용 URL을 실제로 받아(HTTP 200, 6쪽) pdftotext로 변환해 전문을 읽은 결과 문서 전체가 중국어다. 제목은 'Baichuan 2 模型社区许可协议'이고 카드가 인용한 영문 문장은 이 파일 어디에도 없다('does not include Commercial Use' 검색 0건). 인용문은 같은 저장소의 다른 파일 'Community License for Baichuan 2 Model.pdf' §2 60-62행에 있다. quote와 source URL이 불일치이고, note의 '이 PDF를 pdftotext로 변환해 원문을 직접 확인했다'도 사실과 다르다.",
+     "corrected_value": "주장 내용 자체는 유효. 출처를 https://huggingface.co/baichuan-inc/Baichuan2-7B-Base/resolve/main/Community%20License%20for%20Baichuan%202%20Model.pdf 로 교체할 것(§2 'License and Restrictions' 60-62행에 인용문 축자 존재). 중문본을 쓰려면 인용문을 '许可方特此授予您一个非排他性、全球性、不可转让、不可再许可、可撤销、免版税的版权许可。您可以出于非商业用途使用此许可。'로 교체할 것.",
+     "residual_risk": "파일명이 저장소마다 다르다 — 7B-Base는 'Community License for Baichuan 2 Model.pdf'(공백 있음), 13B-Chat은 'Community License for Baichuan2 Model.pdf'. note의 제목은 13B-Chat 쪽이다. URL 인코딩을 정확히 맞출 것."
+    },
+    {
+     "id": "f-H3-022",
+     "refuted": true,
+     "reason": "f-H3-018과 동일 사유. 인용한 URL의 PDF는 중문본이어서 영문 인용문('you shall register in advance with the Licensor and obtain written authorization...')이 그 파일에 존재하지 않는다. 해당 문장은 같은 저장소의 'Community License for Baichuan 2 Model.pdf' 70-73행에 축자로 있음을 확인했다. 즉 내용은 맞지만 출처 지정이 틀렸다.",
+     "corrected_value": "출처를 https://huggingface.co/baichuan-inc/Baichuan2-7B-Base/resolve/main/Community%20License%20for%20Baichuan%202%20Model.pdf (§2 제한조항 (2)) 로 교체. 중문본 대응 문구는 '如果您计划将 Baichuan 2 模型及模型衍生品用作商业用途，应当按照本协议附则提供的联络方式，事先向许可方登记并获得许可方的书面授权。'(중문 PDF 2쪽).",
+     "residual_risk": "중문 PDF 附则(5쪽)에서 신청 접수 메일 opensource@baichuan-inc.com 와 제출 서류 목록을 확인했으므로 '사전 등록·서면 승인' 자체는 두 언어본 모두에서 뒷받침된다. URL만 고쳐 재제출하면 통과 가능."
+    },
+    {
+     "id": "f-H3-019",
+     "refuted": false,
+     "reason": "raw.githubusercontent.com/baichuan-inc/Baichuan2/main/README.md 620-623행과 축자 일치(세 조건 문구·DAU 100만 수치 동일). gh api 로 README.md 최종 커밋일 2024-10-23T02:15:05Z 확인, published 일치. 625행의 신청 메일·심사 후 상용 허가 부여 절차도 원문에서 확인. 영문 PDF 신청서(253·258행)에 DAU 기입란만 있고 수치 기준은 없다는 note의 대조도 사실이다.",
+     "corrected_value": "",
+     "residual_risk": "Baichuan2는 2023년 모델이고 저장소가 2024-10 이후 갱신되지 않아, 백천이 이 절차를 현재도 운영하는지는 문서로 확인되지 않는다. 현재형 서술보다 '해당 라이선스 기준'이라는 시점 표시가 안전하다."
+    },
+    {
+     "id": "f-H3-020",
+     "refuted": false,
+     "reason": "raw.githubusercontent.com/01-ai/Yi/main/README.md 1367행 'Who can use Yi?' 절에서 인용문 축자 일치. gh api 로 README 최종 커밋 2024-11-27T09:06:47Z 확인, published 일치. note의 MODEL_LICENSE_AGREEMENT.txt 주장도 직접 검증했다 — 해당 파일(HTTP 200)은 현재 Apache License 2.0 전문이다.",
+     "corrected_value": "",
+     "residual_risk": "'별도 등록 없이'는 README에 그 표현으로 나오지 않는다(200행에 2023-11-23자 커뮤니티 라이선스 v2.1 갱신 공지가 아직 남아 있고, 377행 'No registration is required.'는 다른 맥락의 문장). 근거를 'README가 명시'가 아니라 'Apache 2.0이므로 등록 불필요'로 바꿔 쓰는 편이 정확하다. 커스텀 라이선스가 Apache 2.0으로 바뀐 시점은 여전히 미확인."
+    }
+   ]
+  }
+ ],
+ "pass": 37,
+ "fail": 7,
+ "dropped": 3
+}

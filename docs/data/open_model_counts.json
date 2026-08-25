@@ -1,0 +1,28 @@
+{
+  "chart_id": "ch-open-counts",
+  "title": "공개(오픈) 모델 수 — 2022년과 2025년",
+  "source": "Epoch AI 집계를 USCC 보고서(2026-03-23)가 인용, 2026-08-25 조회",
+  "as_of": "2026-08-25",
+  "fact_ids": ["f-D-factors-015", "f-D-factors-016", "f-D-factors-017"],
+  "series": [
+    {
+      "name": "중국",
+      "kind": "cn",
+      "points": { "2022": 32, "2025": 337 },
+      "fact_id": "f-D-factors-015"
+    },
+    {
+      "name": "미국",
+      "kind": "us",
+      "points": { "2022": 213, "2025": 622 },
+      "fact_id": "f-D-factors-016"
+    }
+  ],
+  "axis_label": "공개 모델 수(개)",
+  "caption_extra": {
+    "cn_gov_count": 1509,
+    "note": "중국 국무원 신문판공실은 2025년 7월 브리핑에서 1,509개라고 발표했다. 집계 기준이 공개되지 않아 337개와 나란히 놓을 수 없는 값이다.",
+    "fact_id": "f-D-factors-017"
+  },
+  "caption": "증가율은 중국이 높지만 절대 수는 여전히 미국이 많다. Epoch AI 집계를 USCC 보고서가 인용한 값이며, Epoch 원본에서 국가별 오픈웨이트 분해값은 직접 확인하지 못했다."
+}

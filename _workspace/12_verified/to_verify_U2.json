@@ -1,0 +1,1054 @@
+{
+ "axis": "U2",
+ "cards": [
+  {
+   "id": "f-A-open-053",
+   "claim": "GLM-4.5 기술보고서는 2025년 8월 8일 arXiv 에 게시되었다",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-4.5",
+   "value": "2025-08-08",
+   "unit": "date",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2508.06471",
+     "tier": "A",
+     "published": "2025-08-08"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-054",
+   "claim": "GLM-5 는 총 744B, 활성 40B 파라미터의 MoE 모델로, GLM-4.5 대비 약 2배 규모다",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5",
+   "value": "744B total / 40B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/GLM-5",
+     "tier": "A",
+     "quote": "744B parameters (40B active)"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-058",
+   "claim": "GLM-5.2 는 총 753B 파라미터이며, IndexShare 기법으로 매 4개 희소 어텐션 레이어마다 동일 인덱서를 재사용해 100만 토큰 컨텍스트에서 토큰당 FLOPs 를 2.9배 줄였다고 발표했다",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5.2",
+   "value": "753B total; IndexShare reduces per-token FLOPs 2.9x at 1M context",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/GLM-5.2",
+     "tier": "A",
+     "quote": "IndexShare, which reuses the same indexer across every four sparse attention layers, reducing per-token FLOPs by 2.9× at a 1M context length"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "활성 파라미터 수는 모델카드에 명시되어 있지 않음(공식 수치 미공개). 개발사 발표 기준 효율 수치",
+   "axis": "A-open",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-059",
+   "claim": "GLM-5.2 는 최대 100만(1M) 토큰 컨텍스트를 안정적으로 지원한다",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5.2",
+   "value": "1M",
+   "unit": "tokens",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/GLM-5.2",
+     "tier": "A",
+     "quote": "A solid 1M-token context that stably sustains long-horizon work"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "직전 버전 GLM-5.1 대비 컨텍스트가 확장된 것으로 보도됨(정확한 5.1 수치는 확인 못함)",
+   "axis": "A-open",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-062",
+   "claim": "GLM-5.3 API 가격은 100만 토큰당 입력 $1.4/출력 $4.4로 GLM-5.2 와 동일하다",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5.3",
+   "value": "$1.4 in / $4.4 out",
+   "unit": "USD per 1M tokens",
+   "sources": [
+    {
+     "url": "https://docs.z.ai/guides/overview/pricing",
+     "tier": "A",
+     "quote": "GLM-5.3 | $1.4 | $4.4 | $0.26"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "캐시 입력 $0.26/1M. 공식 문서 기준",
+   "axis": "A-open",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-064",
+   "claim": "MiniMax-M1(80k 변형)은 총 456B, 활성 45.9B 파라미터이며 네이티브 100만 토큰 컨텍스트를 지원한다",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M1-80k",
+   "aliases": [
+    "稀宇科技 MiniMax-M1"
+   ],
+   "value": "456B total / 45.9B active; 1M native context",
+   "unit": "parameters / tokens",
+   "sources": [
+    {
+     "url": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k",
+     "tier": "A",
+     "quote": "456 billion parameters with 45.9 billion parameters activated per token",
+     "quote2": "natively supports a context length of 1 million tokens"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-066",
+   "claim": "MiniMax-M1 기술보고서는 2025년 6월 16일 arXiv 에 게시되었다",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M1-80k",
+   "value": "2025-06-16",
+   "unit": "date",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2506.13585",
+     "tier": "A",
+     "published": "2025-06-16"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-067",
+   "claim": "MiniMax-M2 는 총 230B, 활성 10B 파라미터이며 modified-mit 라이선스로 공개되었다",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M2",
+   "value": "230B total / 10B active; modified-mit",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2",
+     "tier": "A",
+     "quote": "230 billion total parameters with 10 billion active parameters"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-070",
+   "claim": "MiniMax-M3 는 약 428B 총 파라미터, 약 23B 활성 파라미터의 네이티브 멀티모달(텍스트·이미지·비디오 입력) 모델이다",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M3",
+   "value": "~428B total / ~23B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+     "tier": "A",
+     "quote": "It has ~428B parameters and ~23B activated parameters."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-003",
+   "claim": "ByteDance Seed 1.6은 사전학습 단계에서 총 230B 파라미터, 활성 23B 파라미터의 희소 MoE 구조를 사용했다",
+   "category": "model",
+   "entity": "ByteDance Seed",
+   "model": "Seed 1.6",
+   "aliases": [
+    "Doubao-Seed-1.6"
+   ],
+   "value": "230B total / 23B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6",
+     "tier": "A",
+     "published": "",
+     "quote": "Seed 1.6 was pre-trained using 23B active parameters and 230B total parameters, utilizing a sparse Mixture of Experts (MoE) approach."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "ByteDance Seed 팀 공식 기술 블로그",
+   "axis": "B-bigtech",
+   "entity_raw": "ByteDance Seed",
+   "entity_zh": "字节跳动",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-004",
+   "claim": "ByteDance Seed 1.6은 장문 컨텍스트 학습을 통해 최대 시퀀스 길이를 32K에서 256K로 단계적으로 확장했다",
+   "category": "model",
+   "entity": "ByteDance Seed",
+   "model": "Seed 1.6",
+   "aliases": [],
+   "value": "32K -> 256K",
+   "unit": "context_length",
+   "sources": [
+    {
+     "url": "https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6",
+     "tier": "A",
+     "published": "",
+     "quote": "the model's maximum sequence length was progressively extended from 32K to 256K through long-context training"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "학습 확장 길이 기준이며 실사용 배포시 지원 길이와 다를 수 있음",
+   "axis": "B-bigtech",
+   "entity_raw": "ByteDance Seed",
+   "entity_zh": "字节跳动",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-011",
+   "claim": "Tencent-Hunyuan-Large(Hunyuan-MoE-A52B)는 총 389B 파라미터, 활성 52B 파라미터이며 사전학습 모델은 최대 256K, 인스트럭트 모델은 최대 128K 텍스트 시퀀스를 지원한다",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "Hunyuan-Large",
+   "aliases": [
+    "Hunyuan-MoE-A52B"
+   ],
+   "value": "389B total / 52B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/tencent/Tencent-Hunyuan-Large",
+     "tier": "A",
+     "published": "",
+     "quote": "389 billion parameters; 52 billion active parameters; text sequences up to 256K (pretrain) / up to 128K (instruct)"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "모델카드 라이선스 필드는 'tencent-license'로 표기되어 Apache/MIT 등 표준 오픈소스 라이선스가 아닌 자체 라이선스임",
+   "axis": "B-bigtech",
+   "entity_raw": "Tencent",
+   "entity_zh": "腾讯混元",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-020",
+   "claim": "Huawei openPangu-2.0-Pro는 Ascend NPU 기반으로 학습된 MoE 언어모델로 총 파라미터 약 505B, 토큰당 활성 파라미터 약 18B, 컨텍스트 길이 512K를 지원한다",
+   "category": "model",
+   "entity": "Huawei",
+   "model": "openPangu-2.0-Pro",
+   "aliases": [
+    "盘古2.0 Pro"
+   ],
+   "value": "505B total / 18B active, 512K context",
+   "unit": "parameters_context",
+   "sources": [
+    {
+     "url": "https://huggingface.co/openpangu/openPangu-2.0-Pro",
+     "tier": "A",
+     "published": "",
+     "quote": "参数规模约 505B; 每 token 激活参数规模约 18B; 支持 512k 上下文长度; 基于昇腾 NPU 训练的大规模混合专家（MoE）语言模型"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "Ascend 910B NPU에서 전체 사전학습을 완료했다는 보도(Nvidia GPU 미사용)가 있으나 모델카드에서 'Nvidia 미사용'이라는 표현을 직접 확인하지는 못함",
+   "axis": "B-bigtech",
+   "entity_raw": "Huawei",
+   "entity_zh": "华为",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-021",
+   "claim": "Huawei openPangu-2.0-Flash는 총 파라미터 약 92B, 토큰당 활성 파라미터 약 6B이며 512K 컨텍스트를 지원한다",
+   "category": "model",
+   "entity": "Huawei",
+   "model": "openPangu-2.0-Flash",
+   "aliases": [
+    "盘古2.0 Flash"
+   ],
+   "value": "92B total / 6B active, 512K context",
+   "unit": "parameters_context",
+   "sources": [
+    {
+     "url": "https://huggingface.co/openpangu/openPangu-2.0-Flash",
+     "tier": "A",
+     "published": "",
+     "quote": "약 92B; 每 token 激活参数规模约 6B; 模型支持 512k 上下文长度"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "일부 2차 보도(KuCoin 등)에서 '9.2B' 또는 '50.5B'로 잘못 표기된 사례가 있어 HuggingFace 모델카드 원문 수치를 우선함",
+   "axis": "B-bigtech",
+   "entity_raw": "Huawei",
+   "entity_zh": "华为",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-022",
+   "claim": "openPangu 2.0 모델은 표준 Apache/MIT 라이선스가 아닌 자체 제정 'OPENPANGU MODEL LICENSE AGREEMENT VERSION 2.0'으로 공개된다",
+   "category": "model",
+   "entity": "Huawei",
+   "model": "openPangu-2.0",
+   "aliases": [],
+   "value": "OPENPANGU MODEL LICENSE AGREEMENT VERSION 2.0",
+   "unit": "license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/openpangu/openPangu-2.0-Pro",
+     "tier": "A",
+     "published": "",
+     "quote": "OPENPANGU MODEL LICENSE AGREEMENT VERSION 2.0 적용"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "3차 요약에서는 'MIT와 유사한 관대한 라이선스'라고 설명하나, 실제로는 표준 OSI 라이선스가 아닌 화웨이 자체 라이선스임을 구분해야 함",
+   "axis": "B-bigtech",
+   "entity_raw": "Huawei",
+   "entity_zh": "华为",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-031",
+   "claim": "Ling-2.6-1T는 총 1T 파라미터를 가지며 공식 배포 설정에서 262144(약 256K) 토큰 컨텍스트를 사용하고, 코드 저장소는 MIT 라이선스로 공개된다",
+   "category": "model",
+   "entity": "Ant Group",
+   "model": "Ling-2.6-1T",
+   "aliases": [],
+   "value": "1T params, 262144 context, MIT license",
+   "unit": "parameters_context_license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/inclusionAI/Ling-2.6-1T",
+     "tier": "A",
+     "published": "",
+     "quote": "1T params; --context-length 262144; This code repository is licensed under the MIT License"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "활성 파라미터 수는 모델카드에서 명시적으로 확인하지 못함. 관련 기술 리포트로 arXiv 2606.15079가 언급됨",
+   "axis": "B-bigtech",
+   "entity_raw": "Ant Group",
+   "entity_zh": "蚂蚁集团",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-042",
+   "claim": "Baichuan-M3-235B는 235B 파라미터 규모의 임상 문진(clinical inquiry) 특화 모델로 GitHub에 오픈소스 공개되어 있다",
+   "category": "model",
+   "entity": "Baichuan AI",
+   "model": "Baichuan-M3-235B",
+   "aliases": [],
+   "value": "235B parameters",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://github.com/baichuan-inc/Baichuan-M3-235B",
+     "tier": "A",
+     "published": "",
+     "quote": "Baichuan-M3 Modeling Clinical Inquiry for Reliable Medical Decision-Making"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "라이선스 상세 조건은 저장소 README를 추가로 확인해야 함(coverage_gaps 참고)",
+   "axis": "B-bigtech",
+   "entity_raw": "Baichuan AI",
+   "entity_zh": "百川智能",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-046",
+   "claim": "Shanghai AI Laboratory의 InternLM3-8B-Instruct는 4조 토큰만으로 학습되어 유사 규모 모델 대비 학습 비용을 75% 이상 절감했다고 공식 발표했다",
+   "category": "model",
+   "entity": "Shanghai AI Laboratory",
+   "model": "InternLM3-8B-Instruct",
+   "aliases": [
+    "书生·浦语3"
+   ],
+   "value": "4T tokens, 75%+ training cost saved",
+   "unit": "claim",
+   "sources": [
+    {
+     "url": "https://github.com/InternLM/InternLM",
+     "tier": "A",
+     "published": "",
+     "quote": "trained on only 4 trillion high-quality tokens, saving more than 75% of the training cost compared to other similar-scale LLMs"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "개발사 자체 발표 기준 비교 수치",
+   "axis": "B-bigtech",
+   "entity_raw": "Shanghai AI Laboratory",
+   "entity_zh": "上海人工智能实验室",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-058",
+   "claim": "RWKV-7 'Goose' 아키텍처를 다룬 논문 'RWKV-7 Goose with Expressive Dynamic State Evolution'은 2025년 3월 18일 공개되었다",
+   "category": "tech",
+   "entity": "RWKV",
+   "model": "RWKV-7",
+   "aliases": [],
+   "value": "2025-03-18",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://wiki.rwkv.com/basic/architecture.html",
+     "tier": "A",
+     "published": "2025-03-18",
+     "quote": "the paper on the RWKV-V7 architecture, \"RWKV-7 \\\"Goose\\\" with Expressive Dynamic State Evolution\", was officially released on March 18, 2025"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "차세대 RWKV-8(ROSA 메커니즘 도입 예정)은 2026년 8월 조사 시점 기준 정식 출시되지 않은 계획 단계로만 확인됨(coverage_gaps 참고)",
+   "axis": "B-bigtech",
+   "entity_raw": "RWKV / 元始智能",
+   "entity_zh": "元始智能",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-064",
+   "claim": "LongCat-2.0은 'LongCat Sparse Attention'이라는 자체 어텐션 메커니즘을 기반으로 네이티브 100만(1M) 토큰 컨텍스트를 지원한다",
+   "category": "tech",
+   "entity": "Meituan",
+   "model": "LongCat-2.0",
+   "aliases": [],
+   "value": "1,000,000 tokens native context",
+   "unit": "context_length",
+   "sources": [
+    {
+     "url": "https://www.marktechpost.com/2026/07/05/meituan-releases-longcat-2-0-a-1-6t-parameter-open-moe-model-with-native-1m-context-and-longcat-sparse-attention/",
+     "tier": "B",
+     "published": "2026-07-05",
+     "quote": "Meituan Releases LongCat-2.0: A 1.6T-Parameter Open MoE Model with Native 1M Context and LongCat Sparse Attention"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "B-bigtech",
+   "entity_raw": "Meituan",
+   "entity_zh": "美团",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-033",
+   "claim": "Step-Audio 2는 잠재 오디오 인코더(latent audio encoder)와 추론 중심 강화학습(RL)을 결합해 음성-투-음성 대화와 오디오 이해를 하나의 엔드투엔드 모델로 처리한다.",
+   "category": "tech",
+   "entity": "StepFun",
+   "model": "Step-Audio 2",
+   "value": "latent audio encoder + reasoning-centric RL, end-to-end",
+   "unit": "architecture",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2507.16632v1",
+     "tier": "A",
+     "published": "2025-07-23",
+     "quote": "By integrating a latent audio encoder and reasoning-centric reinforcement learning (RL), Step-Audio 2 achieves promising performance in automatic speech recognition (ASR) and audio understanding."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "StepFun",
+   "entity_zh": "阶跃星辰",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-035",
+   "claim": "Qwen3-Omni는 Thinker-Talker MoE 구조를 채택했으며, 콜드스타트(사전 맥락 없음) 스트리밍 합성에서 이론상 종단 간 첫 패킷 지연시간이 234ms라고 발표되었다.",
+   "category": "tech",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3-Omni",
+   "value": "234ms theoretical first-packet latency (cold start)",
+   "unit": "milliseconds",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2509.17765",
+     "tier": "A",
+     "published": "2025-09-22",
+     "quote": "In cold-start settings (no prior context), Qwen3-Omni achieves a theoretical end-to-end first-packet latency of 234 ms."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "개발사 자체 측정 수치.",
+   "axis": "C-multimodal",
+   "entity_raw": "Alibaba / Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-041",
+   "claim": "Qwen3-Coder-480B-A35B-Instruct는 총 480B 파라미터 중 160개 전문가에서 8개가 활성화되어 약 35B가 작동하며, 네이티브 컨텍스트 길이는 262,144토큰(256K)이고 YaRN으로 최대 100만 토큰까지 확장할 수 있다.",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3-Coder-480B-A35B-Instruct",
+   "value": "480B total / 35B active; 262144 native context, extendable to 1M via YaRN",
+   "unit": "parameters/context",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct",
+     "tier": "A",
+     "published": "2025",
+     "quote": ""
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "Alibaba / Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-042",
+   "claim": "Qwen3-Coder-480B-A35B-Instruct는 Apache 2.0 라이선스로 공개된다.",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3-Coder-480B-A35B-Instruct",
+   "value": "Apache 2.0",
+   "unit": "license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct",
+     "tier": "A",
+     "published": "2025",
+     "quote": ""
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "Alibaba / Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-043",
+   "claim": "Qwen3-Coder-30B-A3B-Instruct는 총 30.5B 파라미터 중 128개 전문가에서 8개가 활성화되어 약 3.3B가 작동하는 소형 MoE 코딩 모델이며, 네이티브 컨텍스트 길이는 262,144토큰이다.",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3-Coder-30B-A3B-Instruct",
+   "value": "30.5B total / 3.3B active; 262144 context",
+   "unit": "parameters/context",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "tier": "A",
+     "published": "2025",
+     "quote": ""
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "Alibaba / Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-052",
+   "claim": "DeepSeek-Coder-V2는 Lite(총 16B/활성 2.4B)와 본체(총 236B/활성 21B) 두 크기로 공개되며 최대 컨텍스트 길이는 128K 토큰이다.",
+   "category": "model",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-Coder-V2",
+   "aliases": [
+    "深度求索"
+   ],
+   "value": "Lite: 16B/2.4B ; base: 236B/21B ; 128K context",
+   "unit": "parameters/context",
+   "sources": [
+    {
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Instruct",
+     "tier": "A",
+     "published": "2024-06",
+     "quote": ""
+    },
+    {
+     "url": "https://arxiv.org/pdf/2406.11931",
+     "tier": "A",
+     "published": "2024-06",
+     "quote": ""
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "2024년 6월 출시 모델이나, 이 축의 코드 특화 시드 목록에 명시되어 있어 카드로 포함함.",
+   "axis": "C-multimodal",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-065",
+   "claim": "MiniCPM-V 4.5는 Apache 2.0 라이선스로 공개되며, 2025년 8월 26~27일 프레임워크 지원이 시작되었고 기술 리포트(arXiv 2509.18154)는 2025년 9월 게재되었다.",
+   "category": "model",
+   "entity": "ModelBest (MiniCPM)",
+   "model": "MiniCPM-V 4.5",
+   "value": "Apache 2.0; framework support 2025-08-26/27; tech report 2025-09",
+   "unit": "license/release_date",
+   "sources": [
+    {
+     "url": "https://huggingface.co/openbmb/MiniCPM-V-4_5",
+     "tier": "A",
+     "published": "2025-08",
+     "quote": ""
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "OpenBMB / 面壁智能",
+   "entity_zh": "面壁智能",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-020",
+   "claim": "DeepSeek 은 디스크 캐싱이 가능해진 이유로 DeepSeek-V2 의 MLA 구조가 KV 캐시 크기를 줄인 점을 들었다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "value": "MLA → smaller KV cache → disk-storable",
+   "sources": [
+    {
+     "url": "https://api-docs.deepseek.com/news/news0802/",
+     "tier": "A",
+     "published": "2024-08-02",
+     "quote": "enhances model performance while significantly reducing the size of the context KV cache, enabling efficient storage on low-cost disks"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "아키텍처 선택이 곧바로 과금 구조로 이어진 사례. 가격 경쟁 갈래와 기술 갈래를 잇는 고리다.",
+   "axis": "D-factors",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-024",
+   "claim": "DeepSeek 은 DSA 를 '출력 품질 영향을 최소화하면서 긴 컨텍스트 성능을 높이고 연산 비용을 줄이는' 기법으로 설명했다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3.2-Exp",
+   "sources": [
+    {
+     "url": "https://api-docs.deepseek.com/news/news250929/",
+     "tier": "A",
+     "published": "2025-09-29",
+     "quote": "DSA achieves fine-grained sparse attention with minimal impact on output quality — boosting long-context performance & reducing compute cost."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "가격 인하의 기술적 근거가 개발사 발표문 안에 명시된 드문 사례.",
+   "axis": "D-factors",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-025",
+   "claim": "DeepSeek-V4-Pro 는 DeepSeek-V3.2 대비 토큰당 추론 FLOPs 의 27%, KV 캐시의 10% 만 쓴다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V4-Pro",
+   "value": "27% FLOPs / 10% KV cache vs V3.2",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2606.19348",
+     "tier": "A",
+     "published": "2026-04-26",
+     "quote": "DeepSeek-V4-Pro requires only 27% of single-token inference FLOPs and 10% of KV cache compared with DeepSeek-V3.2"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준. 가격 인하가 마케팅이 아니라 단가 구조 변화에 기반한다는 정량 근거.",
+   "axis": "D-factors",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-038",
+   "claim": "DeepSeek 은 H800 의 대역폭 제약에 맞추려고 학습에서 텐서 병렬화를 쓰지 않았다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "value": "no tensor parallelism in training",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2505.09343",
+     "tier": "A",
+     "published": "2025-05-14",
+     "quote": "Tensor Parallelism is avoided during training due to its inefficiency under limited NVLink bandwidth."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "제약이 설계 선택을 바꾼 구체 사례. 추론에서는 지연 개선용으로 선택적으로 쓴다고 같은 문단에 적혀 있다.",
+   "axis": "D-factors",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-039",
+   "claim": "DeepSeek-V3 는 IB 트래픽을 줄이려고 토큰 하나를 최대 4개 노드까지만 라우팅하도록 제한했다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "≤4 nodes per token",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2412.19437",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "To effectively leverage the different bandwidths of IB and NVLink, we limit each token to be dispatched to at most 4 nodes, thereby reducing IB traffic."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "같은 논문이 NVLink 160GB/s, IB 50GB/s 로 클러스터 대역폭을 명시했다. 하드웨어 제약이 라우팅 알고리즘 설계로 직결된 사례.",
+   "axis": "D-factors",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-040",
+   "claim": "DeepSeek-V3 의 통신 전략은 GPU 스트리밍 멀티프로세서 20개만으로 IB·NVLink 대역폭을 다 쓰게 설계되었다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "20 SMs",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2412.19437",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "Overall, under such a communication strategy, only 20 SMs are sufficient to fully utilize the bandwidths of IB and NVLink."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "통신에 쓰는 연산 자원을 아껴 계산에 돌린 것. 제약 대응이 곧 효율 이득으로 이어진 경로.",
+   "axis": "D-factors",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-041",
+   "claim": "DeepSeek-V3 는 통신 커널을 위해 맞춤 PTX 명령어를 사용했다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "customized PTX instructions",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2412.19437",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "we employ customized PTX (Parallel Thread Execution) instructions"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "CUDA 상위 API 아래 계층까지 내려간 최적화. 다만 PTX 자체는 NVIDIA 가 공개한 중간 표현이라 중국 고유 기법은 아니다.",
+   "axis": "D-factors",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-043",
+   "claim": "DeepSeek-V3 는 FP8 혼합정밀 학습 프레임워크의 초대규모 모델 적용 가능성을 처음으로 검증했다고 주장했다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "FP8 mixed precision at extreme scale",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2412.19437",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "We design an FP8 mixed precision training framework and, for the first time, validate the feasibility and effectiveness of FP8 training on an extremely large-scale model."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "개발사 자체의 '최초' 주장. FP8 학습 연구 자체는 NVIDIA·Microsoft 등이 먼저 발표했으므로 '초대규모 공개 검증' 한정으로만 성립한다.",
+   "axis": "D-factors",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-053",
+   "claim": "GLM-5 는 화웨이 Ascend 등 중국산 칩 플랫폼 7종에 커널부터 추론 프레임워크까지 풀스택으로 적응되었다",
+   "category": "tech",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5",
+   "value": "7 domestic chip platforms",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2602.15763",
+     "tier": "A",
+     "published": "2026-02-17",
+     "quote": "we have successfully achieved full-stack adaptation for GLM-5 through close collaboration with seven mainstream Chinese chip platforms, including Huawei Ascend, Moore Threads, Hygon, Cambricon, Kunlunxin, MetaX, and Enflame."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "기술 리포트는 이 적응을 '배포(deployment)' 문제로 서술한다. 학습을 국산 칩으로 했다는 서술은 논문에 없다.",
+   "axis": "D-factors",
+   "entity_raw": "Zhipu / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-054",
+   "claim": "GLM-5 는 중국산 노드 한 대에서 해외 GPU 2노드 수준 성능을 내고 장문 시나리오 배포 비용을 50% 줄인다고 기술 리포트가 밝혔다",
+   "category": "tech",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5",
+   "value": "-50% deployment cost (long-sequence)",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2602.15763",
+     "tier": "A",
+     "published": "2026-02-17",
+     "quote": "GLM-5 on a single Chinese node achieves performance comparable to dual-GPU international clusters, while reducing deployment costs in long-sequence scenarios by 50%."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준. 750B 모델을 Atlas 800T A3 한 대에 올리기 위해 MoE 전문가를 W4A8(INT4)로 양자화했다고 같은 절에 적혀 있다.",
+   "axis": "D-factors",
+   "entity_raw": "Zhipu / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-D-factors-070",
+   "claim": "Kimi K2 는 같은 토큰을 반복 학습하는 대신 재서술 파이프라인으로 토큰 효용을 높였다",
+   "category": "tech",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2",
+   "value": "rephrasing pipeline",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2507.20534",
+     "tier": "A",
+     "published": "2025-07-28",
+     "quote": "A naive approach to increasing token utility is through repeated exposure to the same tokens, which can lead to overfitting and reduced generalization."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "지식·수학 도메인용 재서술 기법 두 가지를 따로 만들었다고 논문에 적혀 있다.",
+   "axis": "D-factors",
+   "entity_raw": "Moonshot AI",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-E-tech-002",
+   "claim": "DeepSeek-V3 는 MLA(Multi-head Latent Attention)로 키·값을 저랭크 압축해 추론 시 KV 캐시를 줄인다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "MLA (low-rank joint KV compression)",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2412.19437v1",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "low-rank joint compression for attention keys and values to reduce Key-Value (KV) cache during inference"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "MLA 자체는 DeepSeek-V2 에서 도입되어 V3 에서 검증되었다고 논문이 밝힌다.",
+   "axis": "E-tech",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-E-tech-003",
+   "claim": "DeepSeek-V3 는 보조 손실 없이 전문가 부하를 분산하는 방식(auxiliary-loss-free load balancing)을 도입했다고 스스로 밝힌다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "auxiliary-loss-free load balancing",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2412.19437v1",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing, which minimizes the performance degradation"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "'pioneers'는 개발사 자체 표현이다. 서구 대규모 모델의 선행 사례 유무는 이번 라운드에서 확인하지 못했다.",
+   "axis": "E-tech",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  }
+ ]
+}

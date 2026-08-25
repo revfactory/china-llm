@@ -1,0 +1,83 @@
+{
+  "chart_id": "ch-price-perf",
+  "title": "출력 단가와 지능지수",
+  "source": "지능지수 Artificial Analysis, 가격 OpenRouter 카탈로그. 둘 다 2026-08-25 조회",
+  "as_of": "2026-08-25",
+  "fact_ids": [
+    "f-F-outlook-013",
+    "f-F-outlook-014",
+    "f-F-outlook-056",
+    "f-A-open-049",
+    "f-A-open-062",
+    "f-A-open-035",
+    "f-D-factors-035"
+  ],
+  "axis": {
+    "x_label": "출력 100만 토큰당 단가(달러, 로그 눈금)",
+    "y_label": "Artificial Analysis 지능지수"
+  },
+  "scatter": [
+    {
+      "model": "Kimi K3",
+      "entity": "Moonshot AI",
+      "kind": "cn",
+      "aa_index": 60,
+      "out_usd_per_m": 15.0,
+      "in_usd_per_m": 3.0,
+      "index_fact_id": "f-F-outlook-013",
+      "price_fact_id": "f-F-outlook-056"
+    },
+    {
+      "model": "GLM-5.3",
+      "entity": "Zhipu AI",
+      "kind": "cn",
+      "aa_index": 60,
+      "out_usd_per_m": 4.4,
+      "in_usd_per_m": 1.4,
+      "index_fact_id": "f-F-outlook-013",
+      "price_fact_id": "f-F-outlook-056"
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "entity": "Alibaba Qwen",
+      "kind": "cn",
+      "aa_index": 58,
+      "out_usd_per_m": 6.0,
+      "in_usd_per_m": 2.0,
+      "index_fact_id": "f-F-outlook-013",
+      "price_fact_id": "f-F-outlook-056"
+    },
+    {
+      "model": "Claude Opus 5",
+      "entity": "Anthropic",
+      "kind": "us",
+      "aa_index": 63,
+      "out_usd_per_m": 25.0,
+      "in_usd_per_m": 5.0,
+      "index_fact_id": "f-F-outlook-014",
+      "price_fact_id": "f-F-outlook-056"
+    }
+  ],
+  "callout": {
+    "pair": [
+      "Kimi K2.5",
+      "GPT-5.2"
+    ],
+    "aa_index": 47,
+    "blended_usd": [
+      1.2,
+      4.81
+    ],
+    "as_of": "2026-01",
+    "note": "지능지수가 47로 같은 시점에 블렌디드 단가는 네 배 넘게 벌어졌다. 블렌디드 단가는 출력과 입력을 3:1로 섞은 값이라 위 산점도의 출력 단가와 축이 다르다.",
+    "fact_id": "f-D-factors-035"
+  },
+  "excluded": [
+    {
+      "model": "deepseek-v4-flash-0731",
+      "fact_id": "f-F-outlook-056",
+      "reason": "지능지수 카드가 없어 산점도에 넣지 않았다. 같은 OpenRouter 조회에서 출력 100만 토큰당 0.28달러로 가장 싸지만, y축 값이 없으면 점을 찍을 수 없다."
+    }
+  ],
+  "caption": "가격은 같은 마켓플레이스(OpenRouter)의 같은 조회 시점 정가라 측정 조건이 같다. 지능지수는 여러 벤치마크를 합친 지표이므로 3점 차의 실무적 의미는 과제마다 다르다."
+}

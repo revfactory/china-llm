@@ -1,0 +1,475 @@
+- generic [active] [ref=f35e1]:
+  - link "欢迎进入 百度一下，你就知道，盲人用户进入读屏幕模式请按快捷键Ctrl加Alt加R；阅读详细操作说明请按快捷键Ctrl加Alt加问号键。":
+    - /url: javascript:void(0)
+  - generic [ref=f35e2]:
+    - generic [ref=f35e4]:
+      - generic [ref=f35e5]:
+        - generic:
+          - link [ref=f35e6] [cursor=pointer]:
+            - /url: /
+            - img "到百度首页" [ref=f35e7]
+          - generic [ref=f35e10]:
+            - textbox [ref=f35e12]: 沐曦股份 曦云 累计销量 万颗 招股书 出货
+            - generic [ref=f35e14]:
+              - generic [ref=f35e15]:
+                - generic [ref=f35e16] [cursor=pointer]
+                - generic [ref=f35e21] [cursor=pointer]
+                - generic [ref=f35e30]:
+                  - generic [ref=f35e31] [cursor=pointer]
+                  - generic [ref=f35e36] [cursor=pointer]
+              - button "百度一下" [ref=f35e43] [cursor=pointer]
+      - generic [ref=f35e45]:
+        - link "百度首页" [ref=f35e46] [cursor=pointer]:
+          - /url: /
+        - link "设置" [ref=f35e47] [cursor=pointer]:
+          - /url: javascript:;
+        - link "登录" [ref=f35e48] [cursor=pointer]:
+          - /url: https://passport.baidu.com/v2/?login&tpl=mn&u=http%3A%2F%2Fwww.baidu.com%2F
+    - generic [ref=f35e51]:
+      - link [ref=f35e52] [cursor=pointer]:
+        - /url: https://chat.baidu.com/search?word=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD+%E6%9B%A6%E4%BA%91+%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F+%E4%B8%87%E9%A2%97+%E6%8B%9B%E8%82%A1%E4%B9%A6+%E5%87%BA%E8%B4%A7&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&pd=csaitab&setype=csaitab&extParamsJson=%7B%22enter_type%22%3A%22search_a_tab%22%2C%22sa%22%3A%22vs_tab%22%2C%22apagelid%22%3A%2218170427301182095145%22%2C%22ori_lid%22%3A%2218170427301182095145%22%7D
+      - generic [ref=f35e54]: 网页
+      - link "图片" [ref=f35e55] [cursor=pointer]:
+        - /url: http://image.baidu.com/i?tn=baiduimage&ps=1&ct=201326592&lm=-1&cl=2&nc=1&ie=utf-8&lid=fc2a535c0004bf29&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD+%E6%9B%A6%E4%BA%91+%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F+%E4%B8%87%E9%A2%97+%E6%8B%9B%E8%82%A1%E4%B9%A6+%E5%87%BA%E8%B4%A7
+      - link "资讯" [ref=f35e56] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?rtt=1&bsst=1&cl=2&tn=news&ie=utf-8&word=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD+%E6%9B%A6%E4%BA%91+%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F+%E4%B8%87%E9%A2%97+%E6%8B%9B%E8%82%A1%E4%B9%A6+%E5%87%BA%E8%B4%A7
+      - link "视频" [ref=f35e57] [cursor=pointer]:
+        - /url: /sf/vsearch?pd=video&tn=vsearch&lid=fc2a535c0004bf29&ie=utf-8&wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD+%E6%9B%A6%E4%BA%91+%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F+%E4%B8%87%E9%A2%97+%E6%8B%9B%E8%82%A1%E4%B9%A6+%E5%87%BA%E8%B4%A7&rsv_spt=7&rsv_bp=1&f=8&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD+%E6%9B%A6%E4%BA%91+%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F+%E4%B8%87%E9%A2%97+%E6%8B%9B%E8%82%A1%E4%B9%A6+%E5%87%BA%E8%B4%A7&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg
+      - link "笔记" [ref=f35e58] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?pd=note&rpf=pc&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD+%E6%9B%A6%E4%BA%91+%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F+%E4%B8%87%E9%A2%97+%E6%8B%9B%E8%82%A1%E4%B9%A6+%E5%87%BA%E8%B4%A7
+      - link "地图" [ref=f35e59] [cursor=pointer]:
+        - /url: https://map.baidu.com/?newmap=1&ie=utf-8&from=pstab&s=s%26wd%3D%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD+%E6%9B%A6%E4%BA%91+%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F+%E4%B8%87%E9%A2%97+%E6%8B%9B%E8%82%A1%E4%B9%A6+%E5%87%BA%E8%B4%A7
+      - link "贴吧" [ref=f35e60] [cursor=pointer]:
+        - /url: http://tieba.baidu.com/f?fr=wwwt&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&kw=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD+%E6%9B%A6%E4%BA%91+%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F+%E4%B8%87%E9%A2%97+%E6%8B%9B%E8%82%A1%E4%B9%A6+%E5%87%BA%E8%B4%A7
+      - link "文库" [ref=f35e61] [cursor=pointer]:
+        - /url: http://wenku.baidu.com/search?lm=0&od=0&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD+%E6%9B%A6%E4%BA%91+%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F+%E4%B8%87%E9%A2%97+%E6%8B%9B%E8%82%A1%E4%B9%A6+%E5%87%BA%E8%B4%A7
+      - link "更多" [ref=f35e62] [cursor=pointer]:
+        - /url: http://www.baidu.com/more/
+      - generic [ref=f35e63] [cursor=pointer]: 搜索工具
+    - generic [ref=f35e64]:
+      - generic [ref=f35e65]:
+        - table [ref=f35e67]:
+          - rowgroup [ref=f35e68]:
+            - row [ref=f35e69]:
+              - cell "   换一换 热搜榜 民生榜 财经榜  为民造福是最大政绩 1 官方：征集火箭军部队违规采购问题 热 2 自动驾驶违法 车企担责 新 3 中国成功发射一箭七星 4 钟睒睒捐出9.27亿市值公司股份 5 50国发表反俄声明 美国未参与 新 6 榴莲价格彻底“崩了” 7 宇树研发费用或比牧原养猪经费还低 8 8.86秒！人形机器人百米再破纪录 新 9 赵丽颖突发身体不适 取消直播活动 10 赵心童vs琼斯 新 11 武汉轮椅老人上高架蓄意碰瓷不实 12 第一个1000公里地铁城市要来了 热 13 梭子蟹上市第一批“受害者”出现 热 14 8个月身体年轻近15岁 他做了什么 15 丢掉的塑料瓶被做成饼干了" [ref=f35e70]:
+                - generic [ref=f35e75]:
+                  - generic "百度热搜" [ref=f35e76]:
+                    - link " " [ref=f35e77] [cursor=pointer]:
+                      - /url: https://top.baidu.com/board?platform=pc&sa=pcindex_a_right
+                      - generic [ref=f35e78]: 
+                      - generic [ref=f35e79]: 
+                    - link " 换一换" [ref=f35e81] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                      - generic [ref=f35e82]: 
+                      - text: 换一换
+                  - generic [ref=f35e83]:
+                    - generic [ref=f35e84] [cursor=pointer]: 热搜榜
+                    - generic [ref=f35e85] [cursor=pointer]: 民生榜
+                    - generic [ref=f35e86] [cursor=pointer]: 财经榜
+                  - generic [ref=f35e88]:
+                    - generic [ref=f35e90]:
+                      - generic [ref=f35e91]: 
+                      - link "为民造福是最大政绩" [ref=f35e93] [cursor=pointer]:
+                        - /url: /s?wd=%E4%B8%BA%E6%B0%91%E9%80%A0%E7%A6%8F%E6%98%AF%E6%9C%80%E5%A4%A7%E6%94%BF%E7%BB%A9&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=cda1u1klkz9OGOaM4%2FgLONYYs5PW5lSC%2FMRPAx3BfBzOP4lvAZncd8TUYO4&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_1&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f35e95]:
+                      - generic [ref=f35e96]: "1"
+                      - link "官方：征集火箭军部队违规采购问题" [ref=f35e97] [cursor=pointer]:
+                        - /url: /s?wd=%E5%AE%98%E6%96%B9%EF%BC%9A%E5%BE%81%E9%9B%86%E7%81%AB%E7%AE%AD%E5%86%9B%E9%83%A8%E9%98%9F%E8%BF%9D%E8%A7%84%E9%87%87%E8%B4%AD%E9%97%AE%E9%A2%98&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=cda1u1klkz9OGOaM4%2FgLONYYs5PW5lSC%2FMRPAx3BfBzOP4lvAZncd8TUYO4&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_2&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f35e98]: 热
+                    - generic [ref=f35e100]:
+                      - generic [ref=f35e101]: "2"
+                      - link "自动驾驶违法 车企担责" [ref=f35e102] [cursor=pointer]:
+                        - /url: /s?wd=%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E8%BF%9D%E6%B3%95%20%E8%BD%A6%E4%BC%81%E6%8B%85%E8%B4%A3&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=cda1u1klkz9OGOaM4%2FgLONYYs5PW5lSC%2FMRPAx3BfBzOP4lvAZncd8TUYO4&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_3&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f35e103]: 新
+                    - generic [ref=f35e105]:
+                      - generic [ref=f35e106]: "3"
+                      - link "中国成功发射一箭七星" [ref=f35e107] [cursor=pointer]:
+                        - /url: /s?wd=%E4%B8%AD%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E4%B8%83%E6%98%9F&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=cda1u1klkz9OGOaM4%2FgLONYYs5PW5lSC%2FMRPAx3BfBzOP4lvAZncd8TUYO4&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_4&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f35e109]:
+                      - generic [ref=f35e110]: "4"
+                      - link "钟睒睒捐出9.27亿市值公司股份" [ref=f35e111] [cursor=pointer]:
+                        - /url: /s?wd=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90%E5%87%BA9.27%E4%BA%BF%E5%B8%82%E5%80%BC%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=cda1u1klkz9OGOaM4%2FgLONYYs5PW5lSC%2FMRPAx3BfBzOP4lvAZncd8TUYO4&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_5&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f35e113]:
+                      - generic [ref=f35e114]: "5"
+                      - link "50国发表反俄声明 美国未参与" [ref=f35e115] [cursor=pointer]:
+                        - /url: /s?wd=50%E5%9B%BD%E5%8F%91%E8%A1%A8%E5%8F%8D%E4%BF%84%E5%A3%B0%E6%98%8E%20%E7%BE%8E%E5%9B%BD%E6%9C%AA%E5%8F%82%E4%B8%8E&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_6&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f35e116]: 新
+                    - generic [ref=f35e118]:
+                      - generic [ref=f35e119]: "6"
+                      - link "榴莲价格彻底“崩了”" [ref=f35e120] [cursor=pointer]:
+                        - /url: /s?wd=%E6%A6%B4%E8%8E%B2%E4%BB%B7%E6%A0%BC%E5%BD%BB%E5%BA%95%E2%80%9C%E5%B4%A9%E4%BA%86%E2%80%9D&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_7&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f35e122]:
+                      - generic [ref=f35e123]: "7"
+                      - link "宇树研发费用或比牧原养猪经费还低" [ref=f35e124] [cursor=pointer]:
+                        - /url: /s?wd=%E5%AE%87%E6%A0%91%E7%A0%94%E5%8F%91%E8%B4%B9%E7%94%A8%E6%88%96%E6%AF%94%E7%89%A7%E5%8E%9F%E5%85%BB%E7%8C%AA%E7%BB%8F%E8%B4%B9%E8%BF%98%E4%BD%8E&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_8&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f35e126]:
+                      - generic [ref=f35e127]: "8"
+                      - link "8.86秒！人形机器人百米再破纪录" [ref=f35e128] [cursor=pointer]:
+                        - /url: /s?wd=8.86%E7%A7%92%EF%BC%81%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E7%B1%B3%E5%86%8D%E7%A0%B4%E7%BA%AA%E5%BD%95&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_9&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f35e129]: 新
+                    - generic [ref=f35e131]:
+                      - generic [ref=f35e132]: "9"
+                      - link "赵丽颖突发身体不适 取消直播活动" [ref=f35e133] [cursor=pointer]:
+                        - /url: /s?wd=%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%20%E5%8F%96%E6%B6%88%E7%9B%B4%E6%92%AD%E6%B4%BB%E5%8A%A8&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_10&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f35e135]:
+                      - generic [ref=f35e136]: "10"
+                      - link "赵心童vs琼斯" [ref=f35e137] [cursor=pointer]:
+                        - /url: /s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A5vs%E7%90%BC%E6%96%AF&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_11&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f35e138]: 新
+                    - generic [ref=f35e140]:
+                      - generic [ref=f35e141]: "11"
+                      - link "武汉轮椅老人上高架蓄意碰瓷不实" [ref=f35e142] [cursor=pointer]:
+                        - /url: /s?wd=%E6%AD%A6%E6%B1%89%E8%BD%AE%E6%A4%85%E8%80%81%E4%BA%BA%E4%B8%8A%E9%AB%98%E6%9E%B6%E8%93%84%E6%84%8F%E7%A2%B0%E7%93%B7%E4%B8%8D%E5%AE%9E&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_12&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f35e144]:
+                      - generic [ref=f35e145]: "12"
+                      - link "第一个1000公里地铁城市要来了" [ref=f35e146] [cursor=pointer]:
+                        - /url: /s?wd=%E7%AC%AC%E4%B8%80%E4%B8%AA1000%E5%85%AC%E9%87%8C%E5%9C%B0%E9%93%81%E5%9F%8E%E5%B8%82%E8%A6%81%E6%9D%A5%E4%BA%86&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_13&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f35e147]: 热
+                    - generic [ref=f35e149]:
+                      - generic [ref=f35e150]: "13"
+                      - link "梭子蟹上市第一批“受害者”出现" [ref=f35e151] [cursor=pointer]:
+                        - /url: /s?wd=%E6%A2%AD%E5%AD%90%E8%9F%B9%E4%B8%8A%E5%B8%82%E7%AC%AC%E4%B8%80%E6%89%B9%E2%80%9C%E5%8F%97%E5%AE%B3%E8%80%85%E2%80%9D%E5%87%BA%E7%8E%B0&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_14&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f35e152]: 热
+                    - generic [ref=f35e154]:
+                      - generic [ref=f35e155]: "14"
+                      - link "8个月身体年轻近15岁 他做了什么" [ref=f35e156] [cursor=pointer]:
+                        - /url: /s?wd=8%E4%B8%AA%E6%9C%88%E8%BA%AB%E4%BD%93%E5%B9%B4%E8%BD%BB%E8%BF%9115%E5%B2%81%20%E4%BB%96%E5%81%9A%E4%BA%86%E4%BB%80%E4%B9%88&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_15&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f35e158]:
+                      - generic [ref=f35e159]: "15"
+                      - link "丢掉的塑料瓶被做成饼干了" [ref=f35e160] [cursor=pointer]:
+                        - /url: /s?wd=%E4%B8%A2%E6%8E%89%E7%9A%84%E5%A1%91%E6%96%99%E7%93%B6%E8%A2%AB%E5%81%9A%E6%88%90%E9%A5%BC%E5%B9%B2%E4%BA%86&ie=utf-8&rsv_pq=fc2a535c0004bf29&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&rsv_t=ea3a3iKI8CanDZKJAe2Ws5GIx6S8rvyJDHVYY2DnNSq7fPjCEUwx5Kk7j9U&rqid=fc2a535c0004bf29&rsf=dc06a97ffb57a938e5b68a542af1bed8_16_30_16&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+        - generic [ref=f35e161]:
+          - generic [ref=f35e165]:
+            - generic [ref=f35e167]:
+              - heading [level=3] [ref=f35e168]:
+                - link [ref=f35e169] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvSYwPCw3ES51qfglrADZ1UZUCu7q5WcMm6sjTLwok_xfyte7wfMcUaMIZcv4HnrWz3
+                  - generic [ref=f35e171]:
+                    - text: 拟募资39亿元!
+                    - emphasis [ref=f35e172]: 沐曦股份
+                    - text: IPO获受理:GPU
+                    - emphasis [ref=f35e173]: 累计销量
+                    - text: 超25000颗!
+              - link [ref=f35e174] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvSYwPCw3ES51qfglrADZ1UZUCu7q5WcMm6sjTLwok_xfyte7wfMcUaMIZcv4HnrWz3
+            - generic [ref=f35e175]:
+              - link [ref=f35e177] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvSYwPCw3ES51qfglrADZ1UZUCu7q5WcMm6sjTLwok_xfyte7wfMcUaMIZcv4HnrWz3
+              - generic [ref=f35e182]:
+                - generic [ref=f35e188] [cursor=pointer]:
+                  - text: 2025年7月1日
+                  - generic [ref=f35e189]:
+                    - text: 报告期内，
+                    - emphasis [ref=f35e190]: 沐曦股份
+                    - text: 主要收入来源为核心产品训推一体芯片
+                    - emphasis [ref=f35e191]: 曦云
+                    - text: C500 系列的销售。2023 年度、2024 年度和 2025 年 1-3 月，沐曦股份训推一体芯片曦云 C500系列收入分别为 1,546.81 万元、72,173.52 万元和 31,359.27 万元，占同期主营业务收入的比例分别为 30.09%、97.28%和 97.87%，最近一年一期占比较大。从沐曦
+                - link "头像  芯智讯" [ref=f35e196] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvSYwPCw3ES51qfglrADZ1UZUCu7q5WcMm6sjTLwok_xfyte7wfMcUaMIZcv4HnrWz3
+                  - generic [ref=f35e197]:
+                    - img "头像" [ref=f35e199]
+                    - generic [ref=f35e200]: 
+                  - generic [ref=f35e202]: 芯智讯
+                  - generic [ref=f35e203]: 
+          - generic [ref=f35e208]:
+            - generic [ref=f35e210]:
+              - heading [level=3] [ref=f35e211]:
+                - link [ref=f35e212] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvV3QnNdFWDpifzckoF8rfo5RjiiauvLelF9s7gfREuuifir1E9dDoMT6Sm9XY7GRMC
+                  - generic [ref=f35e214]:
+                    - text: 手握14亿元订单,国产GPU龙头
+                    - emphasis [ref=f35e215]: 沐曦股份
+                    - text: 成功登陆科创板
+              - link [ref=f35e216] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvV3QnNdFWDpifzckoF8rfo5RjiiauvLelF9s7gfREuuifir1E9dDoMT6Sm9XY7GRMC
+            - generic [ref=f35e221] [cursor=pointer]:
+              - text: 2025年12月22日
+              - generic [ref=f35e222]:
+                - text: 凭借突出的产品性能和稳定的供应能力，截至2025年3月31日，
+                - emphasis [ref=f35e223]: 沐曦股份
+                - text: GPU产品
+                - emphasis [ref=f35e224]: 累计销量
+                - text: 超过25000颗，深度赋能众多行业应用场景，产品赋能真实应用场景的竞争力和交付能力得到充分验证。例如，2025年7月，沐曦股份联合硅基流动全球首发基于沐曦
+                - emphasis [ref=f35e225]: 曦云
+                - text: C550集群的月之暗面 Kimi-K2大模型商业化服务部署。该服务运行于汇天网络科技...
+            - link "头像  读创" [ref=f35e230] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvV3QnNdFWDpifzckoF8rfo5RjiiauvLelF9s7gfREuuifir1E9dDoMT6Sm9XY7GRMC
+              - generic [ref=f35e231]:
+                - img "头像" [ref=f35e233]
+                - generic [ref=f35e234]: 
+              - generic [ref=f35e236]: 读创
+              - generic [ref=f35e237]: 
+          - generic [ref=f35e242]:
+            - generic [ref=f35e244]:
+              - heading [level=3] [ref=f35e245]:
+                - link [ref=f35e246] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=V3qJdG51UvCDc62wsPDQYdMPcs9CzL-uxaN0bAs7dY3g-HM6q4t4L39JVjGiEQrjf-Ahin68svRUummTO0S_3f9YCMAaGwx4xnAbs1Qx1nChHzgoSIFzqGIM7K8Sa4S0n_ikdOeLGY3LD-eLld2Osq
+                  - generic [ref=f35e248]:
+                    - text: 耗时116天
+                    - emphasis [ref=f35e249]: 沐曦股份
+                    - text: 科创板成功过会
+              - link [ref=f35e250] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=V3qJdG51UvCDc62wsPDQYdMPcs9CzL-uxaN0bAs7dY3g-HM6q4t4L39JVjGiEQrjf-Ahin68svRUummTO0S_3f9YCMAaGwx4xnAbs1Qx1nChHzgoSIFzqGIM7K8Sa4S0n_ikdOeLGY3LD-eLld2Osq
+            - generic [ref=f35e255] [cursor=pointer]:
+              - text: 2025年10月27日
+              - generic [ref=f35e256]:
+                - text: 值得关注的是,沐曦的下一代旗舰产品
+                - emphasis [ref=f35e257]: 曦云
+                - text: C700也在研发中,将进一步提升计算密度与存储带宽,瞄准更高端的智算场景。预计接近NVIDIAH系列旗舰H100水平。 据
+                - emphasis [ref=f35e258]: 招股书
+                - text: 披露,截至3月31日,
+                - emphasis [ref=f35e259]: 沐曦股份
+                - text: GPU产品
+                - emphasis [ref=f35e260]: 累计销量
+                - text: 超过2.5
+                - emphasis [ref=f35e261]: 万颗
+                - text: ",在10余个智算集群实现部署,覆盖国家人工智能公共算力平台、中国移动、中国联通等运营商智算平台,以及多..."
+            - link "微博" [ref=f35e266] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=V3qJdG51UvCDc62wsPDQYdMPcs9CzL-uxaN0bAs7dY3g-HM6q4t4L39JVjGiEQrjf-Ahin68svRUummTO0S_3f9YCMAaGwx4xnAbs1Qx1nChHzgoSIFzqGIM7K8Sa4S0n_ikdOeLGY3LD-eLld2Osq
+              - generic [ref=f35e268]: 
+          - generic [ref=f35e273]:
+            - generic [ref=f35e275]:
+              - heading [level=3] [ref=f35e276]:
+                - link [ref=f35e277] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvl9pktbE9I5s7exDhzffTm7r7zycV93PJIZ2qRZBT_NrnU2pp4D64bOG7r6ZvH_dt7a
+                  - generic [ref=f35e279]:
+                    - text: 超讯通信:“国产英伟达”
+                    - emphasis [ref=f35e280]: 沐曦股份
+                    - text: 唯一关联公司_超讯科技(sh603322...
+              - link [ref=f35e281] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvl9pktbE9I5s7exDhzffTm7r7zycV93PJIZ2qRZBT_NrnU2pp4D64bOG7r6ZvH_dt7a
+            - generic [ref=f35e286] [cursor=pointer]:
+              - text: 2026年7月24日
+              - generic [ref=f35e287]:
+                - text: 而最近两年业绩爆发式增长,主要得益于首款智算推理芯片曦思N100以及训推一体芯片
+                - emphasis [ref=f35e288]: 曦云
+                - text: C500的先后量产。 截至2025年一季度末,
+                - emphasis [ref=f35e289]: 沐曦股份
+                - text: GPU产品
+                - emphasis [ref=f35e290]: 累计销量
+                - text: 已超2.5
+                - emphasis [ref=f35e291]: 万颗
+                - text: ",成功交付至北京、上海、杭州等9大智算集群,不仅涵盖了国家AI公共算力平台,还广泛应用于商业化智算中心,搭载新华三等服务器厂商。 聚焦2025年一季度前五大..."
+            - link "新浪网" [ref=f35e296] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvl9pktbE9I5s7exDhzffTm7r7zycV93PJIZ2qRZBT_NrnU2pp4D64bOG7r6ZvH_dt7a
+              - generic [ref=f35e298]: 
+          - generic [ref=f35e303]:
+            - generic [ref=f35e305]:
+              - heading [level=3] [ref=f35e306]:
+                - link [ref=f35e307] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=2SOYfgGbUArLOK11wG2fopWwzY0NtAFFxgq7uyti_aAj6bxD9YvzX_pwZyjORpnJJHLEtjgSIt6Zk2FmSOakKR3QuNT9mAqxXel9824YyW3
+                  - generic [ref=f35e309]:
+                    - text: "上市首份业绩预告落地:"
+                    - emphasis [ref=f35e310]: 沐曦股份
+                    - text: 的国产GPU故事走到兑现关口_财富号...
+              - link [ref=f35e311] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=2SOYfgGbUArLOK11wG2fopWwzY0NtAFFxgq7uyti_aAj6bxD9YvzX_pwZyjORpnJJHLEtjgSIt6Zk2FmSOakKR3QuNT9mAqxXel9824YyW3
+            - generic [ref=f35e316] [cursor=pointer]:
+              - text: 2026年1月30日
+              - generic [ref=f35e317]:
+                - text: 2023年度、2024年度和2025年1-3月,
+                - emphasis [ref=f35e318]: 沐曦股份
+                - text: 训推一体芯片
+                - emphasis [ref=f35e319]: 曦云
+                - text: C500系列收入分别为1,546.81...
+            - generic [ref=f35e320]:
+              - generic [ref=f35e323]:
+                - link [ref=f35e325] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=2SOYfgGbUArLOK11wG2fopWwzY0NtAFFxgq7uyti_aAj6bxD9YvzX_pwZyjORpnJJHLEtjgSIt6Zk2FmSOakKR3QuNT9mAqxXel9824YyW3
+                - link [ref=f35e330] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=2SOYfgGbUArLOK11wG2fopWwzY0NtAFFxgq7uyti_aAj6bxD9YvzX_pwZyjORpnJJHLEtjgSIt6Zk2FmSOakKR3QuNT9mAqxXel9824YyW3
+                - link [ref=f35e335] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=2SOYfgGbUArLOK11wG2fopWwzY0NtAFFxgq7uyti_aAj6bxD9YvzX_pwZyjORpnJJHLEtjgSIt6Zk2FmSOakKR3QuNT9mAqxXel9824YyW3
+                - link [ref=f35e340] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=2SOYfgGbUArLOK11wG2fopWwzY0NtAFFxgq7uyti_aAj6bxD9YvzX_pwZyjORpnJJHLEtjgSIt6Zk2FmSOakKR3QuNT9mAqxXel9824YyW3
+              - generic [ref=f35e344]:
+                - generic [ref=f35e345]: 
+                - text: "7"
+            - link "东方财富网" [ref=f35e350] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=2SOYfgGbUArLOK11wG2fopWwzY0NtAFFxgq7uyti_aAj6bxD9YvzX_pwZyjORpnJJHLEtjgSIt6Zk2FmSOakKR3QuNT9mAqxXel9824YyW3
+              - generic [ref=f35e352]: 
+          - generic [ref=f35e357]:
+            - generic [ref=f35e359]:
+              - heading [level=3] [ref=f35e360]:
+                - link [ref=f35e361] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvVKbfhzqB385kP61kcaq1Glna3ceGBbExAUc1ybjAUFw3s7YhZAOCj2p2G5ChIIqaK
+                  - generic [ref=f35e363]:
+                    - emphasis [ref=f35e364]: 沐曦股份
+                    - text: 科创板挂牌上市 “1+6+X”战略加速赋能千行百业
+              - link [ref=f35e365] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvVKbfhzqB385kP61kcaq1Glna3ceGBbExAUc1ybjAUFw3s7YhZAOCj2p2G5ChIIqaK
+            - generic [ref=f35e366]:
+              - link [ref=f35e368] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvVKbfhzqB385kP61kcaq1Glna3ceGBbExAUc1ybjAUFw3s7YhZAOCj2p2G5ChIIqaK
+              - generic [ref=f35e373]:
+                - generic [ref=f35e379] [cursor=pointer]:
+                  - text: 2025年12月17日
+                  - generic [ref=f35e380]:
+                    - text: 2025年10月，
+                    - emphasis [ref=f35e381]: 沐曦股份
+                    - text: 正式发布
+                    - emphasis [ref=f35e382]: 曦云
+                    - text: C600。该产品基于沐曦自主知识产权核心GPU IP，实现了从芯片设计、制造到封装测试的全流程国产供应链闭环，可为数字经济提供安全可控的算力支撑。截至2025年3月底，沐曦股份GPU产品
+                    - emphasis [ref=f35e383]: 累计销量
+                    - text: 超过25000颗。沐曦股份基于自研指令集及GPU并行计算引擎，打造了全栈自主可控的MXMACA软件栈，是...
+                - link "头像 皮海洲" [ref=f35e388] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvVKbfhzqB385kP61kcaq1Glna3ceGBbExAUc1ybjAUFw3s7YhZAOCj2p2G5ChIIqaK
+                  - img "头像" [ref=f35e391]
+                  - generic [ref=f35e394]: 皮海洲
+                  - generic [ref=f35e395]: 
+          - generic [ref=f35e400]:
+            - generic [ref=f35e402]:
+              - heading [level=3] [ref=f35e403]:
+                - link [ref=f35e404] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvUH5OZxMCz6Jki5zq9ELHoDatjQU18hvvdGkN2JTWxIzQG0r_s1dcLb1YLxHeiIFYa
+                  - generic [ref=f35e406]:
+                    - text: 刚刚!
+                    - emphasis [ref=f35e407]: 沐曦股份
+                    - text: ",IPO过会"
+              - link [ref=f35e408] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvUH5OZxMCz6Jki5zq9ELHoDatjQU18hvvdGkN2JTWxIzQG0r_s1dcLb1YLxHeiIFYa
+            - generic [ref=f35e409]:
+              - link [ref=f35e411] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvUH5OZxMCz6Jki5zq9ELHoDatjQU18hvvdGkN2JTWxIzQG0r_s1dcLb1YLxHeiIFYa
+              - generic [ref=f35e416]:
+                - generic [ref=f35e422] [cursor=pointer]:
+                  - text: 2025年10月24日
+                  - generic [ref=f35e423]:
+                    - text: 截至2025年3月31日，沐曦GPU
+                    - emphasis [ref=f35e424]: 累计销量
+                    - text: 已超过2.5
+                    - emphasis [ref=f35e425]: 万颗
+                    - text: ，并已在10余个智算集群实现商业化应用，覆盖多个国家人工智能公共算力平台、运营商智算平台和商业化智算中心，区域横跨北京、上海、杭州、长沙、中国香港等地。业绩变化 今年上半年，
+                    - emphasis [ref=f35e426]: 沐曦股份
+                    - text: 营收达到9.15亿元，同比增长404.51%；净亏损为1.86亿元，同比减少63....
+                - link "头像  半导体产业纵横" [ref=f35e431] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=q2Jj_Rs4J9Ne0KqgDjVvlt0uij9sLcLoRRPnwjcybvUH5OZxMCz6Jki5zq9ELHoDatjQU18hvvdGkN2JTWxIzQG0r_s1dcLb1YLxHeiIFYa
+                  - generic [ref=f35e432]:
+                    - img "头像" [ref=f35e434]
+                    - generic [ref=f35e435]: 
+                  - generic [ref=f35e437]: 半导体产业纵横
+                  - generic [ref=f35e438]: 
+          - generic [ref=f35e443]:
+            - generic [ref=f35e445]:
+              - heading [level=3] [ref=f35e446]:
+                - link [ref=f35e447] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=JfvlOO2IaC9jTfW4x9E5mgYwTZ_BcB2pTWd38w5iGUyUwfaUhLerycnfRMGFmk_ydDmdyoSF1AcqWY_-ZRsbYa
+                  - generic [ref=f35e449]:
+                    - text: "2025国产GPU公司大盘点:"
+                    - emphasis [ref=f35e450]: 沐曦股份
+                    - text: "- 知乎"
+              - link [ref=f35e451] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=JfvlOO2IaC9jTfW4x9E5mgYwTZ_BcB2pTWd38w5iGUyUwfaUhLerycnfRMGFmk_ydDmdyoSF1AcqWY_-ZRsbYa
+            - generic [ref=f35e456] [cursor=pointer]:
+              - text: 2026年1月22日
+              - generic [ref=f35e457]:
+                - text: "自主IP:"
+                - emphasis [ref=f35e458]: 曦云
+                - text: C600避开欧美技术限制,数十个核心IP全自研; 软件生态:MXMACA软件栈兼容CUDA,降低用户迁移成本; 量产能力:GPU
+                - emphasis [ref=f35e459]: 累计销量
+                - text: 超2.5
+                - emphasis [ref=f35e460]: 万颗
+                - text: ",万卡级部署推进中。 三、关键新闻事件 科创板上市(12月17日) 事件:发行价104.66元/股,募资41.97亿元,首日市值超摩尔线程。"
+            - link "头像 知乎" [ref=f35e465] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=JfvlOO2IaC9jTfW4x9E5mgYwTZ_BcB2pTWd38w5iGUyUwfaUhLerycnfRMGFmk_ydDmdyoSF1AcqWY_-ZRsbYa
+              - img "头像" [ref=f35e468]
+              - generic [ref=f35e469]: 知乎
+              - generic [ref=f35e470]: 
+          - generic [ref=f35e475]:
+            - generic [ref=f35e477]:
+              - heading [level=3] [ref=f35e478]:
+                - link [ref=f35e479] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=V3qJdG51UvCDc62wsPDQYmJQbdYdVErY5DhLEFKHIsEVJp3GmimRA7pSW9UMEJ0WIBixYDafrPLqKrz9QHBBOITlEENoYDJJqIMfEcRYdQK
+                  - generic [ref=f35e481]:
+                    - emphasis [ref=f35e482]: 沐曦股份
+                    - text: 更新
+                    - emphasis [ref=f35e483]: 招股书
+                    - text: :2025年营收同比预增101.86%至166.46% - 中国...
+              - link [ref=f35e484] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=V3qJdG51UvCDc62wsPDQYmJQbdYdVErY5DhLEFKHIsEVJp3GmimRA7pSW9UMEJ0WIBixYDafrPLqKrz9QHBBOITlEENoYDJJqIMfEcRYdQK
+            - generic [ref=f35e489] [cursor=pointer]:
+              - text: 2025年12月10日
+              - generic [ref=f35e490]:
+                - text: 根据
+                - emphasis [ref=f35e491]: 招股书
+                - text: 所述,
+                - emphasis [ref=f35e492]: 沐曦股份
+                - text: 首款智算推理芯片曦思N100于2022年1月交付流片,并于2023年4月正式量产。2024年2月,沐曦股份训推一体芯片
+                - emphasis [ref=f35e493]: 曦云
+                - text: C500正式量产,陆续在多个国家人工智能公共算力平台、运营商智算平台和商业化智算中心批量应用。新一代训推一体芯片曦云C600,于2024年10月交付流片,能够确保生产经营的可持续性。
+            - link "中国金融信息网" [ref=f35e498] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=V3qJdG51UvCDc62wsPDQYmJQbdYdVErY5DhLEFKHIsEVJp3GmimRA7pSW9UMEJ0WIBixYDafrPLqKrz9QHBBOITlEENoYDJJqIMfEcRYdQK
+              - generic [ref=f35e500]: 
+          - generic [ref=f35e505]:
+            - generic [ref=f35e507]:
+              - heading [level=3] [ref=f35e508]:
+                - link [ref=f35e509] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=i9_GLFzDIB_NN-wO4RyyAuqmjUgfO4nED9ZEbGNnEyoFpl0TUL7iEMVUIAvBKHHlqv8yDMpenMn5mSRFZ-Jh4K
+                  - generic [ref=f35e511]:
+                    - text: GPU赛道爆火,
+                    - emphasis [ref=f35e512]: 沐曦股份
+                    - text: 何以成为A股“最赚钱新股”_公司_
+                    - emphasis [ref=f35e513]: 曦云
+                    - text: _技术
+              - link [ref=f35e514] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=i9_GLFzDIB_NN-wO4RyyAuqmjUgfO4nED9ZEbGNnEyoFpl0TUL7iEMVUIAvBKHHlqv8yDMpenMn5mSRFZ-Jh4K
+            - generic [ref=f35e519] [cursor=pointer]:
+              - text: 2025年12月19日
+              - generic [ref=f35e520]:
+                - text: 2025年上半年,
+                - emphasis [ref=f35e521]: 沐曦股份
+                - text: 实现营业收入约9.15亿元。目前,沐曦股份GPU芯片
+                - emphasis [ref=f35e522]: 累计销量
+                - text: 已经超过2.5
+                - emphasis [ref=f35e523]: 万颗
+                - text: ",截至9月,公司在手订单金额高达14.3亿元,未来收入规模可持续增长,业绩确定性强。 国资、产业资本豪华股东阵营护航,IPO上市吸引市场资金关注 在迅速发展过程中,沐曦股份汇聚了超过120家股东进行资本护航,股东结构呈现“国资领投..."
+            - link "搜狐网" [ref=f35e528] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=i9_GLFzDIB_NN-wO4RyyAuqmjUgfO4nED9ZEbGNnEyoFpl0TUL7iEMVUIAvBKHHlqv8yDMpenMn5mSRFZ-Jh4K
+              - generic [ref=f35e530]: 
+        - generic [ref=f35e534]:
+          - generic [ref=f35e535]: 相关搜索
+          - table [ref=f35e536]:
+            - rowgroup [ref=f35e537]:
+              - row [ref=f35e538]:
+                - cell [ref=f35e539]:
+                  - link "沐曦股份股价跌5% 新" [ref=f35e540] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%E8%82%A1%E4%BB%B7%E8%B7%8C5%25&tn=baidu&rsf=101632809&rsp=0&f=1&rs_src=0&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&rsv_dl=brs_28338_1
+                    - generic [ref=f35e542]: 沐曦股份股价跌5%
+                    - generic [ref=f35e543]: 新
+                - cell [ref=f35e544]:
+                  - link "沐曦股份跌1.32%" [ref=f35e545] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%E8%B7%8C1.32%25&tn=baidu&rsf=101632809&rsp=1&f=1&rs_src=0&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&rsv_dl=brs_28338_2
+      - generic [ref=f35e550]:
+        - link:
+          - /url: ""
+        - strong [ref=f35e551]:
+          - generic [ref=f35e552]: "1"
+        - link "2" [ref=f35e553] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=10&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=
+        - link "3" [ref=f35e555] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=20&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=
+        - link "4" [ref=f35e557] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=30&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=
+        - link "5" [ref=f35e559] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=40&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=
+        - link "6" [ref=f35e561] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=50&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=
+        - link "7" [ref=f35e563] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=60&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=
+        - link "8" [ref=f35e565] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=70&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=
+        - link "9" [ref=f35e567] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=80&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=
+        - link "10" [ref=f35e569] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=90&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=
+        - link [ref=f35e571] [cursor=pointer]:
+          - /url: /s?wd=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&pn=10&oq=%E6%B2%90%E6%9B%A6%E8%82%A1%E4%BB%BD%20%E6%9B%A6%E4%BA%91%20%E7%B4%AF%E8%AE%A1%E9%94%80%E9%87%8F%20%E4%B8%87%E9%A2%97%20%E6%8B%9B%E8%82%A1%E4%B9%A6%20%E5%87%BA%E8%B4%A7&ie=utf-8&rsv_pq=fc2a535c0004bf29&rsv_t=91748lwiTQLRG3iQEAvvMrldiXu98H5M4zay5qsH5UKdwzE3WD9%2BdMcjFzg&topic_pn=&rsv_page=1
+      - generic [ref=f35e576]:
+        - link "帮助" [ref=f35e577] [cursor=pointer]:
+          - /url: https://help.baidu.com/question?prod_id=1
+        - link "举报" [ref=f35e578] [cursor=pointer]:
+          - /url: https://help.baidu.com/jubao?source=search
+        - link "用户反馈" [ref=f35e579] [cursor=pointer]:
+          - /url: javascript:;
+        - link "企业推广" [ref=f35e580] [cursor=pointer]:
+          - /url: https://e.baidu.com/lp/search/?refer=1298

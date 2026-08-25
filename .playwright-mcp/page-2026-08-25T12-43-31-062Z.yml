@@ -1,0 +1,37 @@
+- generic [ref=f29e5]:
+  - generic [ref=f29e9]:
+    - generic [ref=f29e10]: 互联网信息服务算法备案系统
+    - generic [ref=f29e11]:
+      - generic [ref=f29e13] [cursor=pointer]:
+        - combobox [ref=f29e15]
+        - generic "主体名称" [ref=f29e16]
+      - generic [ref=f29e19]:
+        - textbox "请输入主体名称" [ref=f29e24]
+        - button "搜 索" [ref=f29e27] [cursor=pointer]
+  - generic [ref=f29e36]:
+    - generic [ref=f29e38]:
+      - generic [ref=f29e39]: 信息公告
+      - generic [ref=f29e41] [cursor=pointer]:
+        - text: 查看更多
+        - img "right" [ref=f29e42]
+    - generic [ref=f29e46]:
+      - generic [ref=f29e47]: 填报人员入口
+      - generic [ref=f29e48] [cursor=pointer]:
+        - text: 开始填报
+        - img "right" [ref=f29e49]
+  - generic [ref=f29e53]:
+    - generic [ref=f29e54]:
+      - generic [ref=f29e55]:
+        - img "mail" [ref=f29e56]
+        - text: 邮箱：pingguchu@cac.gov.cn
+      - generic [ref=f29e59]:
+        - img "phone" [ref=f29e60]
+        - text: 咨询电话：(010)82990520 (010)82990521
+      - generic [ref=f29e63]:
+        - img "clock-circle" [ref=f29e64]
+        - text: 工作时间：09:00-17:00（工作日）
+    - generic [ref=f29e68]:
+      - text: 中共中央网络安全和信息化委员会办公室 中华人民共和国国家互联网信息办公室
+      - generic [ref=f29e69]:
+        - img "copyright" [ref=f29e70]
+        - text: 版权所有

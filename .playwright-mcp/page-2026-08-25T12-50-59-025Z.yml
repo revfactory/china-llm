@@ -1,0 +1,450 @@
+- generic [ref=f57e4]:
+  - banner [ref=f57e5]:
+    - generic [ref=f57e6]:
+      - link [ref=f57e7] [cursor=pointer]:
+        - /url: /
+        - img "logo" [ref=f57e9]
+      - list [ref=f57e10]:
+        - listitem [ref=f57e11] [cursor=pointer]:
+          - text: 产品
+          - generic [ref=f57e13]:
+            - link "查看全部产品 " [ref=f57e14]:
+              - /url: /product/category/all
+              - text: 查看全部产品
+              - generic [ref=f57e15]: 
+            - list [ref=f57e16]:
+              - listitem [ref=f57e17]: 融合智算中心
+              - listitem [ref=f57e18]: 系统与设备
+              - listitem [ref=f57e19]: 全功能 GPU / 显卡
+              - listitem [ref=f57e20]: 软件
+              - listitem [ref=f57e21]: 应用与模型
+            - generic [ref=f57e22]:
+              - generic [ref=f57e24]:
+                - paragraph [ref=f57e25]: 融合智算中心
+                - link "MTT KUAE" [ref=f57e27]:
+                  - /url: /product/KUAE
+              - generic [ref=f57e28]:
+                - generic [ref=f57e29]:
+                  - paragraph [ref=f57e30]: 服务器
+                  - link "MTT SGX5000" [ref=f57e32]:
+                    - /url: /product/SGX5000
+                - generic [ref=f57e33]:
+                  - paragraph [ref=f57e34]: 算力本与台式机
+                  - generic [ref=f57e35]:
+                    - link "MTT AIBOOK" [ref=f57e36]:
+                      - /url: /product/aibook
+                    - link "MTT AICUBE" [ref=f57e37]:
+                      - /url: /product/aicube
+                - generic [ref=f57e38]:
+                  - paragraph [ref=f57e39]: AI 模组
+                  - link "MTT E300" [ref=f57e41]:
+                    - /url: /product/E300
+              - generic [ref=f57e42]:
+                - generic [ref=f57e43]:
+                  - paragraph [ref=f57e44]: 智算中心
+                  - generic [ref=f57e45]:
+                    - link "MTT S5000" [ref=f57e46]:
+                      - /url: /product/S5000
+                    - link "MTT S4000" [ref=f57e47]:
+                      - /url: /product/S4000
+                    - link "MTT S3000" [ref=f57e48]:
+                      - /url: /product/S3000
+                    - link "MTT S2000" [ref=f57e49]:
+                      - /url: /product/S2000
+                - generic [ref=f57e50]:
+                  - paragraph [ref=f57e51]: 游戏显卡
+                  - generic [ref=f57e52]:
+                    - link "MTT S80" [ref=f57e53]:
+                      - /url: /product/S80
+                    - link "MTT S70" [ref=f57e54]:
+                      - /url: /product/S70
+                - generic [ref=f57e55]:
+                  - paragraph [ref=f57e56]: 专业视觉加速卡
+                  - generic [ref=f57e57]:
+                    - link "MTT X300" [ref=f57e58]:
+                      - /url: /product/X300
+                    - link "MTT S50" [ref=f57e59]:
+                      - /url: /product/S50
+                - generic [ref=f57e60]:
+                  - paragraph [ref=f57e61]: 数字办公
+                  - link "MTT S30 / S10" [ref=f57e63]:
+                    - /url: /product/S10
+              - generic [ref=f57e64]:
+                - generic [ref=f57e65]:
+                  - paragraph [ref=f57e66]: 基础软件
+                  - generic [ref=f57e67]:
+                    - link "驱动程序" [ref=f57e68]:
+                      - /url: /product/drivers
+                    - link "MUSA SDK" [ref=f57e69]:
+                      - /url: /product/MUSASDK
+                    - link "Moore Perf System" [ref=f57e70]:
+                      - /url: /product/MoorePerfSystem
+                    - link "MUSACODE" [ref=f57e71]:
+                      - /url: /product/MUSACODE
+                - generic [ref=f57e72]:
+                  - paragraph [ref=f57e73]: 人工智能
+                  - generic [ref=f57e74]:
+                    - link "AI 训练套件" [ref=f57e75]:
+                      - /url: /product/AITrainingSuite
+                    - link "AI 推理套件" [ref=f57e76]:
+                      - /url: /product/AIInferenceSuite
+                - generic [ref=f57e77]:
+                  - paragraph [ref=f57e78]: 云原生
+                  - generic [ref=f57e79]:
+                    - link "GPU 虚拟化 / vGPU" [ref=f57e80]:
+                      - /url: /product/vGPU
+                    - link "KUAE 云原生套件" [ref=f57e81]:
+                      - /url: /product/CloudNativeSuite
+                - generic [ref=f57e82]:
+                  - paragraph [ref=f57e83]: 图形与多媒体
+                  - generic [ref=f57e84]:
+                    - link "PES 控制中心" [ref=f57e85]:
+                      - /url: /pes/drivers/index
+                    - link "Smart Media Engine" [ref=f57e86]:
+                      - /url: https://developer.mthreads.com/musa/smart-media
+                - generic [ref=f57e87]:
+                  - paragraph [ref=f57e88]: 科学计算
+                  - link "科学计算套件" [ref=f57e90]:
+                    - /url: /product/MUSAScientificComputingSuite
+              - generic [ref=f57e91]:
+                - generic [ref=f57e92]:
+                  - paragraph [ref=f57e93]: 应用
+                  - link "摩笔马良" [ref=f57e95]:
+                    - /url: https://maliang.mthreads.com/
+                - generic [ref=f57e96]:
+                  - paragraph [ref=f57e97]: 模型
+                  - link "AI 语音" [ref=f57e99]:
+                    - /url: /product/MooER
+        - listitem [ref=f57e100] [cursor=pointer]:
+          - text: 解决方案
+          - generic [ref=f57e102]:
+            - link "全部解决方案 " [ref=f57e103]:
+              - /url: /solution
+              - text: 全部解决方案
+              - generic [ref=f57e104]: 
+            - list [ref=f57e105]:
+              - listitem [ref=f57e106]: 人工智能
+              - listitem [ref=f57e107]: 云与数据中心
+              - listitem [ref=f57e108]: 高性能渲染
+              - listitem [ref=f57e109]: 视频加速
+            - generic [ref=f57e110]:
+              - generic [ref=f57e112]:
+                - paragraph [ref=f57e113]: 人工智能
+                - generic [ref=f57e114]:
+                  - link "融合智算中心" [ref=f57e115]:
+                    - /url: /solution/KUAE
+                  - link "DigitalME 数字人" [ref=f57e116]:
+                    - /url: /solution/DigitalME
+                  - link "AI Reality" [ref=f57e117]:
+                    - /url: /product/AIReality
+                  - link "AI 推理" [ref=f57e118]:
+                    - /url: /solution/AIInference
+              - generic [ref=f57e120]:
+                - paragraph [ref=f57e121]: 云与数据中心
+                - link "云电脑" [ref=f57e123]:
+                  - /url: /solution/VDI
+              - generic [ref=f57e125]:
+                - paragraph [ref=f57e126]: 高性能渲染
+                - generic [ref=f57e127]:
+                  - link "数字孪生与 GIS" [ref=f57e128]:
+                    - /url: /solution/digitaltwin
+                  - link "工业设计与制造" [ref=f57e129]:
+                    - /url: /solution/industrialdesign
+              - generic [ref=f57e131]:
+                - paragraph [ref=f57e132]: 视频加速
+                - generic [ref=f57e133]:
+                  - link "广播与专业音视频" [ref=f57e134]:
+                    - /url: /solution/broadcast
+                  - link "视频会议" [ref=f57e135]:
+                    - /url: /solution/videoconference
+        - listitem [ref=f57e136] [cursor=pointer]:
+          - text: 体验中心
+          - generic:
+            - link "大模型体验" [ref=f57e137]:
+              - /url: https://console.kuaecloud.net/playground/chat
+            - link "MetaPark" [ref=f57e138]:
+              - /url: https://metapark.mthreads.com/
+        - listitem [ref=f57e139] [cursor=pointer]:
+          - text: 软件下载
+          - generic:
+            - link "产品驱动" [ref=f57e140]:
+              - /url: /pes/drivers/search
+            - link "MUSA 软件" [ref=f57e141]:
+              - /url: https://developer.mthreads.com/drivers/2077283971481341952
+            - link "AI 镜像" [ref=f57e142]:
+              - /url: https://developer.mthreads.com/download/model-images/
+        - listitem [ref=f57e143] [cursor=pointer]:
+          - text: 服务与支持
+          - generic:
+            - link "售后介绍" [ref=f57e144]:
+              - /url: /support/intros
+            - link "保修条例" [ref=f57e145]:
+              - /url: /support/warranty
+            - link "常见问题" [ref=f57e146]:
+              - /url: /support/FAQ
+            - link "信息反馈" [ref=f57e147]:
+              - /url: https://developer.mthreads.com/mt-support
+        - listitem [ref=f57e148] [cursor=pointer]:
+          - text: 开发者
+          - generic:
+            - link "摩尔学院" [ref=f57e149]:
+              - /url: https://academy.mthreads.com/
+            - link "开发者社区" [ref=f57e150]:
+              - /url: https://developer.mthreads.com/
+            - link "技术博客" [ref=f57e151]:
+              - /url: https://blog.mthreads.com/
+            - link "技术文档" [ref=f57e152]:
+              - /url: https://docs.mthreads.com/
+        - listitem [ref=f57e153] [cursor=pointer]:
+          - text: 公司信息
+          - generic:
+            - link "关于我们" [ref=f57e154]:
+              - /url: /about
+            - link "新闻中心" [ref=f57e155]:
+              - /url: /news
+            - link "联系我们" [ref=f57e156]:
+              - /url: /about#connect
+            - link "加入我们" [ref=f57e157]:
+              - /url: /jobs
+            - link "投资者关系" [ref=f57e158]:
+              - /url: /investor
+        - listitem [ref=f57e159]:
+          - link [ref=f57e160] [cursor=pointer]:
+            - /url: https://en.mthreads.com/
+            - img "language" [ref=f57e161]
+            - text: EN
+  - main [ref=f57e162]:
+    - generic [ref=f57e163]:
+      - img "新闻中心" [ref=f57e165]
+      - generic [ref=f57e166]:
+        - heading "新闻中心" [level=1] [ref=f57e167]
+        - paragraph [ref=f57e168]: 为您提供关于摩尔线程的最新动态
+    - generic [ref=f57e169]:
+      - heading "推荐新闻" [level=2] [ref=f57e171]
+      - generic [ref=f57e173]:
+        - generic [ref=f57e175]:
+          - generic [ref=f57e176]:
+            - link " 词元时代，万物智能 | 摩尔线程 2026 产品发布会：打造全场景 AI 算力基石 2026-5-18" [ref=f57e177] [cursor=pointer]:
+              - /url: /news/310
+              - generic [ref=f57e178]: 
+              - generic [ref=f57e180]:
+                - heading "词元时代，万物智能 | 摩尔线程 2026 产品发布会：打造全场景 AI 算力基石" [level=4] [ref=f57e181]
+                - time [ref=f57e182]: 2026-5-18
+            - link [ref=f57e183] [cursor=pointer]:
+              - /url: /news/311
+              - generic [ref=f57e185]:
+                - heading "摩尔线程重磅发布 MTT AICUBE：搭载全域智能体“小麦”，打造家庭 AI 中枢" [level=4] [ref=f57e186]
+                - time [ref=f57e187]: 2026-5-19
+            - link [ref=f57e188] [cursor=pointer]:
+              - /url: /news/300
+              - generic [ref=f57e190]:
+                - heading "一图读懂摩尔线程 2025 年报暨 2026 年一季报" [level=4] [ref=f57e191]
+                - time [ref=f57e192]: 2026-4-26
+          - generic [ref=f57e193]:
+            - link [ref=f57e194] [cursor=pointer]:
+              - /url: /news/273
+              - generic [ref=f57e196]:
+                - heading "让 AI 开发更简单！摩尔线程发布 AI 算力本 MTT AIBOOK" [level=4] [ref=f57e197]
+                - time [ref=f57e198]: 2025-12-29
+            - link [ref=f57e199] [cursor=pointer]:
+              - /url: /news/272
+              - generic [ref=f57e201]:
+                - heading "MDC 2025｜摩尔线程 CEO 主题演讲全解析，发布多项关键技术进展" [level=4] [ref=f57e202]
+                - time [ref=f57e203]: 2025-12-21
+            - link [ref=f57e204] [cursor=pointer]:
+              - /url: /news/266
+              - generic [ref=f57e206]:
+                - heading "股票代码 688795！摩尔线程正式挂牌科创板！" [level=4] [ref=f57e207]
+                - time [ref=f57e208]: 2025-12-5
+          - generic [ref=f57e209]:
+            - link [ref=f57e210] [cursor=pointer]:
+              - /url: /news/253
+              - generic [ref=f57e212]:
+                - heading "摩尔线程“AI 工厂”：以系统级创新定义新一代 AI 基础设施" [level=4] [ref=f57e213]
+                - time [ref=f57e214]: 2025-7-25
+            - link [ref=f57e215] [cursor=pointer]:
+              - /url: /news/156
+              - generic [ref=f57e217]:
+                - heading "国务院总理李强在北京调研，摩尔线程 CEO 张建中参加座谈会" [level=4] [ref=f57e218]
+                - time [ref=f57e219]: 2024-3-18
+            - link [ref=f57e220] [cursor=pointer]:
+              - /url: /news/146
+              - generic [ref=f57e222]:
+                - heading "摩尔线程首个千卡智算中心落地，从算力到生态全面加速大模型发展" [level=4] [ref=f57e223]
+                - time [ref=f57e224]: 2023-12-19
+        - generic [ref=f57e225]:
+          - button "Go to slide 1" [ref=f57e226] [cursor=pointer]
+          - button "Go to slide 2" [ref=f57e227] [cursor=pointer]
+          - button "Go to slide 3" [ref=f57e228] [cursor=pointer]
+        - button "Next slide" [ref=f57e229] [cursor=pointer]
+    - generic [ref=f57e231]:
+      - heading "全部资讯" [level=2] [ref=f57e232]
+      - generic [ref=f57e233]:
+        - textbox "输入您想要搜索的关键词" [ref=f57e234]
+        - img "search" [ref=f57e236] [cursor=pointer]
+    - generic [ref=f57e237]:
+      - link " 词元时代，万物智能 | 摩尔线程 2026 产品发布会：打造全场景 AI 算力基石 2026-5-18" [ref=f57e238] [cursor=pointer]:
+        - /url: /news/310
+        - generic [ref=f57e239]: 
+        - generic [ref=f57e241]:
+          - heading "词元时代，万物智能 | 摩尔线程 2026 产品发布会：打造全场景 AI 算力基石" [level=4] [ref=f57e242]
+          - time [ref=f57e243]: 2026-5-18
+      - link [ref=f57e244] [cursor=pointer]:
+        - /url: /news/338
+        - generic [ref=f57e246]:
+          - heading "摩尔线程发布《MTT S5000 Prefill-as-a-Service 技术白皮书》，破解长上下文推理成本瓶颈" [level=4] [ref=f57e247]
+          - time [ref=f57e248]: 2026-8-24
+      - link [ref=f57e249] [cursor=pointer]:
+        - /url: /news/340
+        - generic [ref=f57e251]:
+          - heading "国产算力底座上的创业实战，HICOOL 2026 全球创业大赛开发者挑战赛巅峰赛路演开启" [level=4] [ref=f57e252]
+          - time [ref=f57e253]: 2026-8-24
+      - link [ref=f57e254] [cursor=pointer]:
+        - /url: /news/339
+        - generic [ref=f57e256]:
+          - heading "摩尔线程 2027 届全球校园招聘正式启动！" [level=4] [ref=f57e257]
+          - time [ref=f57e258]: 2026-8-21
+      - link [ref=f57e259] [cursor=pointer]:
+        - /url: /news/337
+        - generic [ref=f57e261]:
+          - heading "国内率先｜摩尔线程 MTVSR 视频超分技术合入 VLC 开源社区" [level=4] [ref=f57e262]
+          - time [ref=f57e263]: 2026-8-18
+      - link [ref=f57e264] [cursor=pointer]:
+        - /url: /news/336
+        - generic [ref=f57e266]:
+          - heading "MTT AIOS 1.5.0 正式推送｜全栈能力迭代，MTT AIBOOK 体验与性能双重跃升" [level=4] [ref=f57e267]
+          - time [ref=f57e268]: 2026-8-14
+      - link [ref=f57e269] [cursor=pointer]:
+        - /url: /news/335
+        - generic [ref=f57e271]:
+          - heading "一图读懂摩尔线程 2026 年半年度报告" [level=4] [ref=f57e272]
+          - time [ref=f57e273]: 2026-8-9
+      - link [ref=f57e274] [cursor=pointer]:
+        - /url: /news/333
+        - generic [ref=f57e276]:
+          - heading "Day-0 支持｜摩尔线程率先完成 MiniMax H3 多模态生成模型适配" [level=4] [ref=f57e277]
+          - time [ref=f57e278]: 2026-8-3
+      - link [ref=f57e279] [cursor=pointer]:
+        - /url: /news/334
+        - generic [ref=f57e281]:
+          - heading "Day-0 支持｜摩尔线程率先完成 Kimi K3 适配，支持 2.8 万亿参数开源大模型" [level=4] [ref=f57e282]
+          - time [ref=f57e283]: 2026-7-28
+      - link [ref=f57e284] [cursor=pointer]:
+        - /url: /news/332
+        - generic [ref=f57e286]:
+          - heading "摩尔线程 × 极佳视界｜“国芯+国模”强强联手，打造自主可控的通用世界模型全球标杆" [level=4] [ref=f57e287]
+          - time [ref=f57e288]: 2026-7-21
+      - link [ref=f57e289] [cursor=pointer]:
+        - /url: /news/331
+        - generic [ref=f57e291]:
+          - heading "WAIC 2026 精彩收官｜从真训到真用，摩尔线程三大“AI 工厂”筑基全场景智算" [level=4] [ref=f57e292]
+          - time [ref=f57e293]: 2026-7-20
+      - link [ref=f57e294] [cursor=pointer]:
+        - /url: /news/330
+        - generic [ref=f57e296]:
+          - heading "WAIC 2026 | 摩尔线程首次公开多项训练推理实践成果，三大“AI 工厂”持续释放算力价值" [level=4] [ref=f57e297]
+          - time [ref=f57e298]: 2026-7-18
+    - generic [ref=f57e299]:
+      - button "" [disabled] [ref=f57e300]
+      - list [ref=f57e302]:
+        - listitem [ref=f57e303] [cursor=pointer]: "1"
+        - listitem [ref=f57e304] [cursor=pointer]: "2"
+        - listitem [ref=f57e305] [cursor=pointer]: "3"
+        - listitem [ref=f57e306] [cursor=pointer]:
+          - generic [ref=f57e307]: 
+      - button "" [ref=f57e308] [cursor=pointer]
+  - contentinfo [ref=f57e310]:
+    - generic [ref=f57e311]:
+      - generic [ref=f57e312]:
+        - heading "社区" [level=3] [ref=f57e313]
+        - link "摩尔学院" [ref=f57e314] [cursor=pointer]:
+          - /url: https://academy.mthreads.com/
+        - link "开发者社区" [ref=f57e315] [cursor=pointer]:
+          - /url: https://developer.mthreads.com/
+        - link "技术博客" [ref=f57e316] [cursor=pointer]:
+          - /url: https://blog.mthreads.com/
+        - link "技术文档" [ref=f57e317] [cursor=pointer]:
+          - /url: https://docs.mthreads.com/
+        - link "摩卡玩家" [ref=f57e318] [cursor=pointer]:
+          - /url: /gamerclub
+      - generic [ref=f57e319]:
+        - heading "合作" [level=3] [ref=f57e320]
+        - link "PES 联盟" [ref=f57e321] [cursor=pointer]:
+          - /url: /pes/PESAlliance
+        - link "渠道伙伴" [ref=f57e322] [cursor=pointer]:
+          - /url: /sales
+      - generic [ref=f57e323]:
+        - heading "试用与购买" [level=3] [ref=f57e324]
+        - link "夸娥试用" [ref=f57e325] [cursor=pointer]:
+          - /url: https://metapark.mthreads.com/kuaetry
+        - link "京东旗舰店" [ref=f57e326] [cursor=pointer]:
+          - /url: https://moorethreads.jd.com
+    - generic [ref=f57e327]:
+      - link "" [ref=f57e329] [cursor=pointer]:
+        - /url: https://moorethreads.jd.com/
+        - generic "官方旗舰店" [ref=f57e330]: 
+      - generic [ref=f57e332] [cursor=pointer]:
+        - generic "公众号" [ref=f57e333]: 
+        - paragraph [ref=f57e334]:
+          - img "公众号" [ref=f57e335]
+      - link "" [ref=f57e337] [cursor=pointer]:
+        - /url: https://space.bilibili.com/381875112?from=search&seid=4983977365948429240&spm_id_from=333.337.0.0
+        - generic "B站" [ref=f57e338]: 
+      - link "" [ref=f57e340] [cursor=pointer]:
+        - /url: https://www.douyin.com/user/MS4wLjABAAAA-DEcN-FY_70En_0Fi09Dun_Ujmub4BCcWZXoJHBQqQH73Yi_QlpW0a6ejabUtbU7
+        - generic "抖音" [ref=f57e341]: 
+      - link "" [ref=f57e343] [cursor=pointer]:
+        - /url: https://weibo.com/u/7556408224
+        - generic "微博" [ref=f57e344]: 
+      - link "" [ref=f57e346] [cursor=pointer]:
+        - /url: https://mthreads.blog.csdn.net/
+        - generic "CSDN" [ref=f57e347]: 
+      - link "" [ref=f57e349] [cursor=pointer]:
+        - /url: https://github.com/MooreThreads/
+        - generic "GitHub" [ref=f57e350]: 
+    - generic [ref=f57e352]:
+      - img "logo" [ref=f57e353]
+      - generic [ref=f57e354]:
+        - paragraph [ref=f57e355]:
+          - link "用户许可协议" [ref=f57e356] [cursor=pointer]:
+            - /url: /software_license_agreement
+          - link "合规声明" [ref=f57e357] [cursor=pointer]:
+            - /url: /legal/compliance
+          - link "法律声明" [ref=f57e358] [cursor=pointer]:
+            - /url: /legal
+          - link "隐私政策" [ref=f57e359] [cursor=pointer]:
+            - /url: /privacy
+        - paragraph [ref=f57e360]:
+          - text: Copyright © 2020-2026 摩尔线程版权所有
+          - link "京公网安备 11010802035174号" [ref=f57e361] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802035174
+          - link "京ICP备2020041674号-2" [ref=f57e362] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/#/Integrated/index
+  - generic [ref=f57e363] [cursor=pointer]:
+    - generic [ref=f57e364]:
+      - link [ref=f57e365]:
+        - /url: https://metapark.mthreads.com/kuaetry
+        - generic [ref=f57e366]:
+          - img "apply" [ref=f57e367]
+          - img "apply" [ref=f57e368]
+        - generic [ref=f57e369]: 夸娥 试用
+      - link "体验夸娥智算集群" [ref=f57e372]:
+        - /url: https://metapark.mthreads.com/kuaetry
+    - generic [ref=f57e373]:
+      - generic [ref=f57e374]:
+        - generic [ref=f57e375]:
+          - img "phone" [ref=f57e376]
+          - img "phone" [ref=f57e377]
+        - generic [ref=f57e378]: 人工 客服
+      - generic [ref=f57e380]:
+        - link "400-667-5666" [ref=f57e381]:
+          - /url: tel:4006675666
+        - paragraph [ref=f57e382]: 周一至周日，9:00-21:00
+    - generic [ref=f57e383]:
+      - generic [ref=f57e384]:
+        - generic [ref=f57e385]:
+          - img "email" [ref=f57e386]
+          - img "email" [ref=f57e387]
+        - generic [ref=f57e388]: 服务 邮箱
+      - link "MT-Service@mthreads.com" [ref=f57e391]:
+        - /url: mailto:MT-Service@mthreads.com

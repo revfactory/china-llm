@@ -1,0 +1,412 @@
+- generic [ref=f36e3]:
+  - banner [ref=f36e4]:
+    - link "司南首页" [ref=f36e5] [cursor=pointer]:
+      - /url: https://opencompass.org.cn/home?locale=zh-CN
+      - img "司南" [ref=f36e6]
+    - navigation "主导航" [ref=f36e7]:
+      - generic [ref=f36e8] [cursor=pointer]: 首页
+      - link "竞技场" [ref=f36e10] [cursor=pointer]:
+        - /url: https://opencompass.org.cn/arena/home?locale=zh-CN
+      - generic [ref=f36e13] [cursor=pointer]: 评测榜单
+      - generic [ref=f36e16] [cursor=pointer]: 评测集
+      - generic [ref=f36e18] [cursor=pointer]: 评测工具
+    - generic [ref=f36e20]:
+      - button "EN" [ref=f36e21] [cursor=pointer]
+      - button "登录" [ref=f36e22] [cursor=pointer]
+  - button "返回旧版" [ref=f36e23] [cursor=pointer]
+  - generic [ref=f36e27] [cursor=pointer]: 
+  - generic [ref=f36e31]:
+    - generic [ref=f36e37]:
+      - generic [ref=f36e38]:
+        - generic [ref=f36e39]: v2026.06
+        - generic [ref=f36e40]: 司南竞技场焕新升级
+      - generic [ref=f36e44]:
+        - generic [ref=f36e45]: AI评测看司南
+        - paragraph [ref=f36e46]: 司南致力于构建 AI 时代的度量衡，依托客观、全面、可信的开源评测体系，推动 AI 技术迭代演进
+      - generic [ref=f36e47]:
+        - button "浏览评测榜单" [ref=f36e48] [cursor=pointer]
+        - button "进入司南竞技场" [ref=f36e49] [cursor=pointer]
+    - generic [ref=f36e51]:
+      - generic [ref=f36e52]:
+        - heading "推荐榜单" [level=2] [ref=f36e53]
+        - paragraph [ref=f36e54]: 榜单定期更新，评测客观可溯
+      - generic [ref=f36e55]:
+        - article [ref=f36e56]:
+          - generic [ref=f36e57]:
+            - generic [ref=f36e58]: 大语言模型 LLM
+            - generic [ref=f36e63]:
+              - generic [ref=f36e64]: 官方闭源评测集
+              - generic [ref=f36e69]: 2026-08-24
+          - generic [ref=f36e74]: 评测维度：语言、推理、知识、数学、代码、指令跟随、智能体
+          - generic [ref=f36e76]:
+            - generic [ref=f36e77]:
+              - generic [ref=f36e78]:
+                - generic [ref=f36e79]: "1"
+                - generic [ref=f36e80]:
+                  - generic [ref=f36e81]: Claude Opus 5 (high)
+                  - generic [ref=f36e82]: Anthropic
+              - generic [ref=f36e83]: "83.3"
+            - generic [ref=f36e84]:
+              - generic [ref=f36e85]:
+                - generic [ref=f36e86]: "2"
+                - generic [ref=f36e87]:
+                  - generic [ref=f36e88]: GPT-5.6-Sol (high)
+                  - generic [ref=f36e89]: OpenAI
+              - generic [ref=f36e90]: "80.8"
+            - generic [ref=f36e91]:
+              - generic [ref=f36e92]:
+                - generic [ref=f36e93]: "3"
+                - generic [ref=f36e94]:
+                  - generic [ref=f36e95]: Qwen3.8-Max
+                  - generic [ref=f36e96]: Alibaba
+              - generic [ref=f36e97]: "80.6"
+            - generic [ref=f36e98]:
+              - generic [ref=f36e99]:
+                - generic [ref=f36e100]: "4"
+                - generic [ref=f36e101]:
+                  - generic [ref=f36e102]: GPT-5.5 (high)
+                  - generic [ref=f36e103]: OpenAI
+              - generic [ref=f36e104]: "80.6"
+            - generic [ref=f36e105]:
+              - generic [ref=f36e106]:
+                - generic [ref=f36e107]: "5"
+                - generic [ref=f36e108]:
+                  - generic [ref=f36e109]: Gemini-3.7-Flash
+                  - generic [ref=f36e110]: Google
+              - generic [ref=f36e111]: "80.5"
+        - article [ref=f36e112]:
+          - generic [ref=f36e113]:
+            - generic [ref=f36e114]: 多模态模型 VLM
+            - generic [ref=f36e119]:
+              - generic [ref=f36e120]: 官方闭源评测集
+              - generic [ref=f36e125]: 2026-06-11
+          - generic [ref=f36e130]: 评测维度：通用感知、空间感知、信息图形感知、多模态推理、多模态创作、智能体
+          - generic [ref=f36e132]:
+            - generic [ref=f36e133]:
+              - generic [ref=f36e134]:
+                - generic [ref=f36e135]: "1"
+                - generic [ref=f36e136]:
+                  - generic [ref=f36e137]: Qwen3.7-Plus
+                  - generic [ref=f36e138]: Alibaba
+              - generic [ref=f36e139]: "72.96"
+            - generic [ref=f36e140]:
+              - generic [ref=f36e141]:
+                - generic [ref=f36e142]: "2"
+                - generic [ref=f36e143]:
+                  - generic [ref=f36e144]: Gemini-3.1-Pro-Preview
+                  - generic [ref=f36e145]: Google
+              - generic [ref=f36e146]: "72.58"
+            - generic [ref=f36e147]:
+              - generic [ref=f36e148]:
+                - generic [ref=f36e149]: "3"
+                - generic [ref=f36e150]:
+                  - generic [ref=f36e151]: Qwen3.5-397B-A17B
+                  - generic [ref=f36e152]: Alibaba
+              - generic [ref=f36e153]: "72.26"
+            - generic [ref=f36e154]:
+              - generic [ref=f36e155]:
+                - generic [ref=f36e156]: "4"
+                - generic [ref=f36e157]:
+                  - generic [ref=f36e158]: GPT-5.5 (high)
+                  - generic [ref=f36e159]: OpenAI
+              - generic [ref=f36e160]: "71.14"
+            - generic [ref=f36e161]:
+              - generic [ref=f36e162]:
+                - generic [ref=f36e163]: "5"
+                - generic [ref=f36e164]:
+                  - generic [ref=f36e165]: Kimi-K2.6
+                  - generic [ref=f36e166]: Moonshot AI
+              - generic [ref=f36e167]: "70.6"
+        - article [ref=f36e168]:
+          - generic [ref=f36e169]:
+            - generic [ref=f36e170]: 科学智能 AI4S
+            - generic [ref=f36e175]: 2026-02-09
+          - generic [ref=f36e181]: 评测维度：知识理解、代码生成、符号推理、假设生成、多模态感知、理解、推理
+          - generic [ref=f36e183]:
+            - generic [ref=f36e184]:
+              - generic [ref=f36e185]:
+                - generic [ref=f36e186]: "1"
+                - generic [ref=f36e187]:
+                  - generic [ref=f36e188]: Gemini-3-Pro
+                  - generic [ref=f36e189]: DeepMind
+              - generic [ref=f36e190]: "48.74"
+            - generic [ref=f36e191]:
+              - generic [ref=f36e192]:
+                - generic [ref=f36e193]: "2"
+                - generic [ref=f36e194]:
+                  - generic [ref=f36e195]: Claude-4.5-Opus
+                  - generic [ref=f36e196]: Anthropic
+              - generic [ref=f36e197]: "45.78"
+            - generic [ref=f36e198]:
+              - generic [ref=f36e199]:
+                - generic [ref=f36e200]: "3"
+                - generic [ref=f36e201]:
+                  - generic [ref=f36e202]: Qwen3-Max
+                  - generic [ref=f36e203]: Alibaba
+              - generic [ref=f36e204]: "45.33"
+            - generic [ref=f36e205]:
+              - generic [ref=f36e206]:
+                - generic [ref=f36e207]: "4"
+                - generic [ref=f36e208]:
+                  - generic [ref=f36e209]: GPT-5
+                  - generic [ref=f36e210]: OpenAI
+              - generic [ref=f36e211]: "45.12"
+            - generic [ref=f36e212]:
+              - generic [ref=f36e213]:
+                - generic [ref=f36e214]: "5"
+                - generic [ref=f36e215]:
+                  - generic [ref=f36e216]: Claude-4.5-Sonnet
+                  - generic [ref=f36e217]: Anthropic
+              - generic [ref=f36e218]: "42.12"
+    - generic [ref=f36e220]:
+      - generic [ref=f36e221]:
+        - heading "快速上手" [level=2] [ref=f36e222]
+        - paragraph [ref=f36e223]: 匹配不同角色，获取快捷路径
+      - generic [ref=f36e224]:
+        - button "AI 爱好者" [ref=f36e225] [cursor=pointer]
+        - button "AI 应用开发者" [ref=f36e227] [cursor=pointer]
+        - button "模型厂商" [ref=f36e229] [cursor=pointer]
+        - button "学术机构" [ref=f36e231] [cursor=pointer]
+      - generic [ref=f36e233]:
+        - generic [ref=f36e234]:
+          - generic [ref=f36e235]:
+            - generic [ref=f36e236]:
+              - generic [ref=f36e237]: For
+              - heading "AI 爱好者" [level=3] [ref=f36e238]
+              - paragraph [ref=f36e239]: 工作、学习、生活中 AI 工具的重度使用者
+            - generic [ref=f36e240]:
+              - generic [ref=f36e241]: 跟踪前沿模型
+              - generic [ref=f36e243]: 关注评测榜单
+              - generic [ref=f36e245]: 参与模型竞技场投票
+          - generic [ref=f36e247]:
+            - button "进入司南竞技场" [ref=f36e248] [cursor=pointer]
+            - button "浏览评测榜单" [ref=f36e249] [cursor=pointer]
+        - generic [ref=f36e251]:
+          - button [ref=f36e252] [cursor=pointer]:
+            - button "体验竞技场" [ref=f36e253]
+          - button [ref=f36e258] [cursor=pointer]
+    - generic [ref=f36e260]:
+      - generic [ref=f36e261]:
+        - heading "广泛应用" [level=2] [ref=f36e262]
+        - paragraph [ref=f36e263]: 行业领军企业，共同信赖选择
+      - generic [ref=f36e264]:
+        - generic [ref=f36e265]:
+          - generic [ref=f36e269]:
+            - img "阿里巴巴" [ref=f36e271]
+            - img "蚂蚁集团" [ref=f36e273]
+            - img "腾讯" [ref=f36e275]
+            - img "字节跳动" [ref=f36e277]
+            - img "魔搭社区" [ref=f36e279]
+            - img "百度" [ref=f36e281]
+            - img "微软" [ref=f36e283]
+            - img "科大讯飞" [ref=f36e285]
+            - img "智谱" [ref=f36e287]
+            - img "华为" [ref=f36e289]
+            - img "AI2" [ref=f36e291]
+            - img "MiniMax" [ref=f36e293]
+            - img "百川智能" [ref=f36e295]
+            - img "京东" [ref=f36e297]
+            - img "浪潮云" [ref=f36e299]
+            - img "云从科技" [ref=f36e301]
+            - img "中国移动研究院" [ref=f36e303]
+            - img "东方财富" [ref=f36e305]
+            - img "中国电信" [ref=f36e307]
+            - img "360" [ref=f36e309]
+            - img "招商银行" [ref=f36e311]
+            - img "中国平安" [ref=f36e313]
+            - img "美团" [ref=f36e315]
+            - img "OPPO" [ref=f36e317]
+            - img "VIVO" [ref=f36e319]
+            - img "声智科技" [ref=f36e321]
+            - img "理想汽车" [ref=f36e323]
+            - img "无问芯穹" [ref=f36e325]
+            - img "中科闻歌" [ref=f36e327]
+            - img "Shopee" [ref=f36e329]
+            - img "BOSS直聘" [ref=f36e331]
+            - img "小红书" [ref=f36e333]
+            - img "海信集团" [ref=f36e335]
+            - img "易鑫" [ref=f36e337]
+            - img "瑞为技术" [ref=f36e339]
+            - generic [ref=f36e340]:
+              - img "阶跃星辰"
+            - generic [ref=f36e341]:
+              - img "北大英华"
+          - generic [ref=f36e344]:
+            - img "阿里巴巴" [ref=f36e346]
+            - img "蚂蚁集团" [ref=f36e348]
+            - img "腾讯" [ref=f36e350]
+            - img "字节跳动" [ref=f36e352]
+            - img "魔搭社区" [ref=f36e354]
+            - img "百度" [ref=f36e356]
+            - img "微软" [ref=f36e358]
+            - img "科大讯飞" [ref=f36e360]
+            - img "智谱" [ref=f36e362]
+            - img "华为" [ref=f36e364]
+            - img "AI2" [ref=f36e366]
+            - img "MiniMax" [ref=f36e368]
+            - img "百川智能" [ref=f36e370]
+            - img "京东" [ref=f36e372]
+            - img "浪潮云" [ref=f36e374]
+            - img "云从科技" [ref=f36e376]
+            - img "中国移动研究院" [ref=f36e378]
+            - img "东方财富" [ref=f36e380]
+            - img "中国电信" [ref=f36e382]
+            - img "360" [ref=f36e384]
+            - img "招商银行" [ref=f36e386]
+            - img "中国平安" [ref=f36e388]
+            - img "美团" [ref=f36e390]
+            - img "OPPO" [ref=f36e392]
+            - img "VIVO" [ref=f36e394]
+            - img "声智科技" [ref=f36e396]
+            - img "理想汽车" [ref=f36e398]
+            - img "无问芯穹" [ref=f36e400]
+            - img "中科闻歌" [ref=f36e402]
+            - img "Shopee" [ref=f36e404]
+            - img "BOSS直聘" [ref=f36e406]
+            - img "小红书" [ref=f36e408]
+            - img "海信集团" [ref=f36e410]
+            - img "易鑫" [ref=f36e412]
+            - img "瑞为技术" [ref=f36e414]
+            - generic [ref=f36e415]:
+              - img "阶跃星辰"
+            - generic [ref=f36e416]:
+              - img "北大英华"
+        - generic [ref=f36e417]:
+          - generic [ref=f36e421]:
+            - generic [ref=f36e422]:
+              - img "华东建筑设计研究院"
+            - generic [ref=f36e423]:
+              - img "卡内基·梅隆大学"
+            - generic [ref=f36e424]:
+              - img "耶鲁大学"
+            - generic [ref=f36e425]:
+              - img "清华大学"
+            - generic [ref=f36e426]:
+              - img "新加坡国立大学"
+            - generic [ref=f36e427]:
+              - img "北京大学"
+            - generic [ref=f36e428]:
+              - img "南洋理工大学"
+            - generic [ref=f36e429]:
+              - img "复旦大学"
+            - generic [ref=f36e430]:
+              - img "浙江大学"
+            - generic [ref=f36e431]:
+              - img "香港中文大学"
+            - generic [ref=f36e432]:
+              - img "上海交通大学"
+            - generic [ref=f36e433]:
+              - img "同济大学"
+            - generic [ref=f36e434]:
+              - img "南京大学"
+            - generic [ref=f36e435]:
+              - img "香港大学"
+            - generic [ref=f36e436]:
+              - img "东京大学"
+            - generic [ref=f36e437]:
+              - img "中国人民大学"
+            - generic [ref=f36e438]:
+              - img "伦敦玛丽女王大学"
+            - generic [ref=f36e439]:
+              - img "加州大学圣克鲁斯分校"
+            - generic [ref=f36e440]:
+              - img "深圳大学"
+            - generic [ref=f36e441]:
+              - img "对外经贸大学"
+            - generic [ref=f36e442]:
+              - img "阿卜杜拉国王科技大学"
+            - generic [ref=f36e443]:
+              - img "北京理工大学"
+            - generic [ref=f36e444]:
+              - img "中国科学院信息工程研究所"
+          - generic [ref=f36e447]:
+            - generic [ref=f36e448]:
+              - img "华东建筑设计研究院"
+            - generic [ref=f36e449]:
+              - img "卡内基·梅隆大学"
+            - generic [ref=f36e450]:
+              - img "耶鲁大学"
+            - generic [ref=f36e451]:
+              - img "清华大学"
+            - generic [ref=f36e452]:
+              - img "新加坡国立大学"
+            - generic [ref=f36e453]:
+              - img "北京大学"
+            - generic [ref=f36e454]:
+              - img "南洋理工大学"
+            - generic [ref=f36e455]:
+              - img "复旦大学"
+            - generic [ref=f36e456]:
+              - img "浙江大学"
+            - generic [ref=f36e457]:
+              - img "香港中文大学"
+            - generic [ref=f36e458]:
+              - img "上海交通大学"
+            - generic [ref=f36e459]:
+              - img "同济大学"
+            - generic [ref=f36e460]:
+              - img "南京大学"
+            - generic [ref=f36e461]:
+              - img "香港大学"
+            - generic [ref=f36e462]:
+              - img "东京大学"
+            - generic [ref=f36e463]:
+              - img "中国人民大学"
+            - generic [ref=f36e464]:
+              - img "伦敦玛丽女王大学"
+            - generic [ref=f36e465]:
+              - img "加州大学圣克鲁斯分校"
+            - generic [ref=f36e466]:
+              - img "深圳大学"
+            - generic [ref=f36e467]:
+              - img "对外经贸大学"
+            - generic [ref=f36e468]:
+              - img "阿卜杜拉国王科技大学"
+            - generic [ref=f36e469]:
+              - img "北京理工大学"
+            - generic [ref=f36e470]:
+              - img "中国科学院信息工程研究所"
+  - contentinfo [ref=f36e471]:
+    - generic [ref=f36e472]:
+      - img "OpenCompass" [ref=f36e473]
+      - generic [ref=f36e474]:
+        - generic [ref=f36e475]:
+          - generic [ref=f36e476]: 探索更多
+          - generic [ref=f36e477]:
+            - link "司南竞技场" [ref=f36e478] [cursor=pointer]:
+              - /url: https://opencompass.org.cn/arena?locale=zh-CN
+            - link "评测榜单" [ref=f36e483] [cursor=pointer]:
+              - /url: https://rank.opencompass.org.cn/leaderboard/llm?locale=zh-CN
+            - link "评测集" [ref=f36e485] [cursor=pointer]:
+              - /url: https://hub.opencompass.org.cn/?locale=zh-CN
+            - link "评测工具" [ref=f36e487] [cursor=pointer]:
+              - /url: https://github.com/open-compass/opencompass
+        - generic [ref=f36e492]:
+          - generic [ref=f36e493]: 友情链接
+          - generic [ref=f36e494]:
+            - link "AIBench" [ref=f36e495] [cursor=pointer]:
+              - /url: https://aiben.ch/home
+            - link "CNFinBench" [ref=f36e500] [cursor=pointer]:
+              - /url: https://cnfinbench.opencompass.org.cn/home?locale=zh-CN
+            - link "MedBench" [ref=f36e505] [cursor=pointer]:
+              - /url: https://medbench.opencompass.org.cn/home?locale=zh-CN
+        - generic [ref=f36e510]:
+          - generic [ref=f36e511]: 资源
+          - link "开发者文档" [ref=f36e513] [cursor=pointer]:
+            - /url: https://opencompass.readthedocs.io/zh-cn/latest/index.html
+      - generic [ref=f36e515]:
+        - generic [ref=f36e516]: 关注我们
+        - generic [ref=f36e517]:
+          - link "github open-compass/opencompass" [ref=f36e518] [cursor=pointer]:
+            - /url: https://github.com/open-compass
+          - link "知乎 司南评测" [ref=f36e523] [cursor=pointer]:
+            - /url: https://www.zhihu.com/people/jue-qi-36-21
+        - generic [ref=f36e528]:
+          - generic [ref=f36e529]: 公众号
+          - generic [ref=f36e531]: 小红书
+    - generic [ref=f36e534]:
+      - generic [ref=f36e535]: © All Rights Reserved
+      - generic [ref=f36e537]:
+        - generic [ref=f36e538] [cursor=pointer]: 沪ICP备2021009351号-23
+        - link "OpenCompass开放平台服务协议" [ref=f36e539] [cursor=pointer]:
+          - /url: https://opencompass.org.cn/policy?locale=zh-CN

@@ -1,0 +1,542 @@
+{
+  "axis": "H4-export-controls-and-training-chips",
+  "as_of": "2026-08-25",
+  "cards": [
+    {
+      "id": "f-H4-001",
+      "claim": "2022-10-07 자 BIS 잠정 최종 규칙은 조항별로 시행일을 10월 7일·10월 12일·10월 21일 세 갈래로 나눠 적용했다",
+      "category": "factor",
+      "entity": "US BIS",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2022-10-13/html/2022-21658.htm",
+          "tier": "A",
+          "published": "2022-10-13",
+          "quote": "a. Effective on October 7, 2022, are the following instructions: 7 (Sec. 740.2), 9 (Sec. 740.10), 11 (Sec. 742.6), 17 (Sec. 744.23), and 25 (supplement no. 1 to part 774)."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2022-10-13/html/2022-21658.htm",
+          "tier": "A",
+          "published": "2022-10-13",
+          "quote": "c. Effective on October 21, 2022, are the following instructions: 2 (Sec. 734.9), 3 (supplement no. 1 to part 734), 5 (supplement no. 1 to part 736), 8 (Sec. 740.2), 12 (Sec. 742.6), 14 (Sec. 744.1), 16 (Sec. 744.11), 18 (Sec. 744.23), 19 (supplement no. 4 to part 744), 21 (Sec. 762.2), 23 (Sec. 772.1), and 26 (supplement no. 1 to part 774)."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "2022-10-07 / 2022-10-12 / 2022-10-21",
+      "is_china_specific": "no",
+      "note": "문서명 Implementation of Additional Export Controls: Certain Advanced Computing and Semiconductor Manufacturing Items; Supercomputer and Semiconductor End Use; Entity List Modification, FR Doc 2022-21658, 87 FR 62186, 관보 게재일 2022-10-13. 흔히 '2022년 10월 7일 규정'으로 불리지만 조항별 시행일이 다르므로 '2022-10-07 일괄 시행'이라고 쓰면 틀린다. 인용 URL 은 GPO(govinfo) 전문 페이지이며 같은 문서의 Federal Register 페이지는 https://www.federalregister.gov/documents/2022/10/13/2022-21658/ 이다."
+    },
+    {
+      "id": "f-H4-002",
+      "claim": "2022년 최초 규정의 ECCN 3A090.a 는 상호연결 대역폭 600 Gbyte/s 이상과 연산 성능 4800(비트×TOPS) 이상을 동시에 충족하는 집적회로만 통제했다",
+      "category": "factor",
+      "entity": "US BIS",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2022-10-13/html/2022-21658.htm",
+          "tier": "A",
+          "published": "2022-10-13",
+          "quote": "a. Integrated circuits that have or are programmable to have an aggregate bidirectional transfer rate over all inputs and outputs of 600 Gbyte/s or more to or from integrated circuits other than volatile memories, and any of the following:"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2022-10-13/html/2022-21658.htm",
+          "tier": "A",
+          "published": "2022-10-13",
+          "quote": "For example, the threshold of 4800 bits x TOPS can be met with 600 tera integer operations at 8 bits or 300 tera FLOPS at 16 bits."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "600 Gbyte/s AND 4800 bits x TOPS",
+      "is_china_specific": "no",
+      "note": "두 기준이 'and' 로 묶여 있다는 점이 핵심이다. 연산 성능은 그대로 두고 상호연결 대역폭만 기준 아래로 낮춘 파생 제품(A800·H800)이 이 구조에서 합법적으로 성립했다. 다만 이 카드는 규정 문언만 확인한 것이고 '엔비디아가 이 조항을 노려 A800/H800 을 만들었다'는 인과는 이 출처로 확인되지 않는다. 2023년 개정 규칙이 이를 'technical workarounds' 로 규정한 사실은 f-H4-006 참조."
+    },
+    {
+      "id": "f-H4-003",
+      "claim": "2023-10-17 NVIDIA 8-K 는 새 잠정 최종 규칙의 허가 대상에 A100·A800·H100·H800·L40·L40S·RTX 4090 이 포함된다고 공시했다",
+      "category": "factor",
+      "entity": "NVIDIA",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000217/nvda-20231017.htm",
+          "tier": "A",
+          "published": "2023-10-17",
+          "quote": "The Interim Final Rule amends ECCN 3A090 and 4A090 and imposes additional licensing requirements for exports to China and Country Groups D1, D4, and D5 (including but not limited to Saudi Arabia, the United Arab Emirates, and Vietnam, but excluding Israel) of the Company’s integrated circuits exceeding certain performance thresholds (including but not limited to the A100, A800, H100, H800, L40, L40S, and RTX 4090)."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "A100, A800, H100, H800, L40, L40S, RTX 4090",
+      "model": "NVIDIA A800/H800",
+      "is_china_specific": "no",
+      "note": "공급사(엔비디아)가 SEC 에 제출한 Form 8-K 공시. 2022년 규정 아래에서 중국 판매가 가능했던 A800·H800 이 이 시점에 처음 명시적으로 허가 대상에 들어갔다. 'Company’s' 의 아포스트로피는 원문 그대로 U+2019."
+    },
+    {
+      "id": "f-H4-004",
+      "claim": "미국 정부는 2023-10-23 NVIDIA 에 새 규칙의 허가 요건이 즉시 발효한다고 통보했고 이는 A100·A800·H100·H800·L40S 출하에 영향을 미쳤다",
+      "category": "factor",
+      "entity": "NVIDIA",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000221/nvda-20231023.htm",
+          "tier": "A",
+          "published": "2023-10-24",
+          "quote": "These licensing requirements were originally to be effective after a 30-day period, as first described in the Company's Current Report on Form 8-K filed with the U.S. Securities and Exchange Commission on October 17, 2023."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000221/nvda-20231023.htm",
+          "tier": "A",
+          "published": "2023-10-24",
+          "quote": "dated October 18, 2023, applicable to products having a “total processing performance” of 4800 or more and designed or marketed for datacenters, is effective immediately, impacting shipments of the Company’s A100, A800, H100, H800, and L40S products."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "2023-10-23 즉시 발효",
+      "model": "NVIDIA A800/H800",
+      "is_china_specific": "no",
+      "note": "공시 이벤트일은 2023-10-23, SEC 접수일은 2023-10-24 이므로 published 는 접수일로 적었다. 원래 30일 유예가 예정돼 있었으나 앞당겨졌다는 점이 중국 랩의 재고 확보 시간을 줄인 지점이다. 두 번째 인용문의 큰따옴표는 원문 그대로 U+201C/U+201D."
+    },
+    {
+      "id": "f-H4-005",
+      "claim": "2023년 개정 잠정 최종 규칙의 시행일은 2023-11-17 이다",
+      "category": "factor",
+      "entity": "US BIS",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2023-10-25/html/2023-23055.htm",
+          "tier": "A",
+          "published": "2023-10-25",
+          "quote": "This rule is effective November 17, 2023, except for amendatory instruction 11 amending supplement no. 1 to part 736 of the EAR, which is effective from November 17, 2023, to January 1, 2026."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "2023-11-17",
+      "is_china_specific": "no",
+      "note": "문서명 Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections, FR Doc 2023-23055, 88 FR 73458, 관보 게재일 2023-10-25. 규정 자체의 시행일(11-17)과 NVIDIA 개별 통보로 앞당겨진 즉시 발효일(10-23, f-H4-004)은 서로 다른 사실이므로 섞어 쓰면 안 된다."
+    },
+    {
+      "id": "f-H4-006",
+      "claim": "BIS 는 2023년 개정에서 기술적 우회를 막기 위해 성능 밀도(performance density) 파라미터를 추가하고 통제 구조를 바꿨다고 밝혔다",
+      "category": "factor",
+      "entity": "US BIS",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2023-10-25/html/2023-23055.htm",
+          "tier": "A",
+          "published": "2023-10-25",
+          "quote": "First, to prevent technical workarounds, BIS is adding a performance density parameter to the original control and including a new structure for the control."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2023-10-25/html/2023-23055.htm",
+          "tier": "A",
+          "published": "2023-10-25",
+          "quote": "This action is necessary to ensure that ICs below the October 7 ECCN 3A090 parameters that were still useful for training advanced AI with military applications would be controlled."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "performance density 파라미터 신설",
+      "is_china_specific": "no",
+      "note": "개정 3A090.a 는 총처리성능(TPP) 4800 이상, 또는 TPP 1600 이상이면서 성능 밀도 5.92 이상을 통제한다고 규정문이 밝히지만, 해당 문단은 원문에서 작은따옴표(`...') 표기를 써 인용문 대조가 어긋날 위험이 있어 quote 로 넣지 않았다. 상호연결 대역폭 단독 기준이 사라진 것이 A800·H800 이 걸린 구조적 이유다."
+    },
+    {
+      "id": "f-H4-007",
+      "claim": "2024-12-02 시행 BIS 규칙은 고대역폭메모리(HBM)를 ECCN 3A090.c 로 신규 통제 대상에 넣었고, 당시 양산 중인 모든 HBM 스택이 기준을 넘는다고 밝혔다",
+      "category": "factor",
+      "entity": "US BIS",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28270.htm",
+          "tier": "A",
+          "published": "2024-12-05",
+          "quote": "Effective date: This rule is effective December 2, 2024."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28270.htm",
+          "tier": "A",
+          "published": "2024-12-05",
+          "quote": "Based on the importance of HBM described above, BIS is adding a new ECCN control on HBM stacks with a specific memory bandwidth density to ECCN 3A090.c."
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28270.htm",
+          "tier": "A",
+          "published": "2024-12-05",
+          "quote": "All HBM stacks currently in production exceed this threshold."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "ECCN 3A090.c (HBM)",
+      "is_china_specific": "no",
+      "note": "문서명 Foreign-Produced Direct Product Rule Additions, and Refinements to Controls for Advanced Computing and Semiconductor Manufacturing Items, FR Doc 2024-28270, 89 FR 96790, 관보 게재일 2024-12-05. 기준값은 규정문상 memory bandwidth density 초당 제곱밀리미터당 2 GB 초과이나 해당 문장은 작은따옴표 표기 때문에 quote 에서 제외했다. 조항별 준수기한(HBM 관련 2024-12-31)은 원문이 불릿 목록이라 정확 인용이 어려워 확정하지 않았다."
+    },
+    {
+      "id": "f-H4-008",
+      "claim": "미국 정부는 2025년 1월 AI Diffusion 잠정 최종 규칙을 관보에 실었다가 2025년 5월 폐기하겠다고 발표했다",
+      "category": "factor",
+      "entity": "US BIS",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+          "tier": "A",
+          "published": "2025-08-27",
+          "quote": "In January 2025, the USG published the “AI Diffusion” IFR in the Federal Register."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+          "tier": "A",
+          "published": "2025-08-27",
+          "quote": "In May 2025, the USG announced that it would rescind the AI Diffusion IFR and implement a replacement rule."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "2025-01 공표 / 2025-05 폐기 발표",
+      "is_china_specific": "no",
+      "note": "NVIDIA 10-Q(FY2026 2분기, 2025-08-27 접수)의 서술. 관보 원문은 Framework for Artificial Intelligence Diffusion, FR Doc 2025-00636, 게재일 2025-01-15, 시행일 2025-01-13 이다. 이 규칙은 중국 직접 통제라기보다 제3국 경유 확산을 겨냥했고, 대체 규칙의 범위·시기는 이 출처 기준으로 미확정이다."
+    },
+    {
+      "id": "f-H4-009",
+      "claim": "2025-04-09 미국 정부는 H20 뿐 아니라 H20 의 메모리 대역폭·상호연결 대역폭 또는 그 조합에 도달하는 다른 모든 회로까지 중국 수출에 허가를 요구했다",
+      "category": "factor",
+      "entity": "NVIDIA",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+          "tier": "A",
+          "published": "2025-08-27",
+          "quote": "On April 9, 2025, the USG informed us that it requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of our H20 integrated circuits and any other circuits achieving the H20’s memory bandwidth, interconnect bandwidth, or combination thereof."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "H20 및 동등 대역폭 회로",
+      "model": "NVIDIA H20",
+      "is_china_specific": "no",
+      "note": "기존 카드 f-D-factors-048 은 통보일(2025-04-09)과 무기한 적용 통보(2025-04-14)를 다룬다. 이 카드는 그와 달리 '대상 범위'가 특정 제품명이 아니라 대역폭 기준으로 넓게 걸렸다는 점을 확정한다. 즉 성능을 더 낮춘 후속 파생품으로 우회하는 길이 이 시점에 막혔다."
+    },
+    {
+      "id": "f-H4-010",
+      "claim": "2025년 8월 미국 정부가 일부 중국 고객 대상 H20 수출 허가를 내줬지만 NVIDIA 는 2025-07-27 종료 분기까지 그 허가로 매출을 내거나 제품을 출하한 적이 없다고 공시했다",
+      "category": "factor",
+      "entity": "NVIDIA",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+          "tier": "A",
+          "published": "2025-08-27",
+          "quote": "In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers, but to date, we have not generated any revenue or shipped any H20 products under those licenses."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+          "tier": "A",
+          "published": "2025-08-27",
+          "quote": "There were no H20 sales to China-based customers in the second quarter."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "허가 발급 후에도 중국향 출하 0",
+      "model": "NVIDIA H20",
+      "is_china_specific": "no",
+      "note": "NVIDIA FY2026 2분기(2025-04-28~2025-07-27) 10-Q. '허가가 났다'와 '칩이 실제로 갔다'는 다른 사실이다. 같은 분기 H20 매출 약 6.5억 달러는 중국 밖 비제한 고객 대상이었다고 같은 문서가 밝힌다."
+    },
+    {
+      "id": "f-H4-011",
+      "claim": "2026년 2월부터 미국 정부는 특정 중국 고객에게 소량의 H200 출하를 허용하는 허가를 내줬으나 NVIDIA 는 2026-04-26 종료 분기까지 관련 매출이 없다고 공시했다",
+      "category": "factor",
+      "entity": "NVIDIA",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+          "tier": "A",
+          "published": "2026-05-20",
+          "quote": "Beginning in February 2026, the U.S. government, or USG, granted licenses that allow us to ship small amounts of H200 products to specific China-based customers."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+          "tier": "A",
+          "published": "2026-05-20",
+          "quote": "To date, we have not generated any revenue under the H200 licensing program, and do not yet know whether any imports will be allowed into China."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "2026-02 H200 소량 허가 / 매출 0",
+      "model": "NVIDIA H200",
+      "is_china_specific": "no",
+      "note": "NVIDIA FY2027 1분기 10-Q(2026-05-20 접수). 조사 시점(2026-08-25) 기준 가장 최신 공시 서술이다. 같은 문서는 미국 내 검사 절차와 25% 관세 조건을 함께 적고 있어, 허가가 곧 공급으로 이어지지는 않았음을 보여준다."
+    },
+    {
+      "id": "f-H4-012",
+      "claim": "중국 공업정보화부 등 6개 부처는 2023-10-08 《算力基础设施高质量发展行动计划》에서 2025년까지 산업 전체 연산 규모 300 EFLOPS 초과, 지능형 연산 비중 35% 달성을 목표로 제시했다",
+      "category": "factor",
+      "entity": "중국 공업정보화부(工业和信息化部) 등 6부처",
+      "sources": [
+        {
+          "url": "https://www.gov.cn/zhengce/zhengceku/202310/P020231009520949915888.pdf",
+          "tier": "A",
+          "published": "2023-10-08",
+          "quote": "到2025年，计算力方面，算力规模超过300EFLOPS，智能算力占比达到35%，东西部算力平衡协调发展。"
+        },
+        {
+          "url": "https://www.gov.cn/zhengce/zhengceku/202310/content_6907900.htm",
+          "tier": "A",
+          "published": "2023-10-08",
+          "quote": "现将《算力基础设施高质量发展行动计划》印发给你们，请结合实际，认真贯彻落实。"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "300 EFLOPS / 지능형 연산 35%",
+      "is_china_specific": "yes",
+      "note": "중문 질의(算力基础设施高质量发展行动计划)로 찾은 중국 정부 1차 문서. 발문기관 工业和信息化部·中央网信办·教育部·国家卫生健康委·中国人民银行·国务院国资委, 발문번호 工信部联通信〔2023〕180号, 成文日期 2023年10月08日. 첫 인용문은 첨부 PDF 본문, 두 번째는 통지문 본문. 번역: '2025년까지 연산력 측면에서 산출 규모 300EFLOPS 초과, 지능형 연산 비중 35% 달성, 동부와 서부의 연산력 균형 발전.' 미국의 2023년 개정 규칙 발표(10-17) 아흐레 전 문서라는 시점이 중요하다. 다만 이 계획이 수출 통제에 대한 대응으로 작성됐다는 인과는 문서 자체에 적혀 있지 않다."
+    },
+    {
+      "id": "f-H4-013",
+      "claim": "DeepSeek 은 수출 통제 이전에 확보한 PCIe A100 1만 장 규모의 Fire-Flyer 2 클러스터를 구축해 운영했다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2408.14158v2",
+          "tier": "A",
+          "published": "2024-08-26",
+          "quote": "For DL training, we deployed the Fire-Flyer 2 with 10,000 PCIe A100 GPUs, achieved performance approximating the DGX-A100 while reducing costs by half and energy consumption by 40%."
+        },
+        {
+          "url": "https://arxiv.org/html/2408.14158v2",
+          "tier": "A",
+          "published": "2024-08-26",
+          "quote": "We have deployed a cluster composed of 10,000 PCIe A100 GPUs for Deep Learning training purposes."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "10,000 PCIe A100",
+      "model": "Fire-Flyer 2",
+      "is_china_specific": "partly",
+      "note": "arXiv 2408.14158 'Fire-Flyer AI-HPC: A Cost-Effective Software-Hardware Co-Design for Deep Learning', 저자 소속 DeepSeek-AI, v1 제출 2024-08-26. 논문은 클러스터 구축 시점을 명시하지 않는다. A100 은 2022-10 규정으로 대중국 수출이 막힌 제품이므로 이 자산은 통제 이전에 축적된 것으로 보이지만, 정확한 조달 시점은 이 출처로 확정되지 않는다(coverage_gaps 참조). 저비용 학습 서사를 읽을 때 이 선행 자본이 계산에서 빠져 있다는 점이 중요하다."
+    },
+    {
+      "id": "f-H4-014",
+      "claim": "DeepSeek-V3 는 NVIDIA H800 GPU 2048장으로 구성된 클러스터에서 학습되었다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2412.19437v1",
+          "tier": "A",
+          "published": "2024-12-27",
+          "quote": "DeepSeek-V3 is trained on a cluster equipped with 2048 NVIDIA H800 GPUs."
+        },
+        {
+          "url": "https://arxiv.org/html/2412.19437v1",
+          "tier": "A",
+          "published": "2024-12-27",
+          "quote": "Each node in the H800 cluster contains 8 GPUs connected by NVLink and NVSwitch within nodes."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "2048 H800",
+      "model": "DeepSeek-V3",
+      "is_china_specific": "partly",
+      "note": "arXiv 2412.19437 DeepSeek-V3 Technical Report, v1 제출 2024-12-27(v2 2025-02-18). 노드당 8장, 노드 간 InfiniBand. H800 은 2023-10-23부터 대중국 수출 허가 대상이 됐으므로 이 클러스터는 그 이전에 확보된 것으로 보이나, 논문은 조달 시점을 밝히지 않는다."
+    },
+    {
+      "id": "f-H4-015",
+      "claim": "DeepSeek 은 H800 이 H100 과 같은 Hopper 계열이지만 규제 준수를 위해 FP64 성능과 NVLink 대역폭이 낮춰졌고 NVLink 대역폭이 900 GB/s 에서 400 GB/s 로 줄었다고 밝혔다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2505.09343v1",
+          "tier": "A",
+          "published": "2025-05-14",
+          "quote": "However, it features reduced FP64 computational performance and NVLink bandwidth for regulatory compliance."
+        },
+        {
+          "url": "https://arxiv.org/html/2505.09343v1",
+          "tier": "A",
+          "published": "2025-05-14",
+          "quote": "Specifically, the NVLink bandwidth in H800 SXM nodes is reduced from 900 GB/s to 400 GB/s."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "NVLink 900 GB/s -> 400 GB/s",
+      "model": "NVIDIA H800",
+      "is_china_specific": "yes",
+      "note": "arXiv 2505.09343 'Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures', DeepSeek-AI, v1 제출 2025-05-14. 수출 통제와 학습 하드웨어를 잇는 가장 직접적인 1차 진술이다. 논문은 'regulatory compliance' 라고만 적고 어느 규정인지 명시하지 않는다."
+    },
+    {
+      "id": "f-H4-016",
+      "claim": "DeepSeek 은 H800 의 하드웨어 제약에 맞춰 DeepSeek-V3 를 설계했다고 밝히며 그 예로 제한된 NVLink 대역폭 때문에 학습에서 텐서 병렬화를 피했다고 적었다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2505.09343v1",
+          "tier": "A",
+          "published": "2025-05-14",
+          "quote": "To address these hardware constraints, the DeepSeek-V3 model incorporates several design considerations that align with the hardware’s strengths and limitations."
+        },
+        {
+          "url": "https://arxiv.org/html/2505.09343v1",
+          "tier": "A",
+          "published": "2025-05-14",
+          "quote": "Tensor Parallelism is avoided during training due to its inefficiency under limited NVLink bandwidth."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "텐서 병렬화 회피",
+      "model": "DeepSeek-V3",
+      "is_china_specific": "yes",
+      "note": "기존 카드 f-D-factors-038 과 같은 사실을 다루지만 근거를 V3 기술 리포트가 아니라 하드웨어 논문의 직접 진술로 바꾼 것이다. 논문이 하드웨어 제약과 명시적으로 연결한 설계 항목은 (1) 텐서 병렬화 회피, (2) DualPipe 로 통신 은닉, (3) 노드 제한 라우팅 세 가지다. FP8 은 이 목록에 들어 있지 않다(f-H4-018 참조)."
+    },
+    {
+      "id": "f-H4-017",
+      "claim": "DeepSeek 은 스케일아웃 망 구조가 이론상 16,384 GPU 까지 지원하지만 정책·규제 제약 때문에 실제로는 2천여 장만 배치했다고 밝혔다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2505.09343v1",
+          "tier": "A",
+          "published": "2025-05-14",
+          "quote": "In the scale-out network, we used 64-port 400G IB switches, enabling the topology theoretically supports up to 16,384 GPUs while retaining the cost and latency advantages of a two-layer network."
+        },
+        {
+          "url": "https://arxiv.org/html/2505.09343v1",
+          "tier": "A",
+          "published": "2025-05-14",
+          "quote": "However, due to policy and regulatory constraints, just over two thousand GPUs were ultimately deployed."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "이론 16,384 GPU / 실제 2천여 장",
+      "model": "DeepSeek-V3",
+      "is_china_specific": "yes",
+      "note": "수출 통제가 클러스터 규모를 직접 제약했다고 DeepSeek 이 스스로 적은 유일한 문장에 가깝다. 다만 원문은 'policy and regulatory constraints' 라고만 쓰고 미국 수출 통제라고 특정하지 않았으므로, 특정 규정과 연결할 때는 추정임을 밝혀야 한다."
+    },
+    {
+      "id": "f-H4-018",
+      "claim": "DeepSeek 하드웨어 논문은 FP8 채택 근거로 BF16 대비 메모리 사용량 절반 절감과 AI 메모리 장벽 완화를 들며 수출 통제를 이유로 들지 않는다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2505.09343v1",
+          "tier": "A",
+          "published": "2025-05-14",
+          "quote": "Compared to models that utilize BF16 for weights, FP8 significantly reduces memory consumption by half, effectively alleviating the AI memory wall challenge."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "FP8 동기 = 메모리 장벽",
+      "model": "DeepSeek-V3",
+      "is_china_specific": "no",
+      "note": "반대 근거를 남기기 위한 카드다. FP8 학습을 '수출 통제 때문에 짜낸 기법'으로 서술하는 2차 기사가 많지만, DeepSeek 의 두 1차 문헌(arXiv 2412.19437, 2505.09343)은 FP8 을 메모리·연산 비용 문제의 해법으로 설명한다. 논문이 하드웨어 제약과 직접 연결한 항목은 텐서 병렬화 회피, DualPipe, 노드 제한 라우팅이다. 원고에서 FP8 을 수출 통제 서사에 넣으려면 그 인과는 논문 밖 해석임을 명시해야 한다."
+    },
+    {
+      "id": "f-H4-019",
+      "claim": "DeepSeek-V3 학습 클러스터에서 노드 내 NVLink 대역폭은 160 GB/s 로 노드 간 InfiniBand 50 GB/s 의 약 3.2배였다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2412.19437v1",
+          "tier": "A",
+          "published": "2024-12-27",
+          "quote": "NVLink offers a bandwidth of 160 GB/s, roughly 3.2 times that of IB (50 GB/s)."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "NVLink 160 GB/s vs IB 50 GB/s (3.2x)",
+      "model": "DeepSeek-V3",
+      "is_china_specific": "partly",
+      "note": "논문이 밝힌 실측 기준 대역폭이다. 이 3.2배 격차가 토큰당 최대 4노드 라우팅(기존 카드 f-D-factors-039)과 통신 커널 설계의 전제다. 카드 f-H4-015 의 400 GB/s 는 규격상 NVLink 총대역폭, 이 카드의 160 GB/s 는 실제 달성 대역폭이므로 두 숫자를 섞어 쓰면 안 된다."
+    },
+    {
+      "id": "f-H4-020",
+      "claim": "Moonshot AI 의 Kimi K2 도 NVIDIA H800 GPU 클러스터에서 학습되었다",
+      "category": "tech",
+      "entity": "Moonshot AI",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2507.20534v1",
+          "tier": "A",
+          "published": "2025-07-28",
+          "quote": "Kimi K2 was trained on a cluster equipped with NVIDIA H800 GPUs."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "H800 클러스터",
+      "model": "Kimi K2",
+      "is_china_specific": "partly",
+      "note": "arXiv 2507.20534 Kimi K2 기술 리포트, v1 제출 2025-07-28. 논문은 GPU 수량을 밝히지 않고, 노드 간 연결이 InfiniBand 가 아니라 8x400Gbps RoCE 라는 점이 DeepSeek-V3 와 다르다. H800 은 2023-10-23 이후 대중국 수출이 막혔으므로 2025년 공개 모델이 H800 으로 학습됐다는 사실은 기존 재고 활용 가능성을 시사하지만, 논문은 조달 경로를 밝히지 않는다."
+    },
+    {
+      "id": "f-H4-021",
+      "claim": "DeepSeek-V3 의 555.76만 달러 학습 비용은 실제 지출액이 아니라 H800 임대료를 GPU 시간당 2달러로 가정해 환산한 값이다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2412.19437v1",
+          "tier": "A",
+          "published": "2024-12-27",
+          "quote": "Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "$5.576M (가정 $2/GPU-hour)",
+      "model": "DeepSeek-V3",
+      "is_china_specific": "no",
+      "note": "저비용 학습 주장에 대한 1차 문헌 기반 반박 근거 1. 논문 Table 1 캡션도 'assuming the rental price of H800 is $2 per GPU hour' 라고 적는다. 즉 DeepSeek 이 실제로 지불한 금액을 공개한 적이 없다. 기존 카드 f-E-tech-035 는 총액 자체를, 이 카드는 그 총액의 산출 전제를 다룬다."
+    },
+    {
+      "id": "f-H4-022",
+      "claim": "DeepSeek 은 보고한 학습 비용이 공식 학습만 포함하며 아키텍처·알고리즘·데이터에 대한 선행 연구와 절제 실험 비용은 제외한다고 명시했다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2412.19437v1",
+          "tier": "A",
+          "published": "2024-12-27",
+          "quote": "Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "선행 연구·절제 실험 비용 제외",
+      "model": "DeepSeek-V3",
+      "is_china_specific": "no",
+      "note": "저비용 학습 주장에 대한 1차 문헌 기반 반박 근거 2. 제외 항목은 논문이 스스로 밝힌 것이며, 여기에 클러스터 자본지출(f-H4-013 의 A100 1만 장 규모 인프라)과 인건비는 애초에 계산에 없다. 외부 추정으로는 SemiAnalysis 의 총 서버 자본지출 약 16억 달러 추정(기존 카드 f-D-factors-046)이 있다. 두 값은 측정 대상이 다르므로 '555만 달러가 틀렸다'가 아니라 '무엇을 센 숫자인가가 다르다'로 써야 한다."
+    }
+  ],
+  "coverage_gaps": [
+    "2023년 개정 규칙의 3A090.a/3A090.b 수치 기준(TPP 4800, TPP 1600 + 성능밀도 5.92, TPP 2400 이상 4800 미만 + 성능밀도 1.6 이상 5.92 미만)은 규정문에서 확인했으나, 해당 문단이 작은따옴표 표기를 써서 인용문 대조 실패 위험이 있어 카드로 만들지 않았다. 필요하면 FR Doc 2023-23055 본문에서 직접 확정할 것.",
+    "2024-12-05 규칙의 조항별 준수기한(HBM 관련 2024-12-31로 보임)은 원문이 불릿 목록 형태라 정확 인용이 어려워 확정하지 않았다.",
+    "BIS 보도자료(2023-10-17, 2024-12-02) 원문은 bis.gov 에서 해당 URL 이 404 로 사라져 확보하지 못했다. 규정 서술은 전부 Federal Register/GPO 전문으로 대체했다.",
+    "NVIDIA A800/H800 의 공식 사양(상호연결 대역폭 400 GB/s 등)을 엔비디아 1차 자료로 확인하지 못했다. H800 의 NVLink 400 GB/s 는 DeepSeek 논문 진술로만 확보했다.",
+    "H20 의 공식 사양(메모리 용량·대역폭·연산 성능)을 엔비디아 1차 자료로 확인하지 못했다. 2023-11 이후 중국에 합법 공급된 칩이 H20/L20/L2 라는 서술도 1차 출처로 확정하지 못했다.",
+    "DeepSeek 의 A100 1만 장 클러스터와 H800 2048장 클러스터의 조달 시점을 1차 출처로 확정하지 못했다. '수출 통제 이전에 확보했다'는 서술은 시점 정황에 근거한 추정이다.",
+    "Kimi K2(2025-07)가 H800 을 쓴 경로(기존 재고, 해외 데이터센터, 기타)를 확인하지 못했다.",
+    "2025년 중국 당국이 자국 기업에 H20 구매를 자제하도록 지도했다는 보도는 1차 출처(중국 정부 문서)를 찾지 못해 카드로 만들지 않았다.",
+    "미국 정부가 H20 매출의 15%를 받기로 했다는 사안은 NVIDIA 10-Q 에 '규정으로 성문화되지 않았다'는 서술이 있으나, 이 축의 핵심(학습 칩 가용성)과 거리가 있어 카드에서 제외했다. 필요하면 같은 10-Q 에서 확보 가능하다.",
+    "중국 반독점 당국이 2025-09-15 엔비디아의 대중국 성능 하향 공급을 문제 삼은 예비 결론도 NVIDIA 10-Q 에 있으나 같은 이유로 제외했다.",
+    "논문이 직접 말하지 않은 인과(수출 통제 -> FP8, 수출 통제 -> MoE 채택, 수출 통제 -> MLA)는 어느 1차 문헌에서도 확인되지 않았다. 원고에서 쓰려면 해석임을 표시해야 한다."
+  ]
+}

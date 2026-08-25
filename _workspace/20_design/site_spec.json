@@ -1,0 +1,480 @@
+{
+  "site": {
+    "title": "중국 LLM, 지금 무슨 일이 벌어지고 있나",
+    "subtitle": "검증을 통과한 사실 328건으로 읽는 중국 인공지능 — 2022년 수출 통제부터 2026년 프론티어 경쟁까지",
+    "tone": "차분한 설명체. 단정 대신 근거를 보여 주고, 자체 발표와 제3자 평가를 구분해 말한다. 비유는 개념당 한 번, 과장 형용사 금지.",
+    "target_reader": "AI를 업무에서 쓰지만 논문은 읽지 않는 한국어 독자. MoE·어텐션 같은 용어를 이름부터 던지면 이탈하므로, 문제→방법→이름→결과 순서로 설명한다.",
+    "total_target_chars": 27300,
+    "as_of": "2026-08-25",
+    "evidence_policy": "본문 수치·날짜는 verified_facts.json cards[].id 로 추적 가능해야 한다. salvageable.json 은 corrected_value 필드의 정정값에 한해 사용할 수 있고, 사용 시 해당 id 를 (salvageable) 표기와 함께 적는다. refuted.json 은 본문 근거로 쓰지 않는다. theses 중 T-F1~T-F6 은 미검증이므로 논지 문장을 그대로 옮기지 말고, 대응하는 검증 카드의 사실만 쓴다.",
+    "entity_policy": "개발사 이름은 카드의 entity 정규화 표기를 쓴다. 첫 등장 시 entity_zh(중문명)를 괄호로 병기한다. 차트에서 중국 모델(cn-lab/cn-bigtech)과 비교군(us-lab/us-vendor)은 반드시 별도 시리즈·별도 색으로 구분하고 범례에 명시한다."
+  },
+  "pending_inputs": {
+    "note": "별도 워크플로우가 조사 중인 보강 자료. 도착 전에는 해당 슬롯을 비워 두거나 아래 명시한 대체 서술을 쓰고, 아직 없는 사실을 단정하지 않는다.",
+    "H1_arch": { "file": "_workspace/14_gapfill2/H1_arch.json", "target_section": "tech", "use": "MLA·보조 손실 없는 부하 분산·MTP·DSA·FP8·하이브리드 선형 어텐션의 기법별 상세 수치(KV 캐시 감소율 등)와 is_china_specific 판정. 도착 전에는 f-E-tech-002/003 카드 수준(기법 존재·자체 설명)까지만 서술하고 감소율 수치는 쓰지 않는다." },
+    "H2_timeline": { "file": "_workspace/14_gapfill2/H2_timeline.json", "target_section": "timeline", "use": "2023~2024 상반기 결번(百模大战, 1세대 모델 공개일, 규제 공포일, 2024 가격 전쟁 세부, 2025 주요 릴리스 날짜). 도착 전에는 타임라인 1막을 f-D-factors-036(2022-10 수출 통제)과 f-F-outlook-037(2023-07 생성형 AI 규정) 두 앵커로만 구성한다." },
+    "H3_license": { "file": "_workspace/14_gapfill2/H3_license.json", "target_section": "outlook", "use": "주요 모델 라이선스 표(지역 배제 조항 포함) 완성. 도착 전에는 검증 카드가 있는 행만 채우고, MiniMax-M2 는 카드 간 표기 상충(f-A-open-067 modified-mit vs f-C-multimodal-059 MIT)이므로 '확인 중'으로 둔다." },
+    "H4_export": { "file": "_workspace/14_gapfill2/H4_export.json", "target_section": "chips", "use": "수출 통제 타임라인(특히 2023-10-17 개정)과 학습 칩 연결. 도착 전에는 2022-10-07(f-D-factors-036)과 2025-04 H20(f-D-factors-048/049) 두 지점만 쓰고 '그 사이 규제가 더 조여졌다'는 서술을 하지 않는다." },
+    "H5_bench": { "file": "_workspace/14_gapfill2/H5_bench.json", "target_section": "position", "secondary_section": "players", "use": "코딩·에이전트 벤치마크(모델별), 영상 모델 세계 위치, 오픈웨이트-폐쇄형 격차 시계열. 도착 전에는 코딩 성능을 f-C-multimodal-054 한 건으로만 언급하고, 영상 모델의 세계 순위 주장은 하지 않는다(사양 서술만)." }
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "order": 1,
+      "title": "중국 LLM, 지금 무슨 일이 벌어지고 있나",
+      "question": "이 페이지는 무엇을, 어떤 근거로 이야기하나?",
+      "key_points": [
+        "중국의 공개(오픈) 모델 수는 2022년 32개에서 2025년 337개로 늘었다 — 히어로 입자 수의 근거",
+        "히어로 스탯 3개: ①오픈 모델 32→337개 ②최상위 지능지수 격차 3점(Claude Opus 5 63 vs Kimi K3 60) ③허깅페이스 최근 30일 좋아요 상위 20개 중 17개가 중국 모델 계열",
+        "조사 기준일 2026-08-25 와 '검증 통과 사실 328건 기반' 문구를 히어로에 명시한다"
+      ],
+      "fact_ids": ["f-D-factors-015", "f-F-outlook-013", "f-F-outlook-014", "f-F-outlook-007"],
+      "thesis_ids": [],
+      "target_chars": 300,
+      "visual": {
+        "type": "hero3d",
+        "purpose": "2022년 32개에서 2025년 337개로 늘어난 중국 오픈 모델의 규모감을, 입자 32개가 337개로 불어나는 3D 입자 장면으로 체감시킨다",
+        "data_ref": "data/open_model_counts.json",
+        "image_brief": null,
+        "fallback_image_slot": "img-hero-poster"
+      },
+      "interaction": {
+        "pattern": "three.js 입자 장면: 진입 시 입자 32개 → 스크롤 20% 지점까지 337개로 증식, 스크롤에 따라 카메라가 뒤로 빠지며 타이틀 노출",
+        "trigger": "페이지 로드 + 초기 스크롤",
+        "purpose": "모델 수 폭증이라는 이 페이지의 출발 사실을 숫자보다 먼저 몸으로 느끼게 한다",
+        "reduced_motion_fallback": "img-hero-poster 정적 이미지 + 스탯 3개 즉시 표시. WebGL 미지원·모바일 저사양에서도 동일 폴백"
+      }
+    },
+    {
+      "id": "timeline",
+      "order": 2,
+      "title": "4년의 흐름 — 통제, 가격 전쟁, 그리고 공개",
+      "question": "2022년부터 2026년까지 무슨 일이 있었나?",
+      "key_points": [
+        "1막(2022~2023): 미국이 2022-10-07 고성능 칩의 중국 수출을 막았고, 중국은 2023-07-10 생성형 AI 규정을 공포했다(2023-08-15 시행) — 통제 속에서 시작됐다. [H2 도착 시 百模大战·1세대 모델 공개일 이벤트 추가]",
+        "2막(2024 상반기): 2024-05 DeepSeek-V2 가 100만 토큰당 입력 1위안을 매기며 가격 전쟁의 방아쇠를 당겼고, 즈푸(5→1위안)·바이트댄스(0.8위안)·알리바바(20→0.5위안, -97%)가 보름 안에 따라왔다",
+        "3막(2024-12~2025-01): DeepSeek-V3 기술보고서(2024-12-27)와 DeepSeek-R1 의 MIT 라이선스 가중치 공개(2025-01-20)가 전환점이 됐다",
+        "4막(2025): Qwen3(4-29, salvageable 정정값), MiniMax-M1(6-16), GLM-4.5(8-08), DSA 공개(9-29), MiniMax-M2(10-27), Kling 2.6(12-03) 등 릴리스가 이어졌다",
+        "5막(2026): ERNIE 5.0(1-22), Kimi K2.5(1-27), GLM-5(2-11), Qwen3.5(2-16), DeepSeek-V4(4-24), GLM-5.2(6월), Kimi K3(7-16 발표, 2.8T 가중치 7-27 공개), Qwen3.8-Max(8-03), GLM-5.3(8-14) — 조사 기준일 직전까지 발표가 이어진다",
+        "이벤트가 뒤로 갈수록 촘촘해지는 밀도 자체가 이 섹션의 메시지다"
+      ],
+      "fact_ids": [
+        "f-D-factors-036", "f-F-outlook-037", "f-F-outlook-040",
+        "f-D-factors-031", "f-D-factors-032", "f-D-factors-033", "f-D-factors-034",
+        "f-A-open-004", "f-D-factors-001", "f-G2-014",
+        "f-A-open-066", "f-B-bigtech-036", "f-A-open-053", "f-C-multimodal-027", "f-A-open-010", "f-C-multimodal-029", "f-A-open-069", "f-C-multimodal-001", "f-B-bigtech-054",
+        "f-B-bigtech-015", "f-A-open-041", "f-A-open-057", "f-A-open-029", "f-B-bigtech-027", "f-C-multimodal-054", "f-A-open-017", "f-A-open-030", "f-B-bigtech-016", "f-A-open-073", "f-A-open-060", "f-B-bigtech-002", "f-B-bigtech-010", "f-A-open-048", "f-A-open-018", "f-A-open-019", "f-A-open-035", "f-F-outlook-061"
+      ],
+      "salvageable_ids": ["f-A-open-025"],
+      "thesis_ids": [],
+      "target_chars": 3400,
+      "visual": {
+        "type": "timeline",
+        "purpose": "사건의 순서와 '2025년 이후 급격히 촘촘해지는 밀도'를 세로 타임라인의 간격으로 보여 준다",
+        "data_ref": "data/timeline.json",
+        "image_brief": null,
+        "supporting_image_slots": ["img-timeline-2023", "img-r1-moment"]
+      },
+      "interaction": {
+        "pattern": "GSAP ScrollTrigger 세로 타임라인: 스크롤 진행에 맞춰 이벤트 노드가 순서대로 점등, 5개 막(era) 경계에서 배경색이 단계적으로 전환. R1 공개(2025-01-20) 노드는 크게 강조",
+        "trigger": "섹션 진입 후 스크롤 스크럽",
+        "purpose": "독자가 스크롤 손맛으로 '뒤로 갈수록 이벤트가 몰린다'는 가속감을 느끼게 한다",
+        "reduced_motion_fallback": "전체 타임라인을 펼친 정적 세로 목록 + 막 구분 배경"
+      }
+    },
+    {
+      "id": "players",
+      "order": 3,
+      "title": "선수 소개 — 누가 무엇을 내놓았나",
+      "question": "어떤 회사들이 어떤 모델을 만들고 있나?",
+      "key_points": [
+        "전업 랩 5곳(DeepSeek·Moonshot·Zhipu·MiniMax·StepFun 등)과 빅테크(알리바바·바이트댄스·바이두·텐센트·앤트·화웨이·샤오미 등)가 나란히 프론티어급을 낸다는 구도를 먼저 잡는다",
+        "카드마다 대표 모델·총/활성 파라미터·컨텍스트·라이선스·가격(있으면)을 같은 틀로 배치해 슬라이드끼리 비교되게 한다",
+        "텍스트 밖(영상 Kling·Seedance·Wan·HunyuanVideo, 이미지 Seedream·HunyuanImage·Qwen-Image, 음성 MiniMax Speech·Step-Audio·GLM-4-Voice, 임베딩 BGE·Qwen3-Embedding)도 같은 회사들이 만든다는 점을 뒤쪽 슬라이드로 잇는다",
+        "영상·이미지 모델은 사양과 가격까지만 말한다. 세계 순위·상대 위치 주장은 검증 근거가 없으므로 금지 [H5 도착 시 위치 서술 추가 가능]",
+        "자체 발표 수치(SenseTime 비교 주장, Baichuan 벤치 1위 등)는 반드시 '자체 발표'를 문장 안에 명시한다"
+      ],
+      "slides": [
+        { "slot": 1, "group": "전업 랩", "name": "DeepSeek (深度求索)", "fact_ids": ["f-A-open-001", "f-A-open-002", "f-A-open-005", "f-A-open-011", "f-A-open-012", "f-A-open-015", "f-A-open-016", "f-A-open-017", "f-A-open-020", "f-A-open-021", "f-G2-011", "f-G2-012", "f-G2-013", "f-G2-014", "f-C-multimodal-052"] },
+        { "slot": 2, "group": "전업 랩", "name": "Moonshot AI (月之暗面)", "fact_ids": ["f-A-open-036", "f-A-open-038", "f-A-open-039", "f-A-open-040", "f-A-open-041", "f-A-open-043", "f-A-open-044", "f-A-open-045", "f-A-open-047", "f-A-open-048", "f-A-open-049", "f-C-multimodal-048", "f-C-multimodal-049"] },
+        { "slot": 3, "group": "전업 랩", "name": "Zhipu AI (智谱)", "fact_ids": ["f-A-open-050", "f-A-open-053", "f-A-open-054", "f-A-open-055", "f-A-open-057", "f-A-open-058", "f-A-open-059", "f-A-open-060", "f-A-open-062", "f-F-outlook-061", "f-C-multimodal-044", "f-C-multimodal-061", "f-C-multimodal-047"] },
+        { "slot": 4, "group": "전업 랩", "name": "MiniMax (稀宇科技)", "fact_ids": ["f-A-open-064", "f-A-open-066", "f-A-open-067", "f-A-open-069", "f-A-open-070", "f-A-open-073", "f-C-multimodal-058", "f-C-multimodal-059"] },
+        { "slot": 5, "group": "빅테크", "name": "Alibaba Qwen (通义千问)", "fact_ids": ["f-A-open-022", "f-A-open-023", "f-A-open-024", "f-A-open-026", "f-A-open-027", "f-A-open-028", "f-A-open-029", "f-A-open-030", "f-A-open-031", "f-A-open-033", "f-A-open-034", "f-A-open-035", "f-C-multimodal-041", "f-C-multimodal-042", "f-C-multimodal-043", "f-G2-002", "f-G2-003", "f-G2-004", "f-G2-005"] },
+        { "slot": 6, "group": "빅테크", "name": "ByteDance Seed (字节跳动)", "fact_ids": ["f-B-bigtech-002", "f-B-bigtech-003", "f-B-bigtech-004", "f-B-bigtech-005", "f-C-multimodal-054"] },
+        { "slot": 7, "group": "빅테크", "name": "Baidu ERNIE (文心) · Tencent Hunyuan (混元)", "fact_ids": ["f-B-bigtech-015", "f-B-bigtech-016", "f-B-bigtech-017", "f-B-bigtech-018", "f-B-bigtech-019", "f-C-multimodal-063", "f-B-bigtech-009", "f-B-bigtech-010", "f-B-bigtech-011", "f-B-bigtech-013", "f-C-multimodal-057"] },
+        { "slot": 8, "group": "빅테크", "name": "Ant Group (蚂蚁) · Huawei (华为) · Xiaomi (小米)", "fact_ids": ["f-B-bigtech-026", "f-B-bigtech-027", "f-B-bigtech-028", "f-B-bigtech-030", "f-B-bigtech-031", "f-B-bigtech-032", "f-B-bigtech-033", "f-B-bigtech-034", "f-B-bigtech-020", "f-B-bigtech-021", "f-B-bigtech-022", "f-B-bigtech-060", "f-B-bigtech-061"] },
+        { "slot": 9, "group": "특화·중견", "name": "StepFun (阶跃星辰) · Baichuan (百川) · 상하이 AI 랩 · ModelBest (面壁) 등", "fact_ids": ["f-B-bigtech-036", "f-B-bigtech-037", "f-B-bigtech-038", "f-B-bigtech-040", "f-B-bigtech-041", "f-B-bigtech-042", "f-B-bigtech-046", "f-B-bigtech-047", "f-B-bigtech-055", "f-B-bigtech-056", "f-B-bigtech-057", "f-C-multimodal-064", "f-C-multimodal-065", "f-B-bigtech-051", "f-B-bigtech-053", "f-B-bigtech-054", "f-B-bigtech-067", "f-B-bigtech-068", "f-B-bigtech-049", "f-B-bigtech-050", "f-B-bigtech-069", "f-B-bigtech-058"] },
+        { "slot": 10, "group": "텍스트 밖", "name": "영상 — Kling (可灵) · Seedance · Wan · HunyuanVideo · Hailuo · Vidu", "fact_ids": ["f-C-multimodal-001", "f-C-multimodal-018", "f-C-multimodal-019", "f-C-multimodal-020", "f-C-multimodal-009", "f-C-multimodal-010", "f-C-multimodal-013", "f-C-multimodal-016", "f-C-multimodal-007", "f-C-multimodal-022", "f-G2-006"] },
+        { "slot": 11, "group": "텍스트 밖", "name": "이미지·음성 — Seedream · HunyuanImage · Qwen-Image · MiniMax Speech · Step-Audio · GLM-4-Voice · Qwen3-Omni", "fact_ids": ["f-C-multimodal-025", "f-C-multimodal-028", "f-C-multimodal-029", "f-C-multimodal-027", "f-C-multimodal-031", "f-C-multimodal-039", "f-C-multimodal-040", "f-C-multimodal-032", "f-C-multimodal-033", "f-C-multimodal-037", "f-C-multimodal-035", "f-C-multimodal-036"] },
+        { "slot": 12, "group": "텍스트 밖", "name": "검색의 밑단 — BGE·Qwen3-Embedding 임베딩 생태계", "fact_ids": ["f-G2-016", "f-G2-017", "f-G2-018", "f-G2-019", "f-G2-020", "f-G2-021", "f-G2-023", "f-G2-024", "f-G2-025", "f-G2-026"] }
+      ],
+      "fact_ids": ["f-A-open-001", "f-A-open-011", "f-A-open-044", "f-A-open-054", "f-A-open-031", "f-B-bigtech-015", "f-B-bigtech-009", "f-B-bigtech-026", "f-C-multimodal-001", "f-C-multimodal-018", "f-G2-017"],
+      "fact_ids_note": "섹션 fact_ids 는 리드 문단용 대표 카드다. 슬라이드별 전체 근거는 slides[].fact_ids 를 쓴다.",
+      "thesis_ids": [],
+      "target_chars": 3800,
+      "visual": {
+        "type": "slider",
+        "purpose": "개발사 카드를 같은 틀(파라미터·컨텍스트·라이선스·가격)로 한 장씩 넘겨 보게 해서, 회사 간 비교가 자연스럽게 일어나게 한다",
+        "data_ref": null,
+        "image_brief": null,
+        "supporting_image_slots": ["img-players", "img-multimodal"]
+      },
+      "interaction": {
+        "pattern": "Swiper 카드 슬라이더 12장, 그룹(전업 랩/빅테크/특화/텍스트 밖) 탭 필터 + 드래그·화살표 내비게이션, 페이지네이션 표시",
+        "trigger": "드래그·클릭·키보드 화살표",
+        "purpose": "12개 회사군을 한 화면에 다 쏟지 않고 독자가 자기 속도로 한 장씩 소화하게 한다",
+        "reduced_motion_fallback": "슬라이드 전환 애니메이션 제거(즉시 전환), 자동재생 없음. JS 실패 시 세로로 쌓인 카드 목록"
+      }
+    },
+    {
+      "id": "position",
+      "order": 4,
+      "title": "성적표 — 얼마나 따라잡았고, 얼마나 싸고, 얼마나 쓰이나",
+      "question": "중국 모델은 지금 세계 시장에서 어느 위치인가?",
+      "key_points": [
+        "성능: 최상위 격차는 좁지만 남아 있다 — Artificial Analysis 지능지수 1위 Claude Opus 5(max) 63 vs 중국 최고 60(3점 차), LMArena 상위 20에 중국 모델 3개, 스탠퍼드 AI Index 기준 2.7%(2026-03), CAISI 평가로는 약 8개월 뒤. '지표마다 다른 답을 준다'(T10)를 그대로 전한다",
+        "가격: 같은 지능지수 47에서 Kimi K2.5 는 GPT-5.2 의 4분의 1 값($1.2 vs $4.81, 블렌디드). OpenRouter 같은 시점 비교로 deepseek-v4-flash 입력 $0.14 vs claude-opus-5 $5.00",
+        "확산: 허깅페이스 다운로드 상위 30개 중 14개가 Qwen 계열, Qwen 파생 모델 151,448개(2위 구글의 1.8배), GGUF 월 다운로드 Qwen 3,960만 회. NVIDIA(재양자화 저장소 77개)·Red Hat(260개)은 중국 모델을 올렸지만 구글·메타·OpenAI·미스트랄 공식 계정에는 0개",
+        "확산의 한계도 같이 말한다: 허깅페이스 리포트 스스로 '2026년 다운로드 상위 25개에 2026년 모델이 없다'고 적었다(다운로드는 확산 지표이지 최신 모델 채택 지표가 아니다)",
+        "중국 안방 지표(OpenCompass)에서도 1위는 Claude Opus 5 이고 상위 15개 중 9개가 중국 모델이라는 균형 잡힌 사실을 쓴다",
+        "코딩·에이전트 성능은 검증된 수치가 Seed 2.0-Code SWE-bench 76.5(3자 리뷰) 한 건뿐임을 명시 [H5 도착 시 모델별 표로 확장]"
+      ],
+      "fact_ids": [
+        "f-F-outlook-013", "f-F-outlook-014", "f-F-outlook-012", "f-F-outlook-016", "f-D-factors-083", "f-D-factors-084", "f-D-factors-085", "f-D-factors-082",
+        "f-D-factors-035", "f-F-outlook-056", "f-A-open-049", "f-A-open-062", "f-A-open-035", "f-A-open-020", "f-A-open-021",
+        "f-F-outlook-002", "f-F-outlook-004", "f-F-outlook-007", "f-F-outlook-008", "f-F-outlook-009", "f-F-outlook-010", "f-F-outlook-018", "f-F-outlook-019", "f-F-outlook-020", "f-F-outlook-021", "f-F-outlook-023", "f-D-factors-086",
+        "f-G1-001", "f-G1-002", "f-G1-003", "f-G1-004",
+        "f-G2-005", "f-G2-012", "f-G2-017", "f-G2-018",
+        "f-C-multimodal-054"
+      ],
+      "salvageable_ids": ["f-F-outlook-022", "f-F-outlook-024"],
+      "thesis_ids": ["T1", "T10"],
+      "target_chars": 3400,
+      "visual": {
+        "type": "chart",
+        "purpose": "격차 3점과 가격 수 배 차이를 막대·산점 길이로 즉시 비교시키고, 확산 비중을 가로 막대로 쌓아 '어디까지 퍼졌나'를 한눈에 보여 준다",
+        "data_ref": "data/price_performance.json; data/adoption_share.json; data/gguf_downloads.json; data/stat_tiles.json",
+        "image_brief": null,
+        "charts": [
+          { "chart_id": "ch-price-perf", "form": "산점도(x=출력 단가 USD/1M 로그축, y=AA 지능지수)", "data_ref": "data/price_performance.json", "fact_ids": ["f-F-outlook-013", "f-F-outlook-014", "f-A-open-049", "f-A-open-062", "f-A-open-035", "f-F-outlook-056"], "note": "점 4~5개: Kimi K3·GLM-5.3·Qwen3.8-Max(중국 시리즈) vs Claude Opus 5(비교군 시리즈, 별도 색). 지능지수 47 동점 가격 비교(f-D-factors-035)는 차트 옆 콜아웃 카드로 분리(블렌디드 단가라 축이 다름)" },
+          { "chart_id": "ch-adoption-share", "form": "가로 비율 막대(중국 모델 수/전체)", "data_ref": "data/adoption_share.json", "fact_ids": ["f-F-outlook-002", "f-F-outlook-007", "f-F-outlook-023", "f-F-outlook-018", "f-G1-003"], "note": "행: HF 다운로드 상위30(14/30)·HF 좋아요 상위20(17/20)·Ollama 인기 상위20(11/20)·Cloudflare 카탈로그(13/82)·OpenCompass 상위15(9/15)·OpenRouter(125/419, salvageable f-F-outlook-022 정정값)" },
+          { "chart_id": "ch-gguf", "form": "가로 막대(GGUF 월 다운로드) + 파생 모델 수 보조 막대", "data_ref": "data/gguf_downloads.json", "fact_ids": ["f-F-outlook-009", "f-F-outlook-008"], "note": "Qwen 3,960만 / Gemma 2,080만 / Llama 750만. 파생 모델 수 Qwen 151,448 vs Google 82,506 은 같은 카드 세트의 별도 미니 막대" },
+          { "chart_id": "ch-stat-tiles", "form": "스탯 타일 4~5개(차트 아님)", "data_ref": "data/stat_tiles.json", "fact_ids": ["f-D-factors-083", "f-D-factors-084", "f-D-factors-085", "f-D-factors-082", "f-F-outlook-014"], "note": "2.7% / 3.3% / 약 8개월 / 23배 / 3점. 각 타일에 출처 기관명과 기준 시점 병기. H5 격차 시계열 도착 시 3.3% 타일을 라인 차트로 승격" }
+        ]
+      },
+      "interaction": {
+        "pattern": "Chart.js 진입 애니메이션(막대 길이 성장, 산점 페이드인) + 스탯 타일 숫자 카운트업, 툴팁에 카드 출처 기관 표시",
+        "trigger": "IntersectionObserver 로 차트가 뷰포트에 들어올 때 1회",
+        "purpose": "막대가 자라나는 순간 격차·비중의 크기가 비교 대상과 함께 각인되게 한다",
+        "reduced_motion_fallback": "애니메이션 없이 완성된 차트를 즉시 렌더, 카운트업 없이 최종 숫자 표시"
+      }
+    },
+    {
+      "id": "why",
+      "order": 5,
+      "title": "왜 이렇게 빨랐나 — 다섯 개의 동력",
+      "question": "중국 LLM 이 빠르게 올라온 원인은 무엇인가?",
+      "key_points": [
+        "동력 1 — 오픈웨이트는 이념이 아니라 후발주자의 유통 전략이었다(T1): 관대한 라이선스로 가중치를 풀어 유통 지배력을 얻었다. 오픈 모델 수 32→337(미국 213→622, 증가율 비교), 국무원 자체 집계로는 1,509개(집계 기준이 달라 병기만)",
+        "동력 2 — 가격 전쟁이 원가 집착을 만들었다: 2024-05 보름 사이 4개사 연쇄 인하(차트), 그 뒤로도 캐시 적중 과금(적중 시 미적중의 1/10)·오프피크 반값 같은 원가 절감 장치가 이어졌다. 단, 캐시 과금의 시점 우위는 이미 사라졌다(t-E-tech-06: OpenAI·Anthropic 도 0.1배)",
+        "동력 3 — 제약이 설계를 바꿨다(T4): H800 의 NVLink 대역폭이 규제로 900→400GB/s 로 깎였고, DeepSeek 는 그 제약에 맞춰 텐서 병렬화 포기·맞춤 통신 커널·노드 4개 제한 라우팅을 설계했다. '5.6백만 달러 학습'의 정확한 의미(T5: GPU 임대 환산값, 선행 연구 제외)도 여기서 바로잡는다",
+        "동력 4 — 인재와 데이터: 최상위 AI 연구자의 38%가 중국 학부 출신이지만 그중 중국 근무는 11%뿐이고, DeepSeek-V2 팀은 해외 귀국자 없이 전원 국내 인력이었다(T7). 데이터 전략의 핵심어는 중국어가 아니라 합성과 선별이다(T8)",
+        "동력 5 — 정책은 모델을 만들지 않고 확산과 원가를 건드렸다(T9): 보급률 목표(2027년 70%·2030년 90%), 컴퓨팅 바우처(선전 연 5억 위안), 전기요금 최대 50% 감면, 생성형 AI 이용자 6.02억 명(보급률 42.8%)이라는 수요 기반",
+        "동력들이 서로 얽힌다는 점(가격 전쟁→원가 기술→오픈웨이트 유통)을 마지막 문단에서 한 번 묶는다"
+      ],
+      "fact_ids": [
+        "f-D-factors-015", "f-D-factors-016", "f-D-factors-017",
+        "f-D-factors-031", "f-D-factors-032", "f-D-factors-033", "f-D-factors-034", "f-D-factors-028", "f-D-factors-029", "f-D-factors-030", "f-D-factors-019", "f-D-factors-020", "f-D-factors-021", "f-E-tech-059",
+        "f-D-factors-036", "f-D-factors-038", "f-D-factors-039", "f-D-factors-040", "f-D-factors-041", "f-D-factors-043", "f-E-tech-035", "f-D-factors-046", "f-D-factors-047",
+        "f-D-factors-057", "f-D-factors-058", "f-D-factors-059", "f-D-factors-062", "f-D-factors-063", "f-D-factors-064", "f-D-factors-070",
+        "f-D-factors-076", "f-D-factors-077", "f-D-factors-080", "f-F-outlook-041", "f-G1-022", "f-G1-023", "f-G1-025", "f-G1-020", "f-G1-016",
+        "f-B-bigtech-005", "f-B-bigtech-017"
+      ],
+      "thesis_ids": ["T1", "T4", "T5", "T7", "T8", "T9", "t-E-tech-06", "t-E-tech-07"],
+      "target_chars": 4000,
+      "visual": {
+        "type": "chart",
+        "purpose": "동력 1·2를 숫자로 뒷받침한다 — 오픈 모델 수 증가는 묶음 막대로, 2024-05 가격 전쟁은 인하 전후 막대로 낙폭을 보여 준다",
+        "data_ref": "data/open_model_counts.json; data/price_war_2024.json",
+        "image_brief": null,
+        "charts": [
+          { "chart_id": "ch-open-counts", "form": "묶음 세로 막대(2022 vs 2025, 중국/미국 시리즈 분리)", "data_ref": "data/open_model_counts.json", "fact_ids": ["f-D-factors-015", "f-D-factors-016"], "note": "캡션에 국무원 1,509개(f-D-factors-017)는 집계 기준이 다른 수치로 병기" },
+          { "chart_id": "ch-price-war", "form": "가로 화살표(덤벨) 차트 — 인하 전→후 위안/1M 토큰", "data_ref": "data/price_war_2024.json", "fact_ids": ["f-D-factors-031", "f-D-factors-032", "f-D-factors-033", "f-D-factors-034"], "note": "GLM 5→1, Qwen-Long 20→0.5 는 전후 표시, DeepSeek-V2 1위안·Doubao 0.8위안은 진입가 단일점으로 표시하고 캡션에 구분 명시" }
+        ],
+        "supporting_image_slots": ["img-why-pricewar"]
+      },
+      "interaction": {
+        "pattern": "GSAP ScrollTrigger 스텝 리빌: 동력 5개가 스크롤에 따라 하나씩 나타나 좌측 진행 표시(1/5~5/5)가 채워짐. 가격 전쟁 차트는 화살표가 인하 방향으로 그려지는 드로잉 애니메이션",
+        "trigger": "섹션 내 스크롤 진행",
+        "purpose": "다섯 동력이 하나씩 쌓이는 구조를 눈에 남겨, 독자가 '다섯 가지였다'고 기억하게 한다",
+        "reduced_motion_fallback": "다섯 동력을 번호 매긴 목록으로 즉시 전체 표시, 차트는 정적 렌더"
+      }
+    },
+    {
+      "id": "tech",
+      "order": 6,
+      "title": "기술적으로 뭐가 다른가 — 아껴 쓰는 설계",
+      "question": "중국 프론티어 모델의 설계는 서구와 무엇이 같고 무엇이 다른가?",
+      "key_points": [
+        "리드: 갈리는 지점은 '얼마나 켜나'가 아니라 '얼마나 크게 만들어 통째로 공개하나'다(t-E-tech-02) — 활성 비율 3~5%는 서구 공개 모델(gpt-oss 4.4%, Llama 4 Maverick 4.3%)과 같고, 다른 것은 총 규모(1.6T~2.8T)와 가중치 공개",
+        "설명 1 — MoE(전문가 혼합): 문제→방법→이름→결과 골격으로. 총 2.8T 중 104B 만 켜는 Kimi K3, 2.4T 에 3% 미만인 ERNIE 5.0 등을 활성 비율 차트로",
+        "설명 2 — 긴 컨텍스트 단가를 어텐션 설계로 깎았다(t-E-tech-01): KV 캐시 압축(MLA)과 골라 보는 희소 어텐션(NSA·MoBA·DSA·IndexShare) 계보. V4-Pro 는 100만 토큰에서 V3.2 대비 연산 27%·캐시 10% 수준. MiniMax-M2 가 완전 어텐션으로 되돌아간 반례도 함께(단일 서사 아님) [H1 도착 시 MLA KV 감소율·기법별 상세 보강]",
+        "설명 3 — 학습 정밀도가 FP8 을 지나 FP4 로(t-E-tech-03): V3 의 FP8 초대규모 검증 → Ling-1T 재현(손실 편차 0.1% 이하) → V4 의 FP4 전문가 학습",
+        "설명 4 — 추론을 가르치는 강화학습 계보(t-E-tech-04): GRPO 에서 GSPO·CISPO 가 갈라져 나왔고, MiniMax-M1 은 RL 전체를 H800 512장·3주·53.5만 달러로 끝냈다. 에이전트 학습용 환경 합성(1,827개 환경·4,417개 과제)까지",
+        "설명 5 — 단가 인하의 절반은 서빙에서 나왔다(t-E-tech-05): 프리필·디코딩 분리, Step-3 의 GPU당 4,039 토큰/초, 모델이 아니라 서빙 코드와 운영 수치를 공개하는 관행",
+        "무엇이 '중국 고유'인지는 아직 판정이 검증되지 않았으므로, 본문에서는 '중국 랩이 먼저 실서비스에 얹었다' 수준으로만 서술 [H1 의 is_china_specific 판정 도착 시 명시 가능]"
+      ],
+      "fact_ids": [
+        "f-E-tech-001", "f-E-tech-002", "f-E-tech-003", "f-E-tech-004",
+        "f-E-tech-006", "f-E-tech-008", "f-E-tech-009", "f-E-tech-012", "f-E-tech-014", "f-E-tech-016", "f-E-tech-017", "f-E-tech-018", "f-E-tech-019", "f-E-tech-020", "f-E-tech-021", "f-E-tech-022", "f-E-tech-023", "f-E-tech-024", "f-E-tech-025", "f-A-open-032", "f-C-multimodal-056",
+        "f-E-tech-028", "f-E-tech-029", "f-E-tech-030", "f-E-tech-031", "f-E-tech-032", "f-A-open-044", "f-A-open-011", "f-A-open-031", "f-A-open-054", "f-A-open-070",
+        "f-E-tech-033", "f-E-tech-035", "f-E-tech-037", "f-E-tech-038", "f-E-tech-039",
+        "f-E-tech-040", "f-E-tech-041", "f-E-tech-046", "f-E-tech-047", "f-C-multimodal-057", "f-E-tech-070",
+        "f-E-tech-027", "f-E-tech-050", "f-E-tech-059",
+        "f-D-factors-038", "f-D-factors-039", "f-D-factors-040", "f-D-factors-041", "f-D-factors-043",
+        "f-B-bigtech-068", "f-B-bigtech-046"
+      ],
+      "thesis_ids": ["t-E-tech-01", "t-E-tech-02", "t-E-tech-03", "t-E-tech-04", "t-E-tech-05", "T4"],
+      "target_chars": 4600,
+      "visual": {
+        "type": "diagram",
+        "purpose": "MoE 의 '일부만 켠다'와 희소 어텐션의 '골라 본다'를 각각 SVG 다이어그램 한 장으로 이해시킨다. 수치 비교는 활성 비율 차트가 맡는다",
+        "data_ref": "data/params_active.json; data/tech_savings.json",
+        "image_brief": null,
+        "charts": [
+          { "chart_id": "ch-params-active", "form": "가로 막대(총 파라미터, 로그 눈금) + 막대 끝 라벨에 활성 비율 %. 중국/서구 공개 모델 시리즈 색 분리", "data_ref": "data/params_active.json", "fact_ids": ["f-A-open-044", "f-A-open-011", "f-A-open-031", "f-A-open-054", "f-A-open-070", "f-E-tech-029", "f-E-tech-030", "f-E-tech-031"], "note": "총/활성을 같은 축에 겹치면 활성이 안 보이므로, 총 규모 막대 + 활성 비율 텍스트 라벨 형식을 지킬 것" },
+          { "chart_id": "ch-tech-savings", "form": "절감 수치 스탯 카드 4장(차트 아님 — 단위가 서로 달라 축 통합 금지)", "data_ref": "data/tech_savings.json", "fact_ids": ["f-E-tech-012", "f-E-tech-016", "f-E-tech-021", "f-E-tech-023"], "note": "V4-Pro 연산 27%·캐시 10% / Kimi Linear KV -75%·처리량 6배 / MSA 28.4배 / IndexShare 2.9배 — 각 카드에 비교 기준(무엇 대비)을 반드시 병기" }
+        ],
+        "diagrams": [
+          { "diagram_id": "dg-moe", "brief": "SVG: 전문가 16칸 격자에서 토큰이 들어올 때 2~3칸만 점등되는 라우팅 그림. 총량(회색)과 활성(강조색) 대비", "fact_ids": ["f-E-tech-001", "f-E-tech-003"] },
+          { "diagram_id": "dg-sparse-attn", "brief": "SVG: 긴 문서 토큰 행렬에서 완전 어텐션(모든 칸 채움)과 희소 어텐션(상위 k개만 채움)의 좌우 비교. O(L²)→O(Lk) 캡션", "fact_ids": ["f-E-tech-006", "f-E-tech-002"] }
+        ],
+        "supporting_image_slots": ["img-tech-experts"]
+      },
+      "interaction": {
+        "pattern": "GSAP ScrollTrigger 로 dg-moe 다이어그램의 전문가 칸이 스크롤에 따라 점등/소등(토큰 3개가 차례로 지나가는 시퀀스), dg-sparse-attn 은 완전→희소로 칸이 지워지는 전환",
+        "trigger": "다이어그램이 뷰포트 중앙에 올 때 스크럽",
+        "purpose": "'일부만 켠다'와 '골라 본다'는 두 핵심 개념을 문장 없이 움직임만으로 전달한다",
+        "reduced_motion_fallback": "점등 상태가 완성된 정적 다이어그램 2장 + 단계 설명 캡션"
+      }
+    },
+    {
+      "id": "chips",
+      "order": 7,
+      "title": "칩이라는 병목 — 통제와 국산화",
+      "question": "엔비디아 없이도 되는가? 국산 칩은 어디까지 왔나?",
+      "key_points": [
+        "통제의 두 지점: 2022-10-07 미국이 연산 성능·상호연결 대역폭 이중 기준으로 수출을 막았고, 2025-04 H20 마저 허가 대상이 되며 NVIDIA 는 55억 달러 비용을 계상했다 [H4 도착 시 2023-10-17 개정 등 중간 지점 보강]",
+        "제3자 추정의 균형: SemiAnalysis 는 DeepSeek 서버 자본지출을 약 16억 달러·호퍼급 GPU 약 5만 장으로 추정했고, Epoch AI 는 통제가 학습에서 미국에 약 4년 우위를 줬지만 서빙에서는 우위가 없다고 분석했다",
+        "국산 칩은 학습이 아니라 배포에서 먼저 자리를 잡았다(T6): GLM-5 는 국산 칩 7종에 추론 풀스택 적응, 장문 배포 비용 50% 절감 주장. 학습까지 국산으로 한 사례는 TeleChat3(Ascend 910B 전량)·GLM-Image(Ascend 서버 학습) 등 아직 소수",
+        "화웨이 로드맵: Ascend 950PR(2026 1분기, 자체 HBM)~970(2028), Atlas 900 슈퍼노드(910C 384장, 300 PFLOPS) 누적 300세트, 사오관 11,520장 클러스터, 첫 전량 국산 10만 카드 슈퍼클러스터 가동(국가발개위 발표)",
+        "칩 스타트업의 상장 러시와 Day-0 적응 경쟁: 무어스레드(2025-12 상장, 매출 +147%)·비런(2026-01 상장, +207%)·무시(2025-12 상장)·캄브리콘(+108%)이 잇달아 상장했고, 신형 오픈 모델이 나오면 당일 지원(Kimi K3↔무어스레드, GLM-5.2↔비런, Qwen3.8↔무시)을 발표하는 관행이 생겼다",
+        "요약: '엔비디아 없이 훈련까지 되는가'는 아직 열린 질문이고, '엔비디아 없이 서빙이 되는가'는 사례가 쌓이는 중이다"
+      ],
+      "fact_ids": [
+        "f-D-factors-036", "f-D-factors-048", "f-D-factors-049", "f-D-factors-046", "f-D-factors-047",
+        "f-D-factors-053", "f-D-factors-054", "f-D-factors-056", "f-B-bigtech-053",
+        "f-G3-001", "f-G3-002", "f-G3-003", "f-G3-004", "f-G3-005", "f-G3-006", "f-G3-007", "f-G3-008", "f-G3-025", "f-G3-026", "f-D-factors-051",
+        "f-G3-009", "f-G3-010", "f-G3-011", "f-G3-012", "f-G3-013", "f-G3-014", "f-G3-015", "f-G3-016", "f-G3-017", "f-G3-018", "f-G3-019", "f-G3-020", "f-G3-021", "f-G3-022", "f-G3-023",
+        "f-D-factors-052"
+      ],
+      "salvageable_ids": ["f-D-factors-050"],
+      "thesis_ids": ["T6"],
+      "target_chars": 3000,
+      "visual": {
+        "type": "chart",
+        "purpose": "국산 칩 4개사의 매출 성장률을 막대로 보여 주고, 통제→국산화 흐름을 미니 타임라인으로 잇는다",
+        "data_ref": "data/chip_revenue.json",
+        "image_brief": null,
+        "charts": [
+          { "chart_id": "ch-chip-revenue", "form": "가로 막대(전년 대비 성장률 %) + 막대 라벨에 매출액(억 위안)과 기간", "data_ref": "data/chip_revenue.json", "fact_ids": ["f-D-factors-052", "f-G3-010", "f-G3-014", "f-G3-020"], "note": "기간이 회사마다 다르다(2025년 연간 vs 2026년 상반기) — 라벨과 캡션에 반드시 기간 명시, 매출액끼리 직접 비교하는 서술 금지" }
+        ],
+        "diagrams": [
+          { "diagram_id": "dg-chip-timeline", "brief": "미니 가로 타임라인: 2022-10 통제 시작 → 2025-04 H20 허가제 → 2025-09 Ascend 로드맵 발표 → 2025-12~2026-01 칩 3사 상장 → 2026-07 전량 국산 10만 카드 클러스터. H4 도착 시 2023-10-17 개정 노드 추가", "fact_ids": ["f-D-factors-036", "f-D-factors-048", "f-G3-001", "f-G3-013", "f-G3-009", "f-G3-016", "f-G3-025"] }
+        ],
+        "supporting_image_slots": ["img-chips-wafer"]
+      },
+      "interaction": {
+        "pattern": "성장률 숫자 카운트업(+108%, +147%, +207%) + Day-0 적응 사례 카드가 스크롤에 따라 모델↔칩사 쌍으로 연결선이 그려짐",
+        "trigger": "뷰포트 진입 시 1회",
+        "purpose": "세 자릿수 성장률의 크기와 '모델이 나오면 칩사가 당일 붙는' 결합 관계를 보여 준다",
+        "reduced_motion_fallback": "최종 숫자와 연결 완료 상태의 정적 표시"
+      }
+    },
+    {
+      "id": "outlook",
+      "order": 8,
+      "title": "앞으로 어떻게 되나 — 그리고 한국에서 쓴다면",
+      "question": "이 흐름은 어디로 가고, 한국 독자가 실제로 쓸 때 무엇을 확인해야 하나?",
+      "key_points": [
+        "라이선스 지형: 20B 초과 중국 모델 178건 중 59%가 Apache 2.0, 22%가 MIT — 같은 규모대 미국 모델(Apache/MIT 29%, 커스텀 41%, 미표기 30%)보다 개방적이다(차트)",
+        "다만 플래그십에는 조건이 붙기 시작했다: Qwen3.8-Max 는 매출 5,000만 달러 문턱, Kimi K3 는 2,000만 달러 문턱과 자체 라이선스, MiniMax-M3 는 기본 비상업. 소형·중형은 여전히 Apache/MIT 로 푼다",
+        "한국 독자가 확인할 사실: Tencent Hunyuan 공통 약관은 유럽연합·영국·대한민국을, MiniMax H3 라이선스는 거기에 미국을 더해 적용 지역에서 제외한다 — 라이선스 원문에 적힌 사실만 쓰고, '실무 제약으로 작동한다'류의 해석·단정은 하지 않는다(해당 논지 미검증)",
+        "각국 대응은 서비스·앱 단위다: 호주는 정부 시스템에서 DeepSeek 제품 제거를 지시했고, 미국 CAISI 는 DeepSeek R1-0528 이 탈옥 시도에 94% 응답했다고 평가했다(미국 기준 모델 8%) — 보안·컴플라이언스 관점의 확인 항목으로 제시",
+        "열린 변수 3개: ①격차 지표의 엇갈림(2.7% vs 8개월, T10) ②오픈웨이트 지속 여부(Kimi K3 는 3T 급 가중치까지 공개, GLM-5.3 은 조사 시점 API 만 제공 — 서로 다른 신호) ③투자 격차(미국 민간 투자 23배)와 수요 기반(중국 이용자 6.02억 명)의 대결",
+        "단정으로 끝내지 않는다: '무엇을 보면 다음 변화를 알 수 있는가'(가중치 공개 여부, 라이선스 문턱, 국산 칩 학습 사례)를 관전 포인트로 남긴다"
+      ],
+      "fact_ids": [
+        "f-F-outlook-025", "f-F-outlook-026",
+        "f-F-outlook-029", "f-F-outlook-030", "f-F-outlook-031", "f-F-outlook-033", "f-F-outlook-034", "f-F-outlook-035",
+        "f-A-open-016", "f-A-open-024", "f-A-open-028", "f-A-open-034", "f-A-open-038", "f-A-open-047", "f-C-multimodal-042", "f-C-multimodal-049", "f-C-multimodal-061", "f-B-bigtech-022", "f-G2-004",
+        "f-F-outlook-046", "f-F-outlook-048", "f-F-outlook-040",
+        "f-D-factors-082", "f-D-factors-083", "f-D-factors-084", "f-D-factors-085", "f-G1-025", "f-F-outlook-041",
+        "f-F-outlook-060", "f-F-outlook-061", "f-F-outlook-010"
+      ],
+      "thesis_ids": ["T10"],
+      "target_chars": 3200,
+      "visual": {
+        "type": "chart",
+        "purpose": "중·미 라이선스 개방도 차이를 100% 누적 막대로 보여 주고, 모델별 라이선스 조건을 찾아볼 수 있는 표를 제공한다",
+        "data_ref": "data/license_split.json; data/licenses_table.json",
+        "image_brief": null,
+        "charts": [
+          { "chart_id": "ch-license-split", "form": "100% 누적 가로 막대 2행(중국 vs 미국, 20B 초과 공개 모델)", "data_ref": "data/license_split.json", "fact_ids": ["f-F-outlook-025", "f-F-outlook-026"], "note": "중국: Apache 59%/MIT 22%/기타, 미국: Apache+MIT 29%/커스텀 41%/미표기 30%. 출처(허깅페이스 리포트)와 모집단(178건) 캡션 명시" }
+        ],
+        "tables": [
+          { "table_id": "tb-license", "form": "모델별 라이선스 표: 모델/개발사/라이선스/상업 조건(매출 문턱·표기 의무)/지역 제외/근거 카드", "data_ref": "data/licenses_table.json", "fact_ids": ["f-A-open-016", "f-A-open-024", "f-A-open-028", "f-A-open-038", "f-A-open-047", "f-A-open-034", "f-F-outlook-029", "f-F-outlook-030", "f-F-outlook-031", "f-F-outlook-033", "f-F-outlook-034", "f-F-outlook-035", "f-B-bigtech-022", "f-C-multimodal-061", "f-G2-004"], "note": "MiniMax-M2 는 카드 상충으로 '확인 중' 표기. H3_license.json 도착 시 행 보강·확정" }
+        ],
+        "supporting_image_slots": ["img-outlook-crossroads"]
+      },
+      "interaction": {
+        "pattern": "라이선스 표 행 클릭/탭 시 상세(원문 조건 요약, 근거 카드 출처) 아코디언 확장 + '지역 제외' 열은 해당 행만 강조 필터 토글",
+        "trigger": "클릭·탭",
+        "purpose": "독자가 자기 서비스에 해당하는 조건(매출 문턱·지역 제외)을 행 단위로 직접 찾게 한다",
+        "reduced_motion_fallback": "아코디언 대신 전체 상세를 펼친 표. 전환 애니메이션 제거"
+      }
+    },
+    {
+      "id": "method",
+      "order": 9,
+      "title": "이 조사에 대하여 — 무엇을 확인했고, 무엇을 확인하지 못했나",
+      "question": "이 페이지의 내용은 얼마나 믿을 수 있나?",
+      "key_points": [
+        "조사 기준일 2026-08-25. 본문의 모든 수치·날짜는 1차 출처(기술보고서·공식 저장소·공식 문서)로 재추적한 검증 카드에서 나왔다",
+        "규모 공개: 검증 통과 328건 / 기각 71건 / 미검증 113건 / 기각됐으나 정정값을 확보해 일부 사용한 카드 52건. 미검증은 '틀렸다'가 아니라 '이번에 확인하지 못했다'는 뜻",
+        "이 분야 자료는 자주 틀린다: 기각 71건에는 출시일 오류, '업계 최초' 과장, 근거 없는 가격이 포함된다(예: 한 영상 모델 관련 카드 6장 중 5장 기각). 그래서 자체 발표와 제3자 평가를 본문에서 구분했다",
+        "확인하지 못한 것들: ①영상·이미지 생성 모델의 세계 시장 내 상대 위치 ②모델별 코딩·에이전트 벤치마크(검증된 것 1건뿐) ③중국 랩들의 수익 구조·재무 ④한국 AI 기본법과의 관계 ⑤2023~2024 상반기 타임라인 일부 — 이 페이지는 이 영역들에 대해 결론을 말하지 않는다",
+        "숫자 읽기 주의 두 가지를 남긴다: 학습 비용은 GPU 임대 환산값이며 선행 연구·인건비를 뺀 좁은 정의다(T5). 다운로드 수는 확산 지표이지 최신 모델 채택 지표가 아니다(허깅페이스 리포트 자체 지적)"
+      ],
+      "fact_ids": ["f-F-outlook-010", "f-E-tech-035"],
+      "thesis_ids": ["T5", "t-E-tech-07"],
+      "meta_refs": "verified_facts.json 의 as_of·counts·verification_note, refuted.json 기각 사유 분포(본문 근거 아님 — 조사 신뢰도 서술 소재로만)",
+      "target_chars": 1600,
+      "visual": {
+        "type": "chart",
+        "purpose": "검증 규모(328/71/113/52)를 카운터 숫자로 보여 줘 '검증을 거친 페이지'라는 사실 자체를 시각화한다",
+        "data_ref": "data/research_meta.json",
+        "image_brief": null,
+        "charts": [
+          { "chart_id": "ch-meta-counters", "form": "카운터 타일 4개(차트 아님): 검증 328 / 기각 71 / 미검증 113 / 정정 사용 52", "data_ref": "data/research_meta.json", "fact_ids": [], "note": "근거는 카드가 아니라 verified_facts.json 메타데이터(counts, as_of). 캡션에 검증 방법 한 줄(1차 출처 재추적, 축당 40건 상한)" }
+        ],
+        "supporting_image_slots": ["img-method-desk"]
+      },
+      "interaction": {
+        "pattern": "카운터 숫자 카운트업 1회",
+        "trigger": "뷰포트 진입",
+        "purpose": "검증 작업의 규모를 실감시킨다",
+        "reduced_motion_fallback": "최종 숫자 정적 표시"
+      }
+    }
+  ],
+  "data_files": [
+    {
+      "path": "data/open_model_counts.json",
+      "shape": "{ series: [ { name: '중국', kind: 'cn', points: { '2022': 32, '2025': 337 } }, { name: '미국', kind: 'us', points: { '2022': 213, '2025': 622 } } ], caption_extra: { cn_gov_count: 1509, note: '국무원 발표, 집계 기준 상이', fact_id: 'f-D-factors-017' } }",
+      "source_fact_ids": ["f-D-factors-015", "f-D-factors-016", "f-D-factors-017"]
+    },
+    {
+      "path": "data/timeline.json",
+      "shape": "{ eras: [ { id, label, span } ], events: [ { date: 'YYYY-MM-DD', era, title, desc, entity, entity_kind, emphasis: bool, fact_id } ] } — 이벤트는 timeline 섹션 fact_ids 의 날짜 카드에서 추출. f-A-open-025 는 salvageable corrected_value(2025-04-29) 사용을 표기. H2_timeline.json 검증 통과분 도착 시 2023~2024 이벤트를 같은 스키마로 추가",
+      "source_fact_ids": ["f-D-factors-036", "f-F-outlook-037", "f-D-factors-031", "f-D-factors-032", "f-D-factors-033", "f-D-factors-034", "f-A-open-004", "f-D-factors-001", "f-A-open-066", "f-A-open-053", "f-A-open-010", "f-A-open-069", "f-C-multimodal-001", "f-B-bigtech-015", "f-A-open-041", "f-A-open-057", "f-A-open-029", "f-A-open-017", "f-B-bigtech-016", "f-A-open-073", "f-A-open-060", "f-B-bigtech-010", "f-A-open-048", "f-A-open-019", "f-A-open-035", "f-F-outlook-061", "f-A-open-025"]
+    },
+    {
+      "path": "data/price_war_2024.json",
+      "shape": "[ { vendor, model, date, before_cny_per_m: number|null, after_cny_per_m: number, kind: 'cut'|'entry', fact_id } ] — before 가 null 이면 진입가(entry)",
+      "source_fact_ids": ["f-D-factors-031", "f-D-factors-032", "f-D-factors-033", "f-D-factors-034"]
+    },
+    {
+      "path": "data/price_performance.json",
+      "shape": "{ scatter: [ { model, entity, kind: 'cn'|'us', aa_index, out_usd_per_m, in_usd_per_m, index_fact_id, price_fact_id } ], callout: { pair: ['Kimi K2.5', 'GPT-5.2'], aa_index: 47, blended_usd: [1.2, 4.81], fact_id: 'f-D-factors-035' } } — 값은 반드시 카드 value 필드에서 추출, 지수 없는 모델은 산점에 넣지 않는다",
+      "source_fact_ids": ["f-F-outlook-013", "f-F-outlook-014", "f-A-open-049", "f-A-open-062", "f-A-open-035", "f-F-outlook-056", "f-D-factors-035"]
+    },
+    {
+      "path": "data/adoption_share.json",
+      "shape": "[ { platform, cn_count, total, as_of, fact_id, salvageable: bool } ] — OpenRouter 행(125/419)은 salvageable f-F-outlook-022 의 corrected_value",
+      "source_fact_ids": ["f-F-outlook-002", "f-F-outlook-007", "f-F-outlook-023", "f-F-outlook-018", "f-G1-003", "f-F-outlook-022"]
+    },
+    {
+      "path": "data/gguf_downloads.json",
+      "shape": "{ gguf_monthly: [ { family: 'Qwen', downloads: 39600000 }, { family: 'Gemma', downloads: 20800000 }, { family: 'Llama', downloads: 7500000 } ], derivatives: [ { org: 'Qwen', count: 151448 }, { org: 'Google', count: 82506 } ] }",
+      "source_fact_ids": ["f-F-outlook-009", "f-F-outlook-008"]
+    },
+    {
+      "path": "data/stat_tiles.json",
+      "shape": "[ { label, value, unit, source_org, as_of, fact_id } ] — 2.7%(스탠퍼드)·3.3%(오픈-폐쇄 격차)·약 8개월(CAISI)·23배(민간 투자)·3점(AA 지능지수)",
+      "source_fact_ids": ["f-D-factors-083", "f-D-factors-084", "f-D-factors-085", "f-D-factors-082", "f-F-outlook-014"]
+    },
+    {
+      "path": "data/params_active.json",
+      "shape": "[ { model, entity, kind: 'cn'|'us', total_b: number, active_b: number, active_pct: number, fact_id } ] — Kimi K3 2800/104, DeepSeek-V4-Pro 1600/49, Qwen3.8 2400/95, GLM-5 744/40, MiniMax-M3 428/23, ERNIE 5.0 2400/약 3% 미만(pct 만), gpt-oss-120b 117/5.1, Llama 4 Maverick 400/17",
+      "source_fact_ids": ["f-A-open-044", "f-A-open-011", "f-A-open-031", "f-A-open-054", "f-A-open-070", "f-E-tech-029", "f-E-tech-030", "f-E-tech-031"]
+    },
+    {
+      "path": "data/tech_savings.json",
+      "shape": "[ { title, value_text, baseline: '무엇 대비인지', condition: '1M 토큰 등 조건', fact_id } ] — 단위가 서로 달라 차트 통합 금지, 스탯 카드로만 표시",
+      "source_fact_ids": ["f-E-tech-012", "f-E-tech-016", "f-E-tech-021", "f-E-tech-023"]
+    },
+    {
+      "path": "data/chip_revenue.json",
+      "shape": "[ { company, zh, revenue_cny_100m, growth_pct, period: '2025년'|'2026년 상반기', fact_id } ] — 기간 상이 필수 표기",
+      "source_fact_ids": ["f-D-factors-052", "f-G3-010", "f-G3-014", "f-G3-020"]
+    },
+    {
+      "path": "data/license_split.json",
+      "shape": "{ cn: { population: 178, apache: 59, mit: 22, note: '비상업 제한 거의 없음' }, us: { apache_mit: 29, custom: 41, none: 30 }, source: '허깅페이스 리포트' }",
+      "source_fact_ids": ["f-F-outlook-025", "f-F-outlook-026"]
+    },
+    {
+      "path": "data/licenses_table.json",
+      "shape": "[ { model, entity, license, commercial_condition, region_exclusion, status: 'verified'|'checking', fact_id } ] — MiniMax-M2 는 status 'checking'(카드 상충). H3_license.json 도착 시 행 추가·확정",
+      "source_fact_ids": ["f-A-open-016", "f-A-open-024", "f-A-open-028", "f-A-open-034", "f-A-open-038", "f-A-open-047", "f-F-outlook-029", "f-F-outlook-030", "f-F-outlook-031", "f-F-outlook-033", "f-F-outlook-034", "f-F-outlook-035", "f-B-bigtech-022", "f-C-multimodal-061", "f-C-multimodal-042", "f-G2-004"]
+    },
+    {
+      "path": "data/research_meta.json",
+      "shape": "{ as_of: '2026-08-25', verified: 328, refuted: 71, unverified: 113, salvaged_used: 52, method_note: '1차 출처 재추적, 축당 40건 상한 검증' } — 출처는 verified_facts.json 메타데이터",
+      "source_fact_ids": []
+    }
+  ],
+  "image_list": [
+    { "slot": "img-hero-poster", "brief": "어두운 바탕에 수백 개의 빛 입자가 성좌처럼 떠오르는 추상 장면. 특정 로고·국기·인물 없음. 3D 폴백 겸 OG 이미지", "aspect": "16:9", "placement": "hero 폴백 및 소셜 미리보기" },
+    { "slot": "img-timeline-2023", "brief": "수십 개의 서로 다른 추상 모델 아이콘(칩·말풍선·큐브)이 한꺼번에 쏟아져 나오는 군집 일러스트 — '수백 개 모델 난립기'의 분위기. 실제 로고 금지", "aspect": "4:3", "placement": "timeline 1~2막 옆" },
+    { "slot": "img-r1-moment", "brief": "잔잔한 수면에 돌 하나가 떨어져 파문이 크게 번지는 순간의 그래픽 일러스트 — 2025년 1월의 충격을 은유. 텍스트 없음", "aspect": "16:9", "placement": "timeline 3막(R1 강조 노드) 배경" },
+    { "slot": "img-players", "brief": "탁자 위에 같은 규격의 카드가 부채꼴로 펼쳐진 톱뷰 일러스트. 카드 안은 추상 도형(그래프·칩·파형)만, 글자 없음", "aspect": "4:3", "placement": "players 섹션 도입부" },
+    { "slot": "img-multimodal", "brief": "필름 스트립·음파·이미지 프레임이 하나의 흐름으로 엮이는 추상 콜라주 — 텍스트 밖 모델들의 도입 이미지", "aspect": "16:9", "placement": "players 슬라이드 10(텍스트 밖) 그룹 전환부" },
+    { "slot": "img-why-pricewar", "brief": "가격표 태그 여러 장이 계단처럼 아래로 떨어지는 미니멀 일러스트. 화폐 기호는 일반화된 형태로, 특정 브랜드 없음", "aspect": "4:3", "placement": "why 동력 2(가격 전쟁) 옆" },
+    { "slot": "img-tech-experts", "brief": "커다란 배전반에서 수많은 스위치 중 두세 개만 켜져 빛나는 일러스트 — '전부 켜지 않는다'는 MoE 은유. 다이어그램이 아니라 분위기 컷", "aspect": "16:9", "placement": "tech 섹션 도입부" },
+    { "slot": "img-chips-wafer", "brief": "실리콘 웨이퍼와 칩 다이가 격자로 늘어선 클로즈업 풍의 일러스트, 차분한 금속 질감. 제조사 표식 없음", "aspect": "4:3", "placement": "chips 섹션 도입부" },
+    { "slot": "img-outlook-crossroads", "brief": "안개 낀 지평선을 향해 두 갈래로 갈라지는 길의 와이드 일러스트 — 열린 변수를 은유. 이정표 글자 없음", "aspect": "21:9", "placement": "outlook 섹션 도입부" },
+    { "slot": "img-method-desk", "brief": "책상 위에 카드 뭉치가 '통과/보류/기각' 세 갈래로 분류되어 쌓인 톱뷰 일러스트, 돋보기 하나 — 검증 작업의 은유. 글자는 도형화된 표시로 대체", "aspect": "4:3", "placement": "method 섹션 옆" }
+  ],
+  "nav": [
+    { "label": "흐름", "section_id": "timeline" },
+    { "label": "선수들", "section_id": "players" },
+    { "label": "성적표", "section_id": "position" },
+    { "label": "동력", "section_id": "why" },
+    { "label": "기술", "section_id": "tech" },
+    { "label": "칩", "section_id": "chips" },
+    { "label": "앞으로", "section_id": "outlook" },
+    { "label": "조사 노트", "section_id": "method" }
+  ],
+  "coverage_notes": [
+    "2023~2024 상반기 타임라인은 검증 카드가 수출 통제(2022-10)와 생성형 AI 규정(2023-07) 두 앵커뿐이다. 百模大战·1세대 모델 서술은 H2_timeline.json 검증 통과분 도착 전까지 쓰지 않는다.",
+    "MLA·보조 손실 없는 부하 분산은 기법의 존재와 자체 설명까지 검증됐다(f-E-tech-002/003). KV 캐시 감소율 같은 원 수치와 is_china_specific 판정은 H1_arch.json 도착 전까지 본문에 쓰지 않는다. tech_features 29건은 전부 미검증이므로 '중국 고유' 단정의 근거로 쓰지 않는다.",
+        "F-outlook 논지 T-F1~T-F6 은 미검증이다. 대응하는 검증 카드의 사실(라이선스 지역 제외, 플랫폼별 카탈로그 수 등)만 쓰고 논지 문장을 옮기지 않는다.",
+    "영상·이미지 생성 모델의 세계 시장 내 상대 위치는 검증 근거가 0건이다. players 슬라이드에서 사양·가격·출시일까지만 서술한다(H5 대기).",
+    "코딩·에이전트 벤치마크는 검증 카드가 f-C-multimodal-054 한 건이다. position 섹션에서 이 한계를 본문에 명시한다(H5 대기).",
+    "MiniMax-M2 라이선스는 카드 간 표기가 상충한다(f-A-open-067 modified-mit vs f-C-multimodal-059 MIT). H3 확정 전까지 라이선스 표에서 '확인 중'으로 둔다.",
+    "중국 랩들의 수익 구조·재무(상장·조달)와 한국 AI 기본법 관련 검증 카드가 없어 다루지 않는다. method 섹션에서 미확인 영역으로 공개한다.",
+    "요구된 인터랙션 4종(three.js 3D·GSAP ScrollTrigger·Swiper·Chart.js)은 각각 hero·timeline/why/tech·players·position/why/chips/outlook 에 배치했고, 모든 인터랙션에 purpose 와 reduced-motion 폴백을 명시했다."
+  ]
+}

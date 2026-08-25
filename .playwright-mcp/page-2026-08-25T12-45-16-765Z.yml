@@ -1,0 +1,542 @@
+- generic [active] [ref=f31e1]:
+  - link "欢迎进入 百度一下，你就知道，盲人用户进入读屏幕模式请按快捷键Ctrl加Alt加R；阅读详细操作说明请按快捷键Ctrl加Alt加问号键。":
+    - /url: javascript:void(0)
+  - generic [ref=f31e2]:
+    - generic [ref=f31e4]:
+      - generic [ref=f31e5]:
+        - generic:
+          - link [ref=f31e6] [cursor=pointer]:
+            - /url: /
+            - img "到百度首页" [ref=f31e7]
+          - generic [ref=f31e10]:
+            - textbox [ref=f31e12]: 海光 DCU 深算三号 大模型 适配 训练
+            - generic [ref=f31e14]:
+              - generic [ref=f31e15]:
+                - generic [ref=f31e16] [cursor=pointer]
+                - generic [ref=f31e21] [cursor=pointer]
+                - generic [ref=f31e30]:
+                  - generic [ref=f31e31] [cursor=pointer]
+                  - generic [ref=f31e36] [cursor=pointer]
+              - button "百度一下" [ref=f31e43] [cursor=pointer]
+      - generic [ref=f31e45]:
+        - link "百度首页" [ref=f31e46] [cursor=pointer]:
+          - /url: /
+        - link "设置" [ref=f31e47] [cursor=pointer]:
+          - /url: javascript:;
+        - link "登录" [ref=f31e48] [cursor=pointer]:
+          - /url: https://passport.baidu.com/v2/?login&tpl=mn&u=http%3A%2F%2Fwww.baidu.com%2F
+    - generic [ref=f31e51]:
+      - link [ref=f31e52] [cursor=pointer]:
+        - /url: https://chat.baidu.com/search?word=%E6%B5%B7%E5%85%89+DCU+%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7+%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E9%80%82%E9%85%8D+%E8%AE%AD%E7%BB%83&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&pd=csaitab&setype=csaitab&extParamsJson=%7B%22enter_type%22%3A%22search_a_tab%22%2C%22sa%22%3A%22vs_tab%22%2C%22apagelid%22%3A%2212879638706226759366%22%2C%22ori_lid%22%3A%2212879638706226759366%22%7D
+      - generic [ref=f31e54]: 网页
+      - link "图片" [ref=f31e55] [cursor=pointer]:
+        - /url: http://image.baidu.com/i?tn=baiduimage&ps=1&ct=201326592&lm=-1&cl=2&nc=1&ie=utf-8&lid=b2bdab2a000486c6&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B5%B7%E5%85%89+DCU+%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7+%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E9%80%82%E9%85%8D+%E8%AE%AD%E7%BB%83
+      - link "资讯" [ref=f31e56] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?rtt=1&bsst=1&cl=2&tn=news&ie=utf-8&word=%E6%B5%B7%E5%85%89+DCU+%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7+%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E9%80%82%E9%85%8D+%E8%AE%AD%E7%BB%83
+      - link "视频" [ref=f31e57] [cursor=pointer]:
+        - /url: /sf/vsearch?pd=video&tn=vsearch&lid=b2bdab2a000486c6&ie=utf-8&wd=%E6%B5%B7%E5%85%89+DCU+%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7+%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E9%80%82%E9%85%8D+%E8%AE%AD%E7%BB%83&rsv_spt=7&rsv_bp=1&f=8&oq=%E6%B5%B7%E5%85%89+DCU+%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7+%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E9%80%82%E9%85%8D+%E8%AE%AD%E7%BB%83&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM
+      - link "笔记" [ref=f31e58] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?pd=note&rpf=pc&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B5%B7%E5%85%89+DCU+%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7+%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E9%80%82%E9%85%8D+%E8%AE%AD%E7%BB%83
+      - link "地图" [ref=f31e59] [cursor=pointer]:
+        - /url: https://map.baidu.com/?newmap=1&ie=utf-8&from=pstab&s=s%26wd%3D%E6%B5%B7%E5%85%89+DCU+%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7+%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E9%80%82%E9%85%8D+%E8%AE%AD%E7%BB%83
+      - link "贴吧" [ref=f31e60] [cursor=pointer]:
+        - /url: http://tieba.baidu.com/f?fr=wwwt&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&kw=%E6%B5%B7%E5%85%89+DCU+%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7+%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E9%80%82%E9%85%8D+%E8%AE%AD%E7%BB%83
+      - link "文库" [ref=f31e61] [cursor=pointer]:
+        - /url: http://wenku.baidu.com/search?lm=0&od=0&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B5%B7%E5%85%89+DCU+%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7+%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E9%80%82%E9%85%8D+%E8%AE%AD%E7%BB%83
+      - link "更多" [ref=f31e62] [cursor=pointer]:
+        - /url: http://www.baidu.com/more/
+      - generic [ref=f31e63] [cursor=pointer]: 搜索工具
+    - generic [ref=f31e64]:
+      - generic [ref=f31e65]:
+        - table [ref=f31e67]:
+          - rowgroup [ref=f31e68]:
+            - row [ref=f31e69]:
+              - cell "相关搜索  水光一般打多深  海光dcu多机并行  打水光是不是越深越好  水下多深没有光  水光打太深  水光打多深比较好    换一换 热搜榜 民生榜 财经榜  为民造福是最大政绩 1 官方：征集火箭军部队违规采购问题 热 2 自动驾驶违法 车企担责 新 3 中国成功发射一箭七星 4 钟睒睒捐出9.27亿市值公司股份 5 50国发表反俄声明 美国未参与 新 6 榴莲价格彻底“崩了” 7 宇树研发费用或比牧原养猪经费还低 8 8.86秒！人形机器人百米再破纪录 新 9 赵丽颖突发身体不适 取消直播活动 10 赵心童vs琼斯 新 11 武汉轮椅老人上高架蓄意碰瓷不实 12 第一个1000公里地铁城市要来了 热 13 梭子蟹上市第一批“受害者”出现 热 14 8个月身体年轻近15岁 他做了什么 15 丢掉的塑料瓶被做成饼干了" [ref=f31e70]:
+                - generic [ref=f31e71]:
+                  - generic [ref=f31e77]:
+                    - generic [ref=f31e78]: 相关搜索
+                    - generic [ref=f31e80]:
+                      - link " 水光一般打多深" [ref=f31e83] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B0%B4%E5%85%89%E4%B8%80%E8%88%AC%E6%89%93%E5%A4%9A%E6%B7%B1&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=8270Fxuae3ZvYETBI15ktR13clnP09OwZ4nqRZXfiiZrLtK41K%2BSUENsN7E&rfqid=b2bdab2a000486c6&rsv_dl=0_prs_28616_1&rq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsf=101631202
+                        - generic [ref=f31e84]:
+                          - generic [ref=f31e85]: 
+                          - generic [ref=f31e86]: 水光一般打多深
+                      - link " 海光dcu多机并行" [ref=f31e89] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B5%B7%E5%85%89dcu%E5%A4%9A%E6%9C%BA%E5%B9%B6%E8%A1%8C&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=8270Fxuae3ZvYETBI15ktR13clnP09OwZ4nqRZXfiiZrLtK41K%2BSUENsN7E&rfqid=b2bdab2a000486c6&rsv_dl=0_prs_28616_2&rq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsf=101636703
+                        - generic [ref=f31e90]:
+                          - generic [ref=f31e91]: 
+                          - generic [ref=f31e92]: 海光dcu多机并行
+                      - link " 打水光是不是越深越好" [ref=f31e95] [cursor=pointer]:
+                        - /url: /s?wd=%E6%89%93%E6%B0%B4%E5%85%89%E6%98%AF%E4%B8%8D%E6%98%AF%E8%B6%8A%E6%B7%B1%E8%B6%8A%E5%A5%BD&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=8270Fxuae3ZvYETBI15ktR13clnP09OwZ4nqRZXfiiZrLtK41K%2BSUENsN7E&rfqid=b2bdab2a000486c6&rsv_dl=0_prs_28616_3&rq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsf=101631202
+                        - generic [ref=f31e96]:
+                          - generic [ref=f31e97]: 
+                          - generic [ref=f31e98]: 打水光是不是越深越好
+                      - link " 水下多深没有光" [ref=f31e101] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B0%B4%E4%B8%8B%E5%A4%9A%E6%B7%B1%E6%B2%A1%E6%9C%89%E5%85%89&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=8270Fxuae3ZvYETBI15ktR13clnP09OwZ4nqRZXfiiZrLtK41K%2BSUENsN7E&rfqid=b2bdab2a000486c6&rsv_dl=0_prs_28616_4&rq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsf=101631202
+                        - generic [ref=f31e102]:
+                          - generic [ref=f31e103]: 
+                          - generic [ref=f31e104]: 水下多深没有光
+                      - link " 水光打太深" [ref=f31e107] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B0%B4%E5%85%89%E6%89%93%E5%A4%AA%E6%B7%B1&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=8270Fxuae3ZvYETBI15ktR13clnP09OwZ4nqRZXfiiZrLtK41K%2BSUENsN7E&rfqid=b2bdab2a000486c6&rsv_dl=0_prs_28616_5&rq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsf=101631202
+                        - generic [ref=f31e108]:
+                          - generic [ref=f31e109]: 
+                          - generic [ref=f31e110]: 水光打太深
+                      - link " 水光打多深比较好" [ref=f31e113] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B0%B4%E5%85%89%E6%89%93%E5%A4%9A%E6%B7%B1%E6%AF%94%E8%BE%83%E5%A5%BD&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=8270Fxuae3ZvYETBI15ktR13clnP09OwZ4nqRZXfiiZrLtK41K%2BSUENsN7E&rfqid=b2bdab2a000486c6&rsv_dl=0_prs_28616_6&rq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsf=101631202
+                        - generic [ref=f31e114]:
+                          - generic [ref=f31e115]: 
+                          - generic [ref=f31e116]: 水光打多深比较好
+                  - generic [ref=f31e120]:
+                    - generic "百度热搜" [ref=f31e121]:
+                      - link " " [ref=f31e122] [cursor=pointer]:
+                        - /url: https://top.baidu.com/board?platform=pc&sa=pcindex_a_right
+                        - generic [ref=f31e123]: 
+                        - generic [ref=f31e124]: 
+                      - link " 换一换" [ref=f31e126] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                        - generic [ref=f31e127]: 
+                        - text: 换一换
+                    - generic [ref=f31e128]:
+                      - generic [ref=f31e129] [cursor=pointer]: 热搜榜
+                      - generic [ref=f31e130] [cursor=pointer]: 民生榜
+                      - generic [ref=f31e131] [cursor=pointer]: 财经榜
+                    - generic [ref=f31e133]:
+                      - generic [ref=f31e135]:
+                        - generic [ref=f31e136]: 
+                        - link "为民造福是最大政绩" [ref=f31e138] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%BA%E6%B0%91%E9%80%A0%E7%A6%8F%E6%98%AF%E6%9C%80%E5%A4%A7%E6%94%BF%E7%BB%A9&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_1&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f31e140]:
+                        - generic [ref=f31e141]: "1"
+                        - link "官方：征集火箭军部队违规采购问题" [ref=f31e142] [cursor=pointer]:
+                          - /url: /s?wd=%E5%AE%98%E6%96%B9%EF%BC%9A%E5%BE%81%E9%9B%86%E7%81%AB%E7%AE%AD%E5%86%9B%E9%83%A8%E9%98%9F%E8%BF%9D%E8%A7%84%E9%87%87%E8%B4%AD%E9%97%AE%E9%A2%98&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_2&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f31e143]: 热
+                      - generic [ref=f31e145]:
+                        - generic [ref=f31e146]: "2"
+                        - link "自动驾驶违法 车企担责" [ref=f31e147] [cursor=pointer]:
+                          - /url: /s?wd=%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E8%BF%9D%E6%B3%95%20%E8%BD%A6%E4%BC%81%E6%8B%85%E8%B4%A3&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_3&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f31e148]: 新
+                      - generic [ref=f31e150]:
+                        - generic [ref=f31e151]: "3"
+                        - link "中国成功发射一箭七星" [ref=f31e152] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%AD%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E4%B8%83%E6%98%9F&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_4&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f31e154]:
+                        - generic [ref=f31e155]: "4"
+                        - link "钟睒睒捐出9.27亿市值公司股份" [ref=f31e156] [cursor=pointer]:
+                          - /url: /s?wd=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90%E5%87%BA9.27%E4%BA%BF%E5%B8%82%E5%80%BC%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_5&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f31e158]:
+                        - generic [ref=f31e159]: "5"
+                        - link "50国发表反俄声明 美国未参与" [ref=f31e160] [cursor=pointer]:
+                          - /url: /s?wd=50%E5%9B%BD%E5%8F%91%E8%A1%A8%E5%8F%8D%E4%BF%84%E5%A3%B0%E6%98%8E%20%E7%BE%8E%E5%9B%BD%E6%9C%AA%E5%8F%82%E4%B8%8E&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_6&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f31e161]: 新
+                      - generic [ref=f31e163]:
+                        - generic [ref=f31e164]: "6"
+                        - link "榴莲价格彻底“崩了”" [ref=f31e165] [cursor=pointer]:
+                          - /url: /s?wd=%E6%A6%B4%E8%8E%B2%E4%BB%B7%E6%A0%BC%E5%BD%BB%E5%BA%95%E2%80%9C%E5%B4%A9%E4%BA%86%E2%80%9D&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_7&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f31e167]:
+                        - generic [ref=f31e168]: "7"
+                        - link "宇树研发费用或比牧原养猪经费还低" [ref=f31e169] [cursor=pointer]:
+                          - /url: /s?wd=%E5%AE%87%E6%A0%91%E7%A0%94%E5%8F%91%E8%B4%B9%E7%94%A8%E6%88%96%E6%AF%94%E7%89%A7%E5%8E%9F%E5%85%BB%E7%8C%AA%E7%BB%8F%E8%B4%B9%E8%BF%98%E4%BD%8E&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_8&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f31e171]:
+                        - generic [ref=f31e172]: "8"
+                        - link "8.86秒！人形机器人百米再破纪录" [ref=f31e173] [cursor=pointer]:
+                          - /url: /s?wd=8.86%E7%A7%92%EF%BC%81%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E7%B1%B3%E5%86%8D%E7%A0%B4%E7%BA%AA%E5%BD%95&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_9&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f31e174]: 新
+                      - generic [ref=f31e176]:
+                        - generic [ref=f31e177]: "9"
+                        - link "赵丽颖突发身体不适 取消直播活动" [ref=f31e178] [cursor=pointer]:
+                          - /url: /s?wd=%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%20%E5%8F%96%E6%B6%88%E7%9B%B4%E6%92%AD%E6%B4%BB%E5%8A%A8&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_10&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f31e180]:
+                        - generic [ref=f31e181]: "10"
+                        - link "赵心童vs琼斯" [ref=f31e182] [cursor=pointer]:
+                          - /url: /s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A5vs%E7%90%BC%E6%96%AF&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_11&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f31e183]: 新
+                      - generic [ref=f31e185]:
+                        - generic [ref=f31e186]: "11"
+                        - link "武汉轮椅老人上高架蓄意碰瓷不实" [ref=f31e187] [cursor=pointer]:
+                          - /url: /s?wd=%E6%AD%A6%E6%B1%89%E8%BD%AE%E6%A4%85%E8%80%81%E4%BA%BA%E4%B8%8A%E9%AB%98%E6%9E%B6%E8%93%84%E6%84%8F%E7%A2%B0%E7%93%B7%E4%B8%8D%E5%AE%9E&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=e487qtlKtBWfOP78HqnOQDMEFtNfS7z6LWKLti0otxgaFiaPGvX5rCJSEsM&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_12&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f31e189]:
+                        - generic [ref=f31e190]: "12"
+                        - link "第一个1000公里地铁城市要来了" [ref=f31e191] [cursor=pointer]:
+                          - /url: /s?wd=%E7%AC%AC%E4%B8%80%E4%B8%AA1000%E5%85%AC%E9%87%8C%E5%9C%B0%E9%93%81%E5%9F%8E%E5%B8%82%E8%A6%81%E6%9D%A5%E4%BA%86&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=ad779v7w%2BQOJ18niUv5Ct%2BXgK6OSqx5e7s4kYRwvqURUwInfuCYbwwbRgkg&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_13&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f31e192]: 热
+                      - generic [ref=f31e194]:
+                        - generic [ref=f31e195]: "13"
+                        - link "梭子蟹上市第一批“受害者”出现" [ref=f31e196] [cursor=pointer]:
+                          - /url: /s?wd=%E6%A2%AD%E5%AD%90%E8%9F%B9%E4%B8%8A%E5%B8%82%E7%AC%AC%E4%B8%80%E6%89%B9%E2%80%9C%E5%8F%97%E5%AE%B3%E8%80%85%E2%80%9D%E5%87%BA%E7%8E%B0&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=ad779v7w%2BQOJ18niUv5Ct%2BXgK6OSqx5e7s4kYRwvqURUwInfuCYbwwbRgkg&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_14&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f31e197]: 热
+                      - generic [ref=f31e199]:
+                        - generic [ref=f31e200]: "14"
+                        - link "8个月身体年轻近15岁 他做了什么" [ref=f31e201] [cursor=pointer]:
+                          - /url: /s?wd=8%E4%B8%AA%E6%9C%88%E8%BA%AB%E4%BD%93%E5%B9%B4%E8%BD%BB%E8%BF%9115%E5%B2%81%20%E4%BB%96%E5%81%9A%E4%BA%86%E4%BB%80%E4%B9%88&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=ad779v7w%2BQOJ18niUv5Ct%2BXgK6OSqx5e7s4kYRwvqURUwInfuCYbwwbRgkg&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_1_15_15&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f31e203]:
+                        - generic [ref=f31e204]: "15"
+                        - link "丢掉的塑料瓶被做成饼干了" [ref=f31e205] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%A2%E6%8E%89%E7%9A%84%E5%A1%91%E6%96%99%E7%93%B6%E8%A2%AB%E5%81%9A%E6%88%90%E9%A5%BC%E5%B9%B2%E4%BA%86&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=ad779v7w%2BQOJ18niUv5Ct%2BXgK6OSqx5e7s4kYRwvqURUwInfuCYbwwbRgkg&rqid=b2bdab2a000486c6&rsf=e5716ae6697e775bec7d2cf919432998_16_30_16&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+        - generic [ref=f31e206]:
+          - generic [ref=f31e208]:
+            - generic [ref=f31e209]: 大家还在搜
+            - generic [ref=f31e210]:
+              - link "水光一般打多深" [ref=f31e211] [cursor=pointer]:
+                - /url: /s?wd=%E6%B0%B4%E5%85%89%E4%B8%80%E8%88%AC%E6%89%93%E5%A4%9A%E6%B7%B1&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=0aee9Cc0obn9TkBRZFpwaTfvwoUHET3ldZoI2dLOEJV16VmWmge9VP1zjXs&rsf=101631202&rsv_dl=0_prs_28608_1
+              - link "海光dcu多机并行" [ref=f31e214] [cursor=pointer]:
+                - /url: /s?wd=%E6%B5%B7%E5%85%89dcu%E5%A4%9A%E6%9C%BA%E5%B9%B6%E8%A1%8C&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=0aee9Cc0obn9TkBRZFpwaTfvwoUHET3ldZoI2dLOEJV16VmWmge9VP1zjXs&rsf=101636703&rsv_dl=0_prs_28608_2
+              - link "打水光是不是越深越好" [ref=f31e217] [cursor=pointer]:
+                - /url: /s?wd=%E6%89%93%E6%B0%B4%E5%85%89%E6%98%AF%E4%B8%8D%E6%98%AF%E8%B6%8A%E6%B7%B1%E8%B6%8A%E5%A5%BD&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=0aee9Cc0obn9TkBRZFpwaTfvwoUHET3ldZoI2dLOEJV16VmWmge9VP1zjXs&rsf=101631202&rsv_dl=0_prs_28608_3
+              - link "水下多深没有光" [ref=f31e220] [cursor=pointer]:
+                - /url: /s?wd=%E6%B0%B4%E4%B8%8B%E5%A4%9A%E6%B7%B1%E6%B2%A1%E6%9C%89%E5%85%89&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=0aee9Cc0obn9TkBRZFpwaTfvwoUHET3ldZoI2dLOEJV16VmWmge9VP1zjXs&rsf=101631202&rsv_dl=0_prs_28608_4
+              - link "水光打太深" [ref=f31e223] [cursor=pointer]:
+                - /url: /s?wd=%E6%B0%B4%E5%85%89%E6%89%93%E5%A4%AA%E6%B7%B1&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=0aee9Cc0obn9TkBRZFpwaTfvwoUHET3ldZoI2dLOEJV16VmWmge9VP1zjXs&rsf=101631202&rsv_dl=0_prs_28608_5
+              - link "水光打多深比较好" [ref=f31e226] [cursor=pointer]:
+                - /url: /s?wd=%E6%B0%B4%E5%85%89%E6%89%93%E5%A4%9A%E6%B7%B1%E6%AF%94%E8%BE%83%E5%A5%BD&usm=1&ie=utf-8&rsv_pq=b2bdab2a000486c6&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&rsv_t=0aee9Cc0obn9TkBRZFpwaTfvwoUHET3ldZoI2dLOEJV16VmWmge9VP1zjXs&rsf=101631202&rsv_dl=0_prs_28608_6
+          - generic [ref=f31e230]:
+            - heading [level=3] [ref=f31e231]:
+              - link [ref=f31e232] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=UIpW3ScMYTI5Vl53yRTCssu5h3mFFNM2bkA7ikUcMRyKLqYTC77sQoD7N0JZkhMPoijKX0_F7lT2xWB8KgRPkIyJCvZgXwqCYtFccbcz_Un3DeDspKVDKGS8d9vGdUGE
+                - paragraph [ref=f31e235]:
+                  - generic [ref=f31e237]:
+                    - emphasis [ref=f31e238]: 深算三号
+                    - text: (海光信息推出的高性能... - 百度百科
+            - generic [ref=f31e240]:
+              - paragraph [ref=f31e243]:
+                - generic [ref=f31e244]:
+                  - emphasis [ref=f31e245]: 深算三号
+                  - text: 是
+                  - emphasis [ref=f31e246]: 海光
+                  - text: 信息推出的
+                  - emphasis [ref=f31e247]: DCU
+                  - text: 芯片，采用GPGPU架构，属于
+                  - emphasis [ref=f31e248]: 海光DCU
+                  - text: 产品线的第三代产品。该产品于2025年发布，面向
+                  - emphasis [ref=f31e249]: 大模型
+                  - text: 研发、科学计算等场景，在2026年5月完成了与腾讯开源
+                  - emphasis [ref=f31e250]: 大模型
+                  - text: 混元Hy3 preview的
+                  - emphasis [ref=f31e251]: 适配
+                  - text: 。
+                  - emphasis [ref=f31e252]: 深算三号
+                  - text: 采用“CPU+DCU”异构架构及“类CUDA”通用并行计算架构，与海光C86多核CPU协同工作。其采用7nm工艺与Chiplet封装，HBM带宽为1.8TB/s，算子覆盖率较高，性能表现支持万亿...
+                - link "详情 >" [ref=f31e253] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=UIpW3ScMYTI5Vl53yRTCssu5h3mFFNM2bkA7ikUcMRyKLqYTC77sQoD7N0JZkhMPoijKX0_F7lT2xWB8KgRPkIyJCvZgXwqCYtFccbcz_Un3DeDspKVDKGS8d9vGdUGE
+              - generic [ref=f31e255]:
+                - link "产品简介" [ref=f31e257] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=h630FSlDNiv1V7HARqj-yxRz2jpHh_sk1K9ZcTcybktEo4DNxZtnXSlQ-oCbmPayy2J4OZuiNJOaAH2yjvXNaxvMRKSo41xpLSibmapRxuM0rhk_pKVP89Ul55NDk1aq
+                - link "产品规格" [ref=f31e260] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=h630FSlDNiv1V7HARqj-yxRz2jpHh_sk1K9ZcTcybktEo4DNxZtnXSlQ-oCbmPayy2J4OZuiNJOaAH2yjvXNaxvMRKSo41xpLSibmapRxuNkuhnwSr__xWlTm8r1D5by
+                - link "技术特点" [ref=f31e263] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=h630FSlDNiv1V7HARqj-yxRz2jpHh_sk1K9ZcTcybktEo4DNxZtnXSlQ-oCbmPayy2J4OZuiNJOaAH2yjvXNaxvMRKSo41xpLSibmapRxuMIx1hfmZLh_OM7hbVuw7_z
+                - link "发展历程" [ref=f31e266] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=h630FSlDNiv1V7HARqj-yxRz2jpHh_sk1K9ZcTcybktEo4DNxZtnXSlQ-oCbmPayy2J4OZuiNJOaAH2yjvXNaxvMRKSo41xpLSibmapRxuMLwDbFek7p64Xqk-Utss4R
+            - generic [ref=f31e268]:
+              - link "百度百科" [ref=f31e271] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=UIpW3ScMYTI5Vl53yRTCssu5h3mFFNM2bkA7ikUcMRyKLqYTC77sQoD7N0JZkhMPoijKX0_F7lT2xWB8KgRPkIyJCvZgXwqCYtFccbcz_Un3DeDspKVDKGS8d9vGdUGE
+              - generic [ref=f31e273] [cursor=pointer]: 
+          - generic [ref=f31e278]:
+            - generic [ref=f31e280]:
+              - heading [level=3] [ref=f31e281]:
+                - link [ref=f31e282] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rULNuCR4Xzg_cgIqssdtxWR_0vqSmZtrF0d-7Qtn7M9MTg-kQlSg3y1HocKkl-bV67
+                  - generic [ref=f31e284]:
+                    - emphasis [ref=f31e285]: 海光DCU
+                    - text: 完成腾讯混元Hy3 preview
+                    - emphasis [ref=f31e286]: 适配
+              - link [ref=f31e287] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rULNuCR4Xzg_cgIqssdtxWR_0vqSmZtrF0d-7Qtn7M9MTg-kQlSg3y1HocKkl-bV67
+            - generic [ref=f31e292] [cursor=pointer]:
+              - text: 2026年5月8日
+              - generic [ref=f31e293]:
+                - text: 北京商报讯（记者 陶凤 王天逸）5月8日，
+                - emphasis [ref=f31e294]: 海光
+                - text: 信息宣布，其自主研发的
+                - emphasis [ref=f31e295]: 深算3号DCU
+                - text: 近日已完成与腾讯最新开源
+                - emphasis [ref=f31e296]: 大模型
+                - text: —— 混元Hy3 preview的全面深度
+                - emphasis [ref=f31e297]: 适配
+                - text: 与性能优化。这标志着国产高端算力与以"全面实用性"为核心的先进大模型协同创新步入新阶段，为我国人工智能产业自主创新注入强劲动力。资料称，腾讯混元Hy3 preview是...
+            - link "头像  新浪财经" [ref=f31e302] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rULNuCR4Xzg_cgIqssdtxWR_0vqSmZtrF0d-7Qtn7M9MTg-kQlSg3y1HocKkl-bV67
+              - generic [ref=f31e303]:
+                - img "头像" [ref=f31e305]
+                - generic [ref=f31e306]: 
+              - generic [ref=f31e308]: 新浪财经
+              - generic [ref=f31e309]: 
+          - generic [ref=f31e314]:
+            - generic [ref=f31e316]:
+              - heading [level=3] [ref=f31e317]:
+                - link [ref=f31e318] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=ypHKCRtpiCVFU-_0dohBb9ccxAtLPUfLPyjy-iRdBwwBJVD8s2e-VcVSN-4gsWi2Zm8DKzMa3t6INcYmDoTfXq
+                  - generic [ref=f31e320]:
+                    - emphasis [ref=f31e321]: 海光DCU
+                    - text: 完成腾讯混元Hy3 preview
+                    - emphasis [ref=f31e322]: 适配
+                    - text: _中国经济网——国家经济门户
+              - link [ref=f31e323] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=ypHKCRtpiCVFU-_0dohBb9ccxAtLPUfLPyjy-iRdBwwBJVD8s2e-VcVSN-4gsWi2Zm8DKzMa3t6INcYmDoTfXq
+            - generic [ref=f31e328] [cursor=pointer]:
+              - text: 2026年5月9日
+              - generic [ref=f31e329]:
+                - text: 此次
+                - emphasis [ref=f31e330]: 适配
+                - text: 充分发挥
+                - emphasis [ref=f31e331]: 海光DCU
+                - text: 的硬件优势与软件生态完备性,针对Hy3 preview的MoE架构、超长上下文及智能体特性进行专项优化,在高吞吐、低时延推理等方面实现良好表现。
+                - emphasis [ref=f31e332]: 海光深算3号
+                - text: 兼容全球主流AI生态架构,可支持千亿参数
+                - emphasis [ref=f31e333]: 大模型训练
+                - text: 与推理,并与海光C86 CPU形成深度异构协同,为复杂AI场景提供稳定算力支撑。 海光信息与腾讯混元的...
+            - link "中国经济网" [ref=f31e338] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=ypHKCRtpiCVFU-_0dohBb9ccxAtLPUfLPyjy-iRdBwwBJVD8s2e-VcVSN-4gsWi2Zm8DKzMa3t6INcYmDoTfXq
+              - generic [ref=f31e340]: 
+          - generic [ref=f31e345]:
+            - generic [ref=f31e347]:
+              - heading [level=3] [ref=f31e348]:
+                - link [ref=f31e349] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rUz6tcc1DwUtg8yW_PlOnYKX9H2yiwAkJYVmvQsAT7hZXf9lxDBdKWZR80alg4lFX_
+                  - generic [ref=f31e351]:
+                    - text: 太提气了!
+                    - emphasis [ref=f31e352]: 海光DCU
+                    - text: 完成混元Hy3深度
+                    - emphasis [ref=f31e353]: 适配
+                    - text: ",自主算力+"
+                    - emphasis [ref=f31e354]: 大模型
+                    - text: 改写行业格局
+              - link [ref=f31e355] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rUz6tcc1DwUtg8yW_PlOnYKX9H2yiwAkJYVmvQsAT7hZXf9lxDBdKWZR80alg4lFX_
+            - generic [ref=f31e356]:
+              - link [ref=f31e358] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rUz6tcc1DwUtg8yW_PlOnYKX9H2yiwAkJYVmvQsAT7hZXf9lxDBdKWZR80alg4lFX_
+              - generic [ref=f31e363]:
+                - generic [ref=f31e369] [cursor=pointer]:
+                  - text: 2026年5月9日
+                  - generic [ref=f31e370]:
+                    - emphasis [ref=f31e371]: 海光深算3号DCU
+                    - text: 的
+                    - emphasis [ref=f31e372]: 适配
+                    - text: 能力，恰恰在这两方面展现了“硬实力”。作为国产高性能计算芯片的代表，深算3号采用自主研发的GPGPU架构，支持多精度计算与高效内存管理，其针对
+                    - emphasis [ref=f31e373]: 大模型训练
+                    - text: 与推理的优化设计，能够有效承载混元Hy3的算力需求。据行业测算，在相同精度下，深算3号运行混元Hy3的推理效率较通用GPU提升约20%，且在...
+                - link "头像  科技转转" [ref=f31e378] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rUz6tcc1DwUtg8yW_PlOnYKX9H2yiwAkJYVmvQsAT7hZXf9lxDBdKWZR80alg4lFX_
+                  - generic [ref=f31e379]:
+                    - img "头像" [ref=f31e381]
+                    - generic [ref=f31e382]: 
+                  - generic [ref=f31e384]: 科技转转
+                  - generic [ref=f31e385]: 
+          - generic [ref=f31e390]:
+            - generic [ref=f31e392]:
+              - heading [level=3] [ref=f31e393]:
+                - link [ref=f31e394] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=zFPto2-o6Srqv1q0lWQfulf6riSoZbaWHHMvROmOiXtGvfQ22keU2k4dxgFWMbh_
+                  - generic [ref=f31e396]:
+                    - emphasis [ref=f31e397]: 海光DCU
+                    - text: 完成腾讯混元Hy3 preview
+                    - emphasis [ref=f31e398]: 大模型
+                    - text: 深度
+                    - emphasis [ref=f31e399]: 适配
+                    - text: ",国产算力迈入..."
+              - link [ref=f31e400] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=zFPto2-o6Srqv1q0lWQfulf6riSoZbaWHHMvROmOiXtGvfQ22keU2k4dxgFWMbh_
+            - generic [ref=f31e405] [cursor=pointer]:
+              - text: 2026年5月9日
+              - generic [ref=f31e406]:
+                - text: 2026年5月初,
+                - emphasis [ref=f31e407]: 海光
+                - text: 信息宣布其自主研发的
+                - emphasis [ref=f31e408]: 深算3号DCU
+                - text: (型号BW1000)已完成与腾讯混元Hy3 preview
+                - emphasis [ref=f31e409]: 大模型
+                - text: 的深度
+                - emphasis [ref=f31e410]: 适配
+                - text: 与性能优化。该适配基于vLLM推理框架,支持BF16精度权重、8卡Tensor Parallel并行配置,并提供包含DTK 26.04环境在内的完整国产化部署方案。这是Hy3 preview首次在非NVIDIA硬件上实现全链路推理部署,标志着国产...
+            - link "什么值得买" [ref=f31e415] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=zFPto2-o6Srqv1q0lWQfulf6riSoZbaWHHMvROmOiXtGvfQ22keU2k4dxgFWMbh_
+              - generic [ref=f31e417]: 
+          - generic [ref=f31e422]:
+            - generic [ref=f31e424]:
+              - heading [level=3] [ref=f31e425]:
+                - link [ref=f31e426] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=qWLsvCnfhx4NMW2QG2ANVN0LUIZTnlOsP9Vb7G2wGt4-Pz9CWXX9Da30-ZpKceTn28fQwLA4zbUwqoTY__oMFiM2SfBG4-Ees7ooW96U7uA53ppMN3HP12NRXwcG8RiA
+                  - generic [ref=f31e428]:
+                    - text: 国内首发!信息高铁智
+                    - emphasis [ref=f31e429]: 算算
+                    - text: 力网AI开发平台率先上线
+                    - emphasis [ref=f31e430]: 深算三号
+                    - text: BW1000
+              - link [ref=f31e431] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=qWLsvCnfhx4NMW2QG2ANVN0LUIZTnlOsP9Vb7G2wGt4-Pz9CWXX9Da30-ZpKceTn28fQwLA4zbUwqoTY__oMFiM2SfBG4-Ees7ooW96U7uA53ppMN3HP12NRXwcG8RiA
+            - generic [ref=f31e436] [cursor=pointer]:
+              - text: 2025年12月19日
+              - generic [ref=f31e437]:
+                - text: 极致算力,全精度覆盖。
+                - emphasis [ref=f31e438]: 深算三号
+                - text: 覆盖FP64、FP32、FP16、TF32、BF16和INT8等多算力精度,显存带宽与容量完美匹配千亿参数
+                - emphasis [ref=f31e439]: 大模型训练
+                - text: 与推理需求,助力科研机构大幅缩短模型迭代周期。 异构协同,提速数百倍。采用 “CPU+
+                - emphasis [ref=f31e440]: DCU
+                - text: ” 异构架构,与
+                - emphasis [ref=f31e441]: 海光
+                - text: C86 多核CPU 形成深度协同,在多物理场耦合计算、流体仿真等科研场景中,将CA...
+            - link "头像 中国南京麒麟科技创新园" [ref=f31e446] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=qWLsvCnfhx4NMW2QG2ANVN0LUIZTnlOsP9Vb7G2wGt4-Pz9CWXX9Da30-ZpKceTn28fQwLA4zbUwqoTY__oMFiM2SfBG4-Ees7ooW96U7uA53ppMN3HP12NRXwcG8RiA
+              - img "头像" [ref=f31e449]
+              - generic [ref=f31e450]: 中国南京麒麟科技创新园
+              - generic [ref=f31e451]: 
+          - generic [ref=f31e456]:
+            - generic [ref=f31e458]:
+              - heading [level=3] [ref=f31e459]:
+                - link [ref=f31e460] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rULNuCR4Xzg_cgIqssdtxWRY_8Sj24lZ9Y_dCEjF-u_s29jcsSk8p0qwqW6Y6_EsBe
+                  - generic [ref=f31e462]:
+                    - text: 国产算力新突破!
+                    - emphasis [ref=f31e463]: 海光DCU
+                    - text: 与腾讯混元Hy
+                    - emphasis [ref=f31e464]: "3"
+                    - emphasis [ref=f31e465]: 大模型
+                    - text: 完成深度
+                    - emphasis [ref=f31e466]: 适配
+              - link [ref=f31e467] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rULNuCR4Xzg_cgIqssdtxWRY_8Sj24lZ9Y_dCEjF-u_s29jcsSk8p0qwqW6Y6_EsBe
+            - generic [ref=f31e468]:
+              - link [ref=f31e470] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rULNuCR4Xzg_cgIqssdtxWRY_8Sj24lZ9Y_dCEjF-u_s29jcsSk8p0qwqW6Y6_EsBe
+              - generic [ref=f31e475]:
+                - generic [ref=f31e481] [cursor=pointer]:
+                  - text: 2026年5月9日
+                  - generic [ref=f31e482]:
+                    - text: 此次参与
+                    - emphasis [ref=f31e483]: 适配
+                    - text: 的腾讯混元Hy3preview，是腾讯混元
+                    - emphasis [ref=f31e484]: 大模型
+                    - text: 家族中的最新迭代版本。作为目前国内顶尖的开源/闭源模型代表之一，其总参数规模高达 295B（2950亿）。面对如此庞大的参数体量，
+                    - emphasis [ref=f31e485]: 海光深算3号DCU
+                    - text: 展现了卓越的兼容性与计算效率。适配完成后，该组合能够稳定承载模型的高强度运转，确保在大规模并行计算任务中保持优异的...
+                - link "头像  AIbase基地" [ref=f31e490] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=7PzwSdJRL3cvRhA16Fj0pcMKjHghaQG7GaojpH7w-rULNuCR4Xzg_cgIqssdtxWRY_8Sj24lZ9Y_dCEjF-u_s29jcsSk8p0qwqW6Y6_EsBe
+                  - generic [ref=f31e491]:
+                    - img "头像" [ref=f31e493]
+                    - generic [ref=f31e494]: 
+                  - generic [ref=f31e496]: AIbase基地
+                  - generic [ref=f31e497]: 
+          - generic [ref=f31e502]:
+            - generic [ref=f31e504]:
+              - heading [level=3] [ref=f31e505]:
+                - link [ref=f31e506] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=NUPj3g_4vJajWLVYbqmZcFndi_qG6qrXbh8WMzQv4Lwg2vasVsAUTCdbGNgw9Cx1GnlAprkGGD5A4TAP8a4md0i77DmK-RZO61TRwNyTAz7
+                  - generic [ref=f31e508]:
+                    - text: Day-0
+                    - emphasis [ref=f31e509]: 适配
+                    - text: ","
+                    - emphasis [ref=f31e510]: 海光DCU
+                    - text: 全面支撑中移九天35B
+                    - emphasis [ref=f31e511]: 大模型
+                    - text: 高性能推理|九天大...
+              - link [ref=f31e512] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=NUPj3g_4vJajWLVYbqmZcFndi_qG6qrXbh8WMzQv4Lwg2vasVsAUTCdbGNgw9Cx1GnlAprkGGD5A4TAP8a4md0i77DmK-RZO61TRwNyTAz7
+            - generic [ref=f31e517] [cursor=pointer]:
+              - text: 2026年4月26日
+              - generic [ref=f31e518]:
+                - text: 近日,中国移动即将发布自主研发的九天35B通用
+                - emphasis [ref=f31e519]: 大模型
+                - text: ",将凭借强大的语言理解、复杂推理与行业场景"
+                - emphasis [ref=f31e520]: 适配
+                - text: 能力,成为央企自研大模型的标杆之作。 作为中国移动“AI能力联合舰队”核心算力伙伴,
+                - emphasis [ref=f31e521]: 海光
+                - text: 基于旗舰级AI
+                - emphasis [ref=f31e522]: 训
+                - text: 推一体全功能加速卡
+                - emphasis [ref=f31e523]: 深算3号
+                - text: ",日前已完成九天35B模型全流程适配与推理验证,依托成熟的DTK软件栈与高性能硬件加速能力,..."
+            - link "新浪网" [ref=f31e528] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=NUPj3g_4vJajWLVYbqmZcFndi_qG6qrXbh8WMzQv4Lwg2vasVsAUTCdbGNgw9Cx1GnlAprkGGD5A4TAP8a4md0i77DmK-RZO61TRwNyTAz7
+              - generic [ref=f31e530]: 
+          - generic [ref=f31e535]:
+            - generic [ref=f31e537]:
+              - heading [level=3] [ref=f31e538]:
+                - link [ref=f31e539] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=zFPto2-o6Srqv1q0lWQfudgmxkxRAFhH7EIfhPuOrF1Q4zf7IulRVh_y1VY_ytWszftJqoXYe7ude9xyKKd-VK
+                  - generic [ref=f31e541]:
+                    - emphasis [ref=f31e542]: 海光DCU
+                    - text: 成功
+                    - emphasis [ref=f31e543]: 适配
+                    - text: DeepSeek-Janus-Pro多模态
+                    - emphasis [ref=f31e544]: 大模型
+              - link [ref=f31e545] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=zFPto2-o6Srqv1q0lWQfudgmxkxRAFhH7EIfhPuOrF1Q4zf7IulRVh_y1VY_ytWszftJqoXYe7ude9xyKKd-VK
+            - generic [ref=f31e546]:
+              - link [ref=f31e548] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=zFPto2-o6Srqv1q0lWQfudgmxkxRAFhH7EIfhPuOrF1Q4zf7IulRVh_y1VY_ytWszftJqoXYe7ude9xyKKd-VK
+              - generic [ref=f31e553]:
+                - generic [ref=f31e559] [cursor=pointer]:
+                  - text: 2025年2月6日
+                  - generic [ref=f31e560]:
+                    - text: 近日,海光信息技术团队成功完成DeepSeek-Janus-Pro多模态
+                    - emphasis [ref=f31e561]: 大模型
+                    - text: 与
+                    - emphasis [ref=f31e562]: 海光DCU
+                    - text: 的
+                    - emphasis [ref=f31e563]: 适配
+                    - text: 优化,并正式上...
+                - link "头像 天津滨海高新技术产业开发区管理委员会官网" [ref=f31e568] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=zFPto2-o6Srqv1q0lWQfudgmxkxRAFhH7EIfhPuOrF1Q4zf7IulRVh_y1VY_ytWszftJqoXYe7ude9xyKKd-VK
+                  - img "头像" [ref=f31e571]
+                  - generic [ref=f31e572]: 天津滨海高新技术产业开发区管理委员会官网
+                  - generic [ref=f31e573]: 
+        - generic [ref=f31e577]:
+          - generic [ref=f31e578]: 相关搜索
+          - table [ref=f31e579]:
+            - rowgroup [ref=f31e580]:
+              - row [ref=f31e581]:
+                - cell [ref=f31e582]:
+                  - link "海光dcu多机并行" [ref=f31e583] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B5%B7%E5%85%89dcu%E5%A4%9A%E6%9C%BA%E5%B9%B6%E8%A1%8C&tn=baidu&rsf=101636703&rsp=0&f=1&rs_src=0&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&rsv_dl=brs_28338_1
+                - cell [ref=f31e586]:
+                  - link "水光一般打多深" [ref=f31e587] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B0%B4%E5%85%89%E4%B8%80%E8%88%AC%E6%89%93%E5%A4%9A%E6%B7%B1&tn=baidu&rsf=101631202&rsp=1&f=1&rs_src=0&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&rsv_dl=brs_28338_2
+              - row [ref=f31e590]:
+                - cell [ref=f31e591]:
+                  - link "打水光是不是越深越好" [ref=f31e592] [cursor=pointer]:
+                    - /url: /s?wd=%E6%89%93%E6%B0%B4%E5%85%89%E6%98%AF%E4%B8%8D%E6%98%AF%E8%B6%8A%E6%B7%B1%E8%B6%8A%E5%A5%BD&tn=baidu&rsf=101631202&rsp=2&f=1&rs_src=0&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&rsv_dl=brs_28338_3
+                - cell [ref=f31e595]:
+                  - link "水光打太深" [ref=f31e596] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B0%B4%E5%85%89%E6%89%93%E5%A4%AA%E6%B7%B1&tn=baidu&rsf=101631202&rsp=3&f=1&rs_src=0&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&rsv_dl=brs_28338_4
+              - row [ref=f31e599]:
+                - cell [ref=f31e600]:
+                  - link "水下多深没有光" [ref=f31e601] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B0%B4%E4%B8%8B%E5%A4%9A%E6%B7%B1%E6%B2%A1%E6%9C%89%E5%85%89&tn=baidu&rsf=101631202&rsp=4&f=1&rs_src=0&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&rsv_dl=brs_28338_5
+                - cell [ref=f31e604]:
+                  - link "深光科技" [ref=f31e605] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B7%B1%E5%85%89%E7%A7%91%E6%8A%80&tn=baidu&rsf=101631202&rsp=5&f=1&rs_src=0&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&rsv_dl=brs_28338_6
+      - generic [ref=f31e610]:
+        - link:
+          - /url: ""
+        - strong [ref=f31e611]:
+          - generic [ref=f31e612]: "1"
+        - link "2" [ref=f31e613] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=10&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=
+        - link "3" [ref=f31e615] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=20&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=
+        - link "4" [ref=f31e617] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=30&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=
+        - link "5" [ref=f31e619] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=40&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=
+        - link "6" [ref=f31e621] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=50&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=
+        - link "7" [ref=f31e623] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=60&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=
+        - link "8" [ref=f31e625] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=70&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=
+        - link "9" [ref=f31e627] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=80&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=
+        - link "10" [ref=f31e629] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=90&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=
+        - link [ref=f31e631] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&pn=10&oq=%E6%B5%B7%E5%85%89%20DCU%20%E6%B7%B1%E7%AE%97%E4%B8%89%E5%8F%B7%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E9%80%82%E9%85%8D%20%E8%AE%AD%E7%BB%83&ie=utf-8&usm=1&rsv_pq=b2bdab2a000486c6&rsv_t=c346m2mV%2BAVx8wvQGLoAjw7k92RS8%2BvsRi5N3Ux6lphY80pyk0ov2K3DUFM&topic_pn=&rsv_page=1
+      - generic [ref=f31e636]:
+        - link "帮助" [ref=f31e637] [cursor=pointer]:
+          - /url: https://help.baidu.com/question?prod_id=1
+        - link "举报" [ref=f31e638] [cursor=pointer]:
+          - /url: https://help.baidu.com/jubao?source=search
+        - link "用户反馈" [ref=f31e639] [cursor=pointer]:
+          - /url: javascript:;
+        - link "企业推广" [ref=f31e640] [cursor=pointer]:
+          - /url: https://e.baidu.com/lp/search/?refer=1298

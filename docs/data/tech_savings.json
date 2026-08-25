@@ -1,0 +1,39 @@
+{
+  "chart_id": "ch-tech-savings",
+  "title": "절감 수치와 그 기준선",
+  "source": "각 개발사 논문·모델 카드, 2026-08-25 조회. 네 값 모두 개발사 자체 측정이다",
+  "as_of": "2026-08-25",
+  "fact_ids": ["f-E-tech-012", "f-E-tech-016", "f-E-tech-021", "f-E-tech-023"],
+  "not_a_chart": "단위가 서로 달라 하나의 축으로 묶지 않는다. 스탯 카드로만 표시한다.",
+  "cards": [
+    {
+      "title": "DeepSeek-V4-Pro",
+      "value_text": "연산 27% · KV 캐시 10%",
+      "baseline": "같은 개발사의 DeepSeek-V3.2 대비",
+      "condition": "100만 토큰 컨텍스트에서 토큰 1개 생성, 개발사 발표",
+      "fact_id": "f-E-tech-012"
+    },
+    {
+      "title": "Kimi Linear",
+      "value_text": "KV 캐시 −75% · 디코딩 처리량 최대 6배",
+      "baseline": "동일 레시피로 학습한 full-MLA 대조군 대비",
+      "condition": "총 48B · 활성 3B 연구 규모 모델, 100만 토큰 컨텍스트, 개발사 발표. 프로덕션 모델의 절감폭이 아니다",
+      "fact_id": "f-E-tech-016"
+    },
+    {
+      "title": "MiniMax MSA",
+      "value_text": "토큰당 어텐션 연산 28.4배 감소",
+      "baseline": "GQA 대비",
+      "condition": "1,090억 파라미터 실험 모델, 100만 토큰 컨텍스트, 개발사 발표",
+      "fact_id": "f-E-tech-021"
+    },
+    {
+      "title": "GLM-5.2 IndexShare",
+      "value_text": "토큰당 연산 2.9배 감소",
+      "baseline": "비교 기준선을 밝히지 않았다",
+      "condition": "100만 토큰 컨텍스트, 개발사 발표",
+      "fact_id": "f-E-tech-023"
+    }
+  ],
+  "caption": "네 값은 기준선과 모델 규모가 서로 달라 나란히 놓고 크기를 견줄 수 없다. 그래서 차트가 아니라 카드로 두고, 카드마다 무엇 대비인지를 함께 적었다."
+}

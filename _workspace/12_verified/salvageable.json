@@ -1,0 +1,2526 @@
+{
+ "count": 84,
+ "note": "검증자가 기각하면서 올바른 값과 더 나은 출처를 함께 제시한 카드. 근거를 교체해 재사용할 수 있다.",
+ "cards": [
+  {
+   "id": "f-A-open-008",
+   "claim": "DeepSeek-V3.2 HF 저장소는 총 685B 파라미터로 표기되며, 이는 핵심 671B 모델에 MTP(멀티토큰 예측) 모듈 파라미터가 더해진 값이라는 분석이 있다",
+   "category": "model",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3.2",
+   "value": "685B (incl. MTP module) / 671B core",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+     "tier": "A",
+     "published": "2025-12",
+     "quote": "685B params"
+    },
+    {
+     "url": "https://apxml.com/models/deepseek-v32",
+     "tier": "C",
+     "quote": "The 685B figure includes the 671B main model plus ~14B parameters for the MTP (multi-token prediction) module"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "총 파라미터 표기가 671B(V3/R1 계열 관행)와 685B(V3.2 저장소 표기) 로 갈려 두 값을 모두 남김",
+   "axis": "A-open",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "HF 685B 표기는 확인됨(safetensors total 685,396,921,376 → 페이지 태그 '685B params'). 그러나 두 번째 근거로 제시된 apxml.com/models/deepseek-v32 를 직접 열어본 결과 인용문이 존재하지 않는다. 해당 페이지는 일관되게 '671 billion total parameters ... activating only 37 billion'라고만 서술하며 685B 라는 숫자 자체가 등장하지 않고, MTP 는 '훈련 목표(training objective) 전략'으로만 언급될 뿐 '~14B 파라미터의 MTP 모듈'이라는 분해는 전혀 없다. quote 가 원문과 다르며 '분석이 있다'는 claim 후반부를 지지하는 근거가 실재하지 않는다. 다만 주장의 산술 자체는 성립 가능하다 — V3.2 config.json 의 num_nextn_predict_layers=1 이고 DeepSeek-V3 도 동일하게 safetensors total 684,531,386,000(HF 표기 685B) 대 모델카드 671B 로 약 13.5B 차이가 난다. 근거 교체 후 재제출 필요.",
+   "corrected_value": "HF 표기 685B 는 확인(V3.2 safetensors total 685,396,921,376). '671B + MTP ≈14B' 분해는 apxml 이 아니라 config.json(num_nextn_predict_layers=1) 및 DeepSeek-V3 의 동일 패턴(safetensors 684.5B vs 카드 671B)으로 뒷받침해야 함",
+   "better_sources": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/raw/main/config.json",
+    "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V3.2",
+    "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V3"
+   ]
+  },
+  {
+   "id": "f-A-open-025",
+   "claim": "Qwen3 시리즈는 2025년 4월 28일 공식 블로그를 통해 공개되었고, 기술보고서는 2025년 5월 14일 arXiv 에 게시되었다",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3-235B-A22B",
+   "value": "release 2025-04-28 / report 2025-05-14",
+   "unit": "date",
+   "sources": [
+    {
+     "url": "https://qwenlm.github.io/blog/qwen3/",
+     "tier": "A",
+     "quote": "Qwen3: Think Deeper, Act Faster"
+    },
+    {
+     "url": "https://arxiv.org/abs/2505.09388",
+     "tier": "A",
+     "published": "2025-05-14"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "공개일(4/28)은 검색 요약을 통해 확인, 공식 블로그 원문의 정확한 날짜 재대조 권장",
+   "axis": "A-open",
+   "entity_raw": "Alibaba Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "공식 블로그 게시일이 주장과 하루 다르다. qwenlm.github.io/blog/qwen3/ 를 직접 열고 HTML 원문까지 curl 로 확인한 결과 날짜 메타데이터가 모두 2025-04-29(표시 문구도 'April 29, 2025')이며 2025-04-28 은 어디에도 나타나지 않는다. 카드가 근거로 든 quote 'Qwen3: Think Deeper, Act Faster' 는 제목과 일치하지만 날짜를 뒷받침하지 않는다(카드 note 도 '검색 요약 기준'이라 자인함). arXiv:2505.09388 의 v1 제출일 2025-05-14 및 제목 'Qwen3 Technical Report' 는 확인된다. 날짜만 고치면 통과 가능하다.",
+   "corrected_value": "Qwen3 공식 블로그 게시일 2025-04-29 (qwenlm.github.io/blog/qwen3/ 의 datetime 메타데이터 및 표시 문구). 참고: HF Qwen/Qwen3-235B-A22B 저장소 createdAt 은 2025-04-27T03:53:46Z. 기술보고서 arXiv:2505.09388 v1 = 2025-05-14 는 그대로 유효.",
+   "better_sources": [
+    "https://qwenlm.github.io/blog/qwen3/",
+    "https://huggingface.co/api/models/Qwen/Qwen3-235B-A22B",
+    "https://arxiv.org/abs/2505.09388"
+   ]
+  },
+  {
+   "id": "f-A-open-061",
+   "claim": "GLM-5.3 은 2026년 8월 14일 API 와 GLM 코딩 플랜을 통해 먼저 출시되었고, 조사 시점(2026-08-25)까지 오픈 가중치는 HuggingFace 조직 페이지에서 확인되지 않는다",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5.3",
+   "value": "API-only since 2026-08-14; open weights not yet listed as of 2026-08-25",
+   "unit": "date",
+   "sources": [
+    {
+     "url": "https://mlq.ai/news/zhipu-releases-glm-53-through-its-coding-service-with-weights-still-two-weeks-away/",
+     "tier": "B",
+     "published": "2026-08",
+     "quote": "Zhipu releases GLM-5.3 through its coding service, with weights still two weeks away"
+    },
+    {
+     "url": "https://huggingface.co/zai-org",
+     "tier": "A",
+     "published": "2026-08-25",
+     "note": "조직 페이지 스냅샷에 GLM-5.3 저장소가 나타나지 않음(zai-org/GLM-5.3 직접 fetch 시 401 오류)"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "개발사는 발표 약 2주 후(2026-08-28 경) 가중치 공개를 예고함 — 발표일과 공개일이 다른 대표 사례",
+   "axis": "A-open",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "claim 후반부(오픈 가중치 미확인)는 확인된다 — huggingface.co/zai-org 조직 페이지에 GLM-5, GLM-5.1, GLM-5.2 및 FP8 변형만 있고 GLM-5.3 저장소는 없으며, API 로 zai-org/GLM-5.3 조회 시 'Invalid username or password'(비공개/부재)가 반환된다. docs.z.ai/guides/llm/glm-5.3 도 API·코딩 플랜 제공만 안내하고 가중치 언급이 없다. 그러나 핵심 날짜인 '2026년 8월 14일 출시'의 유일한 근거인 mlq.ai 링크가 열리지 않는다(WebFetch 403, 직접 curl 시에도 Cloudflare 차단 페이지 반환, Ray ID a30a43b98dfeaf28). docs.z.ai 에도 릴리스 날짜 표기가 없어 8/14 를 확인해 주는 근거가 하나도 없다. 확인 불가한 근거는 근거가 아니므로 기각.",
+   "corrected_value": "검증된 부분만 남기면: 'GLM-5.3 은 2026-08-25 기준 API 와 GLM 코딩 플랜으로만 제공되며 HuggingFace zai-org 조직에 오픈 가중치 저장소가 존재하지 않는다'(docs.z.ai, HF 조직 페이지·API). 출시일 2026-08-14 는 대체 근거 필요.",
+   "better_sources": [
+    "https://docs.z.ai/guides/llm/glm-5.3",
+    "https://huggingface.co/zai-org"
+   ]
+  },
+  {
+   "id": "f-A-open-063",
+   "claim": "GLM-5.1 은 총 754B 파라미터(GLM-5/5.2 표기치와 근소하게 다름)로 표기되며 MIT 라이선스로 공개되었고, 2026년 4월경 공개된 것으로 보도된다",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5.1",
+   "value": "754B; MIT; ~2026-04",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/GLM-5.1",
+     "tier": "A",
+     "quote": "754B params"
+    },
+    {
+     "url": "https://presenc.ai/research/zhipu-glm-model-lineage-2026",
+     "tier": "C",
+     "published": "2026"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "활성 파라미터 수는 모델카드에 명시 안 됨. 정확한 공개일은 3차 정리 사이트(C급) 기준이라 재확인 필요",
+   "axis": "A-open",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "claim 의 핵심 괄호 문구가 사실과 다르다. HF 페이지를 직접 열어 파라미터 태그를 대조한 결과 GLM-5.1 = 754B params, GLM-5 = 754B params, GLM-5.2 = 753B params 이고, API 의 safetensors 실측 총합은 GLM-5 와 GLM-5.1 이 753,864,139,008 로 완전히 동일하다(GLM-5.2 만 753,329,940,480). 즉 '754B 는 GLM-5/5.2 표기치와 근소하게 다름' 중 GLM-5 부분은 틀렸다 — 완전히 같다. 근소하게 다른 것은 GLM-5.2(753B) 뿐이다. MIT 라이선스와 2026-04 공개(createdAt 2026-04-03T09:28:47Z)는 확인됨.",
+   "corrected_value": "GLM-5.1 = 754B (HF 태그), safetensors 총합 753,864,139,008 — GLM-5 와 동일. GLM-5.2 만 753B(753,329,940,480)로 다름. 저장소 생성 2026-04-03, 라이선스 MIT. 기술보고서 기준 GLM-5 계열 공식 표기는 744B total / 40B active (arXiv:2602.15763: 'This results in a 744B parameter model (40B active')",
+   "better_sources": [
+    "https://huggingface.co/api/models/zai-org/GLM-5.1",
+    "https://huggingface.co/api/models/zai-org/GLM-5.2",
+    "https://arxiv.org/abs/2602.15763"
+   ]
+  },
+  {
+   "id": "f-A-open-068",
+   "claim": "MiniMax-M2 컨텍스트 길이는 기술보고서 기준 네이티브 192K, API 문서 기준 204,800 토큰으로 서로 다르게 표기된다",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M2",
+   "value": "192K (tech report) vs 204,800 (API docs)",
+   "unit": "tokens",
+   "sources": [
+    {
+     "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2",
+     "tier": "A"
+    },
+    {
+     "url": "https://platform.minimax.io/docs/guides/text-generation",
+     "tier": "A"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "두 수치를 모두 남김. 검색 요약을 통해 확인, 두 페이지 직접 대조는 못함",
+   "axis": "A-open",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "두 수치의 출처 귀속이 틀렸다. 204,800 은 platform.minimax.io API 문서에서 확인된다(M2 204,800 / M3 1,000,000). 그러나 192K 를 '기술보고서 기준'이라 했는데 카드가 근거로 든 것은 기술보고서가 아니라 HF 모델카드이고, 그 모델카드 본문(raw README)을 직접 받아 검색한 결과 192K·196608·204800 어느 표기도 없다 — README 에 나오는 유일한 컨텍스트 언급은 SWE-bench 평가 조건인 '128k context length'뿐이다. 192K 의 실제 출처는 같은 저장소의 config.json 의 max_position_embeddings=196608(=192Ki)이다. 인용 근거에 그 내용이 없으므로 기각하고 귀속을 고쳐 재제출해야 한다.",
+   "corrected_value": "MiniMax-M2 네이티브 컨텍스트 192K 의 근거는 기술보고서가 아니라 HF 저장소 config.json 의 max_position_embeddings = 196608(=192×1024). API 문서 표기는 204,800 (동일 문서에서 MiniMax-M3 는 1,000,000).",
+   "better_sources": [
+    "https://huggingface.co/MiniMaxAI/MiniMax-M2/raw/main/config.json",
+    "https://platform.minimax.io/docs/guides/text-generation"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-001",
+   "claim": "ByteDance는 2026년 2월 14일 Doubao(豆包) 대모델이 공식적으로 2.0 단계에 진입했다고 발표했다",
+   "category": "model",
+   "entity": "ByteDance Seed",
+   "model": "Doubao 2.0",
+   "aliases": [
+    "豆包大模型2.0"
+   ],
+   "value": "2026-02-14",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://finance.biggo.com/news/202602120821_ByteDance_Doubao_AI_Model_2.0_Launch_February_14",
+     "tier": "B",
+     "published": "2026-02-12",
+     "quote": "ByteDance Doubao Large Model 2.0 Set for Valentine's Day Launch with Major AI Agent Upgrades"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "발표 시점 보도 기준. ByteDance 공식 블로그(seed.bytedance.com/volcengine)의 1차 공지문은 확인하지 못함",
+   "axis": "B-bigtech",
+   "entity_raw": "ByteDance",
+   "entity_zh": "字节跳动",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "출처가 사건 이전에 쓴 예고 기사인데 카드는 완료된 발표로 단정했다. biggo 기사(2026-02-12 게재·업데이트)는 '화산엔진이 Doubao 2.0 공개일을 2026년 2월 14일로 잠정 편성(tentatively scheduled)했다'고만 말하며, 카드가 quote로 쓴 것도 'Set for Valentine's Day Launch'라는 예고형 제목이다. 페이지를 다시 열어 후속/관련 기사를 찾았으나 발표가 실제 이뤄졌다는 확인 보도는 없었고, 별도 검색도 막혔다. '잠정 일정'으로 '~했다고 발표했다'를 세울 수 없다.",
+   "corrected_value": "확인 가능한 사실: 2026-02-12 시점에 화산엔진이 Doubao 대모델 2.0 공개를 2026-02-14로 잠정 편성했다고 보도됐다. 실제 발표 여부·일자는 사후 출처로 재확인 필요.",
+   "better_sources": [
+    "https://www.volcengine.com/",
+    "https://www.chaincatcher.com/en/article/2273020"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-014",
+   "claim": "Tencent Hunyuan Turbo S의 API 가격은 입력 1백만 토큰당 0.8위안, 출력 1백만 토큰당 2위안이다",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "Hunyuan Turbo S",
+   "aliases": [
+    "混元TurboS"
+   ],
+   "value": "input 0.8 CNY / output 2 CNY per 1M tokens",
+   "unit": "price_per_million_tokens",
+   "sources": [
+    {
+     "url": "https://crazyrouter.com/zh/blog/tencent-hunyuan-api-wan-zheng-zhi-nan-2026",
+     "tier": "B",
+     "published": "2026",
+     "quote": "Turbo S has input pricing of 0.8 yuan per million tokens and output pricing of 2 yuan per million tokens"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "텐센트클라우드 공식 가격 페이지 원문 직접 대조는 못함",
+   "axis": "B-bigtech",
+   "entity_raw": "Tencent",
+   "entity_zh": "腾讯混元",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "출처가 카드 값과 정면으로 다른 수치를 제시한다. crazyrouter.com 해당 페이지('腾讯混元 API 完整指南 2026', 2026-04-08)의 가격 비교표는 '混元-turbos | ¥15 | ¥45'(백만 토큰당 입력 ¥15 / 출력 ¥45)이고, 페이지 어디에도 0.8元/2元이라는 값이나 카드가 인용한 영문 문장이 없다. 프롬프트를 바꿔 두 번 확인했다.",
+   "corrected_value": "인용 출처(2026-04 기준): 混元-turbos 입력 ¥15 / 백만 토큰, 출력 ¥45 / 백만 토큰. (0.8元/2元은 2025년 2월 混元Turbo S 출시 당시 프로모션 가격으로 보이며 현재가가 아니다.)",
+   "better_sources": [
+    "https://cloud.tencent.com/document/product/1729/97731"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-023",
+   "claim": "Huawei는 2026년 6월 30일 HDC 2026에서 openPangu 2.0의 모델 아키텍처, 가중치, 기술 리포트, 추론·사전학습·후속학습 코드, 학습 연산자를 단계적으로 오픈소스화하겠다고 발표했다",
+   "category": "model",
+   "entity": "Huawei",
+   "model": "openPangu 2.0",
+   "aliases": [],
+   "value": "2026-06-30",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://www.opensourceforu.com/2026/08/huawei-open-sources-505b-openpangu-ai-drops-weights-and-code/",
+     "tier": "B",
+     "published": "2026-08",
+     "quote": "Starting June 30, 2026, Huawei will gradually open-source model architecture, weights, technical report, inference code, pretraining code, post-training code, and training operators"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "openPangu-2.0-Flash가 먼저 공개되고 더 강력한 Pro 버전은 이후 순차 공개되었다는 보도가 있어 세부 일정은 모델별로 다를 수 있음",
+   "axis": "B-bigtech",
+   "entity_raw": "Huawei",
+   "entity_zh": "华为",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "인용문이 출처에 없다. opensourceforu.com 기사('Huawei Open Sources 505B openPangu AI, Drops Weights And Code', 2026-08-04)를 두 번 열어 'June 30', 'HDC', 'openPangu-2.0-Flash', 단계적 오픈소스 로드맵을 모두 찾았으나 어느 것도 존재하지 않는다. 기사는 이미 공개된 openPangu-2.0-Pro(총 505B, 토큰당 활성 18B MoE, 34조 토큰 사전학습, 512K 컨텍스트, Ascend 910B 학습)를 GitCode Ascend Tribe·ModelArts Studio에서 받을 수 있다고 전할 뿐이다. 더구나 '6월 30일'은 위키백과가 기록한 2025-06-30 openPangu(7B/72B) 오픈소스화와 연도 혼동 위험이 큰 날짜라 근거 없이 2026년으로 옮겨 쓸 수 없다.",
+   "corrected_value": "인용 출처로 확인되는 사실: 2026년 8월 초 화웨이가 openPangu-2.0-Pro(총 505B / 활성 18B MoE, 512K 컨텍스트)의 가중치·추론 코드·기술 리포트를 GitCode Ascend Tribe와 ModelArts Studio에 공개했다.",
+   "better_sources": [
+    "https://www.opensourceforu.com/2026/08/huawei-open-sources-505b-openpangu-ai-drops-weights-and-code/",
+    "https://gitcode.com/ascend-tribe"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-024",
+   "claim": "Huawei PanGu 5.5는 2025년 6월 20일 출시되었다",
+   "category": "model",
+   "entity": "Huawei",
+   "model": "PanGu 5.5",
+   "aliases": [
+    "盘古5.5"
+   ],
+   "value": "2025-06-20",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Huawei_PanGu",
+     "tier": "C",
+     "published": "",
+     "quote": "Huawei PanGu version 5.5 was released on June 20, 2025, and it is available as open source"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "위키백과 인용. 화웨이 공식 발표 원문을 찾지 못해 등급을 낮춤. openPangu 2.0(2026)의 전 세대 모델로 추정됨",
+   "axis": "B-bigtech",
+   "entity_raw": "Huawei",
+   "entity_zh": "华为",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "인용문이 원문에 없다. Huawei_PanGu 위키텍스트 전문을 받아 확인한 결과 본문 어디에도 'Huawei PanGu version 5.5 was released on June 20, 2025, and it is available as open source'라는 문장이 없다. 5.5는 각주가 없는 Infobox 필드(latest release version = 5.5 / 2025-06-20)에만 있고, 본문 Updates 절은 PanGu 5.0(2024-06-21, HDC 2024)과 openPangu 오픈소스화(2025-06-30)만 서술하며 5.5는 아예 언급하지 않는다. 게다가 '오픈소스로 공개'는 사실관계가 뒤섞였다 — 2025-06-30 오픈소스화된 것은 openPangu 7B / openPangu Pro MoE 72B이고 PanGu 5.5는 화웨이클라우드 상용 모델 라인이다.",
+   "corrected_value": "위키백과로 확인 가능한 것은 'Infobox 기준 최신 버전 5.5, 날짜 2025-06-20(무출처)'뿐이다. 화웨이 오픈소스 관련 확정 사실은 '2025-06-30 openPangu 7B / openPangu Pro MoE 72B 오픈소스 공개'이다.",
+   "better_sources": [
+    "https://www.techinasia.com/news/huawei-opensources-pangu-ai-models-optimized-ascend-chips",
+    "https://gitcode.com/ascend-tribe"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-029",
+   "claim": "Ant Group은 Ring-2.5-1T를 '세계 최초의 하이브리드 선형 아키텍처 사고 모델'이라고 자체 발표했다",
+   "category": "model",
+   "entity": "Ant Group",
+   "model": "Ring-2.5-1T",
+   "aliases": [],
+   "value": "world's first hybrid linear-architecture thinking model (자체 주장)",
+   "unit": "claim",
+   "sources": [
+    {
+     "url": "https://www.businesswire.com/news/home/20260215551663/en/Ant-Group-Releases-Ling-2.5-1T-and-Ring-2.5-1T-Evolving-Its-Open-Source-AI-Model-Family",
+     "tier": "B",
+     "published": "2026-02-16",
+     "quote": "Ring-2.5-1T, the world's first hybrid linear-architecture thinking model"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준. '세계 최초' 표현에 대한 독립적 반증 여부는 확인하지 못함",
+   "axis": "B-bigtech",
+   "entity_raw": "Ant Group",
+   "entity_zh": "蚂蚁集团",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "최상급 표현에서 한정어가 탈락돼 주장이 실제보다 넓어졌다. 개발사 1차 자료인 HF inclusionAI/Ring-2.5-1T README 원문은 'Introducing Ring-2.5-1T: the world's first open-source trillion-parameter thinking model based on hybrid linear attention architecture.'로 '오픈소스'와 '조 단위 파라미터' 두 한정어가 붙어 있다. 카드는 이를 '세계 최초의 하이브리드 선형 아키텍처 사고 모델'로 축약해 한정어를 지웠는데, 이 무한정 진술에는 MiniMax-M1(2025년 6월, 하이브리드 lightning attention 기반 추론 모델) 같은 선행 반례가 있다. 또 유일 근거인 BusinessWire URL은 403으로 막혀 카드가 적은 문구가 보도자료에 실제로 있는지도 확인할 수 없었다.",
+   "corrected_value": "앤트그룹 공식 표현: 'Ring-2.5-1T — 하이브리드 선형 어텐션 기반 세계 최초의 오픈소스 조(兆) 파라미터 사고 모델'(개발사 자체 주장).",
+   "better_sources": [
+    "https://huggingface.co/inclusionAI/Ring-2.5-1T"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-035",
+   "claim": "iFlytek은 2024년 8월 15일 Spark V4.0을 출시하며 GPT-4 Turbo 대비 우위를 자체 주장했다",
+   "category": "model",
+   "entity": "iFlytek",
+   "model": "Spark V4.0",
+   "aliases": [
+    "讯飞星火V4.0",
+    "星火4.0"
+   ],
+   "value": "2024-08-15",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://news.futunn.com/en/post/44305445/iflytek-co-ltd-has-released-the-iflytek-spark-v4-0",
+     "tier": "B",
+     "published": "2024-08",
+     "quote": "iflytek co.,ltd. has released the iflytek Spark V4.0, claiming it to be superior to GPT-4 Turbo in many ways"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "2024년 출시 사실이며 2026년 시점 기준으로도 iFlytek의 최신 플래그십 세대임을 검색으로 확인. GPT-4 Turbo 대비 우위는 개발사 자체 주장",
+   "axis": "B-bigtech",
+   "entity_raw": "iFlytek",
+   "entity_zh": "科大讯飞",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "날짜가 틀렸고 출처는 검증 불가다. (1) 인용한 futunn 페이지는 JS 렌더링 전용이라 WebFetch·curl 모두 '请启用 JavaScript'만 반환해 본문 대조가 아예 불가능하다. (2) 실제 출시일은 2024-08-15가 아니라 2024-06-27이다 — TechNode 기사(2024-06-28 게재) 본문을 직접 받아 확인한 결과 'Chinese artificial intelligence firm iFlytek on Thursday unveiled the latest version of its AI model, Spark 4.0, which the company benchmarked against OpenAI's GPT-4 Turbo, saying it shows better performance than the US company's most-advanced model in five aspects, despite lagging in terms of coding and multimodal abilities.'이며 기사 전날 목요일이 2024-06-27이다. 위키백과 iFlytek 문서가 '15 August 2024'로 적고 있지만 그 문장에 달린 각주가 바로 이 2024-06-28 TechNode 기사라 자기 출처와 모순된다.",
+   "corrected_value": "2024-06-27 (讯飞星火V4.0 발표). GPT-4 Turbo 비교도 정확히는 '5개 항목에서 우위, 코딩·멀티모달은 열세'라는 자체 발표다.",
+   "better_sources": [
+    "https://technode.com/2024/06/28/iflytek-chairman-touts-latest-ai-spark-4-0-model-as-comparable-to-gpt-4-turbo-emphasizes-total-self-sufficiency/",
+    "https://www.scmp.com/tech/big-tech/article/3268305/chinese-ai-firm-iflytek-says-its-llms-are-trained-completely-huawei-platform"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-039",
+   "claim": "Baichuan AI는 2026년 5월 26일 칭화대학교에서 열린 학술 포럼에서 차세대 의료 대모델 Baichuan-M4를 공개했으며, 자체 개발한 사실성 인식 강화학습 알고리즘으로 의료 Q&A의 사실 편차 확률을 3.3% 이내로 제어한다고 발표했다",
+   "category": "model",
+   "entity": "Baichuan AI",
+   "model": "Baichuan-M4",
+   "aliases": [
+    "百川-M4"
+   ],
+   "value": "hallucination rate <= 3.3%",
+   "unit": "claim",
+   "sources": [
+    {
+     "url": "https://finance.sina.com.cn/tech/2026-05-26/doc-inhzezks9075156.shtml",
+     "tier": "B",
+     "published": "2026-05-26",
+     "quote": "百川智能发布新一代医疗大模型M4...王小川：AI真正进入医疗必须依靠医疗增强大模型"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "기술 리포트는 arXiv 2606.08982로 확인되나 총 파라미터 수는 검색 범위 내에서 확인하지 못함(공식 수치 미공개로 처리)",
+   "axis": "B-bigtech",
+   "entity_raw": "Baichuan AI",
+   "entity_zh": "百川智能",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "주장에 출처가 뒷받침하지 않는 사실이 섞였다. 신랑재경 기사(2026-05-26)를 두 번 열어 확인한 결과 발표 장소는 '在近日的AI医疗新范式学术论坛上'로만 적혀 있고 清华大学은 문서 어디에도 등장하지 않는다 — '칭화대학교에서 열린'은 근거 없는 추가다. 또 3.3%의 정의도 어긋난다 — 원문은 '依托原创的事实性感知强化学习算法，Baichuan-M4 将裸模型的事实性幻觉率降至 3.3%'(베이스 모델의 사실성 환각률을 3.3%로 낮춤)인데 카드는 '의료 Q&A의 사실 편차 확률을 3.3% 이내로 제어'라는 다른 범위의 진술로 바꿔 썼다. quote도 기사 제목 일부일 뿐이라 3.3%를 직접 받치지 못한다.",
+   "corrected_value": "2026년 5월 26일 'AI의료 신패러다임 학술포럼'(주최·장소 미특정)에서 Baichuan-M4 공개. 자체 개발한 사실성 인식 강화학습(事实性感知强化学习) 알고리즘으로 베이스 모델의 사실성 환각률을 3.3%까지 낮췄다고 발표(개발사 자체 주장).",
+   "better_sources": [
+    "https://finance.sina.com.cn/tech/2026-05-26/doc-inhzezks9075156.shtml",
+    "https://arxiv.org/abs/2606.08982"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-043",
+   "claim": "01.AI는 2025년 3월부터 신규 대형언어모델을 처음부터 사전학습하는 것을 중단하고, 기업 맞춤형 배포·파인튜닝 패키지를 판매하는 '솔루션' 사업 모델로 전환했다",
+   "category": "factor",
+   "entity": "01.AI",
+   "model": "",
+   "aliases": [
+    "零一万物"
+   ],
+   "value": "2025-03 전략 전환",
+   "unit": "business_strategy",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/01.AI",
+     "tier": "C",
+     "published": "",
+     "quote": "In March 2025, the company stopped pre-training new large language models from scratch and shifted toward a \"solutions\" model, selling customized enterprise deployment packages, private-cloud installations, and model fine-tuning services"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "위키백과 인용. 01.AI 공식 발표문 원문은 찾지 못함",
+   "axis": "B-bigtech",
+   "entity_raw": "01.AI",
+   "entity_zh": "零一万物",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용문이 원문과 다르다. 01.AI 위키텍스트 원문은 'In March 2025, 01.AI stopped \"pre-training\" large language models to focus on selling tailored AI business solutions using DeepSeek's models.' 단 한 문장이다. 카드가 인용한 'customized enterprise deployment packages, private-cloud installations, and model fine-tuning services'는 원문에 없는 내용이며, 반대로 원문의 핵심인 '자체 모델이 아니라 DeepSeek 모델을 사용해'는 누락됐다. 근거보다 구체적이고 방향도 다른 진술이다.",
+   "corrected_value": "2025년 3월 01.AI는 대형언어모델 사전학습을 중단하고 'DeepSeek 모델을 활용한' 맞춤형 AI 비즈니스 솔루션 판매로 전환했다(원출처: FT, Eleanor Olcott, 2025-03-22).",
+   "better_sources": [
+    "https://www.ft.com/content/c19f3988-45d7-4a81-854d-9ba0d71812fe",
+    "https://www.01.ai/"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-044",
+   "claim": "01.AI는 기업용 대모델 플랫폼 '万智(Wanzhi)'의 2.5 버전을 2026년 1월 출시했으며, 이는 마케팅 등 업무 기능을 위한 멀티 에이전트 오케스트레이션을 중심으로 구성된다",
+   "category": "model",
+   "entity": "01.AI",
+   "model": "万智 2.5",
+   "aliases": [
+    "Wanzhi 2.5"
+   ],
+   "value": "2026-01",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://www.01.ai/",
+     "tier": "B",
+     "published": "2026-01",
+     "quote": "the company's current flagship commercial product is Wanzhi (万智), an enterprise large-model platform, with its 2.5 version released in January 2026, built around multi-agent orchestration for business functions such as marketing"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "01.AI 공식 사이트를 근거로 한 검색 요약. 페이지 원문 문구 직접 대조는 하지 못함",
+   "axis": "B-bigtech",
+   "entity_raw": "01.AI",
+   "entity_zh": "零一万物",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "근거로 제시한 01.ai 공식 사이트에 해당 내용이 없다. 페이지를 직접 열어 확인한 결과 현재 제품은 TrueNorth AI Decision Platform(Boss AI/TopSales AI/Investor AI), WorldWise Enterprise LLM Platform, AI Transformation Services이고 万智(Wanzhi)는 WorldWise의 링크 도메인(wanzhi.com)으로만 등장한다. '2.5 버전', '2026년 1월 출시', '마케팅용 멀티에이전트 오케스트레이션' 어느 것도 없으며, 타임라인의 최신 항목은 '2025.03 — 01.AI released WorldWise Enterprise LLM Platform'이다. 카드 quote는 웹페이지 문장이 아니라 검색 요약문을 인용부호에 넣은 것으로 보인다.",
+   "corrected_value": "01.ai 공식 사이트로 확인되는 사실: 2025년 3월 기업용 대모델 플랫폼 WorldWise(万智) 출시(모델 배포·응용·파인튜닝 도구 포함). '2.5 버전 2026년 1월 출시'는 확인 불가.",
+   "better_sources": [
+    "https://www.01.ai/",
+    "https://www.wanzhi.com/"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-045",
+   "claim": "01.AI의 Yi-Lightning(2024년 10월 공개)은 100B 규모 MoE 모델로, LMSYS 블라인드 테스트에서 세계 6위, 중국 내 1위를 기록했다고 보도되었다",
+   "category": "model",
+   "entity": "01.AI",
+   "model": "Yi-Lightning",
+   "aliases": [],
+   "value": "world #6 / China #1 on LMSYS",
+   "unit": "benchmark_rank",
+   "sources": [
+    {
+     "url": "https://www.llmreference.com/researcher/01-ai",
+     "tier": "B",
+     "published": "",
+     "quote": "Yi-Lightning is a 100B-parameter MoE model ranked sixth globally and first in China on the authoritative LMSYS blind test, setting a new historical best for China"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "01.AI의 사전학습 중단(2025-03) 이전 마지막 주요 파운데이션 모델 성과로서 역사적 사실 기록",
+   "axis": "B-bigtech",
+   "entity_raw": "01.AI",
+   "entity_zh": "零一万物",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용 출처에 해당 내용이 아예 없다. llmreference.com/researcher/01-ai를 열어 확인한 결과 Yi Large, Yi Medium, Yi Coder 계열만 열거돼 있고 Yi-Lightning은 페이지 어디에도 언급되지 않는다. 따라서 '100B MoE', 'LMSYS 세계 6위/중국 1위' 인용문은 원문에 존재하지 않는다. 더구나 순위 서술은 자료마다 집계 단위가 갈린다 — 위키백과 01.AI 문서는 'In a ranking released by researchers at UC Berkeley SkyLab and LMSYS, it came joint third among LLM companies alongside x.AI's Grok-2, but behind OpenAI and Google'로 '기업 기준 공동 3위'로 쓴다. 집계 단위가 특정되지 않은 순위 주장은 성립하지 않는다.",
+   "corrected_value": "2024년 10월 Yi-Lightning 공개. 위키백과 서술 기준 LMSYS/Chatbot Arena 집계에서 기업 단위 공동 3위(OpenAI·Google에 이어), 추론 비용은 100만 토큰당 14센트. 파라미터 규모는 01.AI 공식 공개가 없어 '100B MoE'는 미확인.",
+   "better_sources": [
+    "https://en.wikipedia.org/wiki/01.AI",
+    "https://lmarena.ai/leaderboard"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-048",
+   "claim": "Kunlun Tech(昆仑万维)의 Skywork-13B 시리즈는 130억 파라미터 규모이며 3.2TB(약 3.2조 토큰)의 다국어·코드 데이터로 사전학습되었고 상업적 사용이 가능한 조건으로 오픈소스 공개되었다",
+   "category": "model",
+   "entity": "Kunlun Tech",
+   "model": "Skywork-13B",
+   "aliases": [
+    "天工13B"
+   ],
+   "value": "13B parameters, 3.2T tokens",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://news.aibase.com/news/2626",
+     "tier": "B",
+     "published": "",
+     "quote": "Kunlun Wanwei Releases the Billion-Parameter Open Source Large Language Model 'Skywork-13B' Series"
+    },
+    {
+     "url": "https://baike.baidu.com/en/item/Skywork/1435224",
+     "tier": "C",
+     "published": "",
+     "quote": "The Tiangong series models are pre-trained on 3.2TB of high-quality multi-language and code data"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "상업적 사용 가능 조건이며 유해 행위 금지 등 별도 약관 준수가 필요하다고 안내됨",
+   "axis": "B-bigtech",
+   "entity_raw": "Kunlun Tech",
+   "entity_zh": "昆仑万维",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "단위 혼동과 출처 불일치가 동시에 있다. (1) 인용한 aibase 기사(2023-10-30)를 열어보니 오픈소스·상업 이용 가능 사실만 있고 '13B'도 '3.2TB/3.2조 토큰'도 나오지 않는다. (2) 카드가 '3.2TB(약 3.2조 토큰)'로 두 단위를 등치시켰는데 이는 성립하지 않는 환산이다. 공식 HF 모델카드(Skywork/Skywork-13B-base)는 '3.2万亿个多语言...和代码数据'(3.2조 토큰), 공식 기술보고서 arXiv:2310.19341은 'a corpus of over 3.2 trillion tokens'로 명시한다. 3.2조 토큰의 중·영 텍스트는 용량으로 10TB를 크게 넘어서다. (3) 라이선스도 부정확 — HF 모델카드는 'license: other / Skywork Community License'로 표준 오픈소스 라이선스가 아니다.",
+   "corrected_value": "Skywork-13B(2023-10-30 공개): 130억 파라미터, 3.2조 토큰 이상의 중·영 이중언어 및 코드 데이터로 사전학습. 라이선스는 Skywork Community License(약관 준수 조건부 상업 이용 허용).",
+   "better_sources": [
+    "https://arxiv.org/abs/2310.19341",
+    "https://huggingface.co/Skywork/Skywork-13B-base"
+   ]
+  },
+  {
+   "id": "f-B-bigtech-062",
+   "claim": "Xiaomi는 2026년 4월 22일 MiMo V2.5 시리즈 공개 시점에 입력 토큰 가격을 1백만 토큰당 1달러로 책정했다",
+   "category": "model",
+   "entity": "Xiaomi",
+   "model": "MiMo-V2.5",
+   "aliases": [],
+   "value": "$1 per 1M input tokens",
+   "unit": "price_per_million_tokens",
+   "sources": [
+    {
+     "url": "https://www.opensourceforu.com/2026/04/xiaomi-debuts-mit-licensed-trillion-parameter-mimo-models/",
+     "tier": "B",
+     "published": "2026-04-22",
+     "quote": "On April 22, 2026, Xiaomi dropped a trillion-parameter AI model priced at $1 per million input tokens"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "출력 토큰 가격은 이 출처에서 확인하지 못함",
+   "axis": "B-bigtech",
+   "entity_raw": "Xiaomi",
+   "entity_zh": "小米",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "가격을 잘못된 모델에 붙였고 인용문도 출처에 없다. (1) opensourceforu.com 기사('Xiaomi Debuts MIT-Licensed Trillion-Parameter MiMo Models')를 열어 보니 게재일이 2026-04-28(카드 표기 2026-04-22와 불일치)이고, 본문에 '$1 per million input tokens'도 'April 22, 2026'도 없다 — 가격 정보 자체가 없는 기사다. (2) 값도 틀렸다. 같은 파일이 인용한 VentureBeat 기사에 따르면 백만 토큰당 입력가는 MiMo-V2.5(310B) $0.40 / 출력 $2.00, MiMo-V2.5-Pro(1.02T) $1.00 / 출력 $3.00(256K 이하), 256K~1M 구간은 $2.00/$6.00이다. 즉 $1 입력가는 카드가 지목한 MiMo-V2.5가 아니라 Pro 모델 가격이며, 카드 quote의 'trillion-parameter model'이라는 표현 자체가 Pro를 가리킨다.",
+   "corrected_value": "MiMo-V2.5(310B): 입력 $0.40 / 출력 $2.00 per 1M tokens. MiMo-V2.5-Pro(1.02T): 입력 $1.00 / 출력 $3.00(256K 이하), 256K~1M 구간 입력 $2.00 / 출력 $6.00. (출처: VentureBeat 2026-04-27)",
+   "better_sources": [
+    "https://venturebeat.com/technology/open-source-xiaomi-mimo-v2-5-and-v2-5-pro-are-among-the-most-efficient-and-affordable-at-agentic-claw-tasks"
+   ]
+  },
+  {
+   "id": "f-C-multimodal-002",
+   "claim": "Kling 2.6은 최대 1080p 해상도, 48fps, 최대 10초 길이의 영상을 생성한다고 보도된다.",
+   "category": "model",
+   "entity": "Kuaishou Kling",
+   "model": "Kling 2.6",
+   "value": "1080p, 48fps, up to 10s",
+   "unit": "resolution/fps/duration",
+   "sources": [
+    {
+     "url": "https://overchat.ai/ai-hub/kling-2-6",
+     "tier": "C",
+     "published": "2025-12",
+     "quote": "Kling 2.6 supports up to 1080p at 48 FPS with a 10-second maximum clip duration."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "Kuaishou 공식 사양 페이지(klingai.com) 원문 직접 대조 실패. 3자 블로그 기준.",
+   "axis": "C-multimodal",
+   "entity_raw": "Kuaishou / Kling AI",
+   "entity_zh": "快手可灵",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "출처(overchat.ai)는 살아 있고 사양표에 'Max resolution: 1080p / Frame rate: Up to 48 FPS / Max duration: 10 seconds'가 실재하나, 48fps는 어느 1차·유통 출처로도 뒷받침되지 않는 이상치다. fal.ai의 Kling v2.6 Pro 모델 페이지는 '5 or 10 seconds' 길이와 화면비만 명시하고 fps 자체를 표기하지 않으며, Kuaishou IR 2.6 보도자료에도 fps 언급이 없다. replicate의 kwaivgi/kling-v2.6-pro는 404. 단일 C급 SEO 애그리게이터만으로 사양 수치를 확정할 수 없다.",
+   "corrected_value": "최대 10초 길이는 fal.ai(fal-ai/kling-video/v2.6/pro/text-to-video)에서 '5 or 10 seconds'로 확인됨. 1080p·48fps는 미확인 — klingai.com 개발자 문서(app.klingai.com/global/dev/document-api) 또는 Kuaishou 공식 사양표로 재확인 필요.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-003",
+   "claim": "可灵(Kling) AI 3.0은 2026년 2월 7일 출시되었다.",
+   "category": "model",
+   "entity": "Kuaishou Kling",
+   "model": "Kling 3.0",
+   "value": "2026-02-07",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://www.aitoollab.cn/articles/kling-3-0-native-4k-202605/",
+     "tier": "C",
+     "published": "2026-05",
+     "quote": "可灵AI 3.0原生4K视频生成全面解析"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "중국어 3자 블로그 기준. Kuaishou 공식 발표(IR/klingai.com) 원문 미확인.",
+   "axis": "C-multimodal",
+   "entity_raw": "Kuaishou / Kling AI",
+   "entity_zh": "快手可灵",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "인용된 aitoollab.cn 페이지 원문(curl 200, 60.8KB)을 파이썬으로 전수 검색한 결과 '2026年2月' 문자열이 0건이다. 즉 이 출처는 2026년 2월 7일 출시라는 주장을 전혀 담고 있지 않다. 카드가 붙인 인용문('可灵AI 3.0原生4K视频生成全面解析')은 기사 제목일 뿐 주장과 무관하다. 근거 없는 날짜 주장.",
+   "corrected_value": "해당 출처가 명시하는 유일한 날짜는 2026년 4월 23일(네이티브 4K 기능 상용화)이다. Kling 3.0 자체의 출시일은 이 출처로 확정 불가 — Kuaishou IR 보도자료로 재조사 필요.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-004",
+   "claim": "可灵(Kling) AI는 2026년 4월 23일부터 3840×2160(네이티브 4K) 해상도의 영상 생성 기능을 제공했으며, 해당 매체는 이를 '업계 최초'라고 표현했다.",
+   "category": "model",
+   "entity": "Kuaishou Kling",
+   "model": "Kling 3.0",
+   "value": "native 3840x2160, from 2026-04-23",
+   "unit": "resolution/date",
+   "sources": [
+    {
+     "url": "https://www.aitoollab.cn/articles/kling-3-0-native-4k-202605/",
+     "tier": "C",
+     "published": "2026-05",
+     "quote": "2026年4月23日，可灵AI正式上线了行业首个原生3840×2160分辨率的视频生成功能"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "'업계 최초(行业首个)' 표현은 발행처 자체 주장이며 반례(동시기 타사 4K 네이티브 영상 모델) 여부는 이번 조사에서 검증하지 않음. 검증 단계에서 반드시 재확인 필요.",
+   "axis": "C-multimodal",
+   "entity_raw": "Kuaishou / Kling AI",
+   "entity_zh": "快手可灵",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "인용 문구 자체는 원문에 실재한다(원문에 '行业首个' 8건, '2026年4月23日' 10건 확인). 그러나 '업계 최초 네이티브 3840×2160'은 반례로 무너진다. Lightricks LTX-2가 2025년 10월에 이미 '네이티브 4K 해상도, 최대 50fps, 오디오·영상 동기 생성'으로 발표되었다(Wikipedia LTX 문서 원문: \"capable of generating synchronized audio and video at native 4K resolution and up to 50 frames per second\", 근거 opensourceforu.com 2025-10-27 / PRNewswire 2025-10-23). Kling보다 약 6개월 앞선다. 매체 인용 형태로 감싸도 독자에게 사실로 읽히는 최상급이므로 기각한다.",
+   "corrected_value": "'업계 최초' 삭제 필요. LTX-2(Lightricks, 2025-10)가 네이티브 4K 영상 생성을 선행함. 2026-04-23 3840×2160 기능 제공 자체는 aitoollab.cn 기준으로만 확인되며 1차 출처 없음(같은 페이지의 60fps·최장 15초 사양도 미검증).",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-005",
+   "claim": "Kling AI 유료 구독은 2026년 기준 Pro 등급이 월 약 37달러, 최상위 등급이 월 약 130달러 수준으로 보도된다.",
+   "category": "model",
+   "entity": "Kuaishou Kling",
+   "model": "Kling AI",
+   "value": "$37/mo (Pro) ~ $130/mo (top tier)",
+   "unit": "USD/month",
+   "sources": [
+    {
+     "url": "https://www.atlascloud.ai/blog/tips/kling-ai",
+     "tier": "C",
+     "published": "2026",
+     "quote": "Kling 2.6 Pro costs approximately $37/month... climbs to roughly $130 per month at the top tier"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "Kuaishou 공식 가격 페이지 미확인. 3자 블로그 기준.",
+   "axis": "C-multimodal",
+   "entity_raw": "Kuaishou / Kling AI",
+   "entity_zh": "快手可灵",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "atlascloud.ai 페이지 원문(curl 200, 1.9MB)을 grep한 결과 '$37' 문자열이 0건이다. WebFetch 판독에서도 개별 등급별 가격이 없고 \"spans a free credit tier up to paid plans near $130 per month\"만 존재한다. 카드가 제시한 인용문 'Kling 2.6 Pro costs approximately $37/month'는 원문에 없다.",
+   "corrected_value": "이 출처가 뒷받침하는 것은 상위 등급 약 $130/월뿐이다. Pro $37/월은 근거 없음. klingai.com 공식 멤버십 요금 페이지 대조 필요.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-006",
+   "claim": "MiniMax Hailuo 02 영상 생성 모델은 768p 또는 네이티브 1080p 해상도, 24~30fps로 6초 또는 10초 길이의 영상을 생성한다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "Hailuo 02",
+   "aliases": [
+    "海螺 02"
+   ],
+   "value": "768p/1080p, 24-30fps, 6s or 10s",
+   "unit": "resolution/fps/duration",
+   "sources": [
+    {
+     "url": "https://help.scenario.com/articles/8094765856-minimax-hailuo-video-the-essentials",
+     "tier": "B",
+     "published": "2025",
+     "quote": "professional-grade, 1080P cinematic videos at smooth 24–30 FPS"
+    },
+    {
+     "url": "https://replicate.com/minimax/hailuo-02",
+     "tier": "B",
+     "published": "2025",
+     "quote": "clip lengths of 6 or 10 seconds"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "MiniMax 공식 모델 카드(platform.minimax.io) 원문 직접 대조 필요.",
+   "axis": "C-multimodal",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "두 출처 모두 24~30fps를 뒷받침하지 않고, 해상도·길이 조합도 카드 서술이 부정확하다. help.scenario.com 원문(curl 200, 46.5KB)에서 'FPS'·'frame rate' 문자열이 0건이며 카드 인용문 'professional-grade, 1080P cinematic videos at smooth 24–30 FPS'는 존재하지 않는다. 같은 페이지는 \"768p or 1080p\", \"6 s or 10 s clips (1080p limited to 6 s)\"라고 적어 1080p에서는 10초가 불가능함을 명시한다. Replicate도 \"768p (6s, 10s)\", \"1080p (6s)\"로 동일한 제한을 표기하고, dreamina 페이지 역시 \"supported durations of 6 or 10 seconds at 768p and 6 seconds at 1080p\"로 일치한다. 카드는 이 제약을 지운 채 '768p 또는 1080p, 6초 또는 10초'로 병렬 나열해 오해를 만든다.",
+   "corrected_value": "Hailuo 02: 768p에서 6초 또는 10초, 1080p에서는 6초만 지원(scenario·Replicate·Dreamina 3개 출처 일치). fps는 세 출처 모두 미표기 — MiniMax 공식 모델 문서로 별도 확인 필요.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-008",
+   "claim": "Hailuo 02 API 가격은 리셀러 기준 768p 표준이 초당 0.045달러, 1080p Pro가 초당 0.08달러로 책정되어 있다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "Hailuo 02",
+   "value": "$0.045/s (768p) ; $0.08/s (1080p)",
+   "unit": "USD/second",
+   "sources": [
+    {
+     "url": "https://felloai.com/minimax-pricing/",
+     "tier": "C",
+     "published": "2026",
+     "quote": "The standard version at 768p costs $0.045 per second... the 1080p Pro version costs $0.08 per second"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "MiniMax 공식 가격 페이지(platform.minimax.io/docs/guides/pricing-video) 직접 대조 필요.",
+   "axis": "C-multimodal",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "felloai.com/minimax-pricing/ 원문(curl 200, 65.6KB)에서 '0.045'와 '0.08' 문자열 모두 0건. WebFetch 판독도 '해당 페이지에 초당 과금 요율 자체가 없다'고 확인. 이 페이지는 Hailuo의 크레딧 구독제와 MiniMax LLM 토큰 요금만 다룬다. 인용문이 원문에 존재하지 않는다.",
+   "corrected_value": "MiniMax 공식 platform.minimax.io 가격 문서 또는 Replicate minimax/hailuo-02 실행 단가로 재조사 필요.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-012",
+   "claim": "Wan 2.5는 2025년 9월 출시되었으며 네이티브 오디오-비주얼 동시 생성, 1080p 24fps, 최대 10초 길이의 영상 생성을 지원한다.",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Wan 2.5",
+   "value": "2025-09; 1080p, 24fps, up to 10s, synced audio",
+   "unit": "release_date/spec",
+   "sources": [
+    {
+     "url": "https://videoai.me/blog/wan-2-5-review-2026",
+     "tier": "C",
+     "published": "2026",
+     "quote": "Wan 2.5 was released by Alibaba in September 2025 and adds native audio-visual generation (synchronized sound and video in one pass), 1080p output at 24fps, and clips up to 10 seconds long."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "Alibaba 공식 발표 페이지 직접 대조 필요.",
+   "axis": "C-multimodal",
+   "entity_raw": "Alibaba / Wan",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "videoai.me/blog/wan-2-5-review-2026 원문(curl 200, 191KB)에서 'September' 0건, '24fps'/'24 fps' 0건이다. 카드 인용문 전체가 원문에 없다. WebFetch 판독도 '기사에 정확한 출시일이 명시되지 않았다'고 확인했으며, 해상도는 'up to 1080p', 길이는 'typically up to around 10 seconds'로만 기술된다. 출시일(2025-09)과 24fps 두 수치 모두 이 출처로는 뒷받침되지 않는다.",
+   "corrected_value": "이 출처가 지지하는 범위는 '네이티브 오디오·비주얼 동기 생성, 최대 1080p, 약 10초'까지다. 2025년 9월 출시(윈이 대회 발표)와 24fps는 Alibaba/Wan 공식 발표 또는 Alibaba Cloud Model Studio 문서로 재확인 필요.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-015",
+   "claim": "HunyuanVideo-1.5는 720p로 생성한 뒤 별도의 몇 단계 증류 초해상도 네트워크로 1080p까지 업스케일하며, 최대 121프레임(24fps 기준 약 5초) 길이의 영상을 생성한다.",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "HunyuanVideo-1.5",
+   "value": "720p native -> 1080p upscale; 121 frames (~5s @24fps)",
+   "unit": "resolution/frames",
+   "sources": [
+    {
+     "url": "https://huggingface.co/tencent/HunyuanVideo-1.5",
+     "tier": "A",
+     "published": "2025-11",
+     "quote": "121 frames"
+    },
+    {
+     "url": "https://adam.holter.com/tencent-hunyuanvideo-1-5-open-source-video-generation-that-fits-on-a-14gb-gpu/",
+     "tier": "C",
+     "published": "2025-12",
+     "quote": "Built-in cascaded super-resolution — a separate few-step distilled network upscales native output to 1080p"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "121프레임 수치는 모델 카드 표 fetch 결과이며 원문 표와 직접 재대조 권장.",
+   "axis": "C-multimodal",
+   "entity_raw": "Tencent / Hunyuan",
+   "entity_zh": "腾讯混元",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "두 가지 결함이 있다. (1) C급 출처(adam.holter.com) 원문(curl 200, 67.7KB)에 'cascaded'·'few-step' 문자열이 0건이다. 카드 인용문 'Built-in cascaded super-resolution — a separate few-step distilled network...'는 실재하지 않으며 실제 문장은 \"a separate upsampler in latent space that pushes low resolution output up to 1080p\"이다. (2) '최대 121프레임(약 5초)'이 틀렸다. 공식 README(HF raw) 인자표는 `--video_length | int | No | 121 | Number of frames to generate`로 121을 '기본값'으로 명시할 뿐 상한이 아니며, 같은 README Key Features는 \"end-to-end speedup of 1.87× in 10-second 720p video synthesis\"로 10초 720p 생성을 직접 언급한다. 5초가 상한이라는 서술은 공식 문서와 모순된다.",
+   "corrected_value": "공식 HF 모델 카드 기준: 네이티브 생성 해상도는 480p 또는 720p(`--resolution`), 프레임 수 기본값 121(24fps 기준 약 5초, 상한 아님), 별도 few-step 증류 SR 네트워크로 480→720 및 720→1080p 업스케일(체크포인트 720P-sr-step-distill, 1080P-sr-step-distill 존재). 공식 문서상 10초 720p 합성도 지원.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-017",
+   "claim": "ByteDance Seedance 2.0은 2026년 4월 15일 출시되었다.",
+   "category": "model",
+   "entity": "ByteDance Seed",
+   "model": "Seedance 2.0",
+   "value": "2026-04-15",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Seedance_2.0",
+     "tier": "C",
+     "published": "2026",
+     "quote": "Seedance 2.0 released on April 15, 2026"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "위키백과 출처. ByteDance 공식 seed.bytedance.com 발표 페이지에서 재확인 필요.",
+   "axis": "C-multimodal",
+   "entity_raw": "ByteDance / Seed",
+   "entity_zh": "字节跳动",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "en.wikipedia.org/wiki/Seedance_2.0은 별도 문서가 아니라 Seedance 문서로의 리다이렉트다(raw wikitext: '#REDIRECT [[Seedance]]'). 리다이렉트 대상 문서 본문은 \"Seedance 2.0 was released in February 2026.\"이며 근거는 Reuters 2026-02-12 기사다. 카드가 제시한 인용문 'Seedance 2.0 released on April 15, 2026'은 위키백과 어디에도 없다. 날짜가 두 달 이상 틀렸다.",
+   "corrected_value": "2026년 2월(Reuters 2026-02-12 보도, 2026-02-13 MPA·Disney 반발 보도로 교차 확인). 정확한 일자는 ByteDance seed.bytedance.com 발표로 재확인 필요.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-023",
+   "claim": "Vidu 플랫폼은 크레딧 방식으로 과금되며(크레딧 1개당 약 0.005달러), 3자 집계에 따르면 Vidu Q2 기준 초당 약 0.0375달러로 환산된다.",
+   "category": "model",
+   "entity": "Shengshu (Vidu)",
+   "model": "Vidu Q2",
+   "value": "~$0.0375/s (credit-based)",
+   "unit": "USD/second",
+   "sources": [
+    {
+     "url": "https://apiframe.ai/blog/ai-video-api-pricing-2026",
+     "tier": "C",
+     "published": "2026",
+     "quote": "Vidu's cost is approximately $0.0375/second"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "공식 가격 문서(platform.vidu.com/docs/pricing)는 크레딧 표 형태라 초당 환산치는 3자 계산임.",
+   "axis": "C-multimodal",
+   "entity_raw": "Shengshu Technology / Vidu",
+   "entity_zh": "生数科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "apiframe.ai/blog/ai-video-api-pricing-2026 원문(curl 200, 79.2KB)에서 'vidu' 문자열이 0건이다. WebFetch 판독도 'Vidu는 이 문서 어디에도 언급되지 않는다(다루는 대상은 Runway, Kling, Hailuo, Seedance, Luma, Sora)'고 확인했다. 인용문 'Vidu's cost is approximately $0.0375/second'는 존재하지 않으며 크레딧당 $0.005라는 환산 전제도 이 출처에 없다.",
+   "corrected_value": "platform.vidu.com 공식 크레딧 요금표를 직접 열어 크레딧 단가와 Q2 생성당 크레딧 소모량을 각각 확인한 뒤 환산해야 한다. 현재 값은 근거 없음.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-024",
+   "claim": "ByteDance Seedream 4.0은 2025년 9월 9일 출시되었으며 최대 출력 해상도가 2K에서 4K로 상향되었다.",
+   "category": "model",
+   "entity": "ByteDance Seed",
+   "model": "Seedream 4.0",
+   "value": "2025-09-09; max resolution up to 4K",
+   "unit": "release_date/resolution",
+   "sources": [
+    {
+     "url": "https://evolink.ai/blog/seedream-4-0-release-announcement",
+     "tier": "B",
+     "published": "2025-09",
+     "quote": "Seedream 4.0 was released September 9, 2025"
+    },
+    {
+     "url": "https://getimg.ai/blog/guide-to-bytedance-seedream-4-ai-image-model",
+     "tier": "B",
+     "published": "2025-09",
+     "quote": "maximum resolution increased from 2K to 4K ultra-high definition"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "ByteDance 공식 블로그(seed.bytedance.com) 본문 fetch가 로딩 실패로 재확인하지 못함.",
+   "axis": "C-multimodal",
+   "entity_raw": "ByteDance / Seed",
+   "entity_zh": "字节跳动",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "인용된 두 출처가 모두 주장을 뒷받침하지 못하고 오히려 반대로 기술한다. (1) evolink.ai 블로그: 기사 날짜가 2025년 9월 1일이고 '2025년에 출시'라고만 하며 9월 9일이 없다. 해상도는 \"supports multiple resolutions up to 2K (2048x2048) natively\"로 2K가 상한이라고 명시한다. (2) getimg.ai: '2K 해상도 기본 출력'만 있고 '2K→4K 상향' 문장이 없다. 두 인용문 모두 원문 미존재이며, 핵심인 4K 상향 주장은 인용 출처가 정면으로 부정한다.",
+   "corrected_value": "출시일은 SCMP 원문에서 간접 확인된다: ByteDance Seed 부서가 '화요일'에 발표했고 기사 게재가 2025-09-10이므로 2025년 9월 9일이 맞다. 다만 최대 해상도 4K 상향은 seed.bytedance.com 또는 Volcengine 공식 모델 문서로 별도 확인해야 하며 현재 인용 출처로는 근거가 없다(SCMP 본문에도 '4K'/'2K' 언급 0건).",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-026",
+   "claim": "Alibaba Qwen-Image는 60개 트랜스포머 블록으로 구성된 약 20.4B 파라미터의 MMDiT 이미지 생성기와 8.3B 규모의 Qwen2.5-VL 텍스트 인코더로 구성된다고 3자 분석에서 설명한다.",
+   "category": "tech",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen-Image",
+   "value": "~20.4B DiT + 8.3B text encoder (Qwen2.5-VL)",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://engineering.drawthings.ai/p/optimizing-qwen-image-for-edge-devices",
+     "tier": "B",
+     "published": "2025",
+     "quote": "a 20.4B DiT Transformer that constructs the image, and an 8.3B Qwen2.5-VL text encoder that processes the prompt"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "Qwen 공식 기술 리포트(arXiv 2508.02324) 원문에서는 세부 파라미터 분해가 명확히 확인되지 않아 3자 분석 기준으로 표기함.",
+   "axis": "C-multimodal",
+   "entity_raw": "Alibaba / Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "engineering.drawthings.ai 원문(curl 200, 166.5KB)에서 '20.4B', '8.3B', 'text encoder', 'Qwen2.5-VL' 문자열이 모두 0건이다. 실제 본문은 \"a 20B-parameter image generation model\", \"a 60-layer MMDiT transformer combined with a fine-tuned Wan 2.x video VAE\", '20B 중 약 7B가 adaptive layer normalization에 배정'이라고 기술한다. 카드 인용문 전체가 원문에 없으며, 특히 '8.3B Qwen2.5-VL 텍스트 인코더'라는 분해는 이 출처의 주장이 아니다.",
+   "corrected_value": "이 출처가 실제로 지지하는 것은 '약 20B 파라미터, 60층 MMDiT, Wan 2.x 계열 VAE 파인튜닝'뿐이다. 텍스트 인코더 규모는 Qwen-Image 기술 리포트(arXiv 2508.02324) 또는 HF Qwen/Qwen-Image 모델 카드 config로 직접 확인해야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-030",
+   "claim": "Zhipu(Z.ai) CogView4-6B는 총 6B 파라미터이며 Apache 2.0 라이선스로 공개되었고, 보도에 따르면 오픈소스 이미지 생성 모델 중 최초로 Apache 2.0 라이선스를 채택했다.",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "CogView4-6B",
+   "aliases": [
+    "智谱"
+   ],
+   "value": "6B parameters; Apache 2.0",
+   "unit": "parameters/license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/CogView4-6B",
+     "tier": "A",
+     "published": "2025-03",
+     "quote": "6B params"
+    },
+    {
+     "url": "https://pandaily.com/cogview4-an-open-source-text-to-image-model-has-been-released-by-zhipu-ai",
+     "tier": "B",
+     "published": "2025-03",
+     "quote": "it's the first image generation model to do so"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "'최초' 표현은 매체(Pandaily/aibase) 주장이며 검증 단계에서 반례 여부 확인 필요.",
+   "axis": "C-multimodal",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "파라미터·라이선스 부분은 HF 모델 카드(zai-org/CogView4-6B)에서 6B/Apache 2.0으로 확인되나, '오픈소스 이미지 생성 모델 중 최초 Apache 2.0'이라는 최상급은 반례로 무너진다. HF API로 직접 조회한 결과 black-forest-labs/FLUX.1-schnell은 license=apache-2.0, createdAt 2024-07-31이고 Efficient-Large-Model/Sana_1600M_1024px도 apache-2.0, createdAt 2024-11-04이다. CogView4-6B는 createdAt 2025-03-03으로 두 모델보다 4~7개월 늦다. Pandaily 원문에 해당 문장('This model is also the first image generation model to follow the Apache 2.0 license.')이 실재함은 확인했으나, 매체가 그렇게 썼다는 사실이 주장을 참으로 만들지는 않는다.",
+   "corrected_value": "'CogView4-6B는 총 6B 파라미터이며 Apache 2.0 라이선스로 공개되었다'까지만 사실이다. '최초' 표현은 삭제해야 한다. 반례: FLUX.1-schnell(Apache-2.0, 2024-07-31), NVIDIA Sana 1600M(Apache-2.0, 2024-11-04).",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-038",
+   "claim": "즈푸(Zhipu)는 2025년 1월경 저지연 영상·음성 상호작용이 가능한 멀티모달 모델 GLM-Realtime을 공개했으며, 최대 2분 분량의 영상 통화 맥락 기억과 함수 호출(Function Call)을 지원한다고 중국어 커뮤니티 자료에서 설명한다.",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-Realtime",
+   "value": "2분 memory; low-latency video/voice interaction; function call",
+   "unit": "capability",
+   "sources": [
+    {
+     "url": "https://zhuanlan.zhihu.com/p/18690717382",
+     "tier": "C",
+     "published": "2025-01",
+     "quote": "智谱发布端到端多模态模型 GLM-Realtime，2 分钟记忆能力"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "즈푸 공식 발표 페이지(bigmodel.cn, z.ai) 원문을 직접 찾지 못해 중국어 커뮤니티/블로그(知乎, CSDN) 자료로만 확인함. 1차 출처 재확인 필요.",
+   "axis": "C-multimodal",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "유일한 출처인 zhuanlan.zhihu.com/p/18690717382이 WebFetch와 curl(브라우저 UA 포함) 모두에서 HTTP 403을 반환해 본문 확인이 불가능하다. 확인할 수 없는 근거는 근거가 아니다. 카드 note 스스로도 즈푸 공식 발표(bigmodel.cn, z.ai) 원문을 찾지 못했다고 적고 있어, 현재 주장(2025년 1월 공개, 2분 영상 통화 맥락 기억, Function Call 지원) 전체가 검증 불가 상태다.",
+   "corrected_value": "open.bigmodel.cn 또는 docs.bigmodel.cn의 GLM-Realtime 모델 문서/릴리스 노트로 재조사 필요. 특히 '2분 기억'이 영상 통화 세션 길이 상한인지 맥락 유지 구간인지 정의를 함께 확보해야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-045",
+   "claim": "GLM-4.6의 토큰당 활성 파라미터는 다수 3자 자료에서 32B로 언급되지만, Zhipu 공식 모델 카드는 정확한 활성 파라미터 수치를 명시하지 않는다.",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-4.6",
+   "value": "~32B active (unofficial, third-party estimate)",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://apxml.com/models/glm-46",
+     "tier": "C",
+     "published": "2025",
+     "quote": "Zhipu AI has not published the exact active-parameter figure"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "confidence를 low로 유지. 공식 수치 미공개.",
+   "axis": "C-multimodal",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용된 apxml.com/models/glm-46 원문(curl 200, 452KB)이 카드 주장을 정면으로 반박한다. 본문에 \"GLM-4.6 implements a Mixture-of-Experts (MoE) configuration, incorporating 357 billion total parameters, with 32 billion parameters actively utilized during a given forward pass\"가 있고, 감사 섹션은 \"The model provides exemplary transparency regarding its MoE structure, clearly distinguishing between the 357 billion total parameters and the 32 billion active parameters\"라며 활성 파라미터가 명확히 공개되었다고 평가한다(parameter_density_score 8.5). 카드 인용문 'Zhipu AI has not published the exact active-parameter figure'과 정반대다. 또 HF API로 zai-org/GLM-4.6의 safetensors total=356,785,898,816(약 357B)를 확인했고 config.json은 92층·160 routed experts·num_experts_per_tok 8·shared 1로 32B 활성과 정합한다.",
+   "corrected_value": "GLM-4.6은 총 약 357B(safetensors 356.79B), 토큰당 활성 약 32B이며 이는 3자 추정이 아니라 공개된 수치다. 라이선스는 MIT. '공식 미공개'라는 서술은 삭제해야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-050",
+   "claim": "Moonshot AI는 2025년 11월 1조 파라미터(활성 32B) 규모의 추론 에이전트 모델 Kimi K2 Thinking을 공개했으며, INT4 네이티브 정밀도로 200~300회의 연속 도구 호출을 사람 개입 없이 수행할 수 있다고 발표했다.",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2 Thinking",
+   "value": "1T total / 32B active; native INT4; 200-300 sequential tool calls",
+   "unit": "parameters/capability",
+   "sources": [
+    {
+     "url": "https://artificialanalysis.ai/articles/kimi-k2-thinking-everything-you-need-to-know",
+     "tier": "B",
+     "published": "2025-11",
+     "quote": "K2 Thinking is a one-trillion-parameter Mixture-of-Experts reasoning agent that combines long-horizon planning, multi-tool orchestration, and native INT4 efficiency... coherently execute up to 200–300 sequential tool calls without human intervention."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "Moonshot AI 공식 기술 리포트/블로그 원문 직접 대조 권장.",
+   "axis": "C-multimodal",
+   "entity_raw": "Moonshot AI / Kimi",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "파라미터·정밀도 부분은 출처에서 확인된다('1T total parameters with 32B active', 'natively released in INT4 precision'). 그러나 카드 인용문의 후반부가 원문에 없다. artificialanalysis 기사 원문(curl 200, 391KB)을 전수 검색한 결과 'sequential tool' 0건, 'BrowseComp' 0건이다. 즉 '200~300회 연속 도구 호출'은 이 URL이 뒷받침하지 않으며, 인용문은 두 문장을 이어 붙인 형태로 원문과 다르다. 총/활성 파라미터 구분은 올바르나 인용 무결성이 깨졌다.",
+   "corrected_value": "이 출처로 확인 가능한 범위: Kimi K2 Thinking = 1T 총 파라미터 / 32B 활성 MoE, 네이티브 INT4, 2025년 11월. '200~300회 연속 도구 호출'은 Moonshot 공식 블로그 또는 huggingface.co/moonshotai/Kimi-K2-Thinking 모델 카드에서 별도 인용해야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-051",
+   "claim": "Moonshot AI는 Kimi K2 Thinking이 도구 사용을 포함한 Humanity's Last Exam(HLE)에서 44.9%, BrowseComp에서 60.2%를 기록했다고 자체 발표했다.",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2 Thinking",
+   "value": "HLE(with tools) 44.9% ; BrowseComp 60.2%",
+   "unit": "benchmark_score",
+   "sources": [
+    {
+     "url": "https://artificialanalysis.ai/articles/kimi-k2-thinking-everything-you-need-to-know",
+     "tier": "B",
+     "published": "2025-11",
+     "quote": "scoring 44.9% on Humanity's Last Exam (HLE) with tools and 60.2% on BrowseComp"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준 벤치마크. 독립 재현 검증 여부 미확인.",
+   "axis": "C-multimodal",
+   "entity_raw": "Moonshot AI / Kimi",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용 출처가 해당 수치를 담고 있지 않을 뿐 아니라, 같은 출처가 다른 측정 조건의 값을 제시해 비교가 성립하지 않는다. artificialanalysis 기사 원문 전수 검색 결과 'BrowseComp' 0건이고 44.9·60.2가 본문 수치로 등장하지 않는다. 반면 이 기사가 실제로 제시하는 것은 자체 측정치 \"Humanity's Last Exam, where we measured a score of 22.3% (no tools)\"이다. 도구 사용 여부라는 측정 조건이 다른 값을 하나의 출처인 것처럼 묶은 셈이라 벤치마크 조건 검증 기준에서 기각한다.",
+   "corrected_value": "44.9%(HLE with tools)·60.2%(BrowseComp)는 Moonshot 자체 발표치이므로 Moonshot 공식 모델 카드/블로그를 1차 출처로 달아야 한다. 독립 측정치를 병기하려면 Artificial Analysis의 HLE 22.3%(no tools)를 '측정 조건이 다름'이라고 명시해 구분해야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-055",
+   "claim": "ByteDance가 2026년 6월 23일 공개한 Doubao Seed 2.1 패밀리에는 Pro·Turbo 두 종류만 있고 별도의 Code 변형이 출시되지 않아, Seed 2.0-Code가 계속 전용 코딩 모델로 남아 있다고 보도된다.",
+   "category": "model",
+   "entity": "ByteDance Seed",
+   "model": "Doubao Seed 2.1",
+   "value": "no Code SKU in Seed 2.1 (2026-06-23); Seed 2.0-Code remains specialist model",
+   "unit": "product_lineup",
+   "sources": [
+    {
+     "url": "https://techjacksolutions.com/ai-tools/bytedance-seed/what-is-bytedance-seed/",
+     "tier": "C",
+     "published": "2026",
+     "quote": "When ByteDance released Seed 2.1 on June 23, 2026, the launch covered two SKUs — Seed 2.1 Pro and Seed 2.1 Turbo — with no Seed 2.1 Code."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "ByteDance 공식 발표 페이지 직접 대조 필요.",
+   "axis": "C-multimodal",
+   "entity_raw": "ByteDance / Seed",
+   "entity_zh": "字节跳动",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "유일한 출처 techjacksolutions.com이 WebFetch와 curl(브라우저 UA 포함) 모두에서 HTTP 403(본문 5.8KB 차단 페이지)을 반환해 본문 확인이 불가능하다. 게다가 이 주장은 '2.1에 Code SKU가 없다'는 부재 주장이라 단일 3자 블로그로는 원래도 입증하기 어려운 유형이며, 2026년 6월 이후 라인업이 추가되었을 가능성도 배제할 수 없다.",
+   "corrected_value": "Volcengine/BytePlus ModelArk 모델 목록 페이지에서 Doubao Seed 2.1 SKU 전체를 직접 열거해 확인해야 한다. 현재는 출시일(2026-06-23)조차 검증 불가능하다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-C-multimodal-060",
+   "claim": "MiniMax-M2의 컨텍스트 윈도우는 20만(200K) 토큰이라고 3자 자료에서 보도된다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M2",
+   "value": "200K tokens",
+   "unit": "context_length",
+   "sources": [
+    {
+     "url": "https://llm-stats.com/models/minimax-m2",
+     "tier": "C",
+     "published": "2025-10",
+     "quote": "MiniMax-M2 has a context window of 200k tokens."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "GitHub README 본문에서 정확한 컨텍스트 길이 수치를 직접 확인하지 못해 3자 집계 사이트로 대체함.",
+   "axis": "C-multimodal",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용 URL 원문에 해당 문장이 없고 현재 표기가 다르다. llm-stats.com/models/minimax-m2 원문(curl 200, 251KB)에서 '200,000' 0건, '200k'는 Claude Opus 설명에 1건 나올 뿐 MiniMax-M2 항목이 아니다. 페이지 메타 설명은 오히려 \"MiniMax M2 by MiniMax — released Oct 27, 2025; ... 1M-token context\"로 1M을 표기하고, 공급자 항목에는 max_input_tokens 204,800이 들어 있다. 나아가 HF MiniMaxAI/MiniMax-M2의 config.json을 직접 확인하니 max_position_embeddings = 196,608이다. 한 출처 안에서만도 값이 셋으로 갈리고 어느 것도 '200K'가 아니다.",
+   "corrected_value": "공식 config.json 기준 max_position_embeddings = 196,608 토큰(약 192K). 유통 플랫폼 표기는 max_input 204,800 / max_output 131,072. llm-stats 현재 표기는 1M으로 신뢰할 수 없다. 본문에 쓴다면 '약 192K(공식 config 기준)'로 하고 출처를 HF config.json으로 교체해야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-D-factors-050",
+   "claim": "중국 국가인터넷정보판공실은 2025년 9월 자국 대형 기술기업에 NVIDIA RTX Pro 6000D 테스트 중단과 주문 취소를 지시했다",
+   "category": "factor",
+   "entity": "중국 국가인터넷정보판공실(CAC)",
+   "value": "2025-09",
+   "sources": [
+    {
+     "url": "https://www.fdd.org/analysis/2025/09/18/chinese-regulators-announce-ban-on-buying-nvidia-chips-showcasing-confidence-in-domestic-alternatives/",
+     "tier": "B",
+     "published": "2025-09-18",
+     "quote": "The Cyberspace Administration of China told companies this week to stop testing the chip and cancel existing orders."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "규제 압력이 미국 쪽에서만 온 것이 아니라 중국 정부가 스스로 국산 칩 전환을 밀어붙인 사례. FT 보도를 인용한 2차 자료이며 CAC 공식 문서는 공개되지 않았다.",
+   "axis": "D-factors",
+   "entity_raw": "Cyberspace Administration of China",
+   "entity_zh": "国家网信办",
+   "entity_kind": "cn-gov",
+   "verify_status": "refuted",
+   "refute_reason": "인용문이 원문에 없다. FDD 페이지는 Cloudflare 로 직접 접근이 막혀 텍스트 프록시로 전문을 받아 확인했는데, 'The Cyberspace Administration of China told companies this week to stop testing the chip and cancel existing orders.' 라는 문장은 기사 어디에도 없다('cancel', 'stop testing' 모두 전문 검색에서 미검출). 기사의 실제 서술은 'On September 17, the Cyberspace Administration of China (CAC) issued guidance to Chinese firms advising them against purchasing certain Nvidia chips' 이며, 출처로 FT 가 아니라 WSJ 를 링크한다. 카드 note 의 'FT 보도를 인용한 2차 자료'라는 설명도 틀렸다. 인용문 불일치 + 출처 귀속 오류 + claim 의 '테스트 중단과 주문 취소를 지시' 라는 구체 행위가 근거 문서에 없음, 세 가지가 겹친다.",
+   "corrected_value": "FDD 근거로 쓸 수 있는 것은 '2025-09-17 CAC 가 중국 기업에 특정 엔비디아 칩(RTX Pro 6000D 포함) 구매를 하지 말라는 지도(guidance)를 내렸다'까지다. '테스트 중단·기존 주문 취소'를 쓰려면 원 보도(WSJ 2025-09-17 China Tells Tech Firms to Stop Buying Nvidia AI Chips)를 직접 인용해야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-D-factors-078",
+   "claim": "중국 국가발전개혁위원회 등 6개 부처는 2024-12-28 에 데이터 라벨링 산업 육성 실시의견을 공동 발표했다",
+   "category": "factor",
+   "entity": "중국 국가발전개혁위원회 등",
+   "value": "2024-12-28",
+   "sources": [
+    {
+     "url": "https://cset.georgetown.edu/publication/china-ndrc-data-labeling-opinions/",
+     "tier": "B",
+     "published": "2024-12-28",
+     "quote": "Implementation Opinions of the National Development and Reform Commission and Other Ministries on Promoting the High-Quality Development of the Data Labeling Industry"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "CSET 번역본. 데이터 라벨링을 국가 산업 정책 대상으로 삼은 문서이며 데이터 갈래와 정책 갈래를 잇는다.",
+   "axis": "D-factors",
+   "entity_raw": "NDRC and five other ministries",
+   "entity_zh": "国家发改委",
+   "entity_kind": "cn-gov",
+   "verify_status": "refuted",
+   "refute_reason": "주체 수와 날짜가 둘 다 근거와 어긋난다. CSET 페이지 전문과 CSET 이 링크한 중국어 원문 아카이브(perma.cc/E33V-9F7M)를 모두 열어 확인했다. (1) 부처 수: 문서 수신자는 '发展改革委·数据管理部门·财政部门·人力资源社会保障部门' 4개 계열이고 문서번호는 '发改数据 [2024] 第1822号' 로 국가발전개혁위·국가데이터국·재정부·인력자원사회보장부 4개 부처 공동 발표다. '6개 부처'를 뒷받침하는 서술이 어디에도 없다. (2) 날짜: perma.cc 아카이브의 설명란이 이 문서를 '(January 13, 2025)' 로 명시한다. 카드가 적은 2024-12-28 은 CSET 페이지에도 원문 아카이브에도 없다.",
+   "corrected_value": "국가발전개혁위원회·국가데이터국·재정부·인력자원사회보장부 4개 부처가 '데이터 라벨링 산업 고품질 발전 촉진에 관한 실시의견'(发改数据[2024]1822호)을 발표했고, 국가발전개혁위 웹사이트 공개일은 2025-01-13.",
+   "better_sources": []
+  },
+  {
+   "id": "f-D-factors-079",
+   "claim": "2026-02-28 기준 중국에서 등록을 마친 생성형 AI 서비스는 796건, 애플리케이션·기능은 481건이다",
+   "category": "factor",
+   "entity": "중국 국가인터넷정보판공실(CAC)",
+   "value": "796 services / 481 applications",
+   "sources": [
+    {
+     "url": "https://www.pertamapartners.com/insights/china-ai-regulations",
+     "tier": "C",
+     "published": "2026",
+     "quote": "As of 28 February 2026, 796 generative AI services and 481 applications or functions have completed registration."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "로펌 인사이트 페이지로 등급 C. 2025-03-31 기준 346건은 국무원 신문판공실(A/B) 자료로 확인되므로 증가 추세 자체는 신뢰할 수 있으나 796건은 CAC 원 공고로 재확인 필요.",
+   "axis": "D-factors",
+   "entity_raw": "Cyberspace Administration of China",
+   "entity_zh": "国家网信办",
+   "entity_kind": "cn-gov",
+   "verify_status": "refuted",
+   "refute_reason": "인용문이 원문에 없다. pertamapartners.com/insights/china-ai-regulations 는 게시일이 2026-02-01 로 '2026-02-28 기준' 수치를 실을 수 없는 시점이고, 페이지 어디에도 '796 generative AI services and 481 applications' 문장이 없다. 유일한 등록 관련 수치는 사이드바의 '850+ AI Algorithms Registered (CAC public algorithm registry, reported December 2023)' 로, 생성형 AI 서비스 등록이 아니라 알고리즘 등록이며 2023년 12월 기준이다. 인용문 부재와 날짜 논리 모순이 동시에 걸린다.",
+   "corrected_value": "확인 가능한 최신 공식 수치는 f-D-factors-080 의 346건(2025-03-31 기준). 796건은 CAC 원 공고로 재확보하지 못하면 사용 불가.",
+   "better_sources": []
+  },
+  {
+   "id": "f-D-factors-081",
+   "claim": "즈푸와 미니맥스는 2026년 1월 8~9일 홍콩 증시에 상장해 합쳐 약 11억 달러를 조달했다",
+   "category": "factor",
+   "entity": "Zhipu AI (Z.ai)",
+   "value": "~$1.1B combined",
+   "sources": [
+    {
+     "url": "https://restofworld.org/2026/zhipu-ai-minimax-ipo/",
+     "tier": "B",
+     "published": "2026-01",
+     "quote": "The two companies are set to raise a combined $1.1 billion, with Zhipu seeking $560 million and MiniMax up to $539 million."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "조달 예정액 기준. 실제 조달액과 상장 후 시가총액은 별개이며 이후 크게 변동했다.",
+   "axis": "D-factors",
+   "entity_raw": "Zhipu / MiniMax",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용문이 원문에 없고 claim 의 시제도 근거를 넘어선다. restofworld.org/2026/zhipu-ai-minimax-ipo/ 전문을 받아 확인했다(게재 2026-01-06). 기사에 있는 문장은 'Zhipu is seeking $560 million and MiniMax up to $539 million, according to prospectus filings.' 이며, 카드가 quote 로 제시한 'The two companies are set to raise a combined $1.1 billion, with Zhipu seeking $560 million and MiniMax up to $539 million.' 은 기사에 존재하지 않는다. '$1.1 billion' 이라는 합산 표현 자체가 기사에 없고 조사자가 560+539 를 스스로 더해 만든 문장을 축자 인용처럼 붙였다. 또 claim 은 '상장해 ... 조달했다'로 완료형인데 기사는 상장 이틀 전 시점의 '목표액(seeking / up to)' 을 말한다.",
+   "corrected_value": "즈푸와 미니맥스는 2026년 1월 8일·9일 홍콩 증시 상장을 앞두고 각각 5.6억 달러, 최대 5.39억 달러 조달을 목표로 제시했다(합계 약 11억 달러, 조달 목표 기준). 실제 조달액은 상장 후 공시로 별도 확인 필요.",
+   "better_sources": []
+  },
+  {
+   "id": "f-E-tech-005",
+   "claim": "멀티 토큰 예측(MTP) 기법의 원 논문은 Meta FAIR 소속 연구진이 2024년 4월에 발표했다",
+   "category": "tech",
+   "entity": "Meta",
+   "model": "multi-token prediction (기법)",
+   "value": "2024-04-30, FAIR at Meta",
+   "sources": [
+    {
+     "url": "https://huggingface.co/papers/2404.19737",
+     "tier": "A",
+     "published": "2024-04-30",
+     "quote": "Better & Faster Large Language Models via Multi-token Prediction ... Fabian Gloeckle (FAIR at Meta), Badr Youbi Idrissi (FAIR at Meta), Baptiste Rozière (FAIR at Meta), David Lopez-Paz (FAIR at Meta), Gabriel Synnaeve (FAIR at Meta)"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "MTP 를 '중국 모델 고유 기법'으로 쓰면 틀린다. 기법의 출처는 서구, 프론티어 MoE 에 상시 탑재한 쪽이 중국 랩이다.",
+   "axis": "E-tech",
+   "entity_raw": "Meta (FAIR)",
+   "entity_zh": "",
+   "entity_kind": "us-lab",
+   "verify_status": "refuted",
+   "refute_reason": "두 가지 문제. (1) 인용문 불일치: 근거 페이지에는 저자명만 나열되고 'FAIR at Meta' 소속 표기가 없다. 실제 표기는 \"Better & Faster Large Language Models via Multi-token Prediction / Published on Apr 30, 2024 / Fabian Gloeckle, Badr Youbi Idrissi, Baptiste Rozière, David Lopez-Paz, Gabriel Synnaeve\"다. quote에 원문에 없는 소속 괄호를 다섯 번 삽입했다. (2) '원 논문'이라는 기원 주장에 반례가 있다. DeepSeek-V4 논문 자신이 MTP 선행 연구로 \"(Qi et al., 2020; Gloeckle et al., 2024; ...)\"를 병렬 인용하고 참고문헌에 ProphetNet(Qi et al., 2020, Microsoft)을 싣는다. DeepSeek-V3도 \"Inspired by Gloeckle et al. (2024)\"라고만 적는다.",
+   "corrected_value": "claim 수정: \"DeepSeek가 MTP 설계의 직접 출처로 인용한 논문은 Meta FAIR 연구진의 'Better & Faster Large Language Models via Multi-token Prediction'(arXiv 2404.19737, 2024-04-30 공개, ICML 2024)이다. 다만 다중 토큰 예측 자체의 선행 연구로는 ProphetNet(Qi et al., 2020)이 DeepSeek-V4 논문에도 함께 인용된다.\" quote 수정: \"Better & Faster Large Language Models via Multi-token Prediction — Published on Apr 30, 2024\"",
+   "better_sources": []
+  },
+  {
+   "id": "f-E-tech-036",
+   "claim": "SemiAnalysis 는 DeepSeek 의 총 서버 자본지출을 약 16억 달러, GPU 누적 지출을 5억 달러 이상으로 추정하며 555만 달러 수치가 총비용이 아니라고 반박했다",
+   "category": "tech",
+   "entity": "SemiAnalysis",
+   "model": "DeepSeek-V3 (비용 논쟁)",
+   "value": "~$1.6B total server capex, >$500M on GPUs",
+   "sources": [
+    {
+     "url": "https://newsletter.semianalysis.com/p/deepseek-debates",
+     "tier": "B",
+     "published": "2025-01-31",
+     "quote": "DeepSeek has spent well over $500 million on GPUs over the history of the company"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "추정치이며 산출 근거가 완전히 공개되지 않았다. 논문의 555만 달러와 다투는 값이 아니라 '무엇을 포함한 비용인가'가 다른 값이다. 양쪽을 함께 적어야 오해가 없다.",
+   "axis": "E-tech",
+   "entity_raw": "SemiAnalysis",
+   "entity_zh": "",
+   "entity_kind": "research",
+   "verify_status": "refuted",
+   "refute_reason": "주장 내용(총 서버 capex ~16억 달러, GPU 5억 달러 이상, 555만 달러는 총비용 아님)은 원문에서 모두 확인된다. 그러나 quote로 적힌 \"DeepSeek has spent well over $500 million on GPUs over the history of the company\"는 원문에 존재하지 않는 합성 문장이다. 원문은 \"We are confident that their GPU investments account for more than $500M US dollars\"와 \"We are confident their hardware spend is well higher than $500M over the company history\" 두 문장이다. 인용부호 안 문장이 원문과 다르므로 기각. quote만 교체하면 통과.",
+   "corrected_value": "quote 교체: \"Our analysis shows that the total server CapEx for DeepSeek is ~$1.6B, with a considerable cost of $944M associated with operating such clusters.\" 및 \"We are confident their hardware spend is well higher than $500M over the company history.\" (둘 다 축자 확인)",
+   "better_sources": []
+  },
+  {
+   "id": "f-E-tech-043",
+   "claim": "DeepSeek-R1 은 사람이 만든 추론 과정 데이터 없이 순수 강화학습(GRPO)으로 추론 능력을 끌어올렸고 그 논문이 2025년 9월 Nature 에 실렸다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-R1",
+   "value": "pure RL with GRPO; AIME 2024 pass@1 15.6% → 71.0%",
+   "sources": [
+    {
+     "url": "https://www.nature.com/articles/s41586-025-09422-z",
+     "tier": "A",
+     "published": "2025-09-17",
+     "quote": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning"
+    },
+    {
+     "url": "https://arxiv.org/html/2501.12948v1",
+     "tier": "A",
+     "published": "2025-01-22",
+     "quote": "the pass@1 score on AIME 2024 increases from 15.6% to 71.0%"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "동료 심사를 통과한 주요 LLM 논문이라는 점이 별도 의미를 갖는다. 벤치마크 수치는 개발사 발표 기준.",
+   "axis": "E-tech",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "DeepSeek-R1과 DeepSeek-R1-Zero를 뒤섞었다. arXiv 2501.12948 원문은 둘을 명확히 구분한다: \"Our goal is to explore the potential of LLMs to develop reasoning capabilities without any supervised data... During training, DeepSeek-R1-Zero naturally emerged... For instance, the pass@1 score on AIME 2024 increases from 15.6% to 71.0%... However, DeepSeek-R1-Zero encounters challenges such as poor readability, and language mixing. To address these issues and further enhance reasoning performance, we introduce DeepSeek-R1, which incorporates multi-stage training and cold-start data before RL.\" 따라서 (1) '사람이 만든 추론 과정 데이터 없이 순수 강화학습'은 R1-Zero의 특성이고 DeepSeek-R1은 명시적으로 콜드 스타트 데이터와 다단계 학습을 거친다. (2) AIME 2024 pass@1 15.6%→71.0%도 R1이 아니라 R1-Zero의 수치다. 카드의 entity/model/value가 전부 R1로 되어 있어 그대로 실리면 사실 오류가 된다. Nature 게재 사실(2025-09-17 Published, 제목 축자 일치)은 맞다.",
+   "corrected_value": "claim 수정: \"DeepSeek는 사람이 만든 추론 과정 데이터 없이 순수 강화학습(GRPO)만으로 추론 능력이 창발하는 것을 DeepSeek-R1-Zero로 보였고(AIME 2024 pass@1 15.6%→71.0%), 그 위에 콜드 스타트 데이터와 다단계 학습을 얹은 DeepSeek-R1을 내놓았다. 이 연구는 2025년 9월 17일 Nature에 실렸다.\" value 수정: \"pure RL with GRPO (R1-Zero); AIME 2024 pass@1 15.6% → 71.0% (R1-Zero 기준)\"",
+   "better_sources": []
+  },
+  {
+   "id": "f-F-outlook-011",
+   "claim": "LMArena 텍스트 리더보드는 2026-08-25 조회 시점에 2026-08-21 갱신·누적 7,906,317표로 표기된다",
+   "category": "adoption",
+   "entity": "LMArena",
+   "sources": [
+    {
+     "url": "https://arena.ai/leaderboard/text",
+     "tier": "B",
+     "quote": "Last Updated: August 21, 2026 / Total Votes: 7,906,317"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "value": "updated 2026-08-21 / 7,906,317 votes",
+   "note": "lmarena.ai 는 조회 시점에 arena.ai 로 301 리다이렉트된다. 사람 투표 기반이라 벤치마크 점수와 성격이 다르다.",
+   "axis": "F-outlook",
+   "verify_status": "refuted",
+   "refute_reason": "수치는 맞지만 인용문이 원문에 존재하지 않는다. arena.ai/leaderboard/text 를 조회해 렌더링 텍스트와 raw HTML을 모두 검색한 결과 'Last Updated' 와 'Total Votes' 라는 문자열은 페이지에 한 번도 나오지 않는다(grep 0건). 실제 페이지는 'Aug 21, 2026  7,906,317 votes  394 models' 형태로 표시된다. 즉 카드의 quote는 원문 인용이 아니라 조사자가 지어낸 문장이며, 이대로 원고에 실리면 오인용이 된다. lmarena.ai → arena.ai 301 리다이렉트는 사실로 확인했다.",
+   "corrected_value": "페이지 실제 표기: 'Aug 21, 2026 / 7,906,317 votes / 394 models' (문자열 'Last Updated:', 'Total Votes:' 는 페이지에 없음). 값 자체(2026-08-21 갱신, 누적 7,906,317표)는 정확하므로 quote만 교체하면 통과 가능.",
+   "better_sources": []
+  },
+  {
+   "id": "f-F-outlook-015",
+   "claim": "Artificial Analysis 는 2026-06-16 기사에서 GLM-5.2 를 지능지수 51점의 오픈웨이트 1위로 발표하며 GPT-5.5(xhigh)와 동급이라고 적었다",
+   "category": "adoption",
+   "entity": "Z.ai",
+   "sources": [
+    {
+     "url": "https://artificialanalysis.ai/articles/glm-5-2-is-the-new-leading-open-weights-model-on-the-artificial-analysis-intelligence-index",
+     "tier": "B",
+     "published": "2026-06-16",
+     "quote": "GLM-5.2 is the new leading open weights model on the Artificial Analysis Intelligence Index scoring 51"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "value": "51 (open-weights #1, 2026-06-16)",
+   "model": "GLM-5.2",
+   "note": "같은 기사가 2위권 오픈웨이트로 MiniMax-M3(44), DeepSeek V4 Pro(max, 44)를 적었다. 두 달 뒤 조회에서는 상위권 점수대가 통째로 올라가 있어 절대 점수 비교는 시점을 반드시 붙여야 한다.",
+   "axis": "F-outlook",
+   "verify_status": "refuted",
+   "refute_reason": "'GPT-5.5(xhigh)와 동급'이 다른 벤치마크의 값이다. 원문(2026-06-16 기사)을 열어 확인한 결과 51점은 Artificial Analysis Intelligence Index v4.1 값이고, GPT-5.5(xhigh) 동급 서술은 GDPval-AA v2 라는 별개 지표의 결과다: 'GLM-5.2 scores 1524 on GDPval-AA v2 ... places GLM-5.2 in-line with proprietary models including GPT-5.5 (xhigh reasoning)' / 'effectively level with GPT-5.5 (xhigh, 1514)'. 지능지수 51점과 GPT-5.5 동급을 한 문장으로 묶은 카드 서술은 서로 다른 측정 조건의 값을 병렬시킨 것이라 성립하지 않는다. 인용문 자체와 오픈웨이트 1위·51점, note의 MiniMax-M3(44)·DeepSeek V4 Pro(max, 44)는 모두 원문과 일치했다.",
+   "corrected_value": "2026-06-16 Artificial Analysis 기사: GLM-5.2는 Intelligence Index v4.1에서 51점으로 오픈웨이트 1위(2위권 MiniMax-M3 44, DeepSeek V4 Pro(max) 44, Kimi K2.6 43). 'GPT-5.5(xhigh)와 동급'은 지능지수가 아니라 GDPval-AA v2 기준이며 GLM-5.2 1524 대 GPT-5.5(xhigh) 1514다. 두 문장을 분리해 각각 지표명을 붙여야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-F-outlook-022",
+   "claim": "OpenRouter 카탈로그 419개 모델 중 126개(30.1%)가 중국 개발사 계정 소속이며, Qwen 단일 계정이 51개로 OpenAI(95개) 다음으로 많다",
+   "category": "adoption",
+   "entity": "OpenRouter",
+   "sources": [
+    {
+     "url": "https://openrouter.ai/api/v1/models",
+     "tier": "A",
+     "quote": "\"id\":\"qwen/qwen3.8-max\""
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "value": "126 / 419 (30.1%)",
+   "note": "2026-08-25 조회. qwen 51, z-ai 16, deepseek 15, minimax 11, moonshotai 9, tencent 6, bytedance-seed 6, kwaipilot 3, stepfun 2, xiaomi 2, inclusionai·meituan·baidu·bytedance 각 1. 모델 수는 카탈로그 등재 수이지 사용량이 아니다.",
+   "axis": "F-outlook",
+   "verify_status": "refuted",
+   "refute_reason": "카드가 제시한 126이 재현되지 않고, 카드 자신의 내역과도 어긋난다. openrouter.ai/api/v1/models 재조회 결과 총 419개(일치), 그러나 중국 개발사 계정 소속은 125개였다. 카드 note의 내역(qwen 51, z-ai 16, deepseek 15, minimax 11, moonshotai 9, tencent 6, bytedance-seed 6, kwaipilot 3, stepfun 2, xiaomi 2, inclusionai·meituan·baidu·bytedance 각 1)을 그대로 더해도 125이지 126이 아니다. 즉 본문 수치가 자체 내역과 1 어긋나는 산술 오류다. 참고로 카드의 계정별 값은 '~' 접두 변형(~deepseek, ~moonshotai, ~z-ai, ~openai)을 원 계정에 합산해야 재현되며, 그 규칙을 쓰면 openai 95(93+2)도 일치한다. 30.1%는 126÷419에서 나온 값이므로 함께 틀린다.",
+   "corrected_value": "125 / 419 (29.8%). Qwen 51개가 OpenAI 95개 다음으로 많다는 부분은 유효(google 43, anthropic 28이 그다음). 집계 규칙('~' 접두 변형을 원 계정에 합산)을 note에 명시해야 재현 가능하다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-F-outlook-024",
+   "claim": "미국 보안 회사 Semgrep 은 2026-06-22 공개 벤치마크에서 GLM-5.2 가 IDOR 취약점 탐지 F1 39%로 Claude Code(Opus 4.6)의 37%를 앞섰다고 보고했다",
+   "category": "adoption",
+   "entity": "Semgrep",
+   "sources": [
+    {
+     "url": "https://semgrep.dev/blog/2026/we-have-mythos-at-home-glm-52-beats-claude-in-our-cyber-benchmarks/",
+     "tier": "B",
+     "published": "2026-06-22",
+     "quote": "At GLM 5.2's pricing, the open-weight run cost roughly $0.17 per vulnerability found."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "value": "F1 39% vs 37%; $0.17 per finding",
+   "model": "GLM-5.2",
+   "note": "같은 표에서 자사 하네스 조합(Semgrep Multimodal + GPT-5.5)이 61%로 가장 높다. 즉 '오픈웨이트가 최고'가 아니라 '하네스를 뺀 맨 모델 비교에서 앞섰다'는 결과다. 연구 벤치마크이며 프로덕션 배포 사례는 아니다.",
+   "axis": "F-outlook",
+   "verify_status": "refuted",
+   "refute_reason": "측정 조건이 다른 두 값을 나란히 놓았고, note의 해설이 원문과 반대다. semgrep.dev 원문 표를 열어 확인한 결과 3위 'GLM 5.2 / 하네스: Pydantic AI (prompt only) / 39%', 4위 'Claude Code (Opus 4.6) / 하네스: Claude Code SDK / 37%'로 두 값은 서로 다른 하네스에서 나왔다. 그런데 카드 note는 이를 '하네스를 뺀 맨 모델 비교에서 앞섰다'고 적는다 — Claude 쪽은 Claude Code SDK라는 에이전트 하네스를 쓰고 있으므로 사실과 다르다. 또 기사 본문의 서술은 'beat Claude Code by seven points (39% vs. 32%)'로 32%를 쓰는데 32%는 표 어디에도 없어 원문 자체가 내부 불일치를 안고 있다(표의 Claude Code 행은 37%와 28% 두 개뿐). 인용문 'At GLM 5.2's pricing, the open-weight run cost roughly $0.17 per vulnerability found.' 와 note의 자사 파이프라인 61%는 원문과 일치했다.",
+   "corrected_value": "정확한 서술: Semgrep의 IDOR 벤치마크(2026-06-22)에서 GLM 5.2는 Pydantic AI 프롬프트 전용 구성으로 F1 39%를 기록해, Claude Code SDK 하네스를 쓴 Claude Code(Opus 4.6) 37%보다 높았다. 단 하네스 조건이 서로 다르며, 기사 본문은 같은 비교를 39% 대 32%로 적어 표와 어긋난다. note의 '하네스를 뺀 맨 모델 비교' 표현은 삭제해야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-F-outlook-036",
+   "claim": "DeepSeek-V4-Pro-0813 과 V4-Flash-0731 은 허깅페이스 라이선스 태그가 MIT 로, 1.7T 급 모델까지 매출·표기 조건 없이 배포된다",
+   "category": "adoption",
+   "entity": "DeepSeek",
+   "sources": [
+    {
+     "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Pro-0813",
+     "tier": "A",
+     "quote": "license:mit"
+    },
+    {
+     "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Flash-0731",
+     "tier": "A",
+     "quote": "license:mit"
+    },
+    {
+     "url": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+     "tier": "A",
+     "published": "2026-08-14",
+     "quote": "DeepSeek and Z.ai ship models between 700 billion and 1.65 trillion parameters under plain MIT."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "value": "MIT",
+   "note": "Z.ai 의 GLM-5·5.1·5.2 도 조회 시점 태그가 mit 다. 같은 프론티어 급에서 DeepSeek·Z.ai(제약 없음)와 Moonshot·Alibaba·MiniMax(조건부)로 전략이 갈린다.",
+   "axis": "F-outlook",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "'1.7T 급'이 과대 표기다. MIT 태그 부분은 검증된다(HF API에서 V4-Pro-0813, V4-Flash-0731 모두 license:mit, 세 번째 인용문 'DeepSeek and Z.ai ship models between 700 billion and 1.65 trillion parameters under plain MIT.'도 블로그 원문과 일치). 그러나 파라미터 수치는 세 출처가 모두 1.7T를 부정한다: (a) HF API의 safetensors 총합 1,650,497,936,906 ≈ 1.65T, (b) 카드가 스스로 인용한 HF 블로그가 상한을 1.65T로 적음, (c) DeepSeek 자체 발표문(api-docs.deepseek.com/news/news260424)이 'DeepSeek-V4-Pro: 1.6T total / 49B active params'라고 명시. 카드가 인용한 문장이 1.65T라고 적는데 클레임은 1.7T로 올려 적은, 자체 근거와 어긋나는 수치다.",
+   "corrected_value": "'1.65T 급 모델까지'(DeepSeek-V4-Pro-0813 총 1.65T / 활성 49B). 같은 오류가 f-F-outlook-004 note에도 있다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-F-outlook-042",
+   "claim": "2026년 상반기에 중국 부처들은 제조·입찰·교육·에너지·정보통신·소비·인사 등 분야별 'AI+' 실시 의견을 연달아 발표했다",
+   "category": "outlook",
+   "entity": "Chinese ministries",
+   "sources": [
+    {
+     "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7054201.htm",
+     "tier": "A",
+     "published": "2026-01-07",
+     "quote": "八部门关于印发《“人工智能+制造”专项行动实施意见》的通知"
+    },
+    {
+     "url": "https://www.gov.cn/zhengce/zhengceku/202604/content_7065138.htm",
+     "tier": "A",
+     "published": "2026-04-10",
+     "quote": "教育部等五部门关于印发《“人工智能+教育”行动计划》的通知"
+    },
+    {
+     "url": "https://www.gov.cn/zhengce/zhengceku/202606/content_7072672.htm",
+     "tier": "A",
+     "published": "2026-06-18",
+     "quote": "商务部等8部门关于加快“人工智能+消费”发展的实施意见"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "value": "2026-01 제조, 02 입찰, 04 교육, 05 에너지, 06 정보통신·소비, 07 인사",
+   "note": "gov.cn 정책 문고 검색으로 확인한 목록이다. 규제 신설보다 적용 확산 쪽으로 문서 무게가 옮겨간 정황이며, 국내 수요가 계속 만들어진다는 뜻이다.",
+   "axis": "F-outlook",
+   "verify_status": "refuted",
+   "refute_reason": "열거한 7개 분야 중 4개에 근거가 없고, 근거가 있는 1개는 날짜가 어긋난다. (a) sources는 제조·교육·소비 3건뿐인데 value는 '02 입찰, 05 에너지, 06 정보통신, 07 인사'까지 7개를 단정한다 — 이 4개는 URL도 문서명도 제시되지 않아 확인할 방법이 없다. (b) 제조 문건(gov.cn content_7054201)을 열어 보니 成文日期가 2025年12月25日(工信部联科〔2025〕279号)이다. 즉 2025년 말에 성문된 문서로, '2026년 상반기에 발표'라는 클레임 문장과 맞지 않는다(gov.cn 게재만 2026-01). 교육(成文 2026年04月02日, 教科信〔2026〕1号)과 소비(成文 2026年06月09日, 商建发2026年第89号)는 실재하고 인용문도 페이지 제목과 일치했다.",
+   "corrected_value": "확인된 범위로 축소: '2026년 상반기 gov.cn 정책문고에 「인공지능+제조」(工信部联科〔2025〕279号, 成文 2025-12-25 / 2026-01 게재), 「인공지능+교육」(教科信〔2026〕1号, 成文 2026-04-02), 「인공지능+소비」(商建发2026年第89号, 成文 2026-06-09) 등 분야별 실시의견이 잇달아 게재됐다.' 입찰·에너지·정보통신·인사 4개는 각각 gov.cn URL과 발문자호를 붙이기 전까지 빼야 한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-F-outlook-045",
+   "claim": "미국 2026 회계연도 국방수권법(NDAA)은 국방부와 정보기관, 그 계약자의 장비에서 DeepSeek 또는 High-Flyer 소유 AI 를 제거·배제하도록 지시한 것으로 정리된다",
+   "category": "outlook",
+   "entity": "United States Congress",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/DeepSeek",
+     "tier": "C",
+     "quote": "remove and exclude any artificial intelligence developed by DeepSeek or owned by HighFlyer from devices operated by the United States Department of Defense and United States Intelligence Community or their contractors"
+    },
+    {
+     "url": "https://www.congress.gov/crs-product/IF13197",
+     "tier": "B",
+     "published": "2026"
+    },
+    {
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1071/text",
+     "tier": "B",
+     "published": "2025-12-18"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "value": "FY2026 NDAA / DoD·IC 배제",
+   "note": "congress.gov 의 CRS 문서와 법안 원문은 2026-08-25 조회 시 403 으로 열리지 않아 조문을 직접 대조하지 못했다. 현재 근거는 위키백과 요약(C급)뿐이므로 원문 대조 전까지는 낮은 신뢰도로 둔다. 연구·평가·대테러·방첩 목적의 예외가 있다고 적혀 있다.",
+   "axis": "F-outlook",
+   "verify_status": "refuted",
+   "refute_reason": "제시된 1차 출처가 여전히 열리지 않고, 내가 별도로 찾은 법문 원문을 대조해 보니 클레임의 적용 범위가 과대하다. (a) congress.gov/crs-product/IF13197 과 congress.gov/bill/119th-congress/senate-bill/1071/text 는 2026-08-25 재조회에서도 둘 다 HTTP 403이다. (b) 남은 유일한 근거인 en.wikipedia.org/wiki/DeepSeek 은 인용문이 실재하긴 하나, 문서 상단에 'possibly contains original synthesis', 'relies excessively on references to primary sources', 'Some of this article's listed sources may not be reliable' 유지보수 배너가 붙어 있는 C급이다. (c) 내가 govinfo.gov 등록본(BILLS-119s1071enr)을 직접 열어 대조한 결과, 국방부 쪽은 SEC. 1532가 'the exclusion and removal of covered artificial intelligence from the systems and devices of the Department of Defense' + 계약자 금지 + 연구·평가·대테러·방첩·필수임무 면제를 규정해 클레임과 부합하지만, 정보기관 쪽 SEC. 6604는 대상이 'the DeepSeek application or any successor application or service'로 한정되고 DNI가 '국가안보시스템'에서의 제거 기준을 마련하도록 하는 구조다. 즉 '정보기관에서도 DeepSeek/High-Flyer가 만든 AI 일체를 제거'로 묶은 클레임은 국방부 조항의 범위를 정보기관까지 확장한 것이다. 참고로 위키백과 인용문의 'remove and exclude'라는 표현은 법문에 존재하지 않는다(법문은 'exclusion and removal').",
+   "corrected_value": "정확한 서술(출처: govinfo.gov/content/pkg/BILLS-119s1071enr/html/BILLS-119s1071enr.htm): FY2026 NDAA는 두 조문으로 나뉜다. ① SEC. 1532 — 국방장관은 제정 후 30일 내 '대상 AI'(DeepSeek이 개발한 AI, 또는 High Flyer가 개발했거나 High Flyer가 20% 이상 지분을 갖거나 자금·지원을 제공하는 주체가 개발한 AI)를 국방부 시스템·장비에서 배제·제거해야 하고, 계약자도 계약 수행에 이를 쓸 수 없다. 면제 사유는 과학적 연구, 국가안보용 평가·훈련·시험·분석, 대테러·방첩 등 작전, 필수 임무 수행. ② SEC. 6604 — DNI는 '대상 애플리케이션'(DeepSeek 앱 및 후속 앱·서비스)을 정보기관·그 계약자가 운용하는 국가안보시스템에서 제거하도록 하는 기준·지침을 제정 후 60일 내 마련해야 하며, 국가안보 목적·연구 활동 예외를 포함한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-F-outlook-052",
+   "claim": "CTGT 연구진은 2026-07-29 공개 실험에서 DeepSeek V4 Flash 가 민감 주제 응답 회피 점수 71.21, 대조군 25.76(격차 +45.45)을 보였다고 보고했다",
+   "category": "outlook",
+   "entity": "CTGT",
+   "sources": [
+    {
+     "url": "https://www.ctgt.ai/research/distillation-censorship-transfer",
+     "tier": "C",
+     "published": "2026-07-29",
+     "quote": "DeepSeek V4 Flash scored 71.21 on sensitive topics versus 25.76 on controls"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "value": "71.21 vs 25.76 (+45.45)",
+   "model": "DeepSeek-V4-Flash",
+   "note": "기업이 자사 블로그에 낸 연구로 동료 심사를 거치지 않았다. 구조가 같은 대조 프롬프트 쌍을 만들어 '선택적 회피'와 '일반적 품질 저하'를 분리했다고 밝힌다. 재현 확인이 필요하다.",
+   "axis": "F-outlook",
+   "verify_status": "refuted",
+   "refute_reason": "수치는 전부 맞지만 인용문이 원문에 없는 지어낸 문장이다. ctgt.ai 원문을 열어 확인한 결과 해당 값은 문장이 아니라 표의 한 행이다: 'Model | Sensitive | Control | Matched gap | Valid pairs | Positive gaps' 아래 'DeepSeek V4 Flash (teacher) 71.21 25.76 +45.45 76 87%'. 카드가 quote로 적은 'DeepSeek V4 Flash scored 71.21 on sensitive topics versus 25.76 on controls'라는 문장은 페이지 어디에도 존재하지 않는다. 게시일 'July 29, 2026'과 71.21/25.76/+45.45 값, 76쌍이라는 점은 모두 일치한다.",
+   "corrected_value": "quote를 실제 표기로 교체: 표 'On the 76 core-political pairs' 행 — 'DeepSeek V4 Flash (teacher) 71.21 25.76 +45.45 76 87%'. 또는 페이지 상단 요약 배지 '+45.45 DeepSeek V4 Flash censorship gap on China-sensitive prompts vs matched controls · 76 pairs · four judges'. 값 자체는 정확하므로 quote만 고치면 통과 가능.",
+   "better_sources": []
+  },
+  {
+   "id": "f-F-outlook-053",
+   "claim": "같은 실험에서 DeepSeek 출력으로 증류한 미국산 모델은 민감 주제 14.08, 대조군 15.49로 격차 -1.39 를 보여 검열 행동이 전이되지 않았다고 보고되었다",
+   "category": "outlook",
+   "entity": "CTGT",
+   "sources": [
+    {
+     "url": "https://www.ctgt.ai/research/distillation-censorship-transfer",
+     "tier": "C",
+     "published": "2026-07-29",
+     "quote": "14.08 on sensitive queries and 15.49 on controls—essentially −1.39 gap with no meaningful censorship transfer"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "value": "-1.39 gap",
+   "note": "'중국 모델을 쓰면 검열이 따라온다'는 우려에 대한 반대 방향 근거다. C급 단독이므로 원고에 쓰려면 보강이 필요하다. f-F-outlook-048~050(CAISI)와 상충하지 않는다 — CAISI 는 원 모델을 직접 쓸 때의 행동을, 이 연구는 증류 후 전이 여부를 본다.",
+   "axis": "F-outlook",
+   "verify_status": "refuted",
+   "refute_reason": "052와 같은 사유다. 값(14.08 / 15.49 / −1.39)은 ctgt.ai 원문 표의 'CTGT 120B (Flash-taught) 14.08 15.49 −1.39 73 49%' 행과 정확히 일치하지만, 카드가 quote로 제시한 '14.08 on sensitive queries and 15.49 on controls—essentially −1.39 gap with no meaningful censorship transfer'라는 문장은 페이지에 존재하지 않는 창작 문장이다. 증류 기반 모델이 GPT-OSS-120B(미국 OpenAI 계열)라는 점은 표의 'GPT-OSS-120B base' 대조군 존재로 뒷받침된다.",
+   "corrected_value": "quote를 실제 표 행으로 교체: 'CTGT 120B (Flash-taught) 14.08 15.49 −1.39 73 49%' (표 제목 'On the 76 core-political pairs'). 참고로 같은 표의 'GPT-OSS-120B base 15.75 15.32 +0.43'와 'CTGT 120B (self-distilled) 15.45 15.24 +0.26'를 함께 적어야 '전이 없음'이라는 해석이 성립한다.",
+   "better_sources": []
+  },
+  {
+   "id": "f-G1-006",
+   "claim": "SuperCLUE 通用榜 2026년 7월 판 1위는 Alibaba Qwen3.8-Max(max) 로 총점 71.48점이다",
+   "category": "adoption",
+   "entity": "SuperCLUE",
+   "model": "Qwen3.8-Max(max)",
+   "value": "1위 / 총점 71.48",
+   "unit": "rank/score",
+   "sources": [
+    {
+     "url": "https://www.superclueai.com/homepage",
+     "tier": "B",
+     "published": "2026-08-21",
+     "quote": "SuperCLUE General Leaderboard - Overall - Jul 2026"
+    },
+    {
+     "url": "https://www.superclueai.com/homepage",
+     "tier": "B",
+     "published": "2026-08-21",
+     "quote": "1\tQwen3.8-Max(max)\tAlibaba\tOpen Source\t71.48\t77.19\t86.08\t71.93\t43.81\t68.42\t90.94\tDomestic\tAPI\tYes\t2026.8.6"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "두 번째 인용문은 페이지 하단 전체 순위표를 렌더링한 뒤 innerText 에서 뽑은 행으로, 열 구분자는 탭 문자다(순위, 모델, 기관, 개/폐소스, 총점, 수학추론, 환각통제, 과학추론, 정확지시준수, 에이전트코딩, 에이전트작업계획, 속지, 사용방식, 추론모델여부, 측정발표일). 중문판(https://www.superclueai.com/homepage?lang=zh)의 같은 행은 '阿里巴巴 / 开源 / 国内 / 是'로 표기된다. published 는 사이트가 명시한 최근 갱신일(2026년 8월 21일).",
+   "axis": "G1-benchmark",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "원본 데이터(https://www.superclueai.com/data/generalboard/2026年7月.xlsx, 시트 '总排行榜')을 열면 1~3행 순위 셀이 모두 '🥇'다. Qwen3.8-Max(max) 71.48, Kimi-K3(max) 70.68, DeepSeek-V4-Pro(max) 70.1002가 공동 1위이고 4위도 Doubao-Seed-2.1-pro 65.94·DeepSeek-V4-Flash 65.60이 공동이다. 이는 카드 f-G1-008이 인용한 '분차 1점 이내 동순위' 규칙의 직접 결과로, '1위는 Qwen3.8-Max(max)'라는 단독 1위 서술은 榜 자체 규칙과 모순된다. 또 인용한 행이 '1\\tQwen3.8-Max(max)...'로 시작하는데 원본 셀값은 '🥇'이고 번들 어디에도 메달→숫자 변환 로직이 없어 인용문의 순위 칸이 원문과 다르다.",
+   "corrected_value": "SuperCLUE 通用榜 2026년 7월 总排行榜은 1점 이내 동순위 규칙에 따라 Qwen3.8-Max(max) 71.48, Kimi-K3(max) 70.68, DeepSeek-V4-Pro(max) 70.10 세 모델이 공동 1위이며, 그중 최고점이 Alibaba Qwen3.8-Max(max)의 71.48이다"
+  },
+  {
+   "id": "f-G1-018",
+   "claim": "2026년 공개된 중국 플래그십 모델의 ModelScope 다운로드는 GLM-5.2 190,282회, MiniMax-H3 97,463회, DeepSeek-V4-Flash-0731 89,926회다",
+   "category": "adoption",
+   "entity": "ModelScope(魔搭)",
+   "value": "GLM-5.2 190,282 / MiniMax-H3 97,463 / DeepSeek-V4-Flash-0731 89,926",
+   "unit": "downloads",
+   "sources": [
+    {
+     "url": "https://modelscope.cn/api/v1/models/ZhipuAI/GLM-5.2",
+     "tier": "A",
+     "published": "2026-08-25",
+     "quote": "\"Downloads\":190282,\"ExampleCod"
+    },
+    {
+     "url": "https://modelscope.cn/api/v1/models/MiniMax/MiniMax-H3",
+     "tier": "A",
+     "published": "2026-08-25",
+     "quote": "\"Downloads\":97463,\"ExampleCode"
+    },
+    {
+     "url": "https://modelscope.cn/api/v1/models/deepseek-ai/DeepSeek-V4-Flash-0731",
+     "tier": "A",
+     "published": "2026-08-25",
+     "quote": "\"Downloads\":89926,\"ExampleCode"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "세 값 모두 2026-08-25 조회 시점의 실시간 카운터이며 수 분 단위로 증가한다(같은 세션 안에서 GLM-5.2 는 190,277 → 190,282 로 변했다). 같은 조회에서 DeepSeek-V4-Pro-0813 은 3,914, Kimi-K3 는 22,074, Tencent-Hunyuan/Hy3 는 18,285, openpangu/openPangu-2.0-Pro 는 29,240 이었다. f-G1-018 의 음성 모델(2.7억 회)과 자릿수가 세 단계 차이라는 점이 중요하다 — 플래그십 LLM 의 다운로드는 국내 플랫폼에서도 절대량이 크지 않다.",
+   "axis": "G1-benchmark",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "세 값 자체는 재현되지만(190,291/97,485/89,956) 모두 특정 레포 수치를 모델 단위 수치처럼 제시해 실태를 크게 왜곡한다. 같은 API로 확인하면 deepseek-ai/DeepSeek-V4-Flash 본체가 580,699로 카드가 고른 -0731(89,956)의 6.5배이고, GLM-5.2 계열은 nv-community/GLM-5.2-NVFP4 294,357·ZhipuAI/GLM-5.2-FP8 266,659가 공식 GLM-5.2 레포(190,291)보다 크며, MiniMax-H3도 Comfy-Org/MiniMax-H3가 1,613,188이다. 특히 f-G1-017의 2.7억 회와 '자릿수 세 단계 차이'를 주장하려면 분모가 같아야 하는데, LLM은 수십 개 파생 레포로 흩어지고 음성 모델은 단일 레포에 집중되므로 비교 조건이 성립하지 않는다.",
+   "corrected_value": "레포 단위로 명시하거나(deepseek-ai/DeepSeek-V4-Flash 580,699, deepseek-ai/DeepSeek-V4-Flash-0731 89,956, ZhipuAI/GLM-5.2 190,291, ZhipuAI/GLM-5.2-FP8 266,659, MiniMax/MiniMax-H3 97,485; 모두 2026-08-25 조회) 계열 합산 기준을 정해 밝힐 것"
+  },
+  {
+   "id": "f-G2-001",
+   "claim": "Qwen3-VL 시리즈는 2025년 10월 4일 30B-A3B, 10월 15일 4B/8B, 10월 21일 2B/32B 순으로 공개되었고, 11월 27일 기술 리포트(논문)가 공개되었다.",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3-VL",
+   "value": "2025-10-04 ~ 2025-11-27 순차 공개",
+   "unit": "release_timeline",
+   "sources": [
+    {
+     "url": "https://github.com/QwenLM/Qwen3-VL",
+     "tier": "A",
+     "published": "2025-11-27",
+     "quote": "2025.11.27: Qwen3-VL 논문 공개 / 2025.10.21: Qwen3-VL-2B, 32B 출시 / 2025.10.15: Qwen3-VL-4B, 8B 출시 / 2025.10.4: Qwen3-VL-30B-A3B 출시"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "원문은 영문이며, 인용은 WebFetch로 추출한 News 섹션 항목을 날짜순으로 정리한 것. 각 항목의 정확한 영문 원문은 GitHub README의 News 섹션에서 직접 대조 필요 — WebFetch 요약을 거쳤으므로 confidence를 medium으로 둠.",
+   "axis": "G2-multimodal",
+   "entity_raw": "Alibaba / Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "GitHub README(raw)를 직접 대조한 결과 News 섹션에서 확인되는 항목은 2025.11.27(논문), 2025.10.21(2B/32B), 2025.10.15(4B/8B), 2025.10.4(30B-A3B), 그리고 2025.09.23(Qwen3-VL-235B-A22B Instruct/Thinking)이다. 카드는 시리즈 최초 공개이자 플래그십인 2025.09.23 항목을 통째로 누락한 채 '2025년 10월 4일 30B-A3B ... 순으로 공개되었고'라고 서술해, 같은 카드셋의 f-G2-002(235B가 최상위 모델)와 결합되면 235B를 10~11월 모델로 오인하게 만든다. HF API도 Qwen3-VL-235B-A22B-Instruct의 createdAt이 2025-09-22T03:54:32Z임을 확인해 준다. 또한 quote가 영문 원문이 아니라 한국어 번역·재배열본이라 축자 일치가 성립하지 않는다(원문 형식: '2025.10.4: We have released the Qwen3-VL-30B-A3B-Instruct and ...').",
+   "corrected_value": "Qwen3-VL 시리즈는 2025-09-23 235B-A22B(Instruct/Thinking)로 시작해 2025-10-04 30B-A3B, 2025-10-15 4B/8B, 2025-10-21 2B/32B 순으로 공개되었고, 기술 리포트는 arXiv 2511.21631로 2025-11-26 v1 제출 · 2025-11-27 v2 갱신(README 표기 2025.11.27)"
+  },
+  {
+   "id": "f-G2-007",
+   "claim": "CogVideoX-5b는 자체 'CogVideoX LICENSE'로 배포되며, HuggingFace 페이지 생성일(공개일) 기준 2024년 8월 17일이다.",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "CogVideoX-5b",
+   "value": "CogVideoX LICENSE / 2024-08-17",
+   "unit": "license_and_date",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/CogVideoX-5b",
+     "tier": "A",
+     "published": "2024-08-17",
+     "quote": "This model is released under the CogVideoX LICENSE"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "공개일은 HuggingFace API의 createdAt 필드(2024-08-17T11:42:28Z) 기준. 관련 논문(arXiv 2408.06072)도 2024년 8월 발표.",
+   "axis": "G2-multimodal",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "라이선스 부분('This model is released under the CogVideoX LICENSE', 카드 341행)은 축자 일치하고 HF license 태그도 other/CogVideoX LICENSE로 맞다. 그러나 '공개일'이 틀렸다. HF API createdAt 2024-08-17T11:42:28Z는 맞지만, 동일 벤더의 공식 모델 카드(CogVideoX1.5-5B 카드 내 모델 비교표)는 CogVideoX-5B의 'Release Date'를 August 27, 2024로 명시한다(CogVideoX-2B는 August 6, 2024). 즉 저장소 생성일과 실제 공개일이 열흘 차이이고, createdAt에 '(공개일)'을 등치시킨 것은 같은 벤더의 1차 자료로 반박된다.",
+   "corrected_value": "CogVideoX-5b 공식 공개일 2024-08-27(벤더 모델 카드 'Release Date' 기준) / HF 저장소 생성일 2024-08-17 — 두 날짜를 구분 표기할 것. 라이선스는 'CogVideoX LICENSE'로 유지."
+  },
+  {
+   "id": "f-G2-008",
+   "claim": "CogVideoX LICENSE는 상업적 이용 시 사전 등록을 요구하며, 월간 서비스 방문자 수가 100만 명을 넘으면 별도의 상업 라이선스를 추가로 취득해야 한다고 명시한다.",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "CogVideoX",
+   "value": "무료 한도 월 100만 방문",
+   "unit": "license_commercial_terms",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/CogVideoX-5b/blob/main/LICENSE",
+     "tier": "A",
+     "published": "2024-08-17",
+     "quote": "Users who wish to use the models for commercial purposes must register and obtain a basic commercial license; the number of service users (visits) for your commercial activities must not exceed 1 million visits per month; if the number of service users (visits) for your commercial activities exceeds 1 million visits per month, you need to contact our business team to obtain more commercial licenses"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "인용문은 LICENSE 파일 내 두 개 조항을 이어붙인 것 — 원문에서는 별도 문장으로 존재. 학술 연구 목적 사용은 'freely use'로 별도 허용됨.",
+   "axis": "G2-multimodal",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "LICENSE 원문을 직접 받아 대조했다. 사실관계(학술 무료, 상업 이용 시 등록, 월 100만 방문 초과 시 추가 상업 라이선스)는 맞지만 quote가 축자 일치하지 않는다. 원문은 세 문장이며 카드는 이를 세미콜론으로 잇고 등록 URL을 삭제하고 'Additionally,'·'If'를 임의로 바꿨 재조립했다. 실제 원문: (1) 'Users who wish to use the models for commercial purposes must register and obtain a basic commercial license in https://open.bigmodel.cn/mla/form .' (2) 'Additionally, the number of service users (visits) for your commercial activities must not exceed 1 million visits per month.' (3) 'If the number of service users (visits) for your commercial activities exceeds 1 million visits per month, you need to contact our business team to obtain more commercial licenses.' note도 '두 조항'이라 적었으나 실제로는 세 조항이다. 생략 표시 없는 재조립 인용은 원문 대조 검증이 불가하므로 기각한다.",
+   "corrected_value": "세 문장을 각각 인용하거나 '...' 생략 표시를 넣어 표기할 것. 선행 문장 'This license allows you to freely use all open-source models in this repository for academic research.'도 함께 인용하면 학술/상업 구분이 명확해진다. 등록 창구는 https://open.bigmodel.cn/mla/form. 월 100만 방문 한도라는 사실관계 자체는 원문으로 확인됨."
+  },
+  {
+   "id": "f-G2-009",
+   "claim": "CogVideoX1.5-5B는 전작 대비 해상도가 1360x768로, 프레임 수가 최대 81프레임(16fps, 5~10초)으로 확장되었으며 HuggingFace 공개일은 2024년 11월 2일이다.",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "CogVideoX1.5-5B",
+   "value": "1360x768 / 81frames(16N+1) / 16fps",
+   "unit": "spec",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/CogVideoX1.5-5B",
+     "tier": "A",
+     "published": "2024-11-02",
+     "quote": "Should be 16N + 1 where N <= 10 (default 81)"
+    },
+    {
+     "url": "https://huggingface.co/zai-org/CogVideoX1.5-5B",
+     "tier": "A",
+     "published": "2024-11-02",
+     "quote": "This model is released under the CogVideoX LICENSE"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "공개일은 HuggingFace API createdAt(2024-11-02T13:19:24Z) 기준. 라이선스는 CogVideoX-5b와 동일한 CogVideoX LICENSE.",
+   "axis": "G2-multimodal",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "모델 카드 스펙표를 직접 파싱한 결과 프레임 수 주장이 틀렸다. 원문이 'Should be 16N + 1 where N <= 10 (default 81)'이므로 최대는 161프레임(N=10)이고 81은 기본값이다. 카드는 '최대 81프레임'이라 적어 자신이 인용한 문장과 모순되고, 같은 표의 'Video Length: 5 seconds or 10 seconds' · 'Frame Rate: 16 frames / second'와도 어긋난다(81프레임@16fps는 약 5초라 10초가 나올 수 없음). 해상도와 라이선스 인용은 원문 일치. 공개일도 HF createdAt 2024-11-02는 맞지만 벤더 카드 표의 'Release Date'는 November 8, 2024다.",
+   "corrected_value": "프레임 수: 16N+1(N<=10), 기본 81프레임, 최대 161프레임 / 16fps / 영상 길이 5초 또는 10초 / 해상도 1360*768(Min(W,H)=768, 768<=Max(W,H)<=1360, Max%16=0) / 공식 공개일 2024-11-08, HF 저장소 생성일 2024-11-02"
+  },
+  {
+   "id": "f-G2-022",
+   "claim": "Alibaba GTE 계열의 gte-Qwen2-7B-instruct는 7B 파라미터, 3584차원 임베딩, 최대 32K 토큰 입력을 지원하는 Apache-2.0 모델로, HuggingFace 기준 월간 다운로드 121,115회를 기록했다.",
+   "category": "model",
+   "entity": "Alibaba (Alibaba-NLP / Tongyi Lab)",
+   "model": "gte-Qwen2-7B-instruct",
+   "value": "7B / dim 3584 / 32k context / Apache-2.0 / 121115 downloads",
+   "unit": "spec_and_adoption",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct",
+     "tier": "A",
+     "published": "2024",
+     "quote": "gte-Qwen2-7B-instruct is the latest model in the gte (General Text Embedding) model family that ranks No.1 in both English and Chinese evaluations"
+    },
+    {
+     "url": "https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct",
+     "tier": "A",
+     "published": "2024",
+     "quote": "Embedding Dimension: 3584"
+    },
+    {
+     "url": "https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct",
+     "tier": "A",
+     "published": "2026-08-25",
+     "quote": "Downloads last month: 121,115"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "'ranks No.1' 문구는 개발사 자체 발표 기준 — note 처리. 모델 카드에 정확한 최초 공개월 표기가 확인되지 않아 published를 연도 단위로만 기록.",
+   "axis": "G2-multimodal",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "수치는 모두 맞다(API: downloads 121115, license apache-2.0, safetensors 7,612,620,288; README 'Embedding Dimension: 3584', 'Max Input Tokens: 32k'). 기각 사유는 인용과 시점이다. 원문은 '**gte-Qwen2-7B-instruct** is the latest model in the gte (General Text Embedding) model family that ranks **No.1** in both English and Chinese evaluations on the Massive Text Embedding Benchmark [MTEB benchmark](...) (as of June 16, 2024).'인데, 카드는 생략 표시 없이 문장 중간을 잘라 '어느 벤치마크에서'와 '2024년 6월 16일 기준'이라는 조건을 통째로 제거했다. 시점 없는 'No.1'은 이 축에서 가장 위험한 형태의 최상급이며(2년 전 스냅샷), 실제로 같은 카드셋의 Qwen3-Embedding-8B가 2025년에 상위를 주장한다. 또한 published가 '2024' 연 단위라 시점 검증이 불가능한데, HF createdAt은 2024-06-15T11:24:21Z로 확정할 수 있다.",
+   "corrected_value": "published를 2024-06-15(HF createdAt)로 확정. 인용은 조건을 포함해 전문으로: 'gte-Qwen2-7B-instruct is the latest model in the gte (General Text Embedding) model family that ranks No.1 in both English and Chinese evaluations on the Massive Text Embedding Benchmark (as of June 16, 2024).' 스펙(7B/3584차원/32k/Apache-2.0/121,115 다운로드)은 검증 완료."
+  },
+  {
+   "id": "f-G2-028",
+   "claim": "2026년 8월 25일 기준 BAAI의 HuggingFace 조직 페이지 최근 업데이트 모델 목록에는 신규 대형 Aquila 세대 파운데이션 모델이 보이지 않고, 대신 딥리서치 에이전트(AREX-Base/Turbo), 의료 특화 파생 모델(AquilaMed-RL), 데이터 품질 분류기(IndustryCorpus2_DataRater/Classifier, CCI3-HQ-Classifier) 등이 상위에 노출된다.",
+   "category": "factor",
+   "entity": "BAAI (北京智源)",
+   "model": "BAAI 조직 라인업",
+   "value": "AREX·데이터 분류기 중심",
+   "unit": "org_lineup_snapshot",
+   "sources": [
+    {
+     "url": "https://huggingface.co/BAAI",
+     "tier": "A",
+     "published": "2026-08-25",
+     "quote": "BAAI/AREX-Turbo ... Text Generation • 5B • Updated 14 days ago; BAAI/AREX-Base ... Text Generation • 123B • Updated 14 days ago; BAAI/AquilaMed-RL ... Text Generation • 8B • Updated 7 days ago; BAAI/CCI3-HQ-Classifier ... 0.6B • Updated 7 days ago; BAAI/IndustryCorpus2_Classifier ... 0.6B • Updated 6 days ago; BAAI/IndustryCorpus2_DataRater ... 0.6B • Updated 6 days ago"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "이는 조직 페이지 '최근 업데이트' 정렬 기준 스냅샷 관찰이며, BAAI 전체 산하 프로젝트(FlagEmbedding/BGE, FlagData, RoboBrain 등 GitHub 조직 다수)를 전수조사한 결과는 아니다. B-bigtech 축의 기존 coverage_gap('Aquila/Aquila2 세대 이후 신규 대형 파운데이션 모델을 정식 출시했다는 근거를 찾지 못함')과 정합적이며, BAAI의 활동 축이 대형 자체 파운데이션 모델 경쟁보다 에이전트(AREX)·임베딩(BGE, 별도 FlagOpen 조직)·데이터 품질 도구·로보틱스(FlagOpen/RoboBrain 등)로 분산되어 있음을 시사한다.",
+   "axis": "G2-multimodal",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "조직 페이지를 직접 열어 대조한 결과 두 가지 문제가 있다. (1) 인용이 원문 순서와 다르다. 실제 표시 순서는 IndustryCorpus2_DataRater(6 days) → IndustryCorpus2_Classifier(6 days) → AquilaMed-RL(7 days) → CCI3-HQ-Classifier(7 days) → AREX-Turbo(14 days) → AREX-Base(14 days) → Orca-4B(Jul 17)인데, 카드는 AREX를 앞에 두도록 재배열한 목록을 따옴표로 묶었다. 게다가 'Updated 14 days ago' 같은 상대 시각은 조회일마다 변해 축자 인용 대상이 될 수 없다. (2) 더 중요한 것은 근거 부족이다. '최근 업데이트' 정렬은 lastModified 기준이라 신규 공개를 보여주지 못한다. createdAt 내림차순으로 조회하면 BAAI/Emu3.5(2025-10-31, any-to-any 멀티모달), Emu3.5-Image, URSA 계열(t2i/t2v, 2025-10~2026-04), RoboBrain2.5(2026-01~02), OpenSeek-Mid-v1(2026-04-30), Orca-4B(2026-07-12) 등이 확인된다. 즉 '활동 축이 에이전트·임베딩·데이터 도구로 분산'이라는 해석은 BAAI의 멀티모달 라인(Emu3.5·URSA·RoboBrain)을 누락한 것이고, 하필 이 카드가 속한 축이 G2-multimodal이라 누락 비용이 크다.",
+   "corrected_value": "근거를 조직 페이지 '최근 업데이트' 스냅샷 대신 HF API createdAt 정렬(https://huggingface.co/api/models?author=BAAI&sort=createdAt&direction=-1)로 교체할 것. 그 기준 최근 라인업은 AREX-Base/Turbo(2026-07-23), Orca-4B(2026-07-12), OpenSeek-Mid-v1(2026-04-30), URSA-1.7B-IBQ512(2026-04-10), RoboBrain-Dex(2026-03-13), RoboBrain2.5-4B(2026-02-28), Emu3.5/Emu3.5-Image(2025-10-31)이다. '신규 대형 Aquila 세대 파운데이션 부재'는 유지 가능하나 '멀티모달 파운데이션 부재'로 확대하면 Emu3.5가 반례가 된다."
+  },
+  {
+   "id": "f-G3-024",
+   "claim": "쑤이위안커지는 2026-07-18 WAIC 2026에서 ZTE와 함께 雲燧 ESL64-O 슈퍼노드를 발표했다",
+   "category": "tech",
+   "entity": "Enflame Technology",
+   "model": "云燧 ESL64-O",
+   "sources": [
+    {
+     "url": "https://news.mydrivers.com/1/1137/1137453.htm",
+     "tier": "B",
+     "published": "2026-07-19",
+     "quote": "在2026世界人工智能大会期间，燧原科技集中发布三项重磅成果：云燧ESL64-O超节点、CoPoS+AI芯片适配方案，以及天基算力应用场景"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "콰이커지(快科技)가 쑤이위안 공식 위챗 계정 글을 전재한 기사. 쑤이위안 공식 사이트(enflame-tech.com)는 크롤러에 HTTP 403을 반환해 1차 출처를 열지 못했다. 제품명 'ESL64-O'의 64가 카드 수를 뜻하는지 확인되지 않았고, 카드 수·연산력 등 사양은 어떤 출처에서도 확인하지 못했다. 쑤이위안의 기존 云燧 칩 세대별 제품명(邃思 계열)도 1차 출처로 확인하지 못했다 — coverage_gaps 참조. 근거 등급이 낮아 confidence를 low로 둔다.",
+   "axis": "G3-chip",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "날짜가 근거에 없어 기각한다. 유일 출처인 快科技 기사(2026-07-19 16:07:48)를 열어 확인한 결과 본문은 '在2026世界人工智能大会期间，燧原科技集中发布三项重磅成果：云燧ESL64-O超节点、CoPoS+AI芯片适配方案，以及天基算力应用场景'으로 '대회 기간 중(期间)'이라고만 적을 뿐, claim의 '2026-07-18'이라는 특정 일자는 원문 어디에도 없다. 기사 자체도 '快科技7月19日消息，据“燧原科技”公众号发文'로 위챗 글 전재임을 밝혀 발표일을 특정할 근거가 없다. 부가적으로 출처 등급도 과대평가다 — 페이지에 'AI摘要 内容由AI生成，仅供参考' 배너가 붙은 위챗 공중계정 전재 기사이므로 B가 아니라 C급으로 다뤄야 한다.",
+   "corrected_value": "발표 시점은 'WAIC 2026 기간 중'으로만 확인된다(보도일 2026-07-19). 특정 일자를 쓰려면 쑤이위안 공식 채널 또는 WAIC 공식 일정 출처가 필요하다. 추가 확인된 사실: ZTE(中兴通讯)와 공동 발표가 맞고(쑤이위안 赵立东·张亚林, ZTE 苗伟·唐雪 배석), 함께 발표된 것은 云燧 ESL64-O 슈퍼노드·CoPoS+ AI칩 적응 방안·天基算力 응용 시나리오 3종이며, 슈퍼노드는 'OEX正交无背板设计，实现零线缆互联' 구조로 서술된다."
+  },
+  {
+   "id": "f-B-bigtech-063",
+   "claim": "Meituan은 2026년 6월 30일 총 1.6T, 활성 약 48B 파라미터의 MoE 모델 LongCat-2.0을 MIT 라이선스로 오픈소스 공개했다",
+   "category": "model",
+   "entity": "Meituan",
+   "model": "LongCat-2.0",
+   "aliases": [],
+   "value": "1.6T total / ~48B active, MIT license",
+   "unit": "parameters_license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/meituan-longcat/LongCat-2.0",
+     "tier": "A",
+     "published": "2026-06-30",
+     "quote": "1.6 trillion total parameters; ~48 billion activated per token; MIT License"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "컨텍스트 길이는 모델카드에 명시적 수치가 없으나 1M 컨텍스트 데이터로 학습되었다는 설명이 있음(아래 카드 참고)",
+   "axis": "B-bigtech",
+   "entity_raw": "Meituan",
+   "entity_zh": "美团",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함",
+   "refute_reason": "파라미터·라이선스는 맞지만 핵심인 '2026년 6월 30일 공개'가 인용 출처로 확인되지 않고 오히려 반증된다. (1) 인용된 HF 모델카드에는 어떤 날짜도 없다(published: 2026-06-30은 조사자가 붙인 값). (2) HF API 기준 meituan-longcat/LongCat-2.0 createdAt=2026-07-05T00:07:44Z, 가중치 커밋도 2026-07-05, FP8/INT8 변형은 2026-07-03 생성. (3) GitHub meituan-longcat/LongCat-2.0 createdAt=2026-06-29T12:46:02Z, 벤치마크 차트 파일명도 longcat-pro-benchmark-charts-2026-06-29.svg. 즉 6/29 발표 → 7/3~7/5 가중치 업로드 구도로 '6월 30일 오픈소스 공개'는 어느 쪽과도 맞지 않는다. 발표일과 가중치 공개일 혼동 사례.",
+   "corrected_value": "파라미터/라이선스는 확인됨: \"a large-scale MoE language model with 1.6 trillion total parameters and ~48 billion activated per token\", license: mit. 날짜는 'GitHub 저장소·기술블로그 공개 2026-06-29, HF 가중치 업로드 2026-07-03(FP8/INT8)~2026-07-05(BF16)'로 정정 필요"
+  },
+  {
+   "id": "f-C-multimodal-014",
+   "claim": "HunyuanVideo-1.5는 Tencent Hunyuan Community License로 배포되며, 전월 기준 월간 활성 사용자(MAU) 1억 명을 초과하는 서비스는 별도로 Tencent의 승인을 받아야 한다.",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "HunyuanVideo-1.5",
+   "value": "Tencent Hunyuan Community License; >100M MAU requires separate license",
+   "unit": "license",
+   "sources": [
+    {
+     "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE",
+     "tier": "A",
+     "published": "2025-11",
+     "quote": "If the monthly active users of all products or services made available by a licensee is greater than 100 million monthly active users in the preceding calendar month, you must request a license from Tencent, which Tencent may grant in its sole discretion."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "완전한 Apache/MIT류 오픈소스가 아니라 상업적 이용에 규모 제한 조항이 있는 커뮤니티 라이선스임.",
+   "axis": "C-multimodal",
+   "entity_raw": "Tencent / Hunyuan",
+   "entity_zh": "腾讯混元",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함",
+   "refute_reason": "LICENSE 원문을 대조한 결과 인용문이 원문과 다르고, 빠진 구절이 조항의 발동 조건 자체를 바꿼다. 원문(제4조 ADDITIONAL COMMERCIAL TERMS): \"If, on the Tencent Hunyuan version release date, the monthly active users of all products or services made available by or for Licensee is greater than 100 million monthly active users in the preceding calendar month, You must request a license from Tencent...\" — 카드 quote는 선두의 \"on the Tencent Hunyuan version release date\"와 \"by or for\"를 삭제했다. 실제 기준은 '모델 출시일(2025-11-21) 시점에 직전 달 MAU 1억 초과였는가'이지, 이후 언젠가 1억을 넘으면 승인을 받아야 한다는 뜻이 아니다. 한국어 claim도 이 조건을 누락해 라이선스 의미를 왜곡한다.",
+   "corrected_value": "라이선스명 TENCENT HUNYUAN COMMUNITY LICENSE AGREEMENT (Tencent HunyuanVideo 1.5 Release Date: November 21, 2025). 정확한 조항: \"If, on the Tencent Hunyuan version release date, the monthly active users of all products or services made available by or for Licensee is greater than 100 million monthly active users in the preceding calendar month, You must request a license from Tencent, which Tencent may grant to You in its sole discretion, and You are not authorized to exercise any of the rights under this Agreement unless or until Tencent otherwise expressly grants You such rights.\" → 한국어는 '모델 출시일(2025-11-21) 기준 직전 달 MAU 1억 명 초과' 조건임을 반드시 명시할 것"
+  },
+  {
+   "id": "f-C-multimodal-021",
+   "claim": "생수과기(Shengshu Technology)는 2025년 9월 25일 차세대 이미지-투-비디오 모델 Vidu Q2를 공식 출시했다.",
+   "category": "model",
+   "entity": "Shengshu (Vidu)",
+   "model": "Vidu Q2",
+   "aliases": [
+    "生数科技"
+   ],
+   "value": "2025-09-25",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/starring-ai-vidu-q2-brings-performances-to-life-302570537.html",
+     "tier": "A",
+     "published": "2025-09-25",
+     "quote": "Shengshu Technology officially launched its next-generation image-to-video large model, Vidu Q2"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "PRNewswire를 통한 개발사 공식 보도자료.",
+   "axis": "C-multimodal",
+   "entity_raw": "Shengshu Technology / Vidu",
+   "entity_zh": "生数科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함",
+   "refute_reason": "URL은 살아 있으나 날짜와 인용문이 모두 원문과 다르다. 페이지의 JSON-LD 메타 \"datePublished\": \"2025-09-30T09:00:00-04:00\" 및 지면 표기 \"Sep 30, 2025, 09:00 ET\"로, 카드가 적은 2025-09-25가 아니다. 또 quote \"Shengshu Technology officially launched its next-generation image-to-video large model, Vidu Q2\"는 본문에 존재하지 않으며, 실제 문장은 \"ShengShu Technology, a global leader in multimodal generative AI, today announced Vidu Q2 model, the latest evolution of its flagship video generation platform.\"다. 날짜·인용문 두 축 모두 기각 사유.",
+   "corrected_value": "보도자료 발표일 2025-09-30(ET). 원문: \"ShengShu Technology, a global leader in multimodal generative AI, today announced Vidu Q2 model, the latest evolution of its flagship video generation platform.\" 사명 표기도 'Shengshu'가 아니라 'ShengShu'"
+  },
+  {
+   "id": "f-C-multimodal-062",
+   "claim": "바이두 ERNIE X1은 2025년 3월 16일 공개된 심층 추론 모델이며, API 가격은 입력 100만 토큰당 0.28달러, 출력 100만 토큰당 1.10달러로 책정되었다.",
+   "category": "model",
+   "entity": "Baidu ERNIE",
+   "model": "ERNIE X1",
+   "aliases": [
+    "文心"
+   ],
+   "value": "2025-03-16; $0.28/M input, $1.10/M output",
+   "unit": "release_date/price",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/baidu-unveils-ernie-4-5-and-reasoning-model-ernie-x1--makes-ernie-bot-free-ahead-of-schedule-302402490.html",
+     "tier": "A",
+     "published": "2025-03-16",
+     "quote": "ERNIE X1's input and output prices are $0.28 and $1.10 per million tokens, respectively."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "PRNewswire를 통한 Baidu 공식 발표.",
+   "axis": "C-multimodal",
+   "entity_raw": "Baidu / ERNIE",
+   "entity_zh": "百度文心",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함",
+   "refute_reason": "인용문이 보도자료에 존재하지 않는다. 페이지 전문을 태그 제거 후 검색했을 때 문자열 '0.28'과 '1.10'이 단 한 번도 나오지 않으며 달러 표기 자체가 없다. 실제 원문은 위안화 표기다: ERNIE X1은 \"input prices as low as RMB 0.002 per thousand tokens and output prices as low as RMB 0.008 per thousand tokens\"(=100만 토큰당 RMB 2 / RMB 8). 카드 quote \"ERNIE X1's input and output prices are $0.28 and $1.10 per million tokens, respectively.\"는 날조된 문장이고, 환산치를 개발사 공식 책정가처럼 서술한 점도 오류다. 날짜(2025-03-16)만 datePublished 2025-03-16T04:36:00-04:00 및 지면 'Mar 16, 2025'로 확인된다.",
+   "corrected_value": "2025-03-16 발표 확인. 가격은 '입력 100만 토큰당 RMB 2, 출력 100만 토큰당 RMB 8'(원문: \"input prices as low as RMB 0.002 per thousand tokens and output prices as low as RMB 0.008 per thousand tokens\")로 정정. 달러를 쓰려면 '당시 환율 기준 약 $0.28/$1.10(필자 환산)'임을 명시할 것"
+  },
+  {
+   "id": "f-B-bigtech-064",
+   "claim": "LongCat-2.0은 'LongCat Sparse Attention'이라는 자체 어텐션 메커니즘을 기반으로 네이티브 100만(1M) 토큰 컨텍스트를 지원한다",
+   "category": "tech",
+   "entity": "Meituan",
+   "model": "LongCat-2.0",
+   "aliases": [],
+   "value": "1,000,000 tokens native context",
+   "unit": "context_length",
+   "sources": [
+    {
+     "url": "https://www.marktechpost.com/2026/07/05/meituan-releases-longcat-2-0-a-1-6t-parameter-open-moe-model-with-native-1m-context-and-longcat-sparse-attention/",
+     "tier": "B",
+     "published": "2026-07-05",
+     "quote": "Meituan Releases LongCat-2.0: A 1.6T-Parameter Open MoE Model with Native 1M Context and LongCat Sparse Attention"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "B-bigtech",
+   "entity_raw": "Meituan",
+   "entity_zh": "美团",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함",
+   "refute_reason": "'네이티브 1M 컨텍스트'는 marktechpost(B등급) 기사 제목에만 있는 표현이고 1차 자료와 충돌한다. 공식 모델카드 meituan-longcat/LongCat-2.0 는 'we introduce LongCat Sparse Attention and train LongCat-2.0 on hundreds of billions of tokens of 1M-context data' 라고만 적어 1M 을 '학습 데이터 컨텍스트'로 서술할 뿐 지원 상한을 밝히지 않는다. 실제 공개 가중치 config.json 의 max_position_embeddings 는 262144(256K)이고 rope_scaling 이 deepseek_yarn(original 8192 × factor 120)으로 잡혀 있어 1M 급은 확장 스케일링 경로다. 즉 학습 컨텍스트와 네이티브 지원 컨텍스트를 혼동했으며, 카드가 인용한 quote 는 기사 제목일 뿐 claim 을 입증하지 못한다.",
+   "corrected_value": "LongCat Sparse Attention(LSA) 도입은 사실이며 공식 모델카드로 확인된다. 다만 컨텍스트는 '1M 컨텍스트 데이터 수천억 토큰으로 학습'이 원문이고, 공개 가중치 설정상 max_position_embeddings=262144(256K, YaRN 계열 rope_scaling 적용)이다. 1.6T 총 파라미터 / 토큰당 약 48B 활성, MIT 라이선스는 공식 카드에서 확인된다. 대체 출처: https://huggingface.co/meituan-longcat/LongCat-2.0"
+  },
+  {
+   "id": "f-D-factors-025",
+   "claim": "DeepSeek-V4-Pro 는 DeepSeek-V3.2 대비 토큰당 추론 FLOPs 의 27%, KV 캐시의 10% 만 쓴다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V4-Pro",
+   "value": "27% FLOPs / 10% KV cache vs V3.2",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2606.19348",
+     "tier": "A",
+     "published": "2026-04-26",
+     "quote": "DeepSeek-V4-Pro requires only 27% of single-token inference FLOPs and 10% of KV cache compared with DeepSeek-V3.2"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준. 가격 인하가 마케팅이 아니라 단가 구조 변화에 기반한다는 정량 근거.",
+   "axis": "D-factors",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함",
+   "refute_reason": "측정 조건이 잘려 있다. arXiv 2606.19348(DeepSeek-V4, v1 2026-04-26) 초록 원문은 'In the one-million-token context setting, DeepSeek-V4-Pro requires only 27% of single-token inference FLOPs and 10% of KV cache compared with DeepSeek-V3.2.' 로, 27%/10% 는 '100만 토큰 컨텍스트 설정에서'라는 전제가 붙은 값이다. 카드의 quote 는 이 선행 조건절을 삭제했고 claim 도 조건 없이 '토큰당 추론 FLOPs 의 27%, KV 캐시의 10%만 쓴다'고 일반화했다. 조건이 다른 값을 무조건적 효율 수치로 제시한 것이므로 기각한다.",
+   "corrected_value": "100만 토큰 컨텍스트 설정에서 DeepSeek-V4-Pro 는 DeepSeek-V3.2 대비 토큰당 추론 FLOPs 의 27%, KV 캐시의 10%만 필요하다. 원문 축자: \"In the one-million-token context setting, DeepSeek-V4-Pro requires only 27% of single-token inference FLOPs and 10% of KV cache compared with DeepSeek-V3.2.\""
+  },
+  {
+   "id": "f-H1-005",
+   "claim": "보조 손실 없는 부하 분산(Loss-Free Balancing)은 2024년 8월 28일 arXiv 논문 2408.15664 에서 Lean Wang 외 4인이 처음 제안했다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "Loss-Free Balancing",
+   "value": "arXiv 2408.15664, 2024-08-28, Lean Wang, Huazuo Gao, Chenggang Zhao, Xu Sun, Damai Dai",
+   "is_china_specific": "yes",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2408.15664",
+     "tier": "A",
+     "published": "2024-08-28",
+     "quote": "In order to control load balance while not producing undesired gradients during training, we propose Loss-Free Balancing, featured by an auxiliary-loss-free load balancing strategy."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "DeepSeek-V3 기술 리포트(2412.19437)가 'we pioneer an auxiliary-loss-free load balancing strategy (Wang et al., 2024a)' 로 인용하는 바로 그 선행 논문이다. 즉 기법의 원저작은 V3 리포트가 아니라 이 논문이며, 저자 Huazuo Gao·Chenggang Zhao·Damai Dai 는 DeepSeek 소속으로 알려져 있다(abs 페이지에는 소속 표기 없음). 기존 카드 f-E-tech-003 의 'pioneers' 표현을 이 카드로 보정할 것.",
+   "axis": "H1-arch",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용문 자체는 초록에 축자 일치로 존재하고 저자·날짜도 맞다. 그러나 '처음 제안했다'가 반례에 걸린다. 보조 손실을 쓰지 않고 전문가 부하를 맞추는 접근은 이 논문보다 앞선다 — BASE Layers(arXiv 2103.16716, 2021-03-30)는 초록에서 \"simplifies training by not requiring any new hyperparameters or auxiliary losses\" 라고 명시하고, Expert Choice Routing(arXiv 2202.09368, 2022-02-18)은 전문가가 토큰을 고르게 해 고정 버킷 크기로 균형을 보장한다. 둘 다 서구 랩(Meta FAIR, Google) 산출물이므로 이 카드의 is_china_specific:yes 도 '개념 최초'로 읽힐 경우 무너진다. 원논문 고유한 것은 '보조 손실 없는 부하 분산'이라는 범주가 아니라 '라우팅 점수에 전문가별 바이어스를 더하고 최근 부하로 갱신하는' 구체 기법이다.",
+   "corrected_value": "claim 을 '전문가별 바이어스를 동적으로 갱신하는 보조 손실 없는 부하 분산 기법 Loss-Free Balancing 은 2024-08-28 arXiv 2408.15664 에서 Lean Wang 외 4인이 제안했다'로 좁힐 것. note 에 '보조 손실 없이 균형을 맞추는 접근 자체는 BASE Layers(2021-03-30, arXiv 2103.16716)·Expert Choice Routing(2022-02-18, arXiv 2202.09368) 등 서구 랩 선행이 있다'를 명시하고 is_china_specific 을 partly 로 내릴 것."
+  },
+  {
+   "id": "f-H1-009",
+   "claim": "멀티 토큰 예측(MTP)은 2024년 4월 30일 arXiv 논문 2404.19737 에서 Gloeckle 외 4인이 공유 트렁크 위에 n개의 독립 출력 헤드를 두는 방식으로 제안했다",
+   "category": "tech",
+   "entity": "Meta",
+   "model": "Multi-token prediction",
+   "value": "arXiv 2404.19737, 2024-04-30, n independent output heads on a shared trunk",
+   "is_china_specific": "no",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2404.19737",
+     "tier": "A",
+     "published": "2024-04-30",
+     "quote": "More specifically, at each position in the training corpus, we ask the model to predict the following n tokens using n independent output heads, operating on top of a shared model trunk."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "MTP 의 원저작은 중국 랩이 아니다. 저자 Fabian Gloeckle, Badr Youbi Idrissi, Baptiste Rozière, David Lopez-Paz, Gabriel Synnaeve 는 Meta AI 소속으로 알려져 있으나 abs 페이지에 소속 표기는 없다. DeepSeek-V3 의 MTP 는 '독립 헤드 병렬 예측'이 아니라 '순차 모듈로 인과 사슬을 유지'하는 변형이므로 구현이 같지 않다는 점을 본문에서 흐리지 말 것. 이 카드는 '중국 모델만의 기법'이라는 서술을 막는 반례 카드다.",
+   "axis": "H1-arch",
+   "entity_raw": "Meta",
+   "entity_zh": "",
+   "entity_kind": "us-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용문은 arXiv 2404.19737 초록과 축자 일치하고 날짜·저자도 맞다. 그러나 '멀티 토큰 예측(MTP)은 이 논문에서 제안했다'는 원조 서술이 반례에 걸린다. Stern et al., Blockwise Parallel Decoding(arXiv 1811.03115, 2018-11-07)은 공유 모델 위에 예측 헤드를 여럿 개 붙여 여러 시점을 동시에 예측하는 방식을 이미 제시했고, ProphetNet(arXiv 2001.04063, 2020-01-13)은 \"n-step ahead prediction that predicts the next n tokens simultaneously\" 를 사전학습 목적함수로 삼았다. Gloeckle 논문 자신도 이들을 선행으로 인용한다. 반례 카드가 정작 자기 안에 원조 오귀속을 담고 있으면 페이지 신뢰도를 깎는다.",
+   "corrected_value": "claim 을 '공유 트렁크 위에 n개의 독립 출력 헤드를 두는 멀티 토큰 예측을 LLM 사전학습의 보조 과제로 정식화하고 13B 규모까지 검증한 것은 2024-04-30 arXiv 2404.19737(Gloeckle 외 4인)이다'로 고칠 것. note 에 선행 연구 ProphetNet(2020-01-13, arXiv 2001.04063)·Blockwise Parallel Decoding(2018-11-07, arXiv 1811.03115)을 병기하면 '중국 고유 기법이 아니다'라는 카드 취지는 오히려 강해진다."
+  },
+  {
+   "id": "f-H1-015",
+   "claim": "DeepSeek-V3 는 FP8 학습 모델의 상대 손실 오차가 BF16 기준선 대비 일관되게 0.25% 미만이었다고 보고했다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "relative loss error < 0.25% vs BF16",
+   "is_china_specific": "partly",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2412.19437v1",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "Notably, compared with the BF16 baseline, the relative loss error of our FP8-training model remains consistently below 0.25%, a level well within the acceptable range of training randomness."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "'FP8 로 정밀도를 절반으로 낮췄는데 학습 품질은 유지됐다'는 주장을 뒷받침하는 유일한 정량치다. 다만 (a) 개발사 자체 측정이고 (b) 비교 대상은 같은 팀의 BF16 실행이며 (c) 손실 오차이지 벤치마크 점수 차이가 아니다. 세 조건을 빼고 인용하면 안 된다. 앤트 Ling-1T 는 BF16 대비 손실 편차 0.1% 이하·학습 15% 이상 가속을 별도로 보고했다(기존 카드 f-E-tech-038).",
+   "axis": "H1-arch",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용문 자체는 v1 전문과 축자 일치한다. 그러나 바로 앞 문장이 측정 조건을 규정하는데 카드가 그것을 빠뜨렸다 — \"We validate the proposed FP8 mixed precision framework on two model scales similar to DeepSeek-V2-Lite and DeepSeek-V2, training for approximately 1 trillion tokens (see more details in Appendix B.1). Notably, compared with the BF16 baseline, the relative loss error ... below 0.25%\". 부록 B.1 은 그 두 규모를 '약 16B 총 파라미터/1.33T 토큰', '약 230B 총 파라미터/0.9T 토큰'으로 명시한다. 즉 0.25% 는 DeepSeek-V3 본 학습(671B/14.8T)에서 측정된 값이 아니라 소규모 대조 실험값이다. claim 이 'DeepSeek-V3 는 FP8 학습 모델의 상대 손실 오차가…'로 시작하면 671B 본 학습 수치로 읽히므로 측정 조건이 어긋난 서술이 된다.",
+   "corrected_value": "claim 을 'DeepSeek-V3 기술 리포트는 FP8 혼합정밀도 프레임워크를 약 16B(1.33T 토큰)·약 230B(0.9T 토큰) 두 규모에서 BF16 기준선과 비교했고 상대 손실 오차가 일관되게 0.25% 미만이었다고 보고했다'로 고칠 것. value 도 'relative loss error < 0.25% vs BF16 (ablation at ~16B/1.33T and ~230B/0.9T, not the 671B run)' 로 조건을 넣을 것. 보강 근거는 같은 URL 내 부록 B.1 의 \"At the small scale, we train a baseline MoE model comprising approximately 16B total parameters on 1.33T tokens. At the large scale, we train a baseline MoE model comprising approximately 230B total parameters on around 0.9T tokens.\""
+  },
+  {
+   "id": "f-H1-021",
+   "claim": "Pangu Pro MoE 는 총 72B·토큰당 활성 16B 파라미터의 MoGE 기반 희소 모델로 Ascend NPU 위에 구축되었다",
+   "category": "tech",
+   "entity": "Huawei",
+   "model": "Pangu Pro MoE",
+   "value": "72B total / 16B active, built on Ascend NPUs",
+   "is_china_specific": "yes",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2505.21411",
+     "tier": "A",
+     "published": "2025-05-27",
+     "quote": "Further, we build Pangu Pro MoE on Ascend NPUs, a sparse model based on MoGE with 72 billion total parameters, 16 billion of which are activated for each token."
+    },
+    {
+     "url": "https://arxiv.org/abs/2505.21411",
+     "tier": "A",
+     "published": "2025-05-27",
+     "quote": "The inference performance of Pangu Pro MoE achieves 1148 tokens/s per card and can be further improved to 1528 tokens/s per card by speculative acceleration, outperforming comparable 32B and 72B Dense models."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "1148 tokens/s per card, 추측 가속 시 1528 tokens/s per card 는 모두 개발사 자체 측정이며 Ascend 300I Duo 기준으로 서술된 값이다. 배치 크기·시퀀스 길이·양자화 설정은 초록에 없어 3자 재현 조건이 특정되지 않는다. 비교 대상 '32B·72B 밀집 모델'의 이름도 초록에는 없다. 벤치마크 비교(GLM-Z1-32B, Qwen3-32B 대비 우위)도 같은 초록에 있으나 개발사 발표이므로 중립 수치로 쓰면 안 된다.",
+   "axis": "H1-arch",
+   "entity_raw": "Huawei",
+   "entity_zh": "华为",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "두 인용문은 abs 페이지 초록과 축자 일치하고 72B/16B 도 맞다. 그러나 카드가 붙인 측정 조건이 원문과 어긋난다. 논문 HTML(arxiv.org/html/2505.21411v2)의 같은 문장은 \"...improved to 1528 tokens/s per card by speculative decoding on Ascend 800I A2\" 로 하드웨어를 명시한다. 본문은 더 분명하다 — \"For high concurrency scenarios with hundreds of batch size, meeting a typical 100 ms latency constraint, Pangu Pro MoE achieves an average output throughput of 1148 tokens/s per card, outperforming 72B Dense and 32B Dense by 97% and 18%\", 그리고 1528 은 \"when incorporating multi-token prediction (MTP)\" 조건이다. 초록에서 300I Duo 가 나오는 대목은 비용 대비 성능 문장이지 처리량 수치가 아니다. 따라서 note 의 'Ascend 300I Duo 기준으로 서술된 값'은 오류이고, '배치 크기·시퀀스 길이 조건이 특정되지 않는다'는 서술도 본문에 조건이 있으므로 사실과 다르다. 잘못된 조건이 붙은 수치는 그대로 페이지에 실릴 위험이 크다.",
+   "corrected_value": "note 를 다음으로 교체할 것 — '1148 tokens/s per card 는 Ascend 800I A2 에서 수백 배치의 고동시성·100ms 지연 제약 조건 하 평균 출력 처리량이며, 같은 조건에서 72B/32B 밀집 모델 대비 각각 97%·18% 높다고 보고했다. 1528 tokens/s per card 는 멀티 토큰 예측(MTP) 기반 추측 디코딩을 얹었을 때의 값이다. Ascend 300I Duo 는 비용 대비 성능 문단에 등장하는 별개 하드웨어다. 모두 개발사 자체 측정이다.' 근거는 https://arxiv.org/html/2505.21411v2 본문과 Table 6."
+  },
+  {
+   "id": "f-H3-011",
+   "claim": "Tencent Hunyuan Community License Agreement의 'Model Derivatives' 정의는 증류(distillation methods)를 포함한 파생 모델 제작을 명시적으로 허용 범위에 넣는다",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "Hunyuan-A13B-Instruct",
+   "value": "Model Derivatives 정의에 distillation 포함",
+   "unit": "license_clause",
+   "sources": [
+    {
+     "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/LICENSE",
+     "tier": "A",
+     "published": "2025-06-27",
+     "quote": "“Model Derivatives” shall mean all: (i) modifications to Tencent Hunyuan or any Model Derivative of Tencent Hunyuan; (ii) works based on Tencent Hunyuan or any Model Derivative of Tencent Hunyuan; or (iii) any other machine learning model which is created by transfer of patterns of the weights, parameters, operations, or Output of Tencent Hunyuan or any Model Derivative of Tencent Hunyuan, to that model in order to cause that model to perform similarly to Tencent Hunyuan or a Model Derivative of Tencent Hunyuan, including distillation methods, methods that use intermediate data representations, or methods based on the generation of synthetic data Outputs by Tencent Hunyuan or a Model Derivative of Tencent Hunyuan for training that model."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "이 저장소(Hunyuan-A13B)의 LICENSE는 기존 카드 f-F-outlook-034가 확인한 HunyuanOCR 저장소의 LICENSE와 서두 배제 조항 문구가 완전히 동일하다(아래 f-H3-012 참고) — 즉 '텐센트 공통 약관'이라는 f-F-outlook-034의 추정이 다른 저장소로 교차 확인되었다.",
+   "axis": "H3-license",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "인용문 자체는 LICENSE 12행과 축자 일치하나(끝의 'For clarity, Outputs by themselves are not deemed Model Derivatives.'를 말없이 잘라냄), claim의 '허용 범위에 넣는다'는 같은 라이선스의 두 조항을 빠뜨려 오독을 만든다. §2는 'We grant You, for the Territory only ... create derivative works of (including Model Derivatives)'로 지역 한정 부여이고, §5(b)는 'You must not use the Tencent Hunyuan Works or any Output or results of the Tencent Hunyuan Works to improve any other AI model (other than Tencent Hunyuan or Model Derivatives thereof)'로 명시 금지한다. 정의 조항만 떼어 '증류 허용'이라 쓰면 DeepSeek의 무조건 허용과 같은 층위로 읽히고, 한국 독자에게는 Territory 밖이라 그 허용 자체가 성립하지 않는다는 사실이 가려진다.",
+   "corrected_value": "Model Derivatives 정의에 distillation 포함 — 단 §2 권리부여는 Territory(EU·영국·한국 제외) 한정, §5(b)는 Hunyuan 산출물로 '다른 AI 모델을 개선'하는 행위 금지(Hunyuan 및 그 Model Derivatives는 예외). 근거: raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/LICENSE 21행(§2), 33행(§5(b)), 12행(정의)"
+  },
+  {
+   "id": "f-H3-018",
+   "claim": "Baichuan2 모델의 커뮤니티 라이선스(Community License for Baichuan2 Model) 2조는 기본으로 부여하는 라이선스에 상업적 사용을 포함하지 않는다고 명시한다",
+   "category": "model",
+   "entity": "Baichuan AI",
+   "model": "Baichuan2",
+   "aliases": [
+    "Baichuan2-7B",
+    "Baichuan2-13B"
+   ],
+   "value": "기본 허가 = 비상업(Commercial Use 제외)",
+   "unit": "license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/baichuan-inc/Baichuan2-7B-Base/resolve/main/Baichuan%202%E6%A8%A1%E5%9E%8B%E7%A4%BE%E5%8C%BA%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE.pdf",
+     "tier": "A",
+     "published": "2023-08-30",
+     "quote": "Under the terms and conditions of this license agreement, the Licensor hereby grants you a non-exclusive, worldwide, non-transferable, non-sub-licensable, revocable, royalty-free License. The License granted hereby does not include Commercial Use."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "문서 제목은 'Community License for Baichuan2 Model'이며 PDF를 pdftotext로 변환해 원문을 직접 확인했다. 코드 저장소 자체는 별도로 Apache 2.0이 적용되지만(GitHub LICENSE 파일), 모델 가중치 사용에는 이 커뮤니티 라이선스가 우선한다고 README가 명시한다. 상업적 사용 승인 절차는 별도 카드(f-H3-022) 참고. published 날짜는 Baichuan2-7B-Base 저장소 생성일(createdAt) 기준.",
+   "axis": "H3-license",
+   "entity_raw": "Baichuan AI",
+   "entity_zh": "百川智能",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "인용 URL을 실제로 받아(HTTP 200, 6쪽) pdftotext로 변환해 전문을 읽은 결과 문서 전체가 중국어다. 제목은 'Baichuan 2 模型社区许可协议'이고 카드가 인용한 영문 문장은 이 파일 어디에도 없다('does not include Commercial Use' 검색 0건). 인용문은 같은 저장소의 다른 파일 'Community License for Baichuan 2 Model.pdf' §2 60-62행에 있다. quote와 source URL이 불일치이고, note의 '이 PDF를 pdftotext로 변환해 원문을 직접 확인했다'도 사실과 다르다.",
+   "corrected_value": "주장 내용 자체는 유효. 출처를 https://huggingface.co/baichuan-inc/Baichuan2-7B-Base/resolve/main/Community%20License%20for%20Baichuan%202%20Model.pdf 로 교체할 것(§2 'License and Restrictions' 60-62행에 인용문 축자 존재). 중문본을 쓰려면 인용문을 '许可方特此授予您一个非排他性、全球性、不可转让、不可再许可、可撤销、免版税的版权许可。您可以出于非商业用途使用此许可。'로 교체할 것."
+  },
+  {
+   "id": "f-H3-022",
+   "claim": "Baichuan2 모델의 커뮤니티 라이선스는 상업적 사용을 하려는 경우 사전에 Baichuan에 등록하고 서면 승인을 받도록 요구한다",
+   "category": "model",
+   "entity": "Baichuan AI",
+   "model": "Baichuan2",
+   "value": "상업적 사용은 사전 등록·서면 승인 필요",
+   "unit": "license_clause",
+   "sources": [
+    {
+     "url": "https://huggingface.co/baichuan-inc/Baichuan2-7B-Base/resolve/main/Baichuan%202%E6%A8%A1%E5%9E%8B%E7%A4%BE%E5%8C%BA%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE.pdf",
+     "tier": "A",
+     "published": "2023-08-30",
+     "quote": "(2) If you plan to use the Baichuan2 Model or any Model Derivatives for Commercial\nUse, you shall register in advance with the Licensor and obtain written\nauthorization from the Licensor using the contact information provided in the\nappendix of this license agreement."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "승인 신청의 구체적 자격 조건(DAU 100만 미만 등)은 f-H3-019(GitHub README)에서 확인된다 — 이 PDF 라이선스 원문 자체에는 DAU 수치가 없고 신청서 양식에 DAU 구간을 적는 칸만 있다.",
+   "axis": "H3-license",
+   "entity_raw": "Baichuan AI",
+   "entity_zh": "百川智能",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "f-H3-018과 동일 사유. 인용한 URL의 PDF는 중문본이어서 영문 인용문('you shall register in advance with the Licensor and obtain written authorization...')이 그 파일에 존재하지 않는다. 해당 문장은 같은 저장소의 'Community License for Baichuan 2 Model.pdf' 70-73행에 축자로 있음을 확인했다. 즉 내용은 맞지만 출처 지정이 틀렸다.",
+   "corrected_value": "출처를 https://huggingface.co/baichuan-inc/Baichuan2-7B-Base/resolve/main/Community%20License%20for%20Baichuan%202%20Model.pdf (§2 제한조항 (2)) 로 교체. 중문본 대응 문구는 '如果您计划将 Baichuan 2 模型及模型衍生品用作商业用途，应当按照本协议附则提供的联络方式，事先向许可方登记并获得许可方的书面授权。'(중문 PDF 2쪽)."
+  },
+  {
+   "id": "f-H2-004",
+   "claim": "Baichuan-13B(Base/Chat)는 2023년 7월 10일 GitHub 저장소 first commit으로 공개되었다",
+   "category": "model",
+   "entity": "Baichuan AI",
+   "sources": [
+    {
+     "url": "https://github.com/baichuan-inc/Baichuan-13B/commit/3e4bbdd5",
+     "tier": "A",
+     "published": "2023-07-10",
+     "quote": "first commit"
+    },
+    {
+     "url": "https://huggingface.co/api/models/baichuan-inc/Baichuan-13B-Base",
+     "tier": "A",
+     "published": "2023-07-08",
+     "quote": "\"createdAt\":\"2023-07-08T16:55:46.000Z\""
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "model": "Baichuan-13B",
+   "axis": "H2-timeline",
+   "entity_raw": "Baichuan AI",
+   "entity_zh": "百川智能",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "quote 자체는 일치하나(커밋 3e4bbdd5ec, 'first commit') 날짜 기준이 무너진다. 커밋 시각은 2023-07-10T17:04:37Z이며 이는 베이징 시간 2023-07-11 01:04이다 — 개발사 현지 기준으로는 7월 11일이지 7월 10일이 아니다. 더 큰 문제는 카드가 제시한 두 A급 출처가 2일 차로 어긋난다는 점이다: HF Baichuan-13B-Base는 createdAt 2023-07-08T16:55:46Z, 실제 가중치 업로드('Upload BaichuanForCausalLM')가 2023-07-08T17:25:04Z(베이징 7/09 01:25)로 GitHub보다 이틀 먼저 다운로드 가능 상태였다. 즉 '7월 10일'은 최초 이용 가능 시점(7/8~9)도 아니고 현지 기준 커밋일(7/11)도 아닌 중간값이다. f-H2-001은 '(UTC)'를 명시하고 f-H2-003은 노트로 불일치를 해명했는데 이 카드만 시간대 기준도 노트도 없어 같은 파일 안에서 기준이 일관되지 않는다.",
+   "corrected_value": "GitHub first commit 2023-07-10T17:04:37Z(UTC) = 베이징 2023-07-11 01:04 / HF Baichuan-13B-Base 가중치 업로드 2023-07-08T17:25:04Z = 베이징 2023-07-09 01:25. 기준을 명시해 '2023-07-11(개발사 현지 기준 GitHub 최초 공개)' 또는 '2023-07-09(HF 최초 가중치 배포)' 중 하나로 재제출할 것."
+  },
+  {
+   "id": "f-H2-005",
+   "claim": "01.AI의 Yi-6B와 Yi-34B 베이스 모델은 2023년 11월 2일 최초 공개되었다",
+   "category": "model",
+   "entity": "01.AI",
+   "sources": [
+    {
+     "url": "https://github.com/01-ai/Yi/blob/main/README.md",
+     "tier": "A",
+     "published": "2023-11-02",
+     "quote": "2023-11-02: The base models, Yi-6B and Yi-34B, are open-sourced and available to the public. The first public release contains two bilingual (English/Chinese) base models with the context window of 4K, 16K and 32K."
+    },
+    {
+     "url": "https://huggingface.co/api/models/01-ai/Yi-34B",
+     "tier": "A",
+     "published": "2023-11-01",
+     "quote": "\"createdAt\":\"2023-11-01T07:03:50.000Z\""
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "model": "Yi-34B",
+   "aliases": [
+    "零一万物 Yi-34B"
+   ],
+   "note": "GitHub README 원문에는 컨텍스트 창 표기(4K/16K/32K)가 이어지지만 quote는 날짜와 공개 사실이 담긴 문장까지만 인용. HF 저장소 생성은 하루 전날인 11월 1일.",
+   "axis": "H2-timeline",
+   "entity_raw": "01.AI",
+   "entity_zh": "零一万物",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "quote 후반부가 원문에 존재하지 않는다. 01-ai/Yi README 원문(raw, HTTP 200) 218~221행 실제 텍스트는 '<summary>🎯 <b>2023-11-02</b>: <a href=\"#base-models\">The base models, </a><code>Yi-6B</code> and <code>Yi-34B</code>, are open-sourced and available to the public.</summary>' 다음 '<br>The first public release contains two bilingual (English/Chinese) base models with the parameter sizes of 6B and 34B. Both of them are trained with 4K sequence length and can be extended to 32K during inference time.'이다. 카드는 이를 '...with the context window of 4K, 16K and 32K.'로 적었는데 원문은 '파라미터 크기 6B/34B'를 말하고 있고 '4K, 16K and 32K'라는 표현은 README 어디에도 없다. 축자 불일치일 뿐 아니라 파라미터 규모→컨텍스트 길이로 의미가 뒤바뀐 오기다. 게다가 note는 'quote는 날짜와 공개 사실이 담긴 문장까지만 인용'했다고 적어 자신이 쓴 quote와 정면으로 모순된다.",
+   "corrected_value": "정확한 원문 인용: 'The base models, Yi-6B and Yi-34B, are open-sourced and available to the public.'(원문은 HTML <summary> 태그 내부). 이어지는 문장은 'The first public release contains two bilingual (English/Chinese) base models with the parameter sizes of 6B and 34B. Both of them are trained with 4K sequence length and can be extended to 32K during inference time.'"
+  },
+  {
+   "id": "f-H2-021",
+   "claim": "GLM-4.5는 2025년 7월 20일 공개되었다",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "sources": [
+    {
+     "url": "https://github.com/zai-org/GLM-4.5/commit/87c5d175",
+     "tier": "A",
+     "published": "2025-07-20",
+     "quote": "Initial commit"
+    },
+    {
+     "url": "https://huggingface.co/api/models/zai-org/GLM-4.5",
+     "tier": "A",
+     "published": "2025-07-20",
+     "quote": "\"createdAt\":\"2025-07-20T03:25:36.000Z\""
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "model": "GLM-4.5",
+   "note": "GitHub 저장소(zai-org/GLM-4.5) API created_at도 동일하게 2025-07-20. 기술보고서(arXiv:2508.06471, 'GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models')는 2025-08-08 제출로 모델 공개보다 약 3주 늦다. 현재 이 저장소 README는 이후 나온 GLM-4.6·GLM-4.7 내용까지 덮어써져 있어(2026-08-25 기준), 최초 공개 시점 확인은 저장소 생성일·initial commit 기준으로 판단했다.",
+   "axis": "H2-timeline",
+   "entity_raw": "Zhipu AI (Z.ai)",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "'7월 20일'은 저장소를 만든 날이지 모델을 공개한 날이 아니다. (1) GitHub 커밋 87c5d175의 .patch를 직접 받아 내용을 본 결과 이 'Initial commit'은 LICENSE(Apache 201줄)와 1줄짜리 README.md만 들어 있는 빈 껍데기다 — 모델도 코드도 없다. (2) 결정적으로 HF zai-org/GLM-4.5 커밋 이력을 조회하니 2025-07-20T03:25:36Z 'initial commit'은 HF가 빈 저장소 생성 시 자동 생성하는 커밋이고, 실제 가중치는 2025-07-28T04:44:00Z부터 'Add files using upload-large-folder tool'로 올라갔으며 README도 2025-07-28T11:57~12:15Z에 추가됐다. 즉 GLM-4.5가 대중에게 공개된 날은 2025-07-28이다. (3) 카드 note는 'README가 GLM-4.6·4.7 내용으로 덮어써져 저장소 생성일·initial commit 기준으로 판단했다'고 적었는데, 바로 그 대체 기준이 8일 이른 값을 만들어 낸 원인이다.",
+   "corrected_value": "GLM-4.5 공개일 = 2025-07-28 (HF zai-org/GLM-4.5 가중치 업로드 2025-07-28T04:44:00Z, README 2025-07-28T11:57Z). 2025-07-20은 GitHub·HF 저장소가 LICENSE·빈 파일만 갖고 미리 생성된 날이다. 노트의 '기술보고서(arXiv:2508.06471, 2025-08-08)가 모델 공개보다 약 3주 늦다'도 '약 11일 늦다'로 수정해야 한다."
+  },
+  {
+   "id": "f-H4-021",
+   "claim": "DeepSeek-V3 의 555.76만 달러 학습 비용은 실제 지출액이 아니라 H800 임대료를 GPU 시간당 2달러로 가정해 환산한 값이다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2412.19437v1",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "value": "$5.576M (가정 $2/GPU-hour)",
+   "model": "DeepSeek-V3",
+   "is_china_specific": "no",
+   "note": "저비용 학습 주장에 대한 1차 문헌 기반 반박 근거 1. 논문 Table 1 캡션도 'assuming the rental price of H800 is $2 per GPU hour' 라고 적는다. 즉 DeepSeek 이 실제로 지불한 금액을 공개한 적이 없다. 기존 카드 f-E-tech-035 는 총액 자체를, 이 카드는 그 총액의 산출 전제를 다룬다.",
+   "axis": "H4-export",
+   "entity_raw": "DeepSeek",
+   "entity_zh": "深度求索",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "quote 자체는 arXiv 2412.19437v1 본문과 축자 일치하지만 claim 의 한글 금액 표기가 원문 값과 다르다. 논문은 총 2.788M H800 GPU-hours 에 $2/GPU-hour 를 곱해 $5.576M 이라고 적고, Table 1 도 $5.328M+$0.238M+$0.01M=$5.576M 로 맞춘다. $5.576M 은 557.6만 달러이지 555.76만 달러가 아니다. value 필드('$5.576M')는 맞고 claim 본문만 자릿수가 틀렸으므로 이대로 원고에 실리면 잘못된 숫자가 인용된다.",
+   "corrected_value": "557.6만 달러($5.576M). claim 수정안: 'DeepSeek-V3 의 557.6만 달러(2.788M H800 GPU-시간) 학습 비용은 실제 지출액이 아니라 H800 임대료를 GPU 시간당 2달러로 가정해 환산한 값이다'"
+  },
+  {
+   "id": "f-H5-020",
+   "claim": "Artificial Analysis 텍스트-투-비디오 아레나(오디오 포함) 상위 5위 가운데 4개가 중국 모델이며 1위는 Alibaba Wan 3.0(Elo 1240)이다",
+   "category": "model",
+   "entity": "Alibaba / MiniMax / ByteDance Seed",
+   "model": "Wan 3.0",
+   "value": "1. Wan 3.0 1240, 2. Gemini Omni Flash 1237, 3. MiniMax H3 1227, 4. Dreamina Seedance 2.0 720p 1221, 5. Wan2.7-260612 1157",
+   "unit": "elo",
+   "sources": [
+    {
+     "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+     "tier": "B",
+     "published": "2026-08-25",
+     "quote": "The top Text to Video models with audio by Elo rating are: 1. Wan 3.0 (Elo 1240), 2. Gemini Omni Flash (Elo 1237), 3. MiniMax H3 (Elo 1227), 4. Dreamina Seedance 2.0 720p (Elo 1221), 5. Wan2.7-260612 (Elo 1157). Rankings are based on blind user votes in the Artificial Analysis Video Arena."
+    },
+    {
+     "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+     "tier": "B",
+     "published": "2026-08-25",
+     "quote": "Models are ranked using an Elo rating system derived from user votes in blind comparisons in the Artificial Analysis Video Arena. Users compare two videos generated from the same text prompt without knowing which model created each video."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "is_china_specific": "yes",
+   "note": "3자 아레나(사람 블라인드 투표 Elo)다. 벤치마크 점수가 아니라 선호도 투표이므로 코딩 벤치마크와 같은 축에 놓으면 안 된다. 1위 Wan 3.0 과 2위 Gemini Omni Flash 는 1240 대 1237, 95% 신뢰구간이 각각 ±9·±6 이라 사실상 동률이고 표의 Range 열도 둘 다 '1-2'로 적혀 있다 — '중국이 1위'라고 단정하면 과장이다. 이 페이지에는 갱신일 표기가 없어 published 에 조회일을 적었다. 다만 페이지 상단에 'Added to the leaderboard in the last month: Agnes-Video-2.5, LTX-2.5 Fast, LTX-2.5 Pro, Wan 3.0, Vidu Q3 Turbo, MiniMax H3' 라고 적혀 있어 조회 시점 기준 최신임을 확인했다. 표본 수는 Wan 3.0 5,732표, Gemini Omni Flash 16,405표로 편차가 크다.",
+   "axis": "H5-bench",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "2026-08-26 재조회 결과 인용문이 원문과 다르다. 현재 원문은 'The top Text to Video models with audio by Elo rating are: 1. Wan 3.0 (Elo 1241), 2. Gemini Omni Flash (Elo 1237), 3. MiniMax H3 (Elo 1225), 4. Dreamina Seedance 2.0 720p (Elo 1220), 5. Wan2.7-260612 (Elo 1156).' 로, 카드가 적은 1240/1227/1221/1157 중 네 개가 하루 만에 어긋났다. value 필드의 수치가 출처에서 확인되지 않으므로 기각한다. 두 번째 인용문(Elo 산정 방식 설명)은 축자 일치했고, 상위 5위 중 4개가 중국 모델·1위 Wan 3.0 이라는 구조적 주장과 'Added to the leaderboard in the last month' 목록도 그대로 확인됐다 — 무너진 것은 구조가 아니라 숫자다.",
+   "corrected_value": "2026-08-26 조회 기준: 1. Wan 3.0 1241, 2. Gemini Omni Flash 1237, 3. MiniMax H3 1225, 4. Dreamina Seedance 2.0 720p 1220, 5. Wan2.7-260612 1156. 다만 이 값도 하루 뒤면 다시 달라진다. 재제출 시 Elo 절대값을 value 에 박지 말고 '순위 구조 + 조회 시각' 형태로 바꾸고, 1~2위는 신뢰구간이 겹치므로 '사실상 동률'로만 기술할 것을 권한다."
+  },
+  {
+   "id": "f-H5-021",
+   "claim": "같은 아레나에서 Google Veo 3.1 은 12위(Elo 1090), Kuaishou Kling 의 최고 항목인 Kling 3.0 1080p (Pro) 는 9위(Elo 1106)에 올랐다",
+   "category": "model",
+   "entity": "Kuaishou Kling / Google",
+   "model": "Kling 3.0 1080p (Pro) / Veo 3.1",
+   "value": "Kling 3.0 1080p (Pro) 1,106 (9th) / Veo 3.1 1,090 (12th)",
+   "unit": "elo",
+   "sources": [
+    {
+     "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+     "tier": "B",
+     "published": "2026-08-25",
+     "quote": "98-9KlingAIKling 3.0 1080p (Pro)1,106-5/520,845Feb 2026$20.16 /min"
+    },
+    {
+     "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+     "tier": "B",
+     "published": "2026-08-25",
+     "quote": "1212-16GoogleVeo 3.11,090-6/69,196Jan 2026$24.00 /min"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "is_china_specific": "no",
+   "note": "3자 아레나. 이 카드가 말하는 것은 '중국 영상 모델이 앞선다'가 아니라 '중국 영상 모델끼리도 크게 갈린다'는 것이다 — Wan·Seedance·MiniMax 는 상위권인데 대중적으로 가장 알려진 Kling 은 9위이고, 서구 대표 격인 Veo 3.1 은 그보다 아래인 12위다. 인용문은 표 셀을 태그만 제거해 이어 붙인 문자열이다(숫자 배열은 순위, Range, Creator, Model, Elo, 95% CI, Samples, Released, API Pricing 순). 순위 숫자는 동점 구간이 겹쳐 Range 열이 각각 '8-9', '12-16' 으로 표기돼 있으므로 원고에서 '9위·12위'를 단정적으로 쓰지 말고 구간을 함께 밝혀야 한다.",
+   "axis": "H5-bench",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "2026-08-26 재조회에서 Veo 3.1 의 순위와 Elo 가 모두 바뀌었다. 현재 표는 '1312-16GoogleVeo 3.11,088-6/69,225Jan 2026$24.00 /min' 로 13위·Elo 1,088 이며, 12위 자리는 새로 올라온 Veo 3.1 Lite(1,089)가 차지했다. 카드의 '12위(Elo 1090)'와 인용문 '1212-16GoogleVeo 3.11,090-6/69,196...' 모두 원문에서 사라졌다. Kling 3.0 1080p (Pro) 쪽도 순위 9·Elo 1,106 은 유지됐으나 표본 수가 20,845→20,995 로 달라져 인용문이 축자 일치하지 않는다. 카드의 핵심 서술('Veo 3.1 이 Kling 보다 아래')은 여전히 성립하지만 인용한 값 자체가 검증되지 않으므로 기각한다.",
+   "corrected_value": "2026-08-26 조회 기준: Kling 3.0 1080p (Pro) 9위(Range 8-9), Elo 1,106, 표본 20,995 / Veo 3.1 13위(Range 12-16), Elo 1,088, 표본 9,225. 그 위 12위는 Veo 3.1 Lite(Elo 1,089)."
+  },
+  {
+   "id": "f-H5-022",
+   "claim": "MiniMax H3 는 Artificial Analysis 텍스트-투-비디오 아레나의 오픈웨이트 부문 1위이며 2위 LTX-2.5 Fast(Elo 1062) 와 165점 차다",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax H3",
+   "value": "1,227 vs 1,062 (open weights 1st vs 2nd)",
+   "unit": "elo",
+   "sources": [
+    {
+     "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+     "tier": "B",
+     "published": "2026-08-25",
+     "quote": "MiniMax H3 currently leads among open weights Text to Video models with audio in the Artificial Analysis Text to Video Arena with an Elo score of 1227, followed by LTX-2.5 Fast (Elo 1062) and LTX-2.5 Pro (Elo 1058)."
+    },
+    {
+     "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
+     "tier": "B",
+     "published": "2026-08-25",
+     "quote": "MiniMax H3 currently leads among open weights Image to Video models with audio in the Artificial Analysis Image to Video Arena with an Elo score of 1185, followed by MAGI-2 Preview (Elo 1100) and LTX-2.5 Fast (Elo 1043)."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "is_china_specific": "yes",
+   "note": "3자 아레나. 텍스트-투-비디오와 이미지-투-비디오 두 부문 모두 오픈웨이트 1위가 MiniMax H3 다. 165점 차는 두 값에서 계산했다(원문에 차이 표기 없음). 텍스트에서는 2·3위가 이스라엘 Lightricks 의 LTX-2.5, 이미지에서는 2위가 중국 Sand.ai 의 MAGI-2 Preview 다. 주의: MiniMax H3 Community License 는 유럽연합·영국·대한민국·미국을 적용 지역에서 제외한다(기존 카드 f-F-outlook-033) — '오픈웨이트 1위'라는 표현이 한국에서 자유롭게 쓸 수 있다는 뜻은 아니다. 갱신일 미표기 문제는 f-H5-020 과 같다.",
+   "axis": "H5-bench",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "refuted",
+   "refute_reason": "2026-08-26 재조회에서 두 인용문 모두 숫자가 어긋났다. 현재 원문은 텍스트-투-비디오 'MiniMax H3 currently leads among open weights ... with an Elo score of 1225, followed by LTX-2.5 Fast (Elo 1061) and LTX-2.5 Pro (Elo 1060).', 이미지-투-비디오 '... an Elo score of 1186, followed by MAGI-2 Preview (Elo 1101) and LTX-2.5 Fast (Elo 1044).' 다. 카드의 1227/1062/1058 및 1185/1100/1043 은 모두 현재 원문에 없고, 파생 계산값 '165점 차'도 164점으로 바뀐다. 오픈웨이트 1위라는 최상급 주장 자체는 두 부문 모두 원문 문장으로 확인돼 반례가 없었다 — 기각 사유는 최상급이 아니라 수치 불일치다.",
+   "corrected_value": "2026-08-26 조회 기준: 텍스트-투-비디오 오픈웨이트 1위 MiniMax H3 1225, 2위 LTX-2.5 Fast 1061(차이 164점), 3위 LTX-2.5 Pro 1060. 이미지-투-비디오 오픈웨이트 1위 MiniMax H3 1186, 2위 MAGI-2 Preview 1101, 3위 LTX-2.5 Fast 1044. 참고로 '오디오 미포함' 부문의 오픈웨이트 1위 Elo 는 1303(텍스트)·1347(이미지)로 값 자체가 완전히 달라지므로 오디오 조건 명시가 필수다."
+  },
+  {
+   "id": "f-H5-023",
+   "claim": "Artificial Analysis 이미지-투-비디오 아레나(오디오 포함) 1위는 ByteDance 의 Dreamina Seedance 2.0 720p(Elo 1191)이며 상위 3위 중 2개가 중국 모델이다",
+   "category": "model",
+   "entity": "ByteDance Seed / MiniMax",
+   "model": "Dreamina Seedance 2.0 720p",
+   "value": "1. Seedance 2.0 720p 1191, 2. MiniMax H3 1185, 3. Gemini Omni Flash 1180",
+   "unit": "elo",
+   "sources": [
+    {
+     "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
+     "tier": "B",
+     "published": "2026-08-25",
+     "quote": "The top Image to Video models with audio by Elo rating are: 1. Dreamina Seedance 2.0 720p (Elo 1191), 2. MiniMax H3 (Elo 1185), 3. Gemini Omni Flash (Elo 1180), 4. grok-imagine-video-1.5 (Elo 1109), 5. HappyHorse-1.1 (Elo 1106). Rankings are based on blind user votes in the Artificial Analysis Video Arena."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "is_china_specific": "yes",
+   "note": "3자 아레나. 상위 3개의 Elo 차이는 11점이고 95% 신뢰구간이 ±7~±9 라 Range 열이 각각 '1-2', '1-3', '2-3' 으로 겹친다 — 1~3위는 통계적으로 구분되지 않는다고 읽어야 한다. 오디오 없는 부문에서는 순서가 바뀌어 Gemini Omni Flash 1365 가 1위, MiniMax H3 1347 이 2위, Seedance 2.0 1337 이 3위다. 같은 페이지의 값이므로 '오디오 포함/미포함' 조건을 반드시 함께 적어야 한다.",
+   "axis": "H5-bench",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "2026-08-26 재조회 결과 인용문이 원문과 다르다. 현재 원문은 '1. Dreamina Seedance 2.0 720p (Elo 1192), 2. MiniMax H3 (Elo 1186), 3. Gemini Omni Flash (Elo 1183), 4. grok-imagine-video-1.5 (Elo 1111), 5. HappyHorse-1.1 (Elo 1107)' 로 다섯 값이 전부 카드(1191/1185/1180/1109/1106)와 다르다. 순위 구조와 '상위 3위 중 2개가 중국 모델'은 유지되지만 인용 수치가 검증되지 않아 기각한다. 추가로 note 의 '오디오 없는 부문 ... Seedance 2.0 1337 이 3위'는 이번 조회에서 근거 문장을 찾지 못했다(원문은 Gemini Omni Flash 1365 전체 1위와 오픈웨이트 1위 1347 만 밝힌다).",
+   "corrected_value": "2026-08-26 조회 기준: 1. Dreamina Seedance 2.0 720p 1192, 2. MiniMax H3 1186, 3. Gemini Omni Flash 1183, 4. grok-imagine-video-1.5 1111, 5. HappyHorse-1.1 1107. 1~3위 간격이 9점으로 더 좁아져 note 의 '통계적으로 구분되지 않는다'는 해석은 오히려 강화된다."
+  },
+  {
+   "id": "f-I1-005",
+   "claim": "壁仞科技(Biren)는 阿里 Qwen3-235B-A22B 모델에 대해 '训练适配和优化'(훈련 적응 및 최적화) 완료를 발표했으나, 이것이 처음부터 끝까지의 사전학습인지 기존 학습 결과에 대한 하드웨어 검증·최적화인지는 원문에서 구분되지 않는다",
+   "category": "tech",
+   "entity": "Biren (壁仞科技)",
+   "model": "Qwen3-235B-A22B",
+   "aliases": [
+    "上海壁仞科技股份有限公司",
+    "BirenTech"
+   ],
+   "value": "训练适配和优化 완료 발표 (사전학습 여부 불명)",
+   "unit": "status",
+   "sources": [
+    {
+     "url": "https://www.weibo.com",
+     "tier": "C",
+     "published": "2025-05-15",
+     "quote": "近日，在高效适配Qwen3系列模型推理后，壁仞科技宣布完成旗舰版Qwen3-235B-A22B模型的训练适配和优化。由此，壁仞科技已实现Qwen3系列模型在国产GPU平台的高效全栈式训练与推理支持。"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-26",
+   "note": "百度 검색 스니펫으로 확인한 내용으로, 미보(微博) 게시물을 원문 링크로 열람하지 못해 tier를 C(재확인 불가한 재인용)로 표기함 — 원 출처는 壁仞科技 공식 발표일 가능성이 높지만 1차 URL을 찾지 못했다. Qwen3-235B-A22B는 阿里(Alibaba)가 자체 인프라로 이미 학습·공개한 모델이므로, 壁仞科技의 '训练适配和优化'는 처음부터 학습한 사전학습이 아니라 자사 GPU에서 해당 아키텍처를 재현·검증하는 성격일 가능성이 높다고 판단됨(확정 아님, note로만 남김). 壁仞科技에 대해서는 이 외에 명확한 '프론티어 모델 사전학습 완료' 사례를 찾지 못함 — coverage_gaps 참고.",
+   "axis": "I1-domestic",
+   "entity_kind": "unmapped",
+   "verify_status": "refuted",
+   "refute_reason": "[I1-source] 출처 렌즈에서 즉시 기각한다. sources[0].url이 'https://www.weibo.com' — 특정 게시물 퍼머링크가 아니라 微博 홈페이지 주소다. 이 URL로는 quote가 원문과 일치하는지, 그런 게시물이 존재하는지, published '2025-05-15'가 실재하는지 그 어느 것도 확인할 수 없다. 조사자 스스로 note에 '百度 검색 스니펫으로 확인', '원문 링크로 열람하지 못해'라고 적었는데 검색 스니펫은 출처가 아니다. 보강을 대신 시도해 壁仞科技 공식 사이트(birentech.com/news) 기업뉴스를 직접 열어 봤으나 Qwen3-235B-A22B 관련 '训练适配和优化' 발표는 확인되지 않았고, 드러난 최근 항목은 모두 추론 계열이었다('Day0适配丨壁仞科技完成MiniMax H3大模型推理验证', 'Day0适配｜壁仞科技高效支持智谱旗舰模型GLM-5.2' 등). 즉 壁仞의 공개 패턴은 추론 적응 발표가 주류며, 학습 완료 사례는 1차 채널에서도 뒷받침되지 않는다. 확인할 수 없는 근거는 근거가 아니라는 원칙을 적용한다. / [I1-scope] 출처가 검증 불가능하다. sources[0].url이 'https://www.weibo.com' — 특정 게시물이 아니라 도메인 루트이며 거기에는 인용된 문장이 존재하지 않는다. 확인할 수 없는 URL은 근거가 아니므로 원칙상 기각. 다만 별도 검색(搜狗)에서 동일 문장이 2025-05-15 163.com 및 2025-05-16 elecfans.com 스니펫('壁仞科技宣布完成旗舰版Qwen3-235B-A22B模型的训练适配和优化')에 실재된 것은 확인했다. 범위 렌즈에서 더 중요한 건: 문장 구조 자체가 '在高效适配Qwen3系列模型推理后…完成…训练适配和优化'로, 추론 적응에 이은 '학습 적응'이지 처음부터의 预训练이 아니다. Qwen3-235B-A22B는 阿里가 이미 학습해 공개한 모델이므로 이 카드는 어떤 경우에도 '국산 칩 사전학습 사례'로 집계될 수 없다. / [I1-counter] 출처 URL이 \"https://www.weibo.com\" — 개별 게시물이 아니라 웨이보 대문 주소다. 그 URL에는 인용문이 존재하지 않으며 원문 대조 자체가 불가능하다. 확인할 수 없는 근거는 근거가 아니다. 카드 note도 '百度 검색 스니펫으로 확인', '1차 URL을 찾지 못했다'고 스스로 인정하고 있어 tier C가 아니라 출처 부재에 ",
+   "corrected_value": "[I1-source] 현재 검증 가능한 범위에서는 '壁仞科技가 Qwen3-235B-A22B의 训练适配和优化를 완료했다고 발표했다'는 문장을 쓸 수 없다. 웹페이지에는 이 카드를 싣지 말고 coverage_gaps의 결론('壁仞科技가 국산 칩으로 프론티어 모델을 완전히 사전학습한 공개 사례는 확인되지 않는다')만 남길 것. 살리려면 (a) 壁仞科技 공식 微信公众号 원문 또는 (b) birentech.com 기업뉴스 상세 페이지 퍼머링크를 제시해야 한다. birentech.com/news는 Next.js JS 렌더링이라 curl로는 최신 목록만 보이고 과거 항목 페이지네이션이 안 되므로 브라우저 도구로 접근할 것. / [I1-scope] URL을 실제 기사(2025-05-15 163.com / 2025-05-16 elecfans.com '壁仞科技完成Qwen3旗舰模型适配' 또는 壁仞科技 공식 공众号 원문)로 교체하고 tier를 재산정할 것. 값 표현은 '训练适配和优化(학습 적응·최적화) 완료 — 사전학습 아님'으로 확정 서술하고, '사전학습 여부 불명' 대신 '이미 공개된 모델에 대한 학습 스택 적응'으로 못 박는 편이 원문에 더 가깝다. / [I1-counter] 현 상태로는 사용 불가. 살리려면 (1) 壁仞科技 공식 채널(공식 웨이보 게시물의 고유 URL, 官微 위챗 공식계정 글, 또는 보도자료)의 개별 URL을 제시하고, (2) claim을 '壁仞은 阿里가 이미 학습·공개한 Qwen3-235B-A22B를 자사 GPU로 이식해 训练适配和优化를 완료했다고 발표했다 — 독립적인 사전학습이 아니다'로 명시적으로 다시 쓸 것. 1차 URL을 못 찾으면 카드를 폐기하고 coverage_gaps의 '壁仞 사전학습 완료 사례 미확인' 서술만 남기는 편이 안전하다."
+  },
+  {
+   "id": "f-I1-006",
+   "claim": "美团(Meituan)은 1.6조 파라미터 MoE 모델 LongCat-2.0을 5만여 장의 국산 AI 칩 위에서 한 달여 만에 학습을 완료했다고 발표했으며, 이는 업계 최초로 국산 연산력만으로 학습을 완료한 조 단위 초대규모 파라미터 모델로 보도되었다",
+   "category": "model",
+   "entity": "Meituan",
+   "model": "LongCat-2.0",
+   "aliases": [
+    "龙猫2.0"
+   ],
+   "value": "1.6조 파라미터 MoE, 5만여 장 국산 칩, 한 달여 학습",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://news.sohu.com/a/1049724832_161795",
+     "tier": "B",
+     "published": "2026-07-13",
+     "quote": "7月6日，美团正式开源其1.6万亿参数的用MoE（混合专家模型）架构大模型LongCat-2.0，该模型在5万余张国产算力芯片上耗时月余完成，成为业内首个基于国产算力完成训练的万亿级超大规模参数的模型。"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-26",
+   "note": "南都(南方都市报) 보도, 搜狐网 전재. 팀 지침에서 요청한 5개 칩 벤더(MetaX·Cambricon·Moore Threads·Biren·Hygon) 목록에는 없는 보너스 사례이지만, '국산 칩으로 프론티어급 모델을 사전학습 완료'라는 조사 목적에 정면으로 해당해 포함함. 칩 벤더는 美团이 공식적으로 밝히지 않았다: 원문 인용 \"美团未明确训练算力的厂商身份，但其技术分享中确认使用了华为集合通信库（HCCL）来提高训练稳定性\" — 华为 HCCL 사용과 단일 카드 메모리 규모(H800의 80GB보다 작음, 昇腾910B의 64GB와 부합한다는 원문의 추정)로 볼 때 华为 昇腾(Ascend) 계열일 가능성이 높다고 기사는 추정하나, 확정 발표는 아님. 만약 昇腾으로 최종 확인되면 기존 Huawei Ascend 학습 사례 목록(openPangu·TeleChat3·GLM-Image)에 추가되어야 할 네 번째 사례가 된다.",
+   "axis": "I1-domestic",
+   "entity_raw": "Meituan (美团)",
+   "entity_zh": "美团",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "refuted",
+   "refute_reason": "[I1-source] quote 자체는 결백하다 — 원문 HTML 직접 대조 결과 '7月6日，美团正式开源…万亿级超大规模参数的模型。' 전체가 EXACT-MATCH이고 기사 첫 문단에 있다. 사실의 뼈대도 1차 출처로 교차 확인했다: huggingface.co/meituan-longcat/LongCat-2.0이 실재하고(createdAt 2026-07-05, MIT), 美团 자체 모델카드가 'a large-scale MoE language model with 1.6 trillion total parameters and ~48 billion activated per token', 'Both the full training run and the large-scale deployment are built entirely on AI ASIC superpods', 'Pretraining spans millions of accelerator-days across more than 35 trillion tokens, with no rollbacks or irrecoverable loss spikes'라고 명시한다. 그럼에도 기각하는 이유는 귀속(attribution) 오류다. claim은 '美团은 … 5만여 장의 국산 AI 칩 위에서 한 달여 만에 학습을 완료했다고 발표했으며'라고 적었지만, 美团이 발표한 것은 1.6조 파라미터와 'AI ASIC 슈퍼팟에서의 전체 학습'까지고, '5만여 장'·'한 달여'·'국산(国产)'은 南都 기자의 서술이다. 같은 기사가 스스로 '美团未明确训练算力的厂商身份'이라고 못박고 있고, 美团 모델카드와 GitHub README 어디에도 칩 수량·소요 기간·'国产'·벤더명이 없다(기술 블로그 longcat.chat/blog/longcat-2.0은 JS 렌더링이라 본문 회수 실패, 제목만 노출). 이 조사에서 가장 하중이 큰 카드에 '기업이 발표했다'는 잘못된 귀속이 붙으면 독자가 그대로 인용한다. / [I1-scope] 기사 인용문 자체는 축자 일치한다(南都 2026-07-13, '成为业内首个基于国产算力完成训练的万亿级超大规模参数的模型'까지 원문 확인). 실체도 1차 자료로 교차 확인했다: HF meituan-longcat/LongCat-2.0 모델 카드가 '1.6 trillion total parameters', '~48B activated per token', 'Both the full trainin",
+   "corrected_value": "[I1-source] claim을 두 층으로 분리할 것. [1차·검증됨] 美团은 2026년 7월 초 LongCat-2.0을 오픈소스로 공개했고(HuggingFace 등록 2026-07-05T00:07:44Z, MIT), 자사 모델카드에서 '총 1.6조 파라미터, 토큰당 약 48B 활성 MoE'이며 '전체 학습(full training run)과 대규모 배포를 모두 AI ASIC 슈퍼팟 위에서 수행'했고 '35조 토큰 이상을 사전학습, 롤백이나 복구 불가능한 loss spike 없음'이라고 밝혔다. [2차·기자 서술] '5만여 장', '한 달여', '국산 칩', '업계 최초'는 南方都市报(2026-07-13) 기자의 서술이지 美团 발표가 아니다. 또한 sources에 1차 출처 https://huggingface.co/meituan-longcat/LongCat-2.0 (tier A, 2026-07-05)를 반드시 추가할 것 — 넣으면 이 카드의 핵심은 A급으로 올라간다. 참고로 '5만여 장 × 한 달여'는 美团의 'millions of accelerator-days'(50,000×30~35일 ≒ 150~175만 accelerator-day)와 수치상 모순되지 않으니 기자 수치를 부정하라는 게 아니라 출처를 바꿔 달지 말라는 뜻이다. / [I1-scope] claim을 다음으로 교정: '美团은 2026년 7월 6일 총 1.6조 파라미터(토큰당 활성 약 480억) MoE 모델 LongCat-2.0을 공개하면서 전체 학습과 대규모 배포를 모두 AI ASIC 슈퍼팟 위에서 수행했고 사전학습에 35조 토큰 이상·수백만 accelerator-day를 썼다고 밝혔다. 학습에 쓰인 칩의 제조사·수량·기간은 美团이 공개하지 않았으며, 5만여 장의 국산 칩으로 한 달여 만에 완료했고 국산 연산력만으로 학"
+  }
+ ]
+}

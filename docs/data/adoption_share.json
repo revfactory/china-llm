@@ -1,0 +1,68 @@
+{
+ "chart_id": "ch-adoption-share",
+ "title": "플랫폼별 목록에서 중국 모델이 차지한 자리",
+ "source": "각 플랫폼 API·문서 직접 조회, 2026-08-25 (OpenCompass 26년 07월 榜은 2026-08-24 스냅샷)",
+ "as_of": "2026-08-25",
+ "fact_ids": [
+  "f-F-outlook-002",
+  "f-F-outlook-007",
+  "f-F-outlook-023",
+  "f-G1-003",
+  "f-F-outlook-022"
+ ],
+ "rows": [
+  {
+   "platform": "허깅페이스 좋아요 상위 20 (최근 30일)",
+   "cn_count": 17,
+   "total": 20,
+   "as_of": "2026-08-25",
+   "fact_id": "f-F-outlook-007",
+   "salvageable": false,
+   "note": "파생·양자화 저장소를 중국 모델 쪽으로 셌다."
+  },
+  {
+   "platform": "허깅페이스 다운로드 상위 30 (text-generation)",
+   "cn_count": 14,
+   "total": 30,
+   "as_of": "2026-08-25",
+   "fact_id": "f-F-outlook-002",
+   "salvageable": false,
+   "note": "14개 전부 Qwen 계열이며 공식 저장소 외에 unsloth GGUF 같은 파생본을 포함한다."
+  },
+  {
+   "platform": "OpenCompass 26년 07월 상위 15",
+   "cn_count": 9,
+   "total": 15,
+   "as_of": "2026-08-24",
+   "fact_id": "f-G1-003",
+   "salvageable": false,
+   "note": "중국 안방 리더보드이지만 1위는 Claude Opus 5다."
+  },
+  {
+   "platform": "Ollama 인기 상위 20",
+   "cn_count": 11,
+   "total": 20,
+   "as_of": "2026-08-25",
+   "fact_id": "f-F-outlook-023",
+   "salvageable": false,
+   "note": "1위는 gemma4(2,330만 회)이고 그다음이 qwen3.6(610만 회)이다."
+  },
+  {
+   "platform": "OpenRouter 카탈로그",
+   "cn_count": 125,
+   "total": 419,
+   "as_of": "2026-08-25",
+   "fact_id": "f-F-outlook-022",
+   "salvageable": true,
+   "note": "원래 카드의 126건은 재현되지 않아 정정값 125건을 쓴다. 개발사 계정 기준 집계다."
+  }
+ ],
+ "caption": "가로축은 각 목록에서 중국 모델이 차지한 비율이다. 목록마다 모집단과 집계 규칙이 달라 비율끼리 직접 비교하면 안 된다. OpenRouter 행은 기각된 카드의 정정값(125/419)을 썼다.",
+ "excluded": [
+  {
+   "platform": "Cloudflare Workers AI 카탈로그",
+   "fact_id": "f-F-outlook-018",
+   "reason": "집계 구성을 확인하지 못해 제외했다. 센 13개에 중국 랩이 만들지 않은 모델이 섞여 있고, 반대로 Qwen 계열 하나가 이름 패턴에 걸리지 않아 빠져 총계만 우연히 일치한다."
+  }
+ ]
+}

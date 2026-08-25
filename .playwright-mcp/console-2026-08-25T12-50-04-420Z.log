@@ -1,0 +1,9 @@
+[    1665ms] [LOG] wxfxTit 粤港澳大湾区首个“国芯训国模”昇腾万卡智算集群上线 @ http://www.xinhuanet.com/liangzi/20260714/0ff87269b209498d897b943fab15558f/c.html:75
+[    1665ms] [LOG] {title: 粤港澳大湾区首个“国芯训国模”昇腾万卡智算集群上线, desc: 新华网，让新闻离你更近！, link: http://www.xinhuanet.com/liangzi/20260714/0ff87269b209498d897b943fab15558f/c.html, imgUrl: https://lib.news.cn/common/sharelogo.jpg} @ http://lib.news.cn/common/share.js:4
+[    1693ms] [LOG] detailSetFontSizePc @ http://www.news.cn/global/detail/xhCommonFun.js:144
+[    1693ms] [LOG] detailSetFontColorPc @ http://www.news.cn/global/detail/xhCommonFun.js:148
+[    1929ms] [LOG] {code: 200, description: 操作成功, content: Object} @ http://lib.news.cn/common/share.js:17
+[    2039ms] [LOG] OK @ http://www.news.cn/2021homepro/scripts/smallTop.js:144
+[    2227ms] [LOG] 原始数据: [Object, Object, Object, Object, Object, Object] @ http://www.news.cn/2021detail/js/booklist.js:372
+[    2229ms] [LOG] 书籍数据获取成功: [Object, Object, Object, Object, Object, Object] @ http://www.news.cn/2021detail/js/booklist.js:394
+[    3676ms] [ERROR] Failed to load resource: net::ERR_CERT_DATE_INVALID @ https://qrapi.news.cn/code/getQRCode:0

@@ -1,0 +1,1100 @@
+{
+ "axis": "D-factors",
+ "cards": [
+  {
+   "id": "f-D-factors-079",
+   "claim": "2026-02-28 기준 중국에서 등록을 마친 생성형 AI 서비스는 796건, 애플리케이션·기능은 481건이다",
+   "category": "factor",
+   "entity": "Cyberspace Administration of China",
+   "value": "796 services / 481 applications",
+   "sources": [
+    {
+     "url": "https://www.pertamapartners.com/insights/china-ai-regulations",
+     "tier": "C",
+     "published": "2026",
+     "quote": "As of 28 February 2026, 796 generative AI services and 481 applications or functions have completed registration."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "로펌 인사이트 페이지로 등급 C. 2025-03-31 기준 346건은 국무원 신문판공실(A/B) 자료로 확인되므로 증가 추세 자체는 신뢰할 수 있으나 796건은 CAC 원 공고로 재확인 필요."
+  },
+  {
+   "id": "f-D-factors-015",
+   "claim": "Epoch AI 집계에서 중국의 오픈 모델 수는 2022년 32개에서 2025년 337개로 열 배 이상 늘었다",
+   "category": "factor",
+   "entity": "China open-weight labs",
+   "value": "32 (2022) → 337 (2025)",
+   "sources": [
+    {
+     "url": "https://www.uscc.gov/sites/default/files/2026-03/Two_Loops--How_Chinas_Open_AI_Strategy_Reinforces_Its_Industrial_Dominance.pdf",
+     "tier": "B",
+     "published": "2026-03-23",
+     "quote": "Between 2022—the year ChatGPT was released—and 2025, the number of Chinese open models expanded more than tenfold, from 32 to 337, according to data compiled by nonprofit Epoch AI"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "USCC 가 Epoch AI 데이터를 인용한 값. Epoch 원본 데이터셋에서 국가별 오픈웨이트 분해값을 직접 확인하지 못했다."
+  },
+  {
+   "id": "f-D-factors-016",
+   "claim": "같은 기간 미국의 오픈 모델은 213개에서 622개로 세 배 미만 늘어 증가율이 중국보다 낮았다",
+   "category": "factor",
+   "entity": "US open-weight labs",
+   "value": "213 (2022) → 622 (2025)",
+   "sources": [
+    {
+     "url": "https://www.uscc.gov/sites/default/files/2026-03/Two_Loops--How_Chinas_Open_AI_Strategy_Reinforces_Its_Industrial_Dominance.pdf",
+     "tier": "B",
+     "published": "2026-03-23",
+     "quote": "The United States started from a much higher base, but its open models increased less than threefold in the same period, from 213 to 622."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "절대 수는 여전히 미국이 많다. '중국이 오픈 모델을 더 많이 낸다'는 표현은 이 수치로는 성립하지 않는다."
+  },
+  {
+   "id": "f-D-factors-017",
+   "claim": "중국 국무원 신문판공실은 2025년 7월 브리핑에서 중국의 오픈 공개 모델 수를 1,509개로 발표했다",
+   "category": "factor",
+   "entity": "State Council Information Office",
+   "value": "1,509",
+   "sources": [
+    {
+     "url": "https://www.uscc.gov/sites/default/files/2026-03/Two_Loops--How_Chinas_Open_AI_Strategy_Reinforces_Its_Industrial_Dominance.pdf",
+     "tier": "B",
+     "published": "2026-03-23",
+     "quote": "in a July 2025 briefing, China's State Council Information Office claimed China had overtaken the United States in total number of open releases, at 1,509."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "중국 정부 발표치로 Epoch AI 집계(337개)와 자릿수가 다르다. 집계 기준이 공개되지 않아 두 수치를 나란히 쓰면 안 된다."
+  },
+  {
+   "id": "f-D-factors-028",
+   "claim": "DeepSeek 은 2026-05-22 에 V4-Pro 가격을 75% 인하했다",
+   "category": "factor",
+   "entity": "DeepSeek",
+   "value": "-75% (2026-05-22)",
+   "sources": [
+    {
+     "url": "https://www.caixinglobal.com/2026-05-28/xiaomi-slashes-ai-model-api-prices-by-99-to-match-deepseek-102448357.html",
+     "tier": "B",
+     "published": "2026-05-28",
+     "quote": "Xiaomi matched competitor rates after DeepSeek had already cut its V4-Pro model price by 75% on May 22, 2026."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "보도 기준. DeepSeek 공식 공지 원문은 이번 세션에서 찾지 못했다."
+  },
+  {
+   "id": "f-D-factors-029",
+   "claim": "샤오미는 2026-05-27 에 MiMo-V2.5 계열 API 가격을 최대 99% 인하했다",
+   "category": "factor",
+   "entity": "Xiaomi",
+   "model": "MiMo-V2.5",
+   "value": "-99% (2026-05-27)",
+   "sources": [
+    {
+     "url": "https://www.caixinglobal.com/2026-05-28/xiaomi-slashes-ai-model-api-prices-by-99-to-match-deepseek-102448357.html",
+     "tier": "B",
+     "published": "2026-05-28",
+     "quote": "steep API price cuts for its latest MiMo-V2.5 AI models, slashing original rates by up to 99%"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "보도 기준. 대상은 MiMo-V2.5-Pro 와 MiMo-V2.5. 영구 인하 여부는 이 기사에 명시되지 않았다."
+  },
+  {
+   "id": "f-D-factors-030",
+   "claim": "DeepSeek 은 2026-06-30 보도 시점에 피크 시간대 요금을 두 배로 올리는 할증제를 도입했다",
+   "category": "factor",
+   "entity": "DeepSeek",
+   "value": "V4 Pro peak 12 yuan/M output vs 6 yuan off-peak",
+   "sources": [
+    {
+     "url": "https://www.scmp.com/tech/big-tech/article/3358868/after-triggering-price-war-deepseek-reverses-course-surcharge-peak-hour-api-use",
+     "tier": "B",
+     "published": "2026-06-30",
+     "quote": "DeepSeek attributed the increase to the need for \"better distribution of resources and [to] enhance service stability.\""
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "가격 경쟁 서사의 반증 카드. 다만 SCMP 가 적은 위안화 단가(피크 12위안/100만 출력 토큰)와 공식 달러 요금표(피크 3.96달러)는 환산이 맞지 않는다. 국내 요금과 국제 요금이 다르거나 6-8월 사이 조정된 것으로 보이며 이번 세션에서 확정하지 못했다."
+  },
+  {
+   "id": "f-D-factors-031",
+   "claim": "DeepSeek-V2 는 2024-05-06 출시 시 100만 토큰당 입력 1위안·출력 2위안을 매겨 중국 가격 경쟁의 방아쇠가 되었다",
+   "category": "factor",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V2",
+   "value": "RMB 1/M input, RMB 2/M output",
+   "sources": [
+    {
+     "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+     "tier": "B",
+     "published": "2024-05-30",
+     "quote": "RMB 1 per million tokens for computation and RMB 2 per million tokens for inference"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "보도 기준. 당시 바이두 원신 4.0-8K 는 100만 토큰당 120위안이었다고 같은 기사가 적었다 — 약 60~120배 차이."
+  },
+  {
+   "id": "f-D-factors-032",
+   "claim": "즈푸 GLM-3-Turbo 는 2024-05-11 에 100만 토큰당 5위안에서 1위안으로 내렸다",
+   "category": "factor",
+   "entity": "Zhipu / Z.ai",
+   "model": "GLM-3-Turbo",
+   "value": "RMB 5 → RMB 1 per M tokens",
+   "sources": [
+    {
+     "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+     "tier": "B",
+     "published": "2024-05-30",
+     "quote": "Zhipu AI also reduced its price for the GLM-3-Turbo model on May 11, from RMB 5 (USD 0.69) per million tokens to just RMB 1 (USD 0.14) per million tokens."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "보도 기준."
+  },
+  {
+   "id": "f-D-factors-033",
+   "claim": "바이트댄스 두바오는 2024-05-15 에 100만 토큰당 0.8위안으로 가격을 책정했다",
+   "category": "factor",
+   "entity": "ByteDance",
+   "model": "Doubao",
+   "value": "RMB 0.8 per M tokens",
+   "sources": [
+    {
+     "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+     "tier": "B",
+     "published": "2024-05-30",
+     "quote": "RMB 0.8 (USD 0.11) per million tokens on May 15"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "보도 기준. 입력·출력 구분이 기사에 없다."
+  },
+  {
+   "id": "f-D-factors-034",
+   "claim": "알리바바 Qwen-Long 은 2024-05-21 에 100만 토큰당 20위안에서 0.5위안으로 97% 인하되었다",
+   "category": "factor",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen-Long",
+   "value": "RMB 20 → RMB 0.5 per M tokens (-97%)",
+   "sources": [
+    {
+     "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+     "tier": "B",
+     "published": "2024-05-30",
+     "quote": "RMB 20 (USD 2.7) to just RMB 0.5 (USD 0.06) per million tokens"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "보도 기준. 같은 기사에서 바이두는 4시간 만에 Ernie Speed·Ernie Lite 를 무료로 전환했다고 적었다."
+  },
+  {
+   "id": "f-D-factors-035",
+   "claim": "2026년 1월 기준 Kimi K2.5 와 GPT-5.2 는 Artificial Analysis 지능 지수가 47 로 같지만 블렌디드 단가는 각각 1.2달러와 4.81달러였다",
+   "category": "factor",
+   "entity": "Moonshot AI / OpenAI",
+   "value": "$1.2/M vs $4.81/M at index 47",
+   "sources": [
+    {
+     "url": "https://www.uscc.gov/sites/default/files/2026-03/Two_Loops--How_Chinas_Open_AI_Strategy_Reinforces_Its_Industrial_Dominance.pdf",
+     "tier": "B",
+     "published": "2026-03-23",
+     "quote": "Kimi K2.5 costs four times less than OpenAI's GPT5.2 as of January 2026. Both have an Intelligence Index of 47"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "블렌디드 단가는 출력·입력을 3:1 로 섞은 값이라고 원문 각주에 있다. 2026-02-01 이전 출시 모델만 대상."
+  },
+  {
+   "id": "f-D-factors-036",
+   "claim": "2022-10-07 미국 수출 통제는 연산 성능과 상호연결 대역폭 두 기준을 동시에 넘는 칩의 중국 수출을 막았다",
+   "category": "factor",
+   "entity": "US BIS",
+   "value": "600 GB/s interconnect threshold",
+   "sources": [
+    {
+     "url": "https://epoch.ai/gradient-updates/us-export-controls-china-ai",
+     "tier": "B",
+     "published": "2024-12-06",
+     "quote": "It had to have a high enough arithmetic performance (the bar was set just below the A100) and it had to have a high enough network bandwidth (the threshold set by the BIS was 600 GB/s)."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "두 기준 병렬 구조가 H800 같은 '대역폭만 깎은 파생품'을 낳았다. BIS 원문 규정과 직접 대조는 하지 못했다."
+  },
+  {
+   "id": "f-D-factors-046",
+   "claim": "SemiAnalysis 는 DeepSeek 의 총 서버 자본지출을 약 16억 달러, 보유 GPU 를 약 5만 장 호퍼급으로 추정했다",
+   "category": "factor",
+   "entity": "SemiAnalysis",
+   "value": "~$1.6B server CapEx, ~50,000 Hopper GPUs",
+   "sources": [
+    {
+     "url": "https://newsletter.semianalysis.com/p/deepseek-debates",
+     "tier": "B",
+     "published": "2025-01-31",
+     "quote": "Our analysis shows that the total server CapEx for DeepSeek is ~$1.6B, with a considerable cost of $944M associated with operating such clusters."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "업계 리서치 추정치이며 DeepSeek 이 확인해 준 값이 아니다. 같은 글은 모회사 하이플라이어가 2021년 수출 규제 이전에 A100 1만 장을 샀다고 적었다."
+  },
+  {
+   "id": "f-D-factors-047",
+   "claim": "Epoch AI 는 2023년 수출 통제가 학습 가격 대비 성능에서 미국에 약 4년 우위를 주었지만 서빙에서는 사실상 우위가 없다고 분석했다",
+   "category": "factor",
+   "entity": "Epoch AI",
+   "value": "~4-year training lead, no inference lead",
+   "sources": [
+    {
+     "url": "https://epoch.ai/gradient-updates/us-export-controls-china-ai",
+     "tier": "B",
+     "published": "2024-12-06",
+     "quote": "current export controls on China give the US a hardware lead of around 4 years when it comes to training frontier models, but the US has essentially no lead when it comes to serving those models to users."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "2024-12 시점 분석이라 이후 H20 규제 변화와 국산 칩 진전은 반영되어 있지 않다. 저자는 제약이 혁신을 낳았는지는 다루지 않았다."
+  },
+  {
+   "id": "f-D-factors-048",
+   "claim": "미국 정부는 2025-04-09 에 H20 의 중국 수출에 허가를 요구했고 2025-04-14 에 무기한 적용을 통보했다",
+   "category": "factor",
+   "entity": "US BIS / NVIDIA",
+   "value": "2025-04-09 license requirement; 2025-04-14 indefinite",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2025/04/15/nvidia-says-it-will-record-5point5-billion-quarterly-charge-tied-to-h20-processors-exported-to-china.html",
+     "tier": "B",
+     "published": "2025-04-15",
+     "quote": "On April 14, 2025, the USG informed Nvidia that the license requirement will be in effect for the indefinite future."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "1차 근거인 NVIDIA 8-K(SEC EDGAR)는 이번 세션에서 403 으로 열리지 않았다. 검증 단계에서 SEC 원문 재시도 필요."
+  },
+  {
+   "id": "f-D-factors-049",
+   "claim": "NVIDIA 는 H20 관련 재고·구매 약정으로 약 55억 달러의 분기 비용을 계상한다고 밝혔다",
+   "category": "factor",
+   "entity": "NVIDIA",
+   "value": "$5.5B charge",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2025/04/15/nvidia-says-it-will-record-5point5-billion-quarterly-charge-tied-to-h20-processors-exported-to-china.html",
+     "tier": "B",
+     "published": "2025-04-15",
+     "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "규제의 시장 규모를 보여 주는 수치. SEC 8-K 원문 대조 필요."
+  },
+  {
+   "id": "f-D-factors-050",
+   "claim": "중국 국가인터넷정보판공실은 2025년 9월 자국 대형 기술기업에 NVIDIA RTX Pro 6000D 테스트 중단과 주문 취소를 지시했다",
+   "category": "factor",
+   "entity": "Cyberspace Administration of China",
+   "value": "2025-09",
+   "sources": [
+    {
+     "url": "https://www.fdd.org/analysis/2025/09/18/chinese-regulators-announce-ban-on-buying-nvidia-chips-showcasing-confidence-in-domestic-alternatives/",
+     "tier": "B",
+     "published": "2025-09-18",
+     "quote": "The Cyberspace Administration of China told companies this week to stop testing the chip and cancel existing orders."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "규제 압력이 미국 쪽에서만 온 것이 아니라 중국 정부가 스스로 국산 칩 전환을 밀어붙인 사례. FT 보도를 인용한 2차 자료이며 CAC 공식 문서는 공개되지 않았다."
+  },
+  {
+   "id": "f-D-factors-051",
+   "claim": "화웨이 CloudMatrix 384 는 Ascend 910C 384개를 묶어 BF16 기준 약 300 PFLOPS 를 낸다고 분석되었다",
+   "category": "factor",
+   "entity": "Huawei",
+   "model": "CloudMatrix 384",
+   "value": "384 Ascend 910C, ~300 PFLOPS BF16",
+   "sources": [
+    {
+     "url": "https://newsletter.semianalysis.com/p/huawei-ai-cloudmatrix-384-chinas-answer-to-nvidia-gb200-nvl72",
+     "tier": "B",
+     "published": "2025-04-16",
+     "quote": "A full CloudMatrix system can deliver 300 PFLOPs of dense BF16 compute, almost double that of the GB200 NVL72"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "같은 분석은 칩당 효율은 낮고 전력 소모가 훨씬 크다는 점을 함께 지적한다. 'GB200 을 이겼다'는 요약은 시스템 총량만 본 것이다."
+  },
+  {
+   "id": "f-D-factors-052",
+   "claim": "캄브리콘의 2026년 상반기 매출은 전년 동기 대비 108% 늘어 60억 위안이 되었다",
+   "category": "factor",
+   "entity": "Cambricon",
+   "value": "CNY 6.0B, +108% YoY (2026 H1)",
+   "sources": [
+    {
+     "url": "https://www.scmp.com/tech/big-tech/article/3363351/cambricon-posts-108-surge-first-half-revenue-amid-chinas-massive-ai-chip-drive",
+     "tier": "B",
+     "published": "2026-08",
+     "quote": "Cambricon posts 108% surge in first-half revenue amid China's massive AI chip drive"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "국산 칩 수요가 실제 매출로 나타난 지표. 다만 개별 기업 실적이며 학습용 칩과 추론용 칩 구성은 구분되지 않았다."
+  },
+  {
+   "id": "f-D-factors-056",
+   "claim": "Z.ai 는 2026-01-15 에 GLM-Image 를 화웨이 Ascend Atlas 800T A2 서버만으로 학습했다고 발표했다",
+   "category": "factor",
+   "entity": "Zhipu / Z.ai",
+   "model": "GLM-Image",
+   "value": "trained on Ascend Atlas 800T A2",
+   "sources": [
+    {
+     "url": "https://www.theregister.com/2026/01/15/zhipu_glm_image_huawei_hardware/",
+     "tier": "B",
+     "published": "2026-01-15",
+     "quote": "trained a new model entirely using Huawei hardware"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "이미지 모델이며 대형 언어 모델이 아니다. 기사 자체가 서버 대수와 소요 시간을 공개하지 않아 경쟁력 판단이 불가하다고 지적한다."
+  },
+  {
+   "id": "f-D-factors-057",
+   "claim": "NeurIPS 2024 발표 연구자 4,622명 중 38%가 중국에서 학부를 마쳤다",
+   "category": "factor",
+   "entity": "MacroPolo",
+   "value": "38%",
+   "sources": [
+    {
+     "url": "https://archivemacropolo.org/interactive/digital-projects/the-global-ai-talent-tracker",
+     "tier": "B",
+     "published": "2025",
+     "quote": "of the 4,622 researchers who published at NeurIPS 2024, 38% received their undergraduate education in China"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "Global AI Talent Tracker 3.0. 2017년 27%, 5년 전 29%에서 오른 값이다."
+  },
+  {
+   "id": "f-D-factors-058",
+   "claim": "중국에서 교육받은 최상위 AI 연구자 중 중국에서 일하는 비율은 11%로 2019년 16%보다 낮아졌다",
+   "category": "factor",
+   "entity": "MacroPolo",
+   "value": "11% (down from 16% in 2019)",
+   "sources": [
+    {
+     "url": "https://archivemacropolo.org/interactive/digital-projects/the-global-ai-talent-tracker",
+     "tier": "B",
+     "published": "2025",
+     "quote": "Only 11% of top China-educated AI researchers remain working in China — down from 16% in 2019."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "'중국이 인재를 확보해서 빨라졌다'는 서사의 반증. 같은 자료는 중국 교육 연구자의 72%가 미국 기관에서 일한다고 적었다."
+  },
+  {
+   "id": "f-D-factors-059",
+   "claim": "량원펑은 DeepSeek-V2 개발팀에 해외 귀국자가 없고 전원 국내 인력이라고 말했다",
+   "category": "factor",
+   "entity": "DeepSeek",
+   "value": "no overseas returnees on V2 team",
+   "sources": [
+    {
+     "url": "https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas",
+     "tier": "B",
+     "published": "2024-07",
+     "quote": "The team behind the V2 model doesn't include anyone returning to China from overseas — they are all local."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "36Kr 暗涌 인터뷰(2024-07)의 영역본. 원문 중국어 기사 대조는 하지 못했다. 창업자 자기 서술이라 인사 기록으로 검증된 값은 아니다."
+  },
+  {
+   "id": "f-D-factors-063",
+   "claim": "2025년 미국은 주목할 만한 모델 59개, 중국은 35개를 냈다",
+   "category": "factor",
+   "entity": "Stanford HAI AI Index",
+   "value": "US 59 / China 35 (2025)",
+   "sources": [
+    {
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development",
+     "tier": "B",
+     "published": "2026",
+     "quote": "The U.S. produced 59 notable models in 2025 to China's 35."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "'중국이 모델을 더 많이 낸다'는 인상과 반대되는 수치. notable model 정의는 AI Index 기준을 따른다."
+  },
+  {
+   "id": "f-D-factors-064",
+   "claim": "중국이 최다 피인용 AI 논문 100편에서 차지한 수는 2021년 33편에서 2024년 41편으로 늘었다",
+   "category": "factor",
+   "entity": "Stanford HAI AI Index",
+   "value": "33 (2021) → 41 (2024)",
+   "sources": [
+    {
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/research-and-development",
+     "tier": "B",
+     "published": "2026",
+     "quote": "China's share of the top 100 most-cited AI papers grew from 33 in 2021 to 41 in 2024."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": ""
+  },
+  {
+   "id": "f-D-factors-076",
+   "claim": "선전은 2024년 12월 기준 연 5억 위안 규모의 컴퓨팅 바우처 프로그램을 운영하며 최대 50~60%를 보조한다",
+   "category": "factor",
+   "entity": "Shenzhen municipal government",
+   "value": "CNY 500M/year, up to 50%/60% subsidy",
+   "sources": [
+    {
+     "url": "https://www.scmp.com/economy/china-economy/article/3292478/chinese-cities-offer-subsidies-boost-access-computing-power-needed-ai",
+     "tier": "B",
+     "published": "2024-12-27",
+     "quote": "500 million yuan (US$68.49 million) annual voucher programme"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "기업·대학·연구기관 50%, 스타트업 60% 보조. 선전 시 공식 고시 원문은 확인하지 못했다."
+  },
+  {
+   "id": "f-D-factors-077",
+   "claim": "간쑤·구이저우·네이멍구는 AI 학습·추론용 클라우드 사업자의 전기요금을 최대 50%까지 깎아 주었다",
+   "category": "factor",
+   "entity": "Chinese provincial governments",
+   "value": "up to 50% power bill cut",
+   "sources": [
+    {
+     "url": "https://www.uscc.gov/sites/default/files/2026-03/Two_Loops--How_Chinas_Open_AI_Strategy_Reinforces_Its_Industrial_Dominance.pdf",
+     "tier": "B",
+     "published": "2026-03-23",
+     "quote": "For AI training and inference, Gansu, Guizhou, and Inner Mongolia have offered to slash cloud providers' power bills by as much as 50 percent."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "같은 보고서 각주가 해당 지역 데이터센터 가동률은 20~30%에 그쳤다고 지적한다. 보조금이 곧 활용으로 이어지지 않았다는 반증."
+  },
+  {
+   "id": "f-D-factors-078",
+   "claim": "중국 국가발전개혁위원회 등 6개 부처는 2024-12-28 에 데이터 라벨링 산업 육성 실시의견을 공동 발표했다",
+   "category": "factor",
+   "entity": "NDRC and five other ministries",
+   "value": "2024-12-28",
+   "sources": [
+    {
+     "url": "https://cset.georgetown.edu/publication/china-ndrc-data-labeling-opinions/",
+     "tier": "B",
+     "published": "2024-12-28",
+     "quote": "Implementation Opinions of the National Development and Reform Commission and Other Ministries on Promoting the High-Quality Development of the Data Labeling Industry"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "CSET 번역본. 데이터 라벨링을 국가 산업 정책 대상으로 삼은 문서이며 데이터 갈래와 정책 갈래를 잇는다."
+  },
+  {
+   "id": "f-D-factors-080",
+   "claim": "2025-03-31 기준 중국에서 등록을 마친 생성형 AI 서비스는 346건이었다",
+   "category": "factor",
+   "entity": "Cyberspace Administration of China",
+   "value": "346",
+   "sources": [
+    {
+     "url": "http://english.scio.gov.cn/pressroom/2025-04/09/content_117814020.html",
+     "tier": "B",
+     "published": "2025-04-09",
+     "quote": "346 generative AI services filed with Cyberspace Administration of China"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "국무원 신문판공실 영문 사이트. 서비스를 내려면 등록을 마쳐야 하는 구조라 규제가 진입 장벽이자 동시에 정식 유통 경로로 작동한다."
+  },
+  {
+   "id": "f-D-factors-081",
+   "claim": "즈푸와 미니맥스는 2026년 1월 8~9일 홍콩 증시에 상장해 합쳐 약 11억 달러를 조달했다",
+   "category": "factor",
+   "entity": "Zhipu / MiniMax",
+   "value": "~$1.1B combined",
+   "sources": [
+    {
+     "url": "https://restofworld.org/2026/zhipu-ai-minimax-ipo/",
+     "tier": "B",
+     "published": "2026-01",
+     "quote": "The two companies are set to raise a combined $1.1 billion, with Zhipu seeking $560 million and MiniMax up to $539 million."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "조달 예정액 기준. 실제 조달액과 상장 후 시가총액은 별개이며 이후 크게 변동했다."
+  },
+  {
+   "id": "f-D-factors-082",
+   "claim": "Stanford AI Index 2026 은 미국의 민간 AI 투자가 중국의 23배라고 집계했다",
+   "category": "factor",
+   "entity": "Stanford HAI AI Index",
+   "value": "23x",
+   "sources": [
+    {
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+     "tier": "B",
+     "published": "2026",
+     "quote": "The United States continues to lead in global private AI investment, committing 23 times more than China."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "'중국이 돈을 쏟아부어 따라잡았다'는 서술의 반증. 절대 금액(2,859억 달러 대 124억 달러)은 2차 보도에서만 확인해 이 카드에는 넣지 않았다."
+  },
+  {
+   "id": "f-D-factors-083",
+   "claim": "2026년 3월 기준 최상위 미국 모델과 최상위 중국 모델의 성능 차이는 2.7%다",
+   "category": "factor",
+   "entity": "Stanford HAI AI Index",
+   "value": "2.7%",
+   "sources": [
+    {
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
+     "tier": "B",
+     "published": "2026",
+     "quote": "the top U.S. model leads by 2.7%, with a gap that fluctuated over the past year while remaining in the single digits."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "측정 시점 2026-03. 같은 보고서는 2025년 2월 DeepSeek-R1 이 잠시 미국 최상위 모델과 동률이었다고 적었다."
+  },
+  {
+   "id": "f-D-factors-084",
+   "claim": "폐쇄형 최상위 모델과 오픈웨이트 최상위 모델의 격차는 2024년 8월 0.5%에서 3.3%로 벌어졌다",
+   "category": "factor",
+   "entity": "Stanford HAI AI Index",
+   "value": "0.5% (2024-08) → 3.3%",
+   "sources": [
+    {
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
+     "tier": "B",
+     "published": "2026",
+     "quote": "the top closed model leads the top open model by 3.3%, up from 0.5% in August 2024."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "'오픈웨이트가 프론티어를 따라잡았다'는 서술의 반증. 좁혀지던 격차가 다시 벌어졌다."
+  },
+  {
+   "id": "f-D-factors-085",
+   "claim": "미국 CAISI 평가에서 DeepSeek V4 Pro 는 선두 미국 모델보다 약 8개월 뒤처진 것으로 나타났다",
+   "category": "factor",
+   "entity": "CAISI / CSIS",
+   "value": "~8 months behind",
+   "sources": [
+    {
+     "url": "https://www.csis.org/analysis/what-know-about-chinese-ai-models",
+     "tier": "B",
+     "published": "2026-07-02",
+     "quote": "eight months behind the leading U.S. models"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "미국 정부 산하 기관 평가를 CSIS 가 인용한 값. 평가 벤치마크 구성은 이 페이지에 상세히 나오지 않았다."
+  },
+  {
+   "id": "f-D-factors-086",
+   "claim": "2026년 6월 Vercel 플랫폼에서 오픈웨이트 모델이 AI 요청의 약 3분의 1을 처리했다",
+   "category": "factor",
+   "entity": "Vercel",
+   "value": "~1/3 of AI requests (2026-06)",
+   "sources": [
+    {
+     "url": "https://techcrunch.com/2026/07/14/the-real-ai-race-may-no-longer-be-at-the-frontier-open-models-hugging-face/",
+     "tier": "B",
+     "published": "2026-07-14",
+     "quote": "open models handled nearly a third of AI requests on the platform in June"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "한 플랫폼 표본이며 중국 모델만의 비중은 아니다. '오픈웨이트=중국'으로 읽히지 않게 주의."
+  },
+  {
+   "id": "f-D-factors-019",
+   "claim": "DeepSeek 은 자사 디스크 캐싱을 '전 세계 LLM 제공사 가운데 처음'이라고 주장했다",
+   "category": "factor",
+   "entity": "DeepSeek",
+   "value": "self-claimed first",
+   "sources": [
+    {
+     "url": "https://api-docs.deepseek.com/news/news0802/",
+     "tier": "A",
+     "published": "2024-08-02",
+     "quote": "DeepSeek appears to be the first large language model provider globally to implement extensive disk caching in API services."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "개발사 자체 주장이다. 프롬프트 캐싱 자체는 서구 제공사도 같은 시기에 내놓았으므로 '최초'는 디스크 캐싱이라는 한정 아래에서만 성립한다. 반례 확인용으로 f-D-factors-021 참조."
+  },
+  {
+   "id": "f-D-factors-021",
+   "claim": "Anthropic 도 프롬프트 캐싱에서 캐시 읽기 단가를 기본 입력 단가의 10%로 매긴다",
+   "category": "factor",
+   "entity": "Anthropic",
+   "value": "cache read = 10% of base input price",
+   "sources": [
+    {
+     "url": "https://claude.com/blog/prompt-caching",
+     "tier": "A",
+     "published": "2025-08-14",
+     "quote": "costs by up to 90% and latency by up to 85% for long prompts"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "'캐시 과금이 중국 고유 혁신'이라는 서술을 막기 위한 비교 카드. 다만 이 페이지에 표시된 날짜(2025-08-14)가 최초 베타 발표일인지 갱신일인지 이번 세션에서 확정하지 못했다."
+  },
+  {
+   "id": "f-D-factors-062",
+   "claim": "GLM-5 기술 리포트의 저자는 185명이다",
+   "category": "factor",
+   "entity": "Zhipu / Z.ai",
+   "value": "185 authors",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2602.15763",
+     "tier": "A",
+     "published": "2026-02-17",
+     "quote": "GLM-5-Team"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "arXiv 저자 목록 기준. 저자 수가 곧 연구 인력 규모는 아니므로 조직 규모의 하한 지표로만 쓴다."
+  },
+  {
+   "id": "f-D-factors-001",
+   "claim": "DeepSeek-R1 은 2025-01-20 에 MIT 라이선스로 가중치가 공개되었다",
+   "category": "factor",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-R1",
+   "value": "2025-01-20 / MIT",
+   "sources": [
+    {
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+     "tier": "A",
+     "published": "2025-01-20",
+     "quote": "license: mit"
+    },
+    {
+     "url": "https://www.uscc.gov/sites/default/files/2026-03/Two_Loops--How_Chinas_Open_AI_Strategy_Reinforces_Its_Industrial_Dominance.pdf",
+     "tier": "B",
+     "published": "2026-03-23",
+     "quote": "The release of DeepSeek's R1 in January 2025 signaled that Chinese labs could approach frontier performance despite U.S. export controls on advanced semiconductors."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "모델 카드는 세션 중 직접 열지 못했고 USCC 보고서와 다수 2차 보도로 확인. 라이선스 원문 파일 대조는 검증 단계에서 필요."
+  }
+ ],
+ "theses": [
+  {
+   "id": "T1",
+   "title": "오픈웨이트는 이념이 아니라 후발주자의 유통 전략이었다",
+   "statement": "중국 주요 랩은 2024~2026년에 걸쳐 프론티어급 모델의 가중치를 관대한 라이선스로 공개했고, 그 결과 허깅페이스 다운로드의 41%와 파생 모델 15만 건 이상을 차지하는 유통 지배력을 얻었다.",
+   "mechanism": "가중치를 공개하면 개발자가 자기 인프라에서 미세조정해 쓸 수 있다. 이 진입 비용 인하가 파생 모델을 늘리고, 파생 모델이 늘면 그 계열의 도구·양자화·서빙 레시피가 함께 쌓여 다음 사용자의 진입 비용을 또 낮춘다. 폐쇄형 API 는 이 축적을 만들지 못한다. 량원펑은 이 선택을 '폐쇄형이 만드는 해자는 일시적'이라는 경쟁 판단으로 설명했다.",
+   "evidence": [
+    {
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026",
+     "tier": "A",
+     "quote": "In the past year, Chinese models quickly accounted for the plurality or 41% of downloads."
+    },
+    {
+     "url": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+     "tier": "A",
+     "quote": "Qwen-based models now account for 151,448 derivatives on the Hub, 2.6x Meta's total footprint"
+    },
+    {
+     "url": "https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas",
+     "tier": "B",
+     "quote": "In the face of disruptive technologies, moats created by closed source are temporary."
+    }
+   ],
+   "counterpoint": "다운로드·파생 수는 확산 지표이지 성능 인과의 증거가 아니다. Stanford AI Index 2026 은 오픈웨이트 최상위와 폐쇄형 최상위의 격차가 2024년 8월 0.5%에서 3.3%로 오히려 벌어졌다고 집계했고, 절대 공개 모델 수는 여전히 미국이 많다(2025년 미국 622개 대 중국 337개, Epoch AI). 또한 Qwen3.8-Max 는 Apache 2.0 이 아닌 자체 라이선스로 공개되어 '완전 개방'이라는 서술은 최신 릴리스에서 이미 흔들린다.",
+   "confidence": "high",
+   "explain_hint": "파생 모델 15만 건은 '원본 하나가 만든 사본 무리'다. 숫자 자체보다 '남이 고쳐 쓴 횟수'라는 성격을 살리면 좋다. 다만 '많이 다운로드되었다 = 좋다'로 읽히지 않게 반증(격차 재확대)을 같은 단락 안에 둘 것."
+  },
+  {
+   "id": "T2",
+   "title": "가격 인하의 실체는 할인이 아니라 과금 구조 재설계였다",
+   "statement": "DeepSeek 은 2024-08-02 디스크 컨텍스트 캐싱으로 캐시 적중 토큰에 미적중의 10분의 1 단가를 매기고, 2026년에는 피크·오프피크 이중 요금제까지 도입해 단순 인하가 아닌 요금 구조 자체를 바꿨다.",
+   "mechanism": "MLA 로 KV 캐시 크기를 줄이자 캐시를 값싼 디스크에 보관할 수 있게 되었고, 저장 비용이 내려가자 재사용분에 별도 단가를 매기는 과금이 가능해졌다. 즉 아키텍처 선택이 서빙 비용 구조를 바꾸고, 그 구조가 그대로 가격표에 나타난다. 2026년 V4-Pro 는 V3.2 대비 토큰당 추론 FLOPs 27%, KV 캐시 10% 만 쓰므로 인하가 마케팅이 아니라 원가 변화에 기반한다.",
+   "evidence": [
+    {
+     "url": "https://api-docs.deepseek.com/news/news0802/",
+     "tier": "A",
+     "quote": "enhances model performance while significantly reducing the size of the context KV cache, enabling efficient storage on low-cost disks"
+    },
+    {
+     "url": "https://arxiv.org/abs/2606.19348",
+     "tier": "A",
+     "quote": "DeepSeek-V4-Pro requires only 27% of single-token inference FLOPs and 10% of KV cache compared with DeepSeek-V3.2"
+    },
+    {
+     "url": "https://api-docs.deepseek.com/quick_start/pricing",
+     "tier": "A",
+     "quote": "Off-peak rates are half of the peak rates."
+    }
+   ],
+   "counterpoint": "캐시 과금은 중국 고유 발명이 아니다. Anthropic 도 캐시 읽기를 기본 입력가의 10%로 매긴다. 그리고 가격이 계속 내려가기만 한 것도 아니다. DeepSeek 은 2026-06-30 보도 시점에 자원 배분과 안정성을 이유로 피크 시간대 할증을 도입했다 — 가격 경쟁이 무한히 이어진다는 서술의 반례다. 다만 SCMP 가 적은 위안화 단가와 공식 달러 요금표가 환산상 맞지 않아, 국내 요금과 국제 요금의 관계는 미확인이다.",
+   "confidence": "high",
+   "explain_hint": "'캐시 적중'은 같은 문서를 다시 보낼 때 앞부분을 다시 읽지 않고 받아 두는 것. 비용이 30분의 1 수준이라는 대비가 핵심 숫자다. 할증 도입 사실을 빼면 과장된다."
+  },
+  {
+   "id": "T3",
+   "title": "가격 경쟁의 방아쇠는 2024년 5월 2주 안에 당겨졌다",
+   "statement": "DeepSeek-V2 가 2024-05-06 에 100만 토큰당 입력 1위안·출력 2위안을 매긴 뒤 3주 안에 즈푸·바이트댄스·알리바바·바이두가 연쇄 인하해 중국 API 단가가 한 자릿수 위안대로 내려앉았다.",
+   "mechanism": "선두 사업자가 아니라 신생 랩이 원가 이하로 보이는 가격을 먼저 제시하자, 클라우드 사업으로 모델을 파는 대기업들은 가격을 방어할 명분을 잃었다. 알리바바 Qwen-Long 은 97% 인하(20위안→0.5위안), 바이두는 4시간 만에 Ernie Speed·Lite 를 무료화했다. 가격이 무너지자 개발자는 여러 모델을 갈아 끼우며 실험할 수 있게 되었고, 이 실험량 자체가 다음 세대 모델의 피드백 원천이 되었다.",
+   "evidence": [
+    {
+     "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+     "tier": "B",
+     "quote": "RMB 20 (USD 2.7) to just RMB 0.5 (USD 0.06) per million tokens"
+    },
+    {
+     "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+     "tier": "B",
+     "quote": "RMB 1 per million tokens for computation and RMB 2 per million tokens for inference"
+    }
+   ],
+   "counterpoint": "이 타임라인은 전부 B급 보도 근거다. 각 사의 공식 가격 공지 원문을 이번 조사에서 확보하지 못했다. 또한 '가격 인하가 사용량을 늘려 성능을 끌어올렸다'는 연결 고리는 아직 정량 근거가 없다 — 인하 전후 토큰 처리량 추이를 개발사가 공개하지 않는다. 량원펑 본인은 가격 인하를 의도한 전략이 아니라 '어쩌다 메기가 된 것'이라고 표현했다.",
+   "confidence": "medium",
+   "explain_hint": "'2주 만에 다섯 회사가 가격을 내렸다'는 연쇄 자체가 그림이 된다. 날짜(5/6, 5/11, 5/15, 5/21)를 그대로 쓰면 속도감이 산다. 다만 근거가 보도뿐이라는 점을 각주로 남길 것."
+  },
+  {
+   "id": "T4",
+   "title": "하드웨어 제약이 설계를 바꾼 경로는 딱 한 군데에서 문헌으로 확인된다",
+   "statement": "DeepSeek 은 H800 의 NVLink 대역폭이 규제 대응으로 900GB/s 에서 400GB/s 로 깎였다고 자사 논문에 명시하고, 그 제약에 맞춰 텐서 병렬화를 포기하고 DualPipe·맞춤 통신 커널·노드 4개 제한 라우팅을 설계했다고 적었다.",
+   "mechanism": "MoE 학습에서 가장 큰 비용은 전문가 간 토큰 교환이다. 노드 내 대역폭이 절반 이하로 깎이면 텐서 병렬화처럼 노드 내 통신을 많이 쓰는 방식이 먼저 무너진다. DeepSeek 은 그 방식을 버리고, 토큰 하나가 최대 4개 노드에만 가도록 라우팅을 제한해 노드 간 트래픽을 줄인 뒤, 통신용 연산 자원을 SM 20개로 압축했다. 결과적으로 통신에 뺏기던 연산 자원이 계산으로 돌아왔다 — 제약 대응이 그대로 효율 이득이 된 경로다.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2505.09343",
+     "tier": "A",
+     "quote": "it features reduced FP64 computational performance and NVLink bandwidth for regulatory compliance. Specifically, the NVLink bandwidth in H800 SXM nodes is reduced from 900 GB/s to 400 GB/s."
+    },
+    {
+     "url": "https://arxiv.org/abs/2505.09343",
+     "tier": "A",
+     "quote": "Tensor Parallelism is avoided during training due to its inefficiency under limited NVLink bandwidth."
+    },
+    {
+     "url": "https://arxiv.org/abs/2412.19437",
+     "tier": "A",
+     "quote": "we limit each token to be dispatched to at most 4 nodes, thereby reducing IB traffic."
+    }
+   ],
+   "counterpoint": "같은 논문이 '정책·규제 제약 때문에 결국 2천여 개 GPU 만 배치했다'고도 적었다. 제약은 최적화를 밀어붙인 동시에 규모 자체를 깎았다. Epoch AI 는 2023년 통제가 학습 가격 대비 성능에서 미국에 약 4년 우위를 주었다고 분석했고, SemiAnalysis 는 DeepSeek 이 호퍼급 GPU 약 5만 장과 약 16억 달러 서버 자본지출을 보유했다고 추정했다 — '칩이 없어서 똑똑해졌다'는 서술과는 다른 그림이다. 그리고 이 인과 사슬은 DeepSeek 한 곳에서만 1차 문헌으로 확인된다. 다른 랩에서 같은 경로를 문헌으로 확인하지 못했다.",
+   "confidence": "high",
+   "explain_hint": "'대역폭이 깎였다'는 곧 '전문가끼리 쪽지를 주고받는 통로가 좁아졌다'는 뜻. 900→400 이라는 숫자와 '토큰 하나는 4개 노드까지만'이라는 규칙을 붙여 쓰면 설계 변경이 눈에 보인다. '제약이 혁신을 낳았다'로 일반화하지 말고 '이 회사, 이 논문, 이 문장'으로 묶어 둘 것."
+  },
+  {
+   "id": "T5",
+   "title": "저비용 학습 주장은 논문 자신이 이미 한정해 놓았다",
+   "statement": "DeepSeek-V3 논문의 557.6만 달러는 GPU 시간당 2달러를 가정한 환산값이며 사전 연구와 절제 실험 비용을 제외한다고 같은 문단에 명시되어 있다.",
+   "mechanism": "'2.788M GPU 시간 × 가정 단가'는 최종 학습 한 번의 연산 소모량을 돈으로 환산한 것이다. 여기에는 그 구조에 도달하기까지의 실패한 실험, 인건비, 클러스터 구축·운영비가 들어가지 않는다. 그러므로 이 숫자는 '프론티어 모델을 만드는 데 든 돈'이 아니라 '최종 학습 한 번의 연산 청구서'로 읽어야 한다.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2412.19437",
+     "tier": "A",
+     "quote": "Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data."
+    },
+    {
+     "url": "https://newsletter.semianalysis.com/p/deepseek-debates",
+     "tier": "B",
+     "quote": "Our analysis shows that the total server CapEx for DeepSeek is ~$1.6B"
+    }
+   ],
+   "counterpoint": "SemiAnalysis 의 약 16억 달러 추정도 확정치가 아니다. DeepSeek 이 확인해 준 적 없는 외부 추정이며, 총 자본지출은 여러 모델과 모회사 퀀트 사업까지 떠받치는 인프라 비용이라 V3 한 모델에 귀속시킬 수도 없다. 즉 '557만 달러'와 '16억 달러'는 둘 다 맞고 둘 다 다른 것을 재고 있다. 두 숫자를 대립시켜 어느 쪽이 진실이냐를 묻는 구성은 잘못이다.",
+   "confidence": "high",
+   "explain_hint": "'최종 학습 한 번의 전기요금'과 '연구소를 짓고 굴린 총비용'의 차이. 두 숫자를 싸움 붙이지 말고 '무엇을 재는 자인가'를 먼저 보여 줄 것."
+  },
+  {
+   "id": "T6",
+   "title": "국산 칩은 학습이 아니라 배포에서 먼저 자리를 잡았다",
+   "statement": "GLM-5 기술 리포트는 화웨이 Ascend 등 중국산 칩 7종에 커널부터 추론 엔진까지 풀스택 적응을 마쳤다고 밝혔지만, 이 적응은 학습이 아니라 배포·추론 문제로 서술된다.",
+   "mechanism": "학습은 대규모 클러스터의 통신·안정성이 모두 맞아떨어져야 하지만, 추론은 모델 하나를 노드 하나에 올려 돌리는 문제로 쪼갤 수 있다. 그래서 국산 칩 전환은 추론에서 먼저 가능해진다. Z.ai 는 750B 모델을 Atlas 800T A3 한 대에 올리려고 MoE 전문가를 INT4 로 양자화하고 희소 어텐션용 융합 커널을 새로 짰다고 적었다. Epoch AI 가 '통제는 학습에서는 4년 우위를 주지만 서빙에서는 사실상 우위가 없다'고 분석한 것과 방향이 같다.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2602.15763",
+     "tier": "A",
+     "quote": "we have successfully achieved full-stack adaptation for GLM-5 through close collaboration with seven mainstream Chinese chip platforms"
+    },
+    {
+     "url": "https://arxiv.org/abs/2602.15763",
+     "tier": "A",
+     "quote": "GLM-5 on a single Chinese node achieves performance comparable to dual-GPU international clusters, while reducing deployment costs in long-sequence scenarios by 50%."
+    },
+    {
+     "url": "https://epoch.ai/gradient-updates/us-export-controls-china-ai",
+     "tier": "B",
+     "quote": "the US has essentially no lead when it comes to serving those models to users"
+    }
+   ],
+   "counterpoint": "여러 매체가 'GLM-5 는 Ascend 910B 10만 장으로 전량 학습되었다'고 보도했으나 기술 리포트에는 그런 서술이 없고, 학습 인프라 절은 'GPU memory' 표현을 쓴다. 이번 조사에서 국산 칩만으로 프론티어급 언어 모델을 학습했다는 1차 근거를 찾지 못했다. Z.ai 가 이미지 모델 GLM-Image 에 대해 Ascend 전량 학습을 주장했으나, 서버 대수와 소요 시간을 공개하지 않아 경쟁력 판단이 불가하다는 지적을 받았다.",
+   "confidence": "medium",
+   "explain_hint": "'학습'과 '배포'는 다른 일. 학습은 공장을 짓는 것, 배포는 만든 물건을 파는 것에 가깝다. 국산 칩 성과를 통째로 '중국이 엔비디아 없이 해냈다'로 옮기면 사실과 어긋난다."
+  },
+  {
+   "id": "T7",
+   "title": "인재 서사는 '중국이 인재를 끌어모았다'가 아니라 '국내 인력만으로 됐다'에 가깝다",
+   "statement": "중국은 최상위 AI 연구자의 학부 배출에서 38%로 1위지만 그중 중국에서 일하는 비율은 11%로 2019년보다 떨어졌고, 그럼에도 DeepSeek-V2 팀은 해외 귀국자 없이 전원 국내 인력으로 구성됐다고 창업자가 밝혔다.",
+   "mechanism": "최상위 연구자를 미국에 뺏긴 상태에서도 결과가 나온 이유는 인재 총량이 아니라 조직 형태에 있다는 해석이 가능하다. 량원펑은 팀을 '천재는 없고 대부분 명문대 갓 졸업자와 박사 4~5년차'라고 설명했다. 검증된 스타를 모으는 대신 젊은 인력에게 큰 문제를 통째로 맡기는 구조가, 아키텍처를 밑바닥부터 다시 짜는 종류의 작업에 맞았을 수 있다.",
+   "evidence": [
+    {
+     "url": "https://archivemacropolo.org/interactive/digital-projects/the-global-ai-talent-tracker",
+     "tier": "B",
+     "quote": "Only 11% of top China-educated AI researchers remain working in China — down from 16% in 2019."
+    },
+    {
+     "url": "https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas",
+     "tier": "B",
+     "quote": "The team behind the V2 model doesn't include anyone returning to China from overseas — they are all local."
+    },
+    {
+     "url": "https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas",
+     "tier": "B",
+     "quote": "There are no wizards. We are mostly fresh graduates from top universities"
+    }
+   ],
+   "counterpoint": "이 주장의 핵심 근거는 창업자 인터뷰 한 건이고, 회사 하나의 사례다. 중국 AI 연구 인력의 절대 규모나 랩별 조직 구조에 대한 A/B급 자료를 이번 조사에서 확보하지 못했다. 또한 Stanford AI Index 2026 은 2025년 주목할 만한 모델 수가 미국 59개 대 중국 35개라고 집계해, 연구 산출 총량에서는 여전히 미국이 앞선다. '젊은 국내 팀이 이겼다'는 서사는 성공한 한 사례에서 역산된 것일 수 있다.",
+   "confidence": "medium",
+   "explain_hint": "'중국이 최상위 연구자를 가장 많이 길러내지만 그중 열에 아홉은 밖에서 일한다'는 대비가 핵심. 그 상태에서도 결과가 나왔다는 게 놀라운 지점이다. 다만 근거가 인터뷰 한 건이라는 사실을 숨기지 말 것."
+  },
+  {
+   "id": "T8",
+   "title": "데이터 전략의 핵심어는 중국어가 아니라 합성과 선별이다",
+   "statement": "Qwen3 는 119개 언어 36조 토큰으로 학습하면서 자사 모델로 PDF 를 읽히고 수조 토큰을 합성했으며 30조 토큰 이상에 다차원 라벨을 붙였고, Kimi K2 는 고품질 인간 데이터 고갈을 이유로 토큰 효율을 스케일링의 핵심 계수로 선언했다.",
+   "mechanism": "웹에서 긁을 수 있는 고품질 텍스트는 한계에 닿았다. 그래서 두 방향으로 갈라진다. 하나는 없는 데이터를 만드는 것 — Qwen 은 Qwen2.5-Math·Coder 로 교과서·문답·코드를 합성하고, Qwen2.5-VL 로 PDF 를 텍스트화해 수조 토큰을 새로 확보했다. 다른 하나는 있는 데이터에서 더 많이 배우는 것 — Kimi K2 는 같은 토큰을 반복 학습하는 대신 재서술 파이프라인으로 토큰 하나당 학습 신호를 키웠다. 두 방향 모두 '중국어 데이터가 많아서'와는 무관하다.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2505.09388",
+     "tier": "A",
+     "quote": "we employ Qwen2.5, Qwen2.5-Math, and Qwen2.5-Coder models to synthesize trillions of text tokens in different formats"
+    },
+    {
+     "url": "https://arxiv.org/abs/2505.09388",
+     "tier": "A",
+     "quote": "annotating over 30 trillion tokens across multiple dimensions such as educational value, fields, domains, and safety"
+    },
+    {
+     "url": "https://arxiv.org/abs/2507.20534",
+     "tier": "A",
+     "quote": "Given the increasingly limited availability of high-quality human data, we posit that token efficiency is emerging as a critical coefficient in the scaling of large language models."
+    }
+   ],
+   "counterpoint": "합성 데이터가 만능처럼 읽히면 안 된다. GLM-5 는 수학·과학 데이터 필터링에서 '합성·AI 생성·템플릿 데이터를 엄격히 배제'했다고 명시했다. 같은 나라의 같은 급 랩이 도메인에 따라 정반대 선택을 한다. 또한 이 항목들은 서구 모델도 쓰는 기법이라 '중국 고유'로 볼 근거가 없다. 중국어 코퍼스의 규모·품질을 다룬 자료 자체를 이번 조사에서 확보하지 못한 점도 함께 밝혀야 한다.",
+   "confidence": "high",
+   "explain_hint": "'데이터가 떨어져 간다'는 상황을 먼저 세우면 합성과 선별이라는 두 대응이 자연스럽게 갈린다. GLM-5 의 반대 선택을 같이 놓아야 '합성이 정답'으로 읽히지 않는다."
+  },
+  {
+   "id": "T9",
+   "title": "정책은 모델을 만들지 않고 확산과 원가를 건드렸다",
+   "statement": "중국 정부의 AI 정책은 모델 성능 목표가 아니라 보급률 목표(2027년 70%, 2030년 90%)와 원가 보조(컴퓨팅 바우처, 전기요금 최대 50% 감면)로 설계되어 있다.",
+   "mechanism": "정부가 직접 모델을 만들지 않고 쓰는 쪽과 굴리는 쪽의 비용을 깎으면, 수요가 먼저 생기고 그 수요를 놓고 랩들이 경쟁한다. 선전은 연 5억 위안 바우처로 컴퓨팅 임대료의 50~60%를 대고, 간쑤·구이저우·네이멍구는 전기요금을 최대 절반까지 깎았다. 동시에 생성형 AI 서비스 등록제(2025-03 기준 346건)가 정식 유통 경로를 만들어, 규제가 진입 장벽이자 동시에 시장 확인 장치로 작동한다.",
+   "evidence": [
+    {
+     "url": "https://english.www.gov.cn/policies/latestreleases/202508/27/content_WS68ae7976c6d0868f4e8f51a0.html",
+     "tier": "A",
+     "quote": "penetration rate of new-generation intelligent terminals and AI agents expected to surpass 70 percent"
+    },
+    {
+     "url": "https://www.scmp.com/economy/china-economy/article/3292478/chinese-cities-offer-subsidies-boost-access-computing-power-needed-ai",
+     "tier": "B",
+     "quote": "500 million yuan (US$68.49 million) annual voucher programme"
+    },
+    {
+     "url": "https://www.uscc.gov/sites/default/files/2026-03/Two_Loops--How_Chinas_Open_AI_Strategy_Reinforces_Its_Industrial_Dominance.pdf",
+     "tier": "B",
+     "quote": "Gansu, Guizhou, and Inner Mongolia have offered to slash cloud providers' power bills by as much as 50 percent."
+    }
+   ],
+   "counterpoint": "보조금이 곧 성과는 아니다. 같은 USCC 보고서 각주가 해당 지역 데이터센터 가동률이 20~30%에 그쳤다고 지적한다. FPRI 는 지방정부 재정 지속성을 별도 문제로 든다. 그리고 자본 총량으로 보면 Stanford AI Index 2026 집계에서 미국의 민간 AI 투자는 중국의 23배다. '국가가 돈을 쏟아부어 따라잡았다'는 설명은 이 수치와 맞지 않는다.",
+   "confidence": "medium",
+   "explain_hint": "정책 목표가 '성능'이 아니라 '보급률'이라는 점이 핵심 반전이다. 70%·90%라는 숫자를 그대로 쓰되, 가동률 20~30%를 붙여야 균형이 잡힌다."
+  },
+  {
+   "id": "T10",
+   "title": "격차는 좁혀졌지만 사라지지 않았고, 지표마다 다른 답을 준다",
+   "statement": "2026년 3월 기준 최상위 미국 모델과 최상위 중국 모델의 성능 차이는 2.7%지만, 같은 시기 미국 CAISI 평가는 DeepSeek V4 Pro 를 선두 미국 모델보다 약 8개월 뒤로 놓는다.",
+   "mechanism": "'2.7%'는 벤치마크 점수 차이이고 '8개월'은 도달 시점 차이다. 성능 곡선이 가팔라질수록 작은 점수 차가 긴 시간 차로 환산된다. 그래서 두 수치는 모순이 아니라 같은 사실의 다른 축이다. 원고에서 하나만 쓰면 어느 쪽이든 왜곡이 된다.",
+   "evidence": [
+    {
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
+     "tier": "B",
+     "quote": "the top U.S. model leads by 2.7%, with a gap that fluctuated over the past year while remaining in the single digits."
+    },
+    {
+     "url": "https://www.csis.org/analysis/what-know-about-chinese-ai-models",
+     "tier": "B",
+     "quote": "eight months behind the leading U.S. models"
+    },
+    {
+     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
+     "tier": "B",
+     "quote": "the top closed model leads the top open model by 3.3%, up from 0.5% in August 2024."
+    }
+   ],
+   "counterpoint": "두 수치 모두 측정 주체가 미국 기관이며 벤치마크 구성이 공개되지 않은 부분이 있다. CAISI 평가의 세부 조건은 CSIS 요약에서 확인되지 않았다. 또한 폐쇄형-오픈웨이트 격차가 다시 벌어졌다는 같은 보고서의 집계는 '오픈웨이트로 프론티어를 따라잡았다'는 서술과 정면으로 부딪힌다.",
+   "confidence": "medium",
+   "explain_hint": "'2.7%'와 '8개월'을 나란히 놓는 것 자체가 이 절의 요지다. 점수 차와 시간 차는 다른 자다."
+  }
+ ],
+ "tech_features": [
+  {
+   "name": "디스크 기반 컨텍스트 캐싱과 캐시 적중 별도 과금",
+   "what_it_does": "반복되는 프롬프트 앞부분의 KV 캐시를 값싼 디스크에 저장해 두고, 재사용될 때 미적중 단가의 10분의 1로 과금한다.",
+   "why_it_matters": "긴 문서를 반복 질의하는 사용 패턴에서 실질 단가를 크게 낮추고, 첫 토큰 지연을 13초에서 500밀리초로 줄인다(128K 프롬프트, 개발사 발표 기준).",
+   "who_uses_it": "DeepSeek(2024-08-02 도입), Anthropic·기타 제공사도 프롬프트 캐싱 형태로 제공",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://api-docs.deepseek.com/news/news0802/",
+    "https://claude.com/blog/prompt-caching",
+    "https://api-docs.deepseek.com/quick_start/pricing"
+   ]
+  },
+  {
+   "name": "피크·오프피크 이중 요금제",
+   "what_it_does": "UTC 기준 평일 특정 시간대를 피크로 지정하고 그 외 시간의 단가를 절반으로 매긴다.",
+   "why_it_matters": "배치 성격의 작업을 한산한 시간대로 밀어 클러스터 이용률을 고르게 만든다. 가격이 수요 조절 장치로 쓰인 사례다.",
+   "who_uses_it": "DeepSeek(2026-08-25 조회 기준 v4-flash/v4-pro 전 모델)",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://api-docs.deepseek.com/quick_start/pricing",
+    "https://www.scmp.com/tech/big-tech/article/3358868/after-triggering-price-war-deepseek-reverses-course-surcharge-peak-hour-api-use"
+   ]
+  },
+  {
+   "name": "대역폭 제약에 맞춘 MoE 라우팅 제한",
+   "what_it_does": "토큰 하나가 도달할 수 있는 노드 수를 최대 4개로 묶어 노드 간 InfiniBand 트래픽을 줄인다.",
+   "why_it_matters": "H800 의 NVLink 대역폭이 900GB/s 에서 400GB/s 로 깎인 조건에서 통신 병목을 우회한다. 하드웨어 제약이 모델 알고리즘 설계로 직접 옮겨 간 문헌상 사례다.",
+   "who_uses_it": "DeepSeek-V3 (DeepSeek-V2 의 device-limited routing 계승)",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/abs/2412.19437",
+    "https://arxiv.org/abs/2505.09343"
+   ]
+  },
+  {
+   "name": "통신 전용 SM 최소화와 맞춤 PTX 커널",
+   "what_it_does": "노드 간 all-to-all 통신 커널을 직접 작성해 GPU 스트리밍 멀티프로세서 20개만으로 IB·NVLink 대역폭을 채운다.",
+   "why_it_matters": "통신에 쓰던 연산 자원을 계산으로 돌려 같은 하드웨어에서 더 많은 학습 처리량을 얻는다.",
+   "who_uses_it": "DeepSeek-V3, 오픈소스화된 DeepEP",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/abs/2412.19437",
+    "https://arxiv.org/abs/2505.09343"
+   ]
+  },
+  {
+   "name": "FP8 혼합정밀 학습",
+   "what_it_does": "연산 밀도가 높은 GEMM 을 FP8 로 수행하고 민감한 연산만 고정밀로 남기는 혼합정밀 프레임워크.",
+   "why_it_matters": "메모리와 통신 부하를 함께 줄여 제한된 클러스터에서 더 큰 모델을 돌릴 수 있게 한다. DeepSeek 은 초대규모 모델에서의 실효성을 처음 검증했다고 주장한다.",
+   "who_uses_it": "DeepSeek-V3 이후 다수 중국 랩. FP8 학습 연구 자체는 NVIDIA 등이 선행",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/abs/2412.19437"
+   ]
+  },
+  {
+   "name": "국산 칩 대상 풀스택 추론 적응(양자화·융합 커널·엔진)",
+   "what_it_does": "750B 급 모델을 국산 NPU 한 노드에 올리려고 MoE 전문가를 INT4 로 양자화하고 희소 어텐션용 융합 커널과 추론 엔진 스케줄링을 새로 짠다.",
+   "why_it_matters": "학습용 칩을 못 구해도 서빙은 국산 칩으로 돌릴 수 있게 만든다. 장문 시나리오 배포 비용을 50% 줄였다고 개발사가 밝혔다.",
+   "who_uses_it": "Z.ai GLM-5(Huawei Ascend, Moore Threads, Hygon, Cambricon, Kunlunxin, MetaX, Enflame 7종)",
+   "is_china_specific": "yes",
+   "source_urls": [
+    "https://arxiv.org/abs/2602.15763"
+   ]
+  },
+  {
+   "name": "토큰 효율 중심 사전학습(재서술 파이프라인)",
+   "what_it_does": "같은 토큰을 반복 노출하는 대신 지식·수학 도메인별 재서술로 표현을 다양화해 토큰 하나당 학습 신호를 키운다.",
+   "why_it_matters": "고품질 인간 데이터가 고갈되는 국면에서 데이터 양이 아니라 데이터 활용률로 성능을 끌어올린다.",
+   "who_uses_it": "Moonshot Kimi K2",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/abs/2507.20534"
+   ]
+  },
+  {
+   "name": "자사 모델 기반 데이터 생산 순환",
+   "what_it_does": "이전 세대 자사 모델로 PDF 를 텍스트화하고 교과서·문답·코드를 합성해 다음 세대 학습 코퍼스를 만든다.",
+   "why_it_matters": "웹 크롤링만으로는 닿지 않는 도메인 데이터를 조 단위로 확보한다. 모델 세대가 데이터 세대를 만드는 구조다.",
+   "who_uses_it": "Alibaba Qwen3(Qwen2.5-VL, Qwen2.5-Math, Qwen2.5-Coder 활용)",
+   "is_china_specific": "no",
+   "source_urls": [
+    "https://arxiv.org/abs/2505.09388"
+   ]
+  },
+  {
+   "name": "인스턴스 단위 데이터 배합 최적화",
+   "what_it_does": "30조 토큰 이상에 교육적 가치·분야·안전성 라벨을 붙이고, 도메인 단위가 아니라 개별 샘플 단위로 학습 데이터 배합을 최적화한다.",
+   "why_it_matters": "같은 코퍼스에서 더 나은 성능을 뽑는다. 데이터 확보 경쟁이 데이터 선별 경쟁으로 옮겨 간 지점이다.",
+   "who_uses_it": "Alibaba Qwen3",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/abs/2505.09388"
+   ]
+  },
+  {
+   "name": "희소 어텐션을 통한 추론 원가 절감(DSA·CSA/HCA)",
+   "what_it_does": "긴 컨텍스트에서 참조할 토큰을 선별해 어텐션 연산량과 KV 캐시를 줄인다.",
+   "why_it_matters": "DeepSeek-V4-Pro 는 V3.2 대비 토큰당 추론 FLOPs 27%, KV 캐시 10% 만 쓴다. 가격 인하의 원가 근거가 된다. GLM-5 도 DSA 를 채택했다.",
+   "who_uses_it": "DeepSeek-V3.2-Exp·V4, Z.ai GLM-5",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://api-docs.deepseek.com/news/news250929/",
+    "https://arxiv.org/abs/2606.19348",
+    "https://arxiv.org/abs/2602.15763"
+   ]
+  }
+ ]
+}

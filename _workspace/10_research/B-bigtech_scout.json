@@ -1,0 +1,1186 @@
+{
+  "axis": "B-bigtech",
+  "as_of": "2026-08-25",
+  "cards": [
+    {
+      "id": "f-B-bigtech-001",
+      "claim": "ByteDance는 2026년 2월 14일 Doubao(豆包) 대모델이 공식적으로 2.0 단계에 진입했다고 발표했다",
+      "category": "model",
+      "entity": "ByteDance",
+      "model": "Doubao 2.0",
+      "aliases": ["豆包大模型2.0"],
+      "value": "2026-02-14",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://finance.biggo.com/news/202602120821_ByteDance_Doubao_AI_Model_2.0_Launch_February_14", "tier": "B", "published": "2026-02-12", "quote": "ByteDance Doubao Large Model 2.0 Set for Valentine's Day Launch with Major AI Agent Upgrades"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "발표 시점 보도 기준. ByteDance 공식 블로그(seed.bytedance.com/volcengine)의 1차 공지문은 확인하지 못함"
+    },
+    {
+      "id": "f-B-bigtech-002",
+      "claim": "ByteDance는 2026년 6월 23일 Volcano Engine FORCE 컨퍼런스에서 Doubao 2.1 Pro 대모델을 정식 출시했다",
+      "category": "model",
+      "entity": "ByteDance",
+      "model": "Doubao 2.1 Pro",
+      "aliases": ["豆包2.1Pro"],
+      "value": "2026-06-23",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://www.chaincatcher.com/en/article/2273020", "tier": "B", "published": "2026-06-23", "quote": "ByteDance releases Doubao 2.1 Pro large model, accelerating AI strategy towards the enterprise sector"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "보도 기준. 코드 전달, 장기 에이전트 작업, 멀티모달 이해, 기업용 안정성 4개 영역 개선을 자체 발표"
+    },
+    {
+      "id": "f-B-bigtech-003",
+      "claim": "ByteDance Seed 1.6은 사전학습 단계에서 총 230B 파라미터, 활성 23B 파라미터의 희소 MoE 구조를 사용했다",
+      "category": "model",
+      "entity": "ByteDance Seed",
+      "model": "Seed 1.6",
+      "aliases": ["Doubao-Seed-1.6"],
+      "value": "230B total / 23B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6", "tier": "A", "published": "", "quote": "Seed 1.6 was pre-trained using 23B active parameters and 230B total parameters, utilizing a sparse Mixture of Experts (MoE) approach."}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "ByteDance Seed 팀 공식 기술 블로그"
+    },
+    {
+      "id": "f-B-bigtech-004",
+      "claim": "ByteDance Seed 1.6은 장문 컨텍스트 학습을 통해 최대 시퀀스 길이를 32K에서 256K로 단계적으로 확장했다",
+      "category": "model",
+      "entity": "ByteDance Seed",
+      "model": "Seed 1.6",
+      "aliases": [],
+      "value": "32K -> 256K",
+      "unit": "context_length",
+      "sources": [
+        {"url": "https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6", "tier": "A", "published": "", "quote": "the model's maximum sequence length was progressively extended from 32K to 256K through long-context training"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "학습 확장 길이 기준이며 실사용 배포시 지원 길이와 다를 수 있음"
+    },
+    {
+      "id": "f-B-bigtech-005",
+      "claim": "ByteDance는 Doubao 대모델의 일일 토큰 호출량이 출시 대비 1500배 이상 증가한 180조 건에 도달했다고 발표했다",
+      "category": "adoption",
+      "entity": "ByteDance",
+      "model": "Doubao",
+      "aliases": [],
+      "value": "180 trillion tokens/day",
+      "unit": "usage",
+      "sources": [
+        {"url": "https://www.weex.com/news/detail/bytedance-releases-doubao-21-pro-large-model-accelerating-ai-strategy-towards-the-enterprise-sector-rvjgpnbmbfwrwcph7cr6t4xj", "tier": "B", "published": "2026-06-23", "quote": "The daily token call volume of the Doubao large model has reached 180 trillion, an increase of over 1500 times since its release."}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "ByteDance 실적 발표 관련 보도 기준. Volcano Engine 공식 자료 원문은 직접 대조하지 못함"
+    },
+    {
+      "id": "f-B-bigtech-006",
+      "claim": "Doubao-1.5-pro-32k 모델의 API 가격은 입력 1백만 토큰당 0.8위안, 캐시 적중 시 0.16위안, 출력 1백만 토큰당 2위안이다",
+      "category": "model",
+      "entity": "ByteDance",
+      "model": "Doubao-1.5-pro-32k",
+      "aliases": ["豆包1.5pro-32k"],
+      "value": "input 0.8 CNY / cache-hit 0.16 CNY / output 2 CNY per 1M tokens",
+      "unit": "price_per_million_tokens",
+      "sources": [
+        {"url": "https://explinks.com/blog/ua-doubao-api-interface-parameters-and-pricing-guide/", "tier": "B", "published": "", "quote": "input price is 0.8 yuan per million tokens with cache hits at 0.16 yuan, and output price at 2 yuan"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "볼케이노엔진 공식 가격 페이지 직접 대조는 못함. 1 token ≈ 0.7 한자로 안내됨"
+    },
+    {
+      "id": "f-B-bigtech-007",
+      "claim": "2026년 2월 기준 보도에서 Doubao 앱의 월간 활성 사용자(MAU)는 2.27억 명, 일간 활성 사용자(DAU)는 1억 명을 넘어선 것으로 나타났다",
+      "category": "adoption",
+      "entity": "ByteDance",
+      "model": "Doubao",
+      "aliases": [],
+      "value": "MAU 2.27억 / DAU 1억+",
+      "unit": "users",
+      "sources": [
+        {"url": "https://xueqiu.com/8586152406/375932861", "tier": "C", "published": "2026-02", "quote": "截至2026年2月，豆包月活突破2.27亿、日活稳定破亿，在国内AI应用中实现规模断层领先；DAU/MAU超30%"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "개인 투자 커뮤니티(雪球) 게시물 인용. ByteDance 공식 발표치가 아니며 아래 f-B-bigtech-008과 시점별로 수치가 다름"
+    },
+    {
+      "id": "f-B-bigtech-008",
+      "claim": "2026년 6월 기준 다른 보도에서는 Doubao 월간 활성 사용자가 3.82억, 일간 활성 사용자가 1.78억으로 집계되었다",
+      "category": "adoption",
+      "entity": "ByteDance",
+      "model": "Doubao",
+      "aliases": [],
+      "value": "MAU 3.82억 / DAU 1.78억",
+      "unit": "users",
+      "sources": [
+        {"url": "https://xueqiu.com/8586152406/375932861", "tier": "C", "published": "2026-06", "quote": "豆包月活3.82亿，DAU 1.78亿"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "f-B-bigtech-007과 같은 스레드에서 시점만 다르게 인용된 수치. 두 수치 모두 비공식 집계이므로 병기하고 임의로 택하지 않음"
+    },
+    {
+      "id": "f-B-bigtech-009",
+      "claim": "Tencent Hunyuan Hy3는 총 295B 파라미터, 활성 21B 파라미터의 MoE 모델이며 최대 256K 컨텍스트를 지원하고 Apache License 2.0으로 공개되었다",
+      "category": "model",
+      "entity": "Tencent",
+      "model": "Hunyuan Hy3",
+      "aliases": ["混元Hy3", "tencent/Hy3"],
+      "value": "295B total / 21B active, 256K context, Apache-2.0",
+      "unit": "parameters_context_license",
+      "sources": [
+        {"url": "https://huggingface.co/tencent/Hy3", "tier": "A", "published": "2026-07-06", "quote": "Total Parameters: 295B; Activated Parameters: 21B; Context Length: 256K; Hy3 is released under the Apache License 2.0"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "별도의 3.8B Multi-Token Prediction 레이어가 있다는 3차 요약도 있으나 모델카드 원문에서 재확인은 못함"
+    },
+    {
+      "id": "f-B-bigtech-010",
+      "claim": "Tencent Hunyuan Hy3는 2026년 7월 6일 정식 출시되었으며, 프리뷰 버전은 같은 해 4월 23일 먼저 공개되었다",
+      "category": "model",
+      "entity": "Tencent",
+      "model": "Hunyuan Hy3",
+      "aliases": [],
+      "value": "preview 2026-04-23 / official 2026-07-06",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://www.tencent.com/en-us/articles/2202386.html", "tier": "A", "published": "2026-07-06", "quote": "Tencent Hunyuan Officially Releases Hy3, Advancing Agent Capabilities and Deeper Product Integration"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "Tencent 공식 뉴스룸 게재 글"
+    },
+    {
+      "id": "f-B-bigtech-011",
+      "claim": "Tencent-Hunyuan-Large(Hunyuan-MoE-A52B)는 총 389B 파라미터, 활성 52B 파라미터이며 사전학습 모델은 최대 256K, 인스트럭트 모델은 최대 128K 텍스트 시퀀스를 지원한다",
+      "category": "model",
+      "entity": "Tencent",
+      "model": "Hunyuan-Large",
+      "aliases": ["Hunyuan-MoE-A52B"],
+      "value": "389B total / 52B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/tencent/Tencent-Hunyuan-Large", "tier": "A", "published": "", "quote": "389 billion parameters; 52 billion active parameters; text sequences up to 256K (pretrain) / up to 128K (instruct)"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "모델카드 라이선스 필드는 'tencent-license'로 표기되어 Apache/MIT 등 표준 오픈소스 라이선스가 아닌 자체 라이선스임"
+    },
+    {
+      "id": "f-B-bigtech-012",
+      "claim": "Tencent는 Hy3가 WorkBuddy/CodeBuddy, Yuanbao, Marvis, ima 등 자사 제품과 서비스에 이미 탑재되었다고 공식 발표했다",
+      "category": "adoption",
+      "entity": "Tencent",
+      "model": "Hunyuan Hy3",
+      "aliases": [],
+      "value": "WorkBuddy/CodeBuddy, Yuanbao, Marvis, ima",
+      "unit": "product_integration",
+      "sources": [
+        {"url": "https://www.tencent.com/en-us/articles/2202386.html", "tier": "A", "published": "2026-07-06", "quote": "Hy3 has already been adopted across Tencent products and services, including WorkBuddy/CodeBuddy, Yuanbao, Marvis, ima and others."}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "'180개 이상 서비스 통합'이라는 3차 요약 표현은 원문에서 확인되지 않아 카드에 포함하지 않음"
+    },
+    {
+      "id": "f-B-bigtech-013",
+      "claim": "위챗(WeChat) 개발자 플랫폼은 2026년 6월 8일 위챗 AI 에이전트가 내부 테스트 단계에 들어갔다고 공지했다",
+      "category": "adoption",
+      "entity": "Tencent",
+      "model": "WeChat AI Agent",
+      "aliases": ["微信AI"],
+      "value": "2026-06-08",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://www.panewslab.com/en/articles/019ea6b7-9b2c-767f-b1a9-70abf8aff746", "tier": "B", "published": "2026-06-08", "quote": "the WeChat Developer Platform announced that WeChat AI had entered the internal testing phase"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "위챗 개발자 플랫폼 공지를 다룬 매체 보도 기준"
+    },
+    {
+      "id": "f-B-bigtech-014",
+      "claim": "Tencent Hunyuan Turbo S의 API 가격은 입력 1백만 토큰당 0.8위안, 출력 1백만 토큰당 2위안이다",
+      "category": "model",
+      "entity": "Tencent",
+      "model": "Hunyuan Turbo S",
+      "aliases": ["混元TurboS"],
+      "value": "input 0.8 CNY / output 2 CNY per 1M tokens",
+      "unit": "price_per_million_tokens",
+      "sources": [
+        {"url": "https://crazyrouter.com/zh/blog/tencent-hunyuan-api-wan-zheng-zhi-nan-2026", "tier": "B", "published": "2026", "quote": "Turbo S has input pricing of 0.8 yuan per million tokens and output pricing of 2 yuan per million tokens"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "텐센트클라우드 공식 가격 페이지 원문 직접 대조는 못함"
+    },
+    {
+      "id": "f-B-bigtech-015",
+      "claim": "Baidu는 2026년 1월 22일 네이티브 풀모달 대모델 ERNIE 5.0 정식판을 출시했으며 파라미터 규모는 2.4조에 달한다",
+      "category": "model",
+      "entity": "Baidu",
+      "model": "ERNIE 5.0",
+      "aliases": ["文心5.0", "文心大模型5.0"],
+      "value": "2.4 trillion parameters",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://www.scmp.com/tech/tech-trends/article/3340866/baidu-launches-ernie-50-firms-ai-assistant-users-reach-200-million-month", "tier": "B", "published": "2026-01-22", "quote": "Ernie 5.0 has parameters reaching 2.4 trillion, employs native full-modal unified modeling technology"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "SCMP 보도 기준. Baidu 공식 기술 리포트나 모델카드에서 수치를 직접 확인하지는 못함. 프리뷰 버전은 2025년 11월 먼저 공개됨"
+    },
+    {
+      "id": "f-B-bigtech-016",
+      "claim": "Baidu의 폐쇄형 플래그십 모델 ERNIE 5.1은 2026년 5월 9일 출시되었다",
+      "category": "model",
+      "entity": "Baidu",
+      "model": "ERNIE 5.1",
+      "aliases": ["文心5.1"],
+      "value": "2026-05-09",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/", "tier": "A", "published": "2026-05-09", "quote": "ERNIE 5.1 Officially Released! Topping Multiple Leaderboards"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "ERNIE 공식 블로그. 폐쇄형(가중치 비공개) 모델로 확인됨"
+    },
+    {
+      "id": "f-B-bigtech-017",
+      "claim": "2026년 1월 기준 보도에서 Baidu의 AI 어시스턴트(문심 계열) 월간 활성 사용자가 2억 명을 돌파한 것으로 나타났다",
+      "category": "adoption",
+      "entity": "Baidu",
+      "model": "ERNIE Bot / 文小言",
+      "aliases": ["文心助手"],
+      "value": "200 million monthly users",
+      "unit": "users",
+      "sources": [
+        {"url": "https://www.scmp.com/tech/tech-trends/article/3340866/baidu-launches-ernie-50-firms-ai-assistant-users-reach-200-million-month", "tier": "B", "published": "2026-01-22", "quote": "Baidu launches Ernie 5.0 as the firm's AI assistant users reach 200 million a month"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "SCMP 보도 기준, Baidu 자체 발표치를 인용한 것으로 보이나 1차 자료(실적발표) 대조는 못함"
+    },
+    {
+      "id": "f-B-bigtech-018",
+      "claim": "ERNIE 4.5 API 가격은 입력 1천 토큰당 0.004위안, 출력 1천 토큰당 0.016위안이다",
+      "category": "model",
+      "entity": "Baidu",
+      "model": "ERNIE 4.5",
+      "aliases": [],
+      "value": "input 0.004 CNY / output 0.016 CNY per 1K tokens",
+      "unit": "price_per_thousand_tokens",
+      "sources": [
+        {"url": "https://www.qbitai.com/2025/03/264645.html", "tier": "B", "published": "2025-03", "quote": "文心大模型4.5 输入价格0.004元/千tokens，输出价格0.016元/千tokens"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "百度智能云千帆 공식 가격표 직접 대조는 못함. 5.0/5.1 버전의 최신 가격은 확인하지 못해 coverage_gaps에 기재"
+    },
+    {
+      "id": "f-B-bigtech-019",
+      "claim": "ERNIE X1(추론 특화 모델) API 가격은 입력 1천 토큰당 0.002위안, 출력 1천 토큰당 0.008위안이다",
+      "category": "model",
+      "entity": "Baidu",
+      "model": "ERNIE X1",
+      "aliases": ["文心X1"],
+      "value": "input 0.002 CNY / output 0.008 CNY per 1K tokens",
+      "unit": "price_per_thousand_tokens",
+      "sources": [
+        {"url": "https://www.thepaper.cn/newsDetail_forward_30409628?commTag=true", "tier": "B", "published": "2025-03", "quote": "百度发布深度思考大模型文心X1：性能对标R1，API调用价格减半"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "가격 수치는 幂简集成 등 2차 정리 페이지 인용. ERNIE X1은 DeepSeek R1 대비 가격 경쟁을 겨냥한 추론 모델로 자체 소개됨"
+    },
+    {
+      "id": "f-B-bigtech-020",
+      "claim": "Huawei openPangu-2.0-Pro는 Ascend NPU 기반으로 학습된 MoE 언어모델로 총 파라미터 약 505B, 토큰당 활성 파라미터 약 18B, 컨텍스트 길이 512K를 지원한다",
+      "category": "model",
+      "entity": "Huawei",
+      "model": "openPangu-2.0-Pro",
+      "aliases": ["盘古2.0 Pro"],
+      "value": "505B total / 18B active, 512K context",
+      "unit": "parameters_context",
+      "sources": [
+        {"url": "https://huggingface.co/openpangu/openPangu-2.0-Pro", "tier": "A", "published": "", "quote": "参数规模约 505B; 每 token 激活参数规模约 18B; 支持 512k 上下文长度; 基于昇腾 NPU 训练的大规模混合专家（MoE）语言模型"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "Ascend 910B NPU에서 전체 사전학습을 완료했다는 보도(Nvidia GPU 미사용)가 있으나 모델카드에서 'Nvidia 미사용'이라는 표현을 직접 확인하지는 못함"
+    },
+    {
+      "id": "f-B-bigtech-021",
+      "claim": "Huawei openPangu-2.0-Flash는 총 파라미터 약 92B, 토큰당 활성 파라미터 약 6B이며 512K 컨텍스트를 지원한다",
+      "category": "model",
+      "entity": "Huawei",
+      "model": "openPangu-2.0-Flash",
+      "aliases": ["盘古2.0 Flash"],
+      "value": "92B total / 6B active, 512K context",
+      "unit": "parameters_context",
+      "sources": [
+        {"url": "https://huggingface.co/openpangu/openPangu-2.0-Flash", "tier": "A", "published": "", "quote": "약 92B; 每 token 激活参数规模约 6B; 模型支持 512k 上下文长度"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "일부 2차 보도(KuCoin 등)에서 '9.2B' 또는 '50.5B'로 잘못 표기된 사례가 있어 HuggingFace 모델카드 원문 수치를 우선함"
+    },
+    {
+      "id": "f-B-bigtech-022",
+      "claim": "openPangu 2.0 모델은 표준 Apache/MIT 라이선스가 아닌 자체 제정 'OPENPANGU MODEL LICENSE AGREEMENT VERSION 2.0'으로 공개된다",
+      "category": "model",
+      "entity": "Huawei",
+      "model": "openPangu-2.0",
+      "aliases": [],
+      "value": "OPENPANGU MODEL LICENSE AGREEMENT VERSION 2.0",
+      "unit": "license",
+      "sources": [
+        {"url": "https://huggingface.co/openpangu/openPangu-2.0-Pro", "tier": "A", "published": "", "quote": "OPENPANGU MODEL LICENSE AGREEMENT VERSION 2.0 적용"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "3차 요약에서는 'MIT와 유사한 관대한 라이선스'라고 설명하나, 실제로는 표준 OSI 라이선스가 아닌 화웨이 자체 라이선스임을 구분해야 함"
+    },
+    {
+      "id": "f-B-bigtech-023",
+      "claim": "Huawei는 2026년 6월 30일 HDC 2026에서 openPangu 2.0의 모델 아키텍처, 가중치, 기술 리포트, 추론·사전학습·후속학습 코드, 학습 연산자를 단계적으로 오픈소스화하겠다고 발표했다",
+      "category": "model",
+      "entity": "Huawei",
+      "model": "openPangu 2.0",
+      "aliases": [],
+      "value": "2026-06-30",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://www.opensourceforu.com/2026/08/huawei-open-sources-505b-openpangu-ai-drops-weights-and-code/", "tier": "B", "published": "2026-08", "quote": "Starting June 30, 2026, Huawei will gradually open-source model architecture, weights, technical report, inference code, pretraining code, post-training code, and training operators"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "openPangu-2.0-Flash가 먼저 공개되고 더 강력한 Pro 버전은 이후 순차 공개되었다는 보도가 있어 세부 일정은 모델별로 다를 수 있음"
+    },
+    {
+      "id": "f-B-bigtech-024",
+      "claim": "Huawei PanGu 5.5는 2025년 6월 20일 출시되었다",
+      "category": "model",
+      "entity": "Huawei",
+      "model": "PanGu 5.5",
+      "aliases": ["盘古5.5"],
+      "value": "2025-06-20",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://en.wikipedia.org/wiki/Huawei_PanGu", "tier": "C", "published": "", "quote": "Huawei PanGu version 5.5 was released on June 20, 2025, and it is available as open source"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "위키백과 인용. 화웨이 공식 발표 원문을 찾지 못해 등급을 낮춤. openPangu 2.0(2026)의 전 세대 모델로 추정됨"
+    },
+    {
+      "id": "f-B-bigtech-025",
+      "claim": "Ant Group은 2025년 9월 Ring-1T-preview를 '세계 최초의 오픈소스 1조 파라미터 사고(thinking) 모델'이라고 자체 발표했다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ring-1T-preview",
+      "aliases": ["百灵Ring-1T"],
+      "value": "world's first open-source trillion-parameter thinking model (자체 주장)",
+      "unit": "claim",
+      "sources": [
+        {"url": "https://x.com/AntGroup/status/1976238371170386353", "tier": "A", "published": "2025-10", "quote": "This launch follows the September release of Ring-1T-preview, the world's first open-source trillion-parameter thinking model"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "개발사 공식 계정 발표이므로 A급 출처이나 '세계 최초' 표현은 개발사 자체 주장으로 note에 표기함(중립 검증 아님)"
+    },
+    {
+      "id": "f-B-bigtech-026",
+      "claim": "Ring-1T는 Ling 2.0 아키텍처를 계승한 Ling-1T-base를 기반으로 하며 총 1T 파라미터, 활성 50B 파라미터, 최대 128K 컨텍스트를 지원한다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ring-1T",
+      "aliases": [],
+      "value": "1T total / 50B active, 128K context",
+      "unit": "parameters_context",
+      "sources": [
+        {"url": "https://ant-ling.medium.com/ring-1t-release-the-flow-state-of-insight-born-of-epiphany-c20e8e32817c", "tier": "B", "published": "", "quote": "Ring-1T inherits the Ling 2.0 architecture, trained on the Ling-1T-base foundation model, which features 1T total parameters and 50B active parameters, supporting a maximum 128K context window"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "Ant Ling 공식 Medium 채널 게시물(개발사 채널이나 Medium 플랫폼이라 B로 유지)"
+    },
+    {
+      "id": "f-B-bigtech-027",
+      "claim": "Ant Group은 2026년 2월 16일 Ling-2.5-1T를 출시했으며 총 1T 파라미터, 활성 63B 파라미터를 갖는다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ling-2.5-1T",
+      "aliases": ["百灵Ling-2.5-1T"],
+      "value": "1T total / 63B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://www.businesswire.com/news/home/20260215551663/en/Ant-Group-Releases-Ling-2.5-1T-and-Ring-2.5-1T-Evolving-Its-Open-Source-AI-Model-Family", "tier": "B", "published": "2026-02-16", "quote": "Ant Group announced the release of Ling-2.5-1T, its newest trillion-parameter large language model... Ling-2.5-1T is one of the largest open-source language models ever released — 1 trillion total parameters with 63B active"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "Ant Group이 배포한 공식 보도자료이나 BusinessWire 통신사 경유이므로 B로 표기. HuggingFace(inclusionAI/Ling-2.5-1T) 모델카드 직접 대조는 못함"
+    },
+    {
+      "id": "f-B-bigtech-028",
+      "claim": "Ling-2.5-1T는 하이브리드 선형 어텐션 구조를 통해 최대 100만 토큰 컨텍스트까지 효율적인 추론을 지원한다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ling-2.5-1T",
+      "aliases": [],
+      "value": "1,000,000 tokens",
+      "unit": "context_length",
+      "sources": [
+        {"url": "https://docs.clore.ai/guides/language-models/ling25", "tier": "B", "published": "", "quote": "Ling-2.5-1T allows context lengths of up to 1 million tokens, with a hybrid linear attention architecture that enables efficient inference on context lengths up to 1 million tokens"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-B-bigtech-029",
+      "claim": "Ant Group은 Ring-2.5-1T를 '세계 최초의 하이브리드 선형 아키텍처 사고 모델'이라고 자체 발표했다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ring-2.5-1T",
+      "aliases": [],
+      "value": "world's first hybrid linear-architecture thinking model (자체 주장)",
+      "unit": "claim",
+      "sources": [
+        {"url": "https://www.businesswire.com/news/home/20260215551663/en/Ant-Group-Releases-Ling-2.5-1T-and-Ring-2.5-1T-Evolving-Its-Open-Source-AI-Model-Family", "tier": "B", "published": "2026-02-16", "quote": "Ring-2.5-1T, the world's first hybrid linear-architecture thinking model"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "개발사 발표 기준. '세계 최초' 표현에 대한 독립적 반증 여부는 확인하지 못함"
+    },
+    {
+      "id": "f-B-bigtech-030",
+      "claim": "Ring-2.5-1T는 자체 발표 기준 IMO 2025에서 35/42점(금메달 기준), CMO 2025에서 105/126점(중국 국가대표팀 커트라인 상회)을 기록했다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ring-2.5-1T",
+      "aliases": [],
+      "value": "IMO2025 35/42, CMO2025 105/126",
+      "unit": "benchmark_score",
+      "sources": [
+        {"url": "https://www.businesswire.com/news/home/20260215551663/en/Ant-Group-Releases-Ling-2.5-1T-and-Ring-2.5-1T-Evolving-Its-Open-Source-AI-Model-Family", "tier": "B", "published": "2026-02-16", "quote": "achieving gold-tier results on academic benchmarks, including IMO 2025: 35/42 (Gold Medal standard) and CMO 2025: 105/126 (surpassing China's national team cutoff)"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "개발사 발표 기준 수치이며 독립 리더보드 검증치는 아님"
+    },
+    {
+      "id": "f-B-bigtech-031",
+      "claim": "Ling-2.6-1T는 총 1T 파라미터를 가지며 공식 배포 설정에서 262144(약 256K) 토큰 컨텍스트를 사용하고, 코드 저장소는 MIT 라이선스로 공개된다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ling-2.6-1T",
+      "aliases": [],
+      "value": "1T params, 262144 context, MIT license",
+      "unit": "parameters_context_license",
+      "sources": [
+        {"url": "https://huggingface.co/inclusionAI/Ling-2.6-1T", "tier": "A", "published": "", "quote": "1T params; --context-length 262144; This code repository is licensed under the MIT License"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "활성 파라미터 수는 모델카드에서 명시적으로 확인하지 못함. 관련 기술 리포트로 arXiv 2606.15079가 언급됨"
+    },
+    {
+      "id": "f-B-bigtech-032",
+      "claim": "Ant Ling의 Ling-2.6-flash 모델은 익명 코드명으로 공개된 지 일주일 만에 일평균 1000억(100B) 규모 토큰 호출을 기록했다",
+      "category": "adoption",
+      "entity": "Ant Group",
+      "model": "Ling-2.6-flash",
+      "aliases": [],
+      "value": "100B tokens/day within one week",
+      "unit": "usage",
+      "sources": [
+        {"url": "https://www.ithome.com/0/941/911.htm", "tier": "B", "published": "", "quote": "蚂蚁集团百灵大模型 Ling-2.6-flash 发布，匿名上线一周日均 tokens 调用达 100B 级"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "IT之家 보도 제목 인용"
+    },
+    {
+      "id": "f-B-bigtech-033",
+      "claim": "Ling-2.6-flash의 OpenRouter 공개 가격은 입력 1백만 토큰당 0.1달러, 출력 1백만 토큰당 0.3달러이다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ling-2.6-flash",
+      "aliases": [],
+      "value": "input $0.1 / output $0.3 per 1M tokens",
+      "unit": "price_per_million_tokens",
+      "sources": [
+        {"url": "https://finance.sina.com.cn/stock/t/2026-04-22/doc-inhvkcsa5578911.shtml", "tier": "B", "published": "2026-04-22", "quote": "蚂蚁百灵发布Ling-2.6-flash模型 定价每百万token0.1美元"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "공식 플랫폼 무료 기간 종료 후에는 입력 0.6위안/출력 1.8위안(백만 토큰당)으로 별도 안내된다는 3차 정리도 있음"
+    },
+    {
+      "id": "f-B-bigtech-034",
+      "claim": "Ant Ling의 Ling-3.0-flash는 총 124B, 활성 5.1B 파라미터의 MoE 모델로 오픈소스 공개되어 단일 DGX Spark 장비에서 구동 가능하다고 소개된다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ling-3.0-flash",
+      "aliases": [],
+      "value": "124B total / 5.1B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://apisitlee.com/ant-ling-3-0-flash-open-source-deployment-guide/", "tier": "C", "published": "", "quote": "蚂蚁百灵 Ling-3.0-flash 开源了：124B/5.1B MoE，单台 DGX Spark 能跑"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "개인/커뮤니티 블로그 출처만 확보. HuggingFace 공식 모델카드 대조는 못해 낮은 신뢰도로 표기"
+    },
+    {
+      "id": "f-B-bigtech-035",
+      "claim": "iFlytek은 2024년 8월 15일 Spark V4.0을 출시하며 GPT-4 Turbo 대비 우위를 자체 주장했다",
+      "category": "model",
+      "entity": "iFlytek",
+      "model": "Spark V4.0",
+      "aliases": ["讯飞星火V4.0", "星火4.0"],
+      "value": "2024-08-15",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://news.futunn.com/en/post/44305445/iflytek-co-ltd-has-released-the-iflytek-spark-v4-0", "tier": "B", "published": "2024-08", "quote": "iflytek co.,ltd. has released the iflytek Spark V4.0, claiming it to be superior to GPT-4 Turbo in many ways"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "2024년 출시 사실이며 2026년 시점 기준으로도 iFlytek의 최신 플래그십 세대임을 검색으로 확인. GPT-4 Turbo 대비 우위는 개발사 자체 주장"
+    },
+    {
+      "id": "f-B-bigtech-036",
+      "claim": "StepFun Step 3는 총 321B, 활성 38B 파라미터의 MoE 모델로 2025년 7월 오픈소스 공개되었으며 Apache 2.0 라이선스를 사용한다",
+      "category": "model",
+      "entity": "StepFun",
+      "model": "Step 3",
+      "aliases": ["阶跃星辰Step 3"],
+      "value": "321B total / 38B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/stepfun-ai/step3", "tier": "A", "published": "2025-07", "quote": "Step 3 is a cutting-edge multimodal reasoning model built on a Mixture-of-Experts architecture with 321B total parameters and 38B active"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "라이선스는 검색 결과 기준 Apache 2.0으로 확인. 5B 규모 Vision Encoder를 포함한다는 설명도 있음"
+    },
+    {
+      "id": "f-B-bigtech-037",
+      "claim": "StepFun Step-3.5-Flash는 2026년 2월 출시된 총 196B, 활성 11B 파라미터의 MoE 모델이며 Apache 2.0 라이선스를 사용한다",
+      "category": "model",
+      "entity": "StepFun",
+      "model": "Step-3.5-Flash",
+      "aliases": [],
+      "value": "196B total / 11B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://huggingface.co/stepfun-ai/Step-3.5-Flash", "tier": "A", "published": "2026-02", "quote": "Step-3.5-Flash was released in February 2026 as a mixture-of-experts model with 196 billion parameters and 11 billion active parameters"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-B-bigtech-038",
+      "claim": "StepFun Step-3.7-Flash는 196B 파라미터 언어 백본과 1.8B 파라미터 비전 인코더로 구성된 총 198B 규모의 희소 MoE 비전-언어 모델로, 토큰당 약 11B 파라미터를 활성화하고 256K 컨텍스트, Apache 2.0 라이선스를 지원하며 2026년 5월 29일 공개되었다",
+      "category": "model",
+      "entity": "StepFun",
+      "model": "Step-3.7-Flash",
+      "aliases": [],
+      "value": "198B total (196B LM + 1.8B vision) / ~11B active, 256K context",
+      "unit": "parameters_context_license",
+      "sources": [
+        {"url": "https://huggingface.co/stepfun-ai/Step-3.7-Flash", "tier": "A", "published": "2026-05-29", "quote": "198B-parameter sparse Mixture-of-Experts (MoE) vision-language model... activates approximately 11B parameters per token... 1.8B-parameter vision encoder... 256k context window... Apache 2.0 License"},
+        {"url": "https://www.marktechpost.com/2026/05/29/stepfun-releases-step-3-7-flash-a-198b-moe-vision-language-model-for-coding-agents-and-search-workflows/", "tier": "B", "published": "2026-05-29", "quote": "StepFun Releases Step 3.7 Flash: A 198B MoE Vision-Language Model for Coding Agents and Search Workflows"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace 모델카드 직접 대조로 확인한 수치"
+    },
+    {
+      "id": "f-B-bigtech-039",
+      "claim": "Baichuan AI는 2026년 5월 26일 칭화대학교에서 열린 학술 포럼에서 차세대 의료 대모델 Baichuan-M4를 공개했으며, 자체 개발한 사실성 인식 강화학습 알고리즘으로 의료 Q&A의 사실 편차 확률을 3.3% 이내로 제어한다고 발표했다",
+      "category": "model",
+      "entity": "Baichuan AI",
+      "model": "Baichuan-M4",
+      "aliases": ["百川-M4"],
+      "value": "hallucination rate <= 3.3%",
+      "unit": "claim",
+      "sources": [
+        {"url": "https://finance.sina.com.cn/tech/2026-05-26/doc-inhzezks9075156.shtml", "tier": "B", "published": "2026-05-26", "quote": "百川智能发布新一代医疗大模型M4...王小川：AI真正进入医疗必须依靠医疗增强大模型"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "기술 리포트는 arXiv 2606.08982로 확인되나 총 파라미터 수는 검색 범위 내에서 확인하지 못함(공식 수치 미공개로 처리)"
+    },
+    {
+      "id": "f-B-bigtech-040",
+      "claim": "Baichuan AI는 Baichuan-M4가 HealthBench, HealthBench Hard, HealthBench Professional 세 벤치마크에서 GPT-5.5, Opus 4.7, DeepSeek-V4-Pro 등 주요 경쟁 모델을 능가하며 1위를 기록했다고 자체 발표했다",
+      "category": "model",
+      "entity": "Baichuan AI",
+      "model": "Baichuan-M4",
+      "aliases": [],
+      "value": "#1 on HealthBench / HealthBench Hard / HealthBench Professional (자체 발표)",
+      "unit": "benchmark_rank",
+      "sources": [
+        {"url": "https://finance.sina.com.cn/tech/2026-05-26/doc-inhzezks9075156.shtml", "tier": "B", "published": "2026-05-26", "quote": "Baichuan-M4 ranked first in three internationally recognized medical evaluation benchmarks (HealthBench, HealthBench Hard, and HealthBench Professional), with performance superior to mainstream competing models including GPT-5.5, Opus 4.7, and DeepSeek-V4-Pro"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "개발사 자체 발표 기준 벤치마크이므로 confidence를 낮춤. 독립 리더보드 상 순위는 확인하지 못함"
+    },
+    {
+      "id": "f-B-bigtech-041",
+      "claim": "Baichuan AI의 AI 가정의(家庭醫) 서비스 '百小医'는 2026년 5월 22일 출시되어 주요 앱스토어에서 이용 가능해졌다",
+      "category": "adoption",
+      "entity": "Baichuan AI",
+      "model": "百小医",
+      "aliases": [],
+      "value": "2026-05-22",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://www.aihub.cn/news/baichuan-baixiaoyi-ai-family-doctor/", "tier": "B", "published": "2026-05-22", "quote": "百川智能发布“百小医”：微信里喊你吃药、帮你盯紧全家健康"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "베이징아동병원, 중국의학과학원 종양병원, 상하이교통대 루이진병원 등과 임상 협력 진행 중이라고 함께 보도됨"
+    },
+    {
+      "id": "f-B-bigtech-042",
+      "claim": "Baichuan-M3-235B는 235B 파라미터 규모의 임상 문진(clinical inquiry) 특화 모델로 GitHub에 오픈소스 공개되어 있다",
+      "category": "model",
+      "entity": "Baichuan AI",
+      "model": "Baichuan-M3-235B",
+      "aliases": [],
+      "value": "235B parameters",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://github.com/baichuan-inc/Baichuan-M3-235B", "tier": "A", "published": "", "quote": "Baichuan-M3 Modeling Clinical Inquiry for Reliable Medical Decision-Making"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "라이선스 상세 조건은 저장소 README를 추가로 확인해야 함(coverage_gaps 참고)"
+    },
+    {
+      "id": "f-B-bigtech-043",
+      "claim": "01.AI는 2025년 3월부터 신규 대형언어모델을 처음부터 사전학습하는 것을 중단하고, 기업 맞춤형 배포·파인튜닝 패키지를 판매하는 '솔루션' 사업 모델로 전환했다",
+      "category": "factor",
+      "entity": "01.AI",
+      "model": "",
+      "aliases": ["零一万物"],
+      "value": "2025-03 전략 전환",
+      "unit": "business_strategy",
+      "sources": [
+        {"url": "https://en.wikipedia.org/wiki/01.AI", "tier": "C", "published": "", "quote": "In March 2025, the company stopped pre-training new large language models from scratch and shifted toward a \"solutions\" model, selling customized enterprise deployment packages, private-cloud installations, and model fine-tuning services"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "위키백과 인용. 01.AI 공식 발표문 원문은 찾지 못함"
+    },
+    {
+      "id": "f-B-bigtech-044",
+      "claim": "01.AI는 기업용 대모델 플랫폼 '万智(Wanzhi)'의 2.5 버전을 2026년 1월 출시했으며, 이는 마케팅 등 업무 기능을 위한 멀티 에이전트 오케스트레이션을 중심으로 구성된다",
+      "category": "model",
+      "entity": "01.AI",
+      "model": "万智 2.5",
+      "aliases": ["Wanzhi 2.5"],
+      "value": "2026-01",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://www.01.ai/", "tier": "B", "published": "2026-01", "quote": "the company's current flagship commercial product is Wanzhi (万智), an enterprise large-model platform, with its 2.5 version released in January 2026, built around multi-agent orchestration for business functions such as marketing"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "01.AI 공식 사이트를 근거로 한 검색 요약. 페이지 원문 문구 직접 대조는 하지 못함"
+    },
+    {
+      "id": "f-B-bigtech-045",
+      "claim": "01.AI의 Yi-Lightning(2024년 10월 공개)은 100B 규모 MoE 모델로, LMSYS 블라인드 테스트에서 세계 6위, 중국 내 1위를 기록했다고 보도되었다",
+      "category": "model",
+      "entity": "01.AI",
+      "model": "Yi-Lightning",
+      "aliases": [],
+      "value": "world #6 / China #1 on LMSYS",
+      "unit": "benchmark_rank",
+      "sources": [
+        {"url": "https://www.llmreference.com/researcher/01-ai", "tier": "B", "published": "", "quote": "Yi-Lightning is a 100B-parameter MoE model ranked sixth globally and first in China on the authoritative LMSYS blind test, setting a new historical best for China"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "01.AI의 사전학습 중단(2025-03) 이전 마지막 주요 파운데이션 모델 성과로서 역사적 사실 기록"
+    },
+    {
+      "id": "f-B-bigtech-046",
+      "claim": "Shanghai AI Laboratory의 InternLM3-8B-Instruct는 4조 토큰만으로 학습되어 유사 규모 모델 대비 학습 비용을 75% 이상 절감했다고 공식 발표했다",
+      "category": "model",
+      "entity": "Shanghai AI Laboratory",
+      "model": "InternLM3-8B-Instruct",
+      "aliases": ["书生·浦语3"],
+      "value": "4T tokens, 75%+ training cost saved",
+      "unit": "claim",
+      "sources": [
+        {"url": "https://github.com/InternLM/InternLM", "tier": "A", "published": "", "quote": "trained on only 4 trillion high-quality tokens, saving more than 75% of the training cost compared to other similar-scale LLMs"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "개발사 자체 발표 기준 비교 수치"
+    },
+    {
+      "id": "f-B-bigtech-047",
+      "claim": "InternVL3.5-241B-A28B는 총 241B, 활성 28B 파라미터 모델로 오픈소스 멀티모달 대형언어모델(MLLM) 중 SOTA 성능을 달성했다고 발표되었다",
+      "category": "model",
+      "entity": "Shanghai AI Laboratory",
+      "model": "InternVL3.5-241B-A28B",
+      "aliases": [],
+      "value": "241B total / 28B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://arxiv.org/html/2508.18265v1", "tier": "A", "published": "2025-08", "quote": "InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency... the largest model, InternVL3.5-241B-A28B, attains state-of-the-art results among open-source MLLMs"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "SOTA 주장은 논문 자체 비교 기준이며 GPT-5 등 폐쇄형 모델과의 격차를 좁혔다는 설명이 함께 제시됨"
+    },
+    {
+      "id": "f-B-bigtech-048",
+      "claim": "Kunlun Tech(昆仑万维)의 Skywork-13B 시리즈는 130억 파라미터 규모이며 3.2TB(약 3.2조 토큰)의 다국어·코드 데이터로 사전학습되었고 상업적 사용이 가능한 조건으로 오픈소스 공개되었다",
+      "category": "model",
+      "entity": "Kunlun Tech",
+      "model": "Skywork-13B",
+      "aliases": ["天工13B"],
+      "value": "13B parameters, 3.2T tokens",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://news.aibase.com/news/2626", "tier": "B", "published": "", "quote": "Kunlun Wanwei Releases the Billion-Parameter Open Source Large Language Model 'Skywork-13B' Series"},
+        {"url": "https://baike.baidu.com/en/item/Skywork/1435224", "tier": "C", "published": "", "quote": "The Tiangong series models are pre-trained on 3.2TB of high-quality multi-language and code data"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "상업적 사용 가능 조건이며 유해 행위 금지 등 별도 약관 준수가 필요하다고 안내됨"
+    },
+    {
+      "id": "f-B-bigtech-049",
+      "claim": "Kunlun Tech는 2026년 6월 17일 天工(Tiangong) 3.1을 출시하며 Skywork Design(디자인 캔버스)과 Dynamic Workflows(동적 워크플로) 두 신기능을 국내외 시장에 동시 공개했다",
+      "category": "model",
+      "entity": "Kunlun Tech",
+      "model": "Tiangong 3.1",
+      "aliases": ["天工3.1"],
+      "value": "2026-06-17",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://www.qbitai.com/2026/06/436110.html", "tier": "B", "published": "2026-06", "quote": "天工3.1 重磅发布：上线 Skywork Design 与 Dynamic Workflows"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "이는 파운데이션 모델 자체보다 Skywork 에이전트 제품 기능 업데이트에 해당함"
+    },
+    {
+      "id": "f-B-bigtech-050",
+      "claim": "Kunlun Tech는 Skywork 3.0 출시 한 달 만에 Skywork 슈퍼에이전트 매출이 3배 성장했다고 자체 발표했다",
+      "category": "adoption",
+      "entity": "Kunlun Tech",
+      "model": "Skywork 3.0",
+      "aliases": [],
+      "value": "3x revenue growth in 1 month",
+      "unit": "claim",
+      "sources": [
+        {"url": "https://www.stcn.com/article/detail/3967004.html", "tier": "B", "published": "", "quote": "Skywork 3.0上线仅一个月，天工超级智能体的收入便实现三倍增长"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "개발사 자체 발표 수치이며 기준 시점·비교 기간이 명확히 특정되지 않음"
+    },
+    {
+      "id": "f-B-bigtech-051",
+      "claim": "SenseTime은 SenseNova V6.5가 멀티모달 추론·상호작용 성능에서 Gemini 2.5 Pro, Claude 4 Sonnet, GPT-4o를 능가한다고 자체 발표했다",
+      "category": "model",
+      "entity": "SenseTime",
+      "model": "SenseNova V6.5",
+      "aliases": ["日日新V6.5"],
+      "value": "exceeds Gemini 2.5 Pro / Claude 4 Sonnet / GPT-4o (자체 주장)",
+      "unit": "claim",
+      "sources": [
+        {"url": "https://largemodel.sensetime.com/technology/fusion/Pro/", "tier": "A", "published": "", "quote": "achieving superior multimodal reasoning and interaction performance that surpasses Gemini 2.5 Pro and Claude 4-Sonnet... multimodal interaction capabilities exceeding Gemini 2.5 Flash and GPT-4o"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "개발사 공식 페이지 발표이나 자체 벤치마크 비교이므로 confidence를 낮추고 note에 '개발사 발표 기준'을 명시함"
+    },
+    {
+      "id": "f-B-bigtech-052",
+      "claim": "SenseNova는 2026년 조사 시점 기준 베타 테스트 기간 동안 토큰 요금제를 무료로 제공하고 있으며 정식 유료 요금제는 아직 확정되지 않았다",
+      "category": "model",
+      "entity": "SenseTime",
+      "model": "SenseNova",
+      "aliases": [],
+      "value": "free during beta, paid tier not yet finalized",
+      "unit": "pricing_status",
+      "sources": [
+        {"url": "https://www.sensenova.cn/token-plan", "tier": "A", "published": "", "quote": "SenseNova is currently in a beta testing period with completely free token plans, with paid pricing tiers coming soon"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "정식 가격표(위안/백만 토큰)는 확인하지 못해 coverage_gaps에도 기재"
+    },
+    {
+      "id": "f-B-bigtech-053",
+      "claim": "China Telecom의 TeleChat3 시리즈는 화웨이 Ascend 910B NPU와 오픈소스 MindSpore 프레임워크만을 사용해 전량 국산 반도체로 학습되었다",
+      "category": "model",
+      "entity": "China Telecom",
+      "model": "TeleChat3",
+      "aliases": [],
+      "value": "trained entirely on Ascend 910B + MindSpore",
+      "unit": "claim",
+      "sources": [
+        {"url": "https://www.rcrwireless.com/20260120/ai/china-telecom-telechat3", "tier": "B", "published": "2026-01-20", "quote": "China Telecom built AI models with home-grown hardware... trained entirely on domestically designed semiconductors, specifically Huawei's Ascend 910B AI chips and the open-source MindSpore framework"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-B-bigtech-054",
+      "claim": "TeleChat3 시리즈는 2025년 12월 105B 규모 MoE 모델(TeleChat3-105B-A4.7B-Thinking, 활성 약 4.7B)과 36B 규모 밀집 모델(TeleChat3-36B-Thinking)로 공개되었으며, 어휘 크기 131,072와 32K~128K 컨텍스트를 지원한다",
+      "category": "model",
+      "entity": "China Telecom",
+      "model": "TeleChat3",
+      "aliases": ["Tele-AI/TeleChat3"],
+      "value": "105B-A4.7B / 36B, vocab 131072, 32K-128K context",
+      "unit": "parameters_context",
+      "sources": [
+        {"url": "https://arxiv.org/html/2512.24157", "tier": "A", "published": "2025-12", "quote": "Training Report of TeleChat3-MoE... vocabulary size of 131,072 and support context lengths up to 32K–128K tokens via optimized positional embeddings"},
+        {"url": "https://www.xugj520.cn/en/archives/telechat3-open-source-ai-model-china.html", "tier": "B", "published": "", "quote": "the lineup includes the 105B MoE model (TeleChat3-105B-A4.7B-Thinking, ~4.7B active parameters) and the 36B dense model (TeleChat3-36B-Thinking)"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "'Thinking' 메커니즘으로 추론 과정을 추적 가능하게 했다는 설명이 함께 제시됨"
+    },
+    {
+      "id": "f-B-bigtech-055",
+      "claim": "ModelBest(面壁智能)는 2025년 6월 자체 개발한 CPM.cu 추론 프레임워크를 도입한 MiniCPM 4.0을 출시했다",
+      "category": "model",
+      "entity": "ModelBest",
+      "model": "MiniCPM 4.0",
+      "aliases": ["面壁智能MiniCPM4.0"],
+      "value": "2025-06",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://en.wikipedia.org/wiki/ModelBest", "tier": "C", "published": "", "quote": "MiniCPM 4.0 was launched in June 2025 and introduced the proprietary CPM.cu inference framework to enhance speed"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "위키백과 인용. 공식 발표문 원문은 확인하지 못함"
+    },
+    {
+      "id": "f-B-bigtech-056",
+      "claim": "ModelBest와 칭화대학교가 2026년 초 공동 출시한 MiniCPM-o 4.5는 9B 파라미터 규모의 온디바이스 풀듀플렉스(full-duplex) 옴니모달 모델로 영상·음성·텍스트 스트림을 동시에 처리한다",
+      "category": "model",
+      "entity": "ModelBest",
+      "model": "MiniCPM-o 4.5",
+      "aliases": [],
+      "value": "9B parameters",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://www.qbitai.com/2026/04/410506.html", "tier": "B", "published": "2026-04", "quote": "消费级显卡可以快速上手跑！面壁智能MiniCPM-o 4.5发技术报告"},
+        {"url": "https://zhuanlan.zhihu.com/p/2014848084417472467", "tier": "C", "published": "", "quote": "MiniCPM-o 4.5是面壁智能与清华大学联合推出的原生端侧全模态大模型，仅9B参数，性能对标或超越众多云端闭源大模型"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "로보틱스·자동차 임베디드 배포를 겨냥한 모델로 소개됨"
+    },
+    {
+      "id": "f-B-bigtech-057",
+      "claim": "ModelBest는 2026년 2월 NVIDIA Jetson 모듈 기반의 AI 네이티브 엣지 개발보드 'Pinea Pi(松果派)'를 발표했다",
+      "category": "adoption",
+      "entity": "ModelBest",
+      "model": "Pinea Pi",
+      "aliases": ["松果派"],
+      "value": "2026-02",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://en.wikipedia.org/wiki/ModelBest", "tier": "C", "published": "", "quote": "the company announced an AI-native edge development board called \"Pinea Pi\" (松果派) in February 2026, powered by NVIDIA Jetson modules and designed to support the MiniCPM models offline"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "위키백과 인용, 공식 자료 대조 못함"
+    },
+    {
+      "id": "f-B-bigtech-058",
+      "claim": "RWKV-7 'Goose' 아키텍처를 다룬 논문 'RWKV-7 Goose with Expressive Dynamic State Evolution'은 2025년 3월 18일 공개되었다",
+      "category": "tech",
+      "entity": "RWKV / 元始智能",
+      "model": "RWKV-7",
+      "aliases": [],
+      "value": "2025-03-18",
+      "unit": "release_date",
+      "sources": [
+        {"url": "https://wiki.rwkv.com/basic/architecture.html", "tier": "A", "published": "2025-03-18", "quote": "the paper on the RWKV-V7 architecture, \"RWKV-7 \\\"Goose\\\" with Expressive Dynamic State Evolution\", was officially released on March 18, 2025"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "차세대 RWKV-8(ROSA 메커니즘 도입 예정)은 2026년 8월 조사 시점 기준 정식 출시되지 않은 계획 단계로만 확인됨(coverage_gaps 참고)"
+    },
+    {
+      "id": "f-B-bigtech-059",
+      "claim": "RWKV 아키텍처 연구·응용을 전담하는 中国 기업 元始智能(RWKV OS)은 2023년 설립되었으며 본사는 선전(深圳)에 있다",
+      "category": "factor",
+      "entity": "元始智能",
+      "model": "",
+      "aliases": ["RWKV OS"],
+      "value": "founded 2023, HQ Shenzhen",
+      "unit": "company_info",
+      "sources": [
+        {"url": "https://www.rwkvos.com/", "tier": "A", "published": "", "quote": "元始智能 was founded in 2023 with its headquarters in Shenzhen, dedicated to the research and development of the next-generation large model architecture RWKV and its derivative AI applications"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "RWKV는 트랜스포머가 아닌 선형 어텐션·RNN 계열 대안 아키텍처로 시드 목록에 특별히 명시된 대상"
+    },
+    {
+      "id": "f-B-bigtech-060",
+      "claim": "Xiaomi MiMo-V2.5-Pro는 총 1.02T, 활성 42B 파라미터의 MoE 모델로 최대 100만 토큰 컨텍스트를 지원하며 MIT 라이선스로 공개된다",
+      "category": "model",
+      "entity": "Xiaomi",
+      "model": "MiMo-V2.5-Pro",
+      "aliases": [],
+      "value": "1.02T total / 42B active, 1M context, MIT",
+      "unit": "parameters_context_license",
+      "sources": [
+        {"url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro", "tier": "A", "published": "2026", "quote": "1.02T total parameters; 42B active parameters; up to 1M tokens context length"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "고급 코딩·소프트웨어 엔지니어링·1000회 이상 연속 도구 호출을 견디는 장기 에이전트 작업을 목표로 한다고 소개됨"
+    },
+    {
+      "id": "f-B-bigtech-061",
+      "claim": "Xiaomi MiMo-V2.5는 총 310B, 활성 15B 파라미터의 네이티브 풀모달(옴니모달) 모델로 텍스트·이미지·영상·음성 이해를 지원하며 MIT 라이선스로 공개된다",
+      "category": "model",
+      "entity": "Xiaomi",
+      "model": "MiMo-V2.5",
+      "aliases": [],
+      "value": "310B total / 15B active",
+      "unit": "parameters",
+      "sources": [
+        {"url": "https://venturebeat.com/technology/open-source-xiaomi-mimo-v2-5-and-v2-5-pro-are-among-the-most-efficient-and-affordable-at-agentic-claw-tasks", "tier": "B", "published": "2026-04", "quote": "MiMo-V2.5, a 310-billion-parameter omnimodal model with 15 billion active parameters. Both support 1 million-token context windows and use Sparse Mixture-of-Experts architecture with hybrid attention"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "MIT 라이선스는 같은 계열의 MiMo-V2.5-Pro 모델카드(f-B-bigtech-060) 기준과 동일하게 적용된 것으로 보도됨"
+    },
+    {
+      "id": "f-B-bigtech-062",
+      "claim": "Xiaomi는 2026년 4월 22일 MiMo V2.5 시리즈 공개 시점에 입력 토큰 가격을 1백만 토큰당 1달러로 책정했다",
+      "category": "model",
+      "entity": "Xiaomi",
+      "model": "MiMo-V2.5",
+      "aliases": [],
+      "value": "$1 per 1M input tokens",
+      "unit": "price_per_million_tokens",
+      "sources": [
+        {"url": "https://www.opensourceforu.com/2026/04/xiaomi-debuts-mit-licensed-trillion-parameter-mimo-models/", "tier": "B", "published": "2026-04-22", "quote": "On April 22, 2026, Xiaomi dropped a trillion-parameter AI model priced at $1 per million input tokens"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "출력 토큰 가격은 이 출처에서 확인하지 못함"
+    },
+    {
+      "id": "f-B-bigtech-063",
+      "claim": "Meituan은 2026년 6월 30일 총 1.6T, 활성 약 48B 파라미터의 MoE 모델 LongCat-2.0을 MIT 라이선스로 오픈소스 공개했다",
+      "category": "model",
+      "entity": "Meituan",
+      "model": "LongCat-2.0",
+      "aliases": [],
+      "value": "1.6T total / ~48B active, MIT license",
+      "unit": "parameters_license",
+      "sources": [
+        {"url": "https://huggingface.co/meituan-longcat/LongCat-2.0", "tier": "A", "published": "2026-06-30", "quote": "1.6 trillion total parameters; ~48 billion activated per token; MIT License"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "컨텍스트 길이는 모델카드에 명시적 수치가 없으나 1M 컨텍스트 데이터로 학습되었다는 설명이 있음(아래 카드 참고)"
+    },
+    {
+      "id": "f-B-bigtech-064",
+      "claim": "LongCat-2.0은 'LongCat Sparse Attention'이라는 자체 어텐션 메커니즘을 기반으로 네이티브 100만(1M) 토큰 컨텍스트를 지원한다",
+      "category": "tech",
+      "entity": "Meituan",
+      "model": "LongCat-2.0",
+      "aliases": [],
+      "value": "1,000,000 tokens native context",
+      "unit": "context_length",
+      "sources": [
+        {"url": "https://www.marktechpost.com/2026/07/05/meituan-releases-longcat-2-0-a-1-6t-parameter-open-moe-model-with-native-1m-context-and-longcat-sparse-attention/", "tier": "B", "published": "2026-07-05", "quote": "Meituan Releases LongCat-2.0: A 1.6T-Parameter Open MoE Model with Native 1M Context and LongCat Sparse Attention"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-B-bigtech-065",
+      "claim": "LongCat-2.0은 정체를 밝히기 전 'Owl Alpha'라는 익명 코드명으로 약 2개월간 OpenRouter에서 운영되었으며, 이 기간 월간 10.1조 토큰을 생성하고 일일 최대 5590억 토큰을 처리했다",
+      "category": "adoption",
+      "entity": "Meituan",
+      "model": "LongCat-2.0",
+      "aliases": ["Owl Alpha"],
+      "value": "10.1T tokens/month, peak 559B tokens/day",
+      "unit": "usage",
+      "sources": [
+        {"url": "https://venturebeat.com/technology/meituan-open-sources-longcat-2-0-the-1-6t-near-frontier-agentic-coding-model-thats-been-leading-openrouter-trained-entirely-on-chinese-chips", "tier": "B", "published": "2026-06-30", "quote": "Owl Alpha was the anonymous codename under which LongCat-2.0 operated on OpenRouter for approximately two months before Meituan revealed its identity on June 30, 2026. During that period, it generated 10.1 trillion monthly tokens, peaked at 559 billion tokens per day"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "Hermes Agent 1위, Claude Code 배포 2위, OpenClaw 3위를 기록했다는 설명이 함께 제시됨(모두 해당 시점 리더보드 기준)"
+    },
+    {
+      "id": "f-B-bigtech-066",
+      "claim": "LongCat-2.0은 해당 규모 모델 중 최초로 사전학습과 추론을 모두 자국산(도메스틱) AI 칩에서 완료했다고 보도되었다",
+      "category": "factor",
+      "entity": "Meituan",
+      "model": "LongCat-2.0",
+      "aliases": [],
+      "value": "first at this scale trained & served entirely on domestic chips",
+      "unit": "claim",
+      "sources": [
+        {"url": "https://siliconangle.com/2026/06/30/chinas-meituan-open-sources-massive-longcat-2-0-ai-model-saying-trained-domestic-chips/", "tier": "B", "published": "2026-06-30", "quote": "LongCat-2.0 is the first model of its scale to complete both pre-training and inference entirely on domestic AI chips"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "구체적인 칩 모델명(예: Ascend 910B 등)은 이 출처에서 확인하지 못함"
+    },
+    {
+      "id": "f-B-bigtech-067",
+      "claim": "Xiaohongshu(小红书)의 rednote-hilab이 공개한 dots.llm1은 총 142B, 활성 14B 파라미터의 MoE 모델로 32K 컨텍스트를 지원하며 MIT 라이선스로 공개된다",
+      "category": "model",
+      "entity": "Xiaohongshu",
+      "model": "dots.llm1",
+      "aliases": ["dots-llm1", "rednote-hilab"],
+      "value": "142B total / 14B active, 32K context, MIT",
+      "unit": "parameters_context_license",
+      "sources": [
+        {"url": "https://github.com/studio-dots-ai/dots.llm1", "tier": "A", "published": "2025-06", "quote": "dots.llm1 is a 142 billion parameter open-source Mixture-of-Experts (MoE) language model with 14 billion active parameters and a 32K context window... fully open-source with an MIT license"}
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "Xiaohongshu(RedNote)의 첫 오픈소스 대형모델로 소개됨"
+    },
+    {
+      "id": "f-B-bigtech-068",
+      "claim": "dots.llm1은 11.2조 개의 고품질 비합성(non-synthetic) 토큰으로 사전학습되었으며, 매 1조 토큰마다 중간 체크포인트를 공개했다",
+      "category": "model",
+      "entity": "Xiaohongshu",
+      "model": "dots.llm1",
+      "aliases": [],
+      "value": "11.2T non-synthetic tokens",
+      "unit": "training_data",
+      "sources": [
+        {"url": "https://www.aibase.com/news/18725", "tier": "B", "published": "2025-06", "quote": "Xiaohongshu Releases First Open-Source Large Model dots.llm1: 11.2 Trillion Synthetic Data Boosts Chinese Performance"},
+        {"url": "https://www.computerworld.com/article/4004272/rednote-joins-chinas-open-source-ai-wave-with-the-launch-of-dots-llm1.html", "tier": "B", "published": "2025-06", "quote": "pretrained on 11.2 trillion high-quality, non-synthetic tokens"}
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "두 매체의 제목·본문이 '합성 데이터' 여부에서 서로 다르게 표현하고 있어(제목은 synthetic, 본문은 non-synthetic) 원문(GitHub) 표현인 'non-synthetic'을 우선함"
+    },
+    {
+      "id": "f-B-bigtech-069",
+      "claim": "China Mobile는 2026년 7월 WAIC(세계인공지능대회)에서 자체 개발한 Jiutian(九天) 35B 경량모델이 국제 벤치마크 리스트의 경량 모델 부문에서 세계 2위를 기록했다고 발표했다",
+      "category": "model",
+      "entity": "China Mobile",
+      "model": "Jiutian 35B",
+      "aliases": ["九天"],
+      "value": "world #2 in lightweight model category (자체 발표)",
+      "unit": "benchmark_rank",
+      "sources": [
+        {"url": "https://www.thestar.com.my/business/business-news/2026/07/23/china-mobile-unveils-massive-ai-infrastructure-push", "tier": "B", "published": "2026-07-23", "quote": "China Mobile highlighted its self-developed Jiutian 35B large language model, which ranks second globally in the lightweight model category on international benchmark lists"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "개발사 자체 발표를 다룬 보도이며 어떤 벤치마크·리더보드인지 구체적으로 특정되지 않음"
+    },
+    {
+      "id": "f-B-bigtech-070",
+      "claim": "China Mobile는 Jiutian 파운데이션 모델 3.0의 핵심 기술(구조화 데이터·수학·코드 대형모델 및 평가 데이터셋 포함)을 오픈소스로 공개했다",
+      "category": "model",
+      "entity": "China Mobile",
+      "model": "Jiutian 3.0",
+      "aliases": ["九天基础大模型3.0"],
+      "value": "core tech open-sourced",
+      "unit": "claim",
+      "sources": [
+        {"url": "https://creators.spotify.com/pod/profile/tensorflowtimes/episodes/China-Mobiles-Jiutian-AI-Model-3-0-Core-Tech-Open-Sourced-e362ofm", "tier": "C", "published": "", "quote": "China Mobile has open-sourced the model and its core technologies, including structured data, mathematical, and code large models, along with innovative evaluation datasets and systems"}
+      ],
+      "confidence": "low",
+      "as_of": "2026-08-25",
+      "note": "팟캐스트/자동요약 채널 출처로 신뢰도가 낮음. Gitee(CMCC-Jiutian) 저장소가 1차 출처가 될 수 있으나 상세 라이선스·파라미터 문서는 직접 확인하지 못함"
+    }
+  ],
+  "coverage_gaps": [
+    "iFlytek Spark의 정확한 사용자 규모(MAU/DAU) 수치와 기업용 API 정가표(위안/토큰 단위)를 1차 자료에서 확인하지 못함. 검색 결과는 '무료 등급 제공', '페이/맥스 버전 가격 인하'처럼 정성적 서술만 있어 카드로 만들지 않고 여기 남김",
+    "BAAI(北京智源)는 2023~2024년 Aquila/Aquila2 세대 이후 신규 대형 파운데이션 모델을 정식 출시했다는 근거를 찾지 못함. FlagOpen 생태계·임베디드 AI·AI4Science 연구가 계속된다는 서술만 확인되어 구체적 모델명·사양은 비워둠",
+    "SenseTime SenseNova의 정식 유료 요금제(위안/백만 토큰) 가격표를 확인하지 못함. 2026년 조사 시점 기준 베타 무료 기간이라는 사실만 확보(f-B-bigtech-052)",
+    "Baichuan-M4의 정확한 총/활성 파라미터 수를 확인하지 못함. 기술 리포트(arXiv 2606.08982)가 존재하나 본 조사에서 원문 수치를 직접 열람하지 못해 note에 '공식 수치 미공개'로 표기",
+    "RWKV-8(ROSA 메커니즘) 모델의 실제 출시 여부·사양을 확인하지 못함. 검색 결과 전부 '차세대 아키텍처로 계획 중'이라는 로드맵 수준 서술뿐이었음",
+    "China Mobile Jiutian(九天) 3.0의 정확한 파라미터 수·라이선스 조건을 1차 자료(Gitee 저장소 README)에서 직접 확인하지 못함. 지면 제약으로 저장소 페이지를 직접 열람하지 못함",
+    "JD(京东) 言犀(Yanxi/ChatRhino)의 2026년 시점 최신 모델 버전 번호, 오픈소스 여부, 파라미터 갱신치를 확인하지 못함. 검색 결과 대부분이 2023년 출시 당시(1000억 파라미터) 정보와 2025~2026년 사용량 증가율(약 100배) 서술에 그침",
+    "OPPO AndesGPT, vivo BlueLM의 2026년 시점 최신 버전 사양(파라미터·컨텍스트 갱신치)을 확인하지 못함. 검색 결과가 대부분 2023~2024년 출시 당시 자료(AndesGPT 최대 1800억 파라미터, BlueLM 3B)에 머물러 있어 2026년 갱신 여부는 비워둠",
+    "Ant Ling Ling-3.0-flash(124B/5.1B)의 HuggingFace 공식 모델카드를 직접 열람하지 못해 개인 블로그 출처(C급)로만 카드를 구성함(f-B-bigtech-034). 라이선스명도 확인하지 못함",
+    "Baidu ERNIE 5.0/5.1의 최신 API 가격표(위안/토큰)를 확인하지 못함. 확보한 가격은 이전 세대인 ERNIE 4.5/X1 기준이라 f-B-bigtech-018, 019에 그 시점을 명시함",
+    "Doubao(豆包) 앱의 공식(ByteDance 1차 발표) MAU/DAU 수치를 확인하지 못함. 확보한 두 수치(f-B-bigtech-007, 008)는 모두 개인 투자 커뮤니티(雪球) 재인용이며 서로 다른 시점의 값이라 병기했음",
+    "小米(Xiaomi) MiMo-V2-Flash(309B/15B, Apache-2.0)와 MiMo-V2.5 계열(MIT) 사이의 라이선스 표기 차이(Apache-2.0 vs MIT)가 세대별로 다른 것인지 오기인지 원문 대조로 확정하지 못함"
+  ],
+  "searched_queries": [
+    "ByteDance Doubao 豆包 large model 2026 latest version release",
+    "ByteDance Seed 1.6 technical report parameters context length",
+    "Tencent Hunyuan 混元 open source model 2026 huggingface",
+    "Baidu ERNIE 5.0 文心 release 2026",
+    "Huawei Pangu 盘古 5.5 Ascend open source 2026",
+    "Ant Group Ling Ring 百灵 open source model 1T parameters",
+    "iFlytek Spark 星火 4.0 large model 2026 release",
+    "StepFun 阶跃星辰 Step 3 model release open weight 2026",
+    "Baichuan AI 百川智能 model release 2026 medical",
+    "01.AI Yi 零一万物 model 2026 latest release",
+    "Shanghai AI Laboratory InternLM3 InternVL3.5 huggingface release",
+    "Kunlun Tech Skywork 天工 model open source 2026",
+    "SenseTime SenseNova 日日新 6.5 release 2026 model",
+    "China Telecom TeleChat model open source huggingface",
+    "ModelBest MiniCPM 面壁智能 4.0 on-device model 2026",
+    "RWKV 8 2026 release linear attention model 元始智能",
+    "BAAI 北京智源 Aquila model 2026 release",
+    "Xiaomi MiMo model release 2026 open source",
+    "Meituan LongCat model open source 2026 release",
+    "Xiaohongshu dots.llm1 model open source huggingface",
+    "China Mobile 九天 Jiutian large model 2026",
+    "JD 言犀 Yanxi large model 2026 release",
+    "OPPO AndesGPT vivo BlueLM on-device model 2026",
+    "Doubao API pricing 豆包 大模型 定价 tokens",
+    "豆包 APP 月活用户 2026 DAU MAU 字节跳动",
+    "文心一言 ERNIE Bot 用户规模 2026 月活",
+    "Tencent Hunyuan WeChat integration 微信 混元 接入",
+    "Huawei Pangu HarmonyOS integration enterprise pricing Ascend cloud",
+    "Ant Group Ling Alipay 支付宝 接入 百灵 企业级",
+    "iFlytek Spark 用户规模 讯飞星火 企业定价",
+    "百度文心大模型 5.0 API 定价 千tokens 价格",
+    "腾讯混元 Hunyuan API 定价 千tokens turbo",
+    "昆仑万维 天工3.1 Skywork Tiangong 3.1 参数 开源 发布",
+    "蚂蚁百灵 Ling 企业级 API 定价 商业化",
+    "Ling-2.5-1T huggingface license context length technical report",
+    "Baichuan-M4 huggingface github technical report parameters",
+    "SenseNova API pricing 商汤 大装置 定价 企业",
+    "openPangu 2.0 official release date Huawei announcement June 30 2026",
+    "Ant Group official blog Ling-2.5-1T Ring-2.5-1T release"
+  ]
+}

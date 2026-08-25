@@ -1,0 +1,9 @@
+[       7ms] [LOG] onbeforeunload save spyCache @ https://pss.bdstatic.com/r/www/cache/static/protocol/https/global/js/all_async_search_0340377.js:1862
+[    2140ms] [LOG] {site_name: , site_type: , china_flag: , country_code: , elqUID: } @ https://tags.tiqcdn.com/utag/huawei/main/prod/utag.js:124
+[    2140ms] [LOG] 0 @ https://tags.tiqcdn.com/utag/huawei/main/prod/utag.js:125
+[    2141ms] [LOG] [] @ https://tags.tiqcdn.com/utag/huawei/main/prod/utag.js:127
+[    2257ms] [LOG] languageType CN @ https://www.huawei.com/-/media/hcomponent-page-info/1.0.1.20260528153325/pc/index.js:0
+[    2257ms] [LOG] 123 CN @ https://www.huawei.com/-/media/hcomponent-page-info/1.0.1.20260528153325/pc/index.js:0
+[    2257ms] [LOG] dateString 2025年09月18日 @ https://www.huawei.com/-/media/hcomponent-page-info/1.0.1.20260528153325/pc/index.js:0
+[    2422ms] [LOG] json {code: 200, errorCode: null, message: OK, data: Array(2)} @ https://www.huawei.com/-/media/hcomponent-footer/1.0.1.20260818152406/pc/index.js:0
+[    2677ms] [LOG] LOAD HWP SUCCESS @ https://corp.hwp.huawei.com/hwpinternet/scripts/ocs/collector/service/hwp-cs.js:1

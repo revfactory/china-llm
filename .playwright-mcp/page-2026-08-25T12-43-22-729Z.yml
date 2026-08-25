@@ -1,0 +1,134 @@
+- generic [active] [ref=f28e1]:
+  - generic [ref=f28e2]:
+    - generic [ref=f28e3]:
+      - generic:
+        - generic [ref=f28e4]: 2026年8月25日 星期二
+        - list [ref=f28e5]:
+          - listitem
+          - listitem [ref=f28e6]:
+            - link "无障碍模式" [ref=f28e7] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - listitem [ref=f28e8]:
+            - link "工作邮箱" [ref=f28e9] [cursor=pointer]:
+              - /url: http://mail.ndrc.gov.cn
+          - listitem [ref=f28e10]:
+            - link "En" [ref=f28e11] [cursor=pointer]:
+              - /url: http://en.ndrc.gov.cn/
+    - generic [ref=f28e12]:
+      - generic:
+        - link "中华人民共和国国家发展和改革委员会" [ref=f28e14] [cursor=pointer]:
+          - /url: https://www.ndrc.gov.cn/
+        - generic [ref=f28e16]:
+          - term [ref=f28e17]:
+            - text: 热门搜索：
+            - link "节能降碳" [ref=f28e18] [cursor=pointer]:
+              - /url: https://so.ndrc.gov.cn/s?q=1&database=&siteCode=bm04000007&qt=节能降碳&ssl=1
+            - link "新型能源体系建设" [ref=f28e19] [cursor=pointer]:
+              - /url: https://so.ndrc.gov.cn/s?q=1&database=&siteCode=bm04000007&qt=新型能源体系建设&ssl=1
+            - link "油价" [ref=f28e20] [cursor=pointer]:
+              - /url: https://so.ndrc.gov.cn/s?q=1&database=&siteCode=bm04000007&qt=油价&ssl=1
+            - link "零碳园区" [ref=f28e21] [cursor=pointer]:
+              - /url: https://so.ndrc.gov.cn/s?q=1&database=&siteCode=bm04000007&qt=零碳园区&ssl=1
+            - link "绿电直供" [ref=f28e22] [cursor=pointer]:
+              - /url: https://so.ndrc.gov.cn/s?q=1&database=&siteCode=bm04000007&qt=绿电直供&ssl=1
+          - definition:
+            - generic:
+              - textbox "请输入关键字" [ref=f28e23]
+              - generic "搜索" [ref=f28e24] [cursor=pointer]
+    - generic [ref=f28e25]:
+      - list:
+        - listitem [ref=f28e26]:
+          - link "首页" [ref=f28e27] [cursor=pointer]:
+            - /url: https://www.ndrc.gov.cn/
+        - listitem [ref=f28e28]:
+          - link "机构设置" [ref=f28e29] [cursor=pointer]:
+            - /url: https://www.ndrc.gov.cn/fzggw/
+        - listitem [ref=f28e30]:
+          - link "新闻动态" [ref=f28e31] [cursor=pointer]:
+            - /url: https://www.ndrc.gov.cn/xwdt/
+        - listitem [ref=f28e32]:
+          - link "政务公开" [ref=f28e33] [cursor=pointer]:
+            - /url: https://www.ndrc.gov.cn/xxgk/
+        - listitem [ref=f28e34]:
+          - link "政务服务" [ref=f28e35] [cursor=pointer]:
+            - /url: https://www.ndrc.gov.cn/zwfw/
+        - listitem [ref=f28e36]:
+          - link "发改数据" [ref=f28e37] [cursor=pointer]:
+            - /url: https://www.ndrc.gov.cn/fgsj/
+        - listitem [ref=f28e38]:
+          - link "互动交流" [ref=f28e39] [cursor=pointer]:
+            - /url: https://www.ndrc.gov.cn/hdjl/
+  - generic [ref=f28e40]:
+    - generic [ref=f28e41]:
+      - link "首页" [ref=f28e42] [cursor=pointer]:
+        - /url: ../../../../
+      - text: ">"
+      - link "新闻动态" [ref=f28e43] [cursor=pointer]:
+        - /url: ../../../
+      - text: ">"
+      - link "网上直播" [ref=f28e44] [cursor=pointer]:
+        - /url: ../../
+      - text: ">"
+      - link "国家发展改革委7月份新闻发布会" [ref=f28e45] [cursor=pointer]:
+        - /url: ../
+      - text: ">"
+      - link "文字实录" [ref=f28e46] [cursor=pointer]:
+        - /url: ./
+    - generic [ref=f28e47]:
+      - heading "国家发展改革委7月份新闻发布会" [level=2] [ref=f28e48]
+      - paragraph [ref=f28e49]: 发布时间：2026/07/30 来源：政研室
+      - generic [ref=f28e50]:
+        - generic [ref=f28e51] [cursor=pointer]: "[ 打印 ]"
+        - generic [ref=f28e53]:
+          - generic "分享到新浪微博" [ref=f28e54] [cursor=pointer]: 微博
+          - generic "分享到微信" [ref=f28e55] [cursor=pointer]: 微信
+      - generic [ref=f28e56]:
+        - generic [ref=f28e58]:
+          - paragraph [ref=f28e59]: 定于7月31日（星期五）上午10:00，召开国家发展改革委7月份新闻发布会，欢迎关注。
+          - paragraph [ref=f28e60]
+          - paragraph [ref=f28e61]: 国家发展改革委政策研究室
+          - paragraph [ref=f28e62]: 2026年7月30日
+        - generic [ref=f28e63]:
+          - generic [ref=f28e64]:
+            - generic [ref=f28e65]: 文字实录
+            - generic [ref=f28e66]: 正序倒序刷新
+          - list [ref=f28e67]
+  - paragraph
+  - generic [ref=f28e69]:
+    - list [ref=f28e70]:
+      - listitem [ref=f28e71]:
+        - link [ref=f28e72] [cursor=pointer]:
+          - /url: http://bszs.conac.cn/sitename?method=show&id=0726C654D9D843C1E053012819AC12F1
+          - img "党政机关标识" [ref=f28e73]
+      - listitem [ref=f28e74]:
+        - link [ref=f28e75] [cursor=pointer]:
+          - /url: https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=bm04000007&url=https%3A%2F%2Fwww.ndrc.gov.cn%2Fzwfw%2F
+    - generic [ref=f28e77]:
+      - paragraph [ref=f28e78]:
+        - link "网站地图" [ref=f28e79] [cursor=pointer]:
+          - /url: https://www.ndrc.gov.cn/wzdt/
+        - text: "|"
+        - link "联系我们" [ref=f28e80] [cursor=pointer]:
+          - /url: https://www.ndrc.gov.cn/lxwm/
+      - paragraph [ref=f28e81]: 主办单位：中华人民共和国国家发展和改革委员会
+      - paragraph [ref=f28e82]: 技术支持：国家信息中心 中国经济信息网
+      - paragraph [ref=f28e83]:
+        - text: 网站标识码：bm04000007
+        - link "京ICP备05052393号" [ref=f28e84] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn
+        - generic [ref=f28e85]: 京公网安备11010202000002号
+      - paragraph [ref=f28e86]: 国家发展和改革委员会 版权所有，如需转载，请注明来源
+    - list [ref=f28e87]:
+      - listitem "微博二维码" [ref=f28e88] [cursor=pointer]:
+        - img "微博二维码" [ref=f28e89]
+      - listitem "微信二维码" [ref=f28e90] [cursor=pointer]:
+        - img "微信二维码" [ref=f28e91]
+      - listitem "抖音二维码" [ref=f28e92] [cursor=pointer]:
+        - img "抖音二维码" [ref=f28e93]
+      - listitem "快手二维码" [ref=f28e94] [cursor=pointer]:
+        - img "快手二维码" [ref=f28e95]
+      - listitem "头条二维码" [ref=f28e96] [cursor=pointer]:
+        - img "头条二维码" [ref=f28e97]
+  - generic [ref=f28e99]:
+    - term [ref=f28e100] [cursor=pointer]
+    - term [ref=f28e101] [cursor=pointer]

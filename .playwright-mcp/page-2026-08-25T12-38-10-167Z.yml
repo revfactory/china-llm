@@ -1,0 +1,116 @@
+- generic [ref=f22e2]:
+  - generic [ref=f22e3]:
+    - generic:
+      - generic [ref=f22e6]:
+        - link "新闻" [ref=f22e7] [cursor=pointer]:
+          - /url: http://news.baidu.com
+        - link "hao123" [ref=f22e8] [cursor=pointer]:
+          - /url: https://www.hao123.com?src=from_pc
+        - link "地图" [ref=f22e9] [cursor=pointer]:
+          - /url: http://map.baidu.com
+        - link "贴吧" [ref=f22e10] [cursor=pointer]:
+          - /url: http://tieba.baidu.com/
+        - link "视频" [ref=f22e11] [cursor=pointer]:
+          - /url: https://haokan.baidu.com/?sfrom=baidu-top
+        - link "图片" [ref=f22e12] [cursor=pointer]:
+          - /url: http://image.baidu.com/
+        - link "网盘" [ref=f22e13] [cursor=pointer]:
+          - /url: https://pan.baidu.com?from=1026962h
+        - link "文库" [ref=f22e14] [cursor=pointer]:
+          - /url: https://wenku.baidu.com/?fr=bdpcindex
+        - link "文心" [ref=f22e15] [cursor=pointer]:
+          - /url: https://chat.baidu.com/search?isShowHello=1&pd=csaitab&setype=csaitab&extParamsJson=%7B%22enter_type%22%3A%22home_tab%22%7D
+        - link "百度搭子" [ref=f22e16] [cursor=pointer]:
+          - /url: https://dumate.cn?track=bdsy
+        - link "更多" [ref=f22e18] [cursor=pointer]:
+          - /url: http://www.baidu.com/more/
+      - generic [ref=f22e19]:
+        - generic [ref=f22e20] [cursor=pointer]: 设置
+        - link "登录" [ref=f22e21] [cursor=pointer]:
+          - /url: https://passport.baidu.com/v2/?login&tpl=mn&u=http%3A%2F%2Fwww.baidu.com%2F&sms=5
+    - generic [ref=f22e24]:
+      - generic [ref=f22e25]:
+        - generic:
+          - link "点击一下，了解更多":
+            - /url: //www.baidu.com/s?wd=%E7%99%BE%E5%BA%A6%E7%83%AD%E6%90%9C&sa=ire_dl_gh_logo_texing&rsv_dl=igh_logo_pcs
+      - generic [ref=f22e31]:
+        - generic [ref=f22e34]:
+          - textbox "杜锋出任广东男篮总教练" [active] [ref=f22e36]
+          - generic [ref=f22e38]:
+            - generic [ref=f22e39]:
+              - generic [ref=f22e41] [cursor=pointer]
+              - generic [ref=f22e50]:
+                - generic [ref=f22e51] [cursor=pointer]
+                - generic [ref=f22e56] [cursor=pointer]
+            - button "百度一下" [ref=f22e63] [cursor=pointer]
+        - link "复杂问题就找文心助手，深入思考回答更优 " [ref=f22e67] [cursor=pointer]:
+          - /url: https://wenxin.baidu.com/?extParams=%7B%22enter_type%22%3A%22home_operate%22%7D
+          - generic [ref=f22e69]:
+            - generic [ref=f22e70]: 复杂问题就找文心助手，深入思考回答更优
+            - generic [ref=f22e71]: 
+      - generic [ref=f22e74]:
+        - generic [ref=f22e75]:
+          - link "百度热搜":
+            - /url: https://top.baidu.com/board?platform=pc&sa=pcindex_entry
+            - generic "百度热搜" [ref=f22e76] [cursor=pointer]: 
+          - generic [ref=f22e77] [cursor=pointer]:
+            - generic [ref=f22e78]: 
+            - text: 换一换
+        - list:
+          - listitem [ref=f22e79]:
+            - link " 为民造福是最大政绩" [ref=f22e80] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E4%B8%BA%E6%B0%91%E9%80%A0%E7%A6%8F%E6%98%AF%E6%9C%80%E5%A4%A7%E6%94%BF%E7%BB%A9&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e81]: 
+              - text: 为民造福是最大政绩
+          - listitem [ref=f22e83]:
+            - link "5 50国发表反俄声明 美国未参与" [ref=f22e84] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=50%E5%9B%BD%E5%8F%91%E8%A1%A8%E5%8F%8D%E4%BF%84%E5%A3%B0%E6%98%8E+%E7%BE%8E%E5%9B%BD%E6%9C%AA%E5%8F%82%E4%B8%8E&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e85]: "5"
+              - text: 50国发表反俄声明 美国未参与
+            - generic [ref=f22e86]: 新
+          - listitem [ref=f22e87]:
+            - link "1 官方：征集火箭军部队违规采购问题" [ref=f22e88] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%EF%BC%9A%E5%BE%81%E9%9B%86%E7%81%AB%E7%AE%AD%E5%86%9B%E9%83%A8%E9%98%9F%E8%BF%9D%E8%A7%84%E9%87%87%E8%B4%AD%E9%97%AE%E9%A2%98&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e89]: "1"
+              - text: 官方：征集火箭军部队违规采购问题
+            - generic [ref=f22e90]: 热
+          - listitem [ref=f22e91]:
+            - link "6 榴莲价格彻底“崩了”" [ref=f22e92] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E6%A6%B4%E8%8E%B2%E4%BB%B7%E6%A0%BC%E5%BD%BB%E5%BA%95%E2%80%9C%E5%B4%A9%E4%BA%86%E2%80%9D&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e93]: "6"
+              - text: 榴莲价格彻底“崩了”
+          - listitem [ref=f22e95]:
+            - link "2 自动驾驶违法 车企担责" [ref=f22e96] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E8%BF%9D%E6%B3%95+%E8%BD%A6%E4%BC%81%E6%8B%85%E8%B4%A3&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e97]: "2"
+              - text: 自动驾驶违法 车企担责
+            - generic [ref=f22e98]: 新
+          - listitem [ref=f22e99]:
+            - link "7 宇树研发费用或比牧原养猪经费还低" [ref=f22e100] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%A0%94%E5%8F%91%E8%B4%B9%E7%94%A8%E6%88%96%E6%AF%94%E7%89%A7%E5%8E%9F%E5%85%BB%E7%8C%AA%E7%BB%8F%E8%B4%B9%E8%BF%98%E4%BD%8E&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e101]: "7"
+              - text: 宇树研发费用或比牧原养猪经费还低
+          - listitem [ref=f22e103]:
+            - link "3 中国成功发射一箭七星" [ref=f22e104] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E4%B8%83%E6%98%9F&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e105]: "3"
+              - text: 中国成功发射一箭七星
+          - listitem [ref=f22e107]:
+            - link "8 8.86秒！人形机器人百米再破纪录" [ref=f22e108] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=8.86%E7%A7%92%EF%BC%81%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E7%B1%B3%E5%86%8D%E7%A0%B4%E7%BA%AA%E5%BD%95&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e109]: "8"
+              - text: 8.86秒！人形机器人百米再破纪录
+            - generic [ref=f22e110]: 新
+          - listitem [ref=f22e111]:
+            - link "4 钟睒睒捐出9.27亿市值公司股份" [ref=f22e112] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90%E5%87%BA9.27%E4%BA%BF%E5%B8%82%E5%80%BC%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e113]: "4"
+              - text: 钟睒睒捐出9.27亿市值公司股份
+          - listitem [ref=f22e115]:
+            - link "9 赵丽颖突发身体不适 取消直播活动" [ref=f22e116] [cursor=pointer]:
+              - /url: https://www.baidu.com/s?wd=%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82+%E5%8F%96%E6%B6%88%E7%9B%B4%E6%92%AD%E6%B4%BB%E5%8A%A8&sa=fyb_n_homepage&rsv_dl=fyb_n_homepage&from=super&cl=3&tn=baidutop10&fr=top1000&rsv_idx=2&hisfilter=1
+              - generic [ref=f22e117]: "9"
+              - text: 赵丽颖突发身体不适 取消直播活动
+  - generic [ref=f22e119]:
+    - generic [ref=f22e120] [cursor=pointer]
+    - generic [ref=f22e123] [cursor=pointer]

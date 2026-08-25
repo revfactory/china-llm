@@ -1,0 +1,198 @@
+- generic [ref=f56e3]:
+  - generic [ref=f56e6]:
+    - generic [ref=f56e7]:
+      - list:
+        - listitem [ref=f56e8]:
+          - link "首页" [ref=f56e9] [cursor=pointer]:
+            - /url: index.html
+        - listitem [ref=f56e10]:
+          - generic [ref=f56e11]: 产品与解决方案
+        - listitem [ref=f56e13]:
+          - link "开发者社区" [ref=f56e14] [cursor=pointer]:
+            - /url: https://developer.metax-tech.com
+        - listitem [ref=f56e16]:
+          - link "新闻中心" [ref=f56e17] [cursor=pointer]:
+            - /url: news.html
+        - listitem [ref=f56e19]:
+          - link "招贤纳士" [ref=f56e20] [cursor=pointer]:
+            - /url: join2.html
+        - listitem [ref=f56e22]:
+          - link "关于沐曦股份" [ref=f56e23] [cursor=pointer]:
+            - /url: about.html
+    - generic [ref=f56e25]:
+      - link [ref=f56e27] [cursor=pointer]:
+        - /url: search.html
+      - list [ref=f56e31] [cursor=pointer]:
+        - listitem [ref=f56e32]:
+          - link "English" [ref=f56e33]:
+            - /url: en/ndetail/12639.html
+        - listitem [ref=f56e34]:
+          - link "中文简体" [ref=f56e35]:
+            - /url: ndetail/12639.html
+  - generic [ref=f56e42]:
+    - paragraph [ref=f56e43]: News
+    - heading "新闻中心" [level=3] [ref=f56e44]
+  - generic [ref=f56e45]:
+    - generic [ref=f56e47]:
+      - generic [ref=f56e49]:
+        - heading [level=5] [ref=f56e50]:
+          - time [ref=f56e51]: 沐曦股份携手众智FlagOS完成 Qwen3.8-2.4T-A95B Day 0 适配
+        - paragraph [ref=f56e52]: 时间：2026-08-13
+        - generic [ref=f56e53]:
+          - paragraph [ref=f56e54]:
+            - strong [ref=f56e55]: 阿里千问开源超大规模 MoE 模型 Qwen3.8-2.4T-A95B，沐曦股份与众智FlagOS合作，率先完成对该模型的Day 0 适配
+            - text: ，实现基于沐曦GPU硬件环境下的推理部署验证。这充分展示出了沐曦股份软硬件协同的兼容优势与生态合作的协同作用。
+          - paragraph [ref=f56e56]
+          - paragraph [ref=f56e57]: 本次发布的 Qwen3.8-2.4T-A95B 是阿里千问开源模型系列中规模最大、能力最强的一代，首次将 Qwen-Max 级别的模型开放出来。主要特性：
+          - paragraph [ref=f56e58]
+          - list [ref=f56e59]:
+            - listitem [ref=f56e60]: 超大规模 MoE 架构，总参数 2.4T，激活参数 95B，纯文本模型
+          - paragraph [ref=f56e61]
+          - list [ref=f56e62]:
+            - listitem [ref=f56e63]: 编程、专业工作、科研、长程智能体任务显著提升；支持 reasoning_effort 调节推理深度，preserve_thinking 保留历史推理
+          - paragraph [ref=f56e64]
+          - list [ref=f56e65]:
+            - listitem [ref=f56e66]: 原生 262,144 tokens，可扩展至 1,010,000；提供 BF16 / FP8 权重，兼容 vLLM、SGLang、TokenSpeed等
+          - paragraph [ref=f56e67]
+          - paragraph [ref=f56e68]: 在 Coding Agent 相关基准测试中，Qwen3.8-Max 相比 Qwen3.7-Max 有明显提升：Terminal Bench 2.1 从 74.5 升至 86.6，SWE-bench Pro 从 60.6 升至 67.7，接近 Opus 4.8（69.2），PaperBench 从 64.8 升至 93.0，并超过 Opus 4.8（80.3）。
+          - paragraph [ref=f56e69]
+          - paragraph [ref=f56e70]: MXMACA软件栈是沐曦GPU从“可用” 进阶为 “好用、易用”的核心基石。作为连接硬件算力与上层应用生态的核心枢纽，MXMACA软件栈全链路覆盖底层驱动、用户态接口、MXCC编译器、算子深度适配及主流训练/推理框架对接，原生兼容国际主流生态，适配 PyTorch、TensorFlow、vLLM与SGLang等 40 余种主流 AI 框架，支持 500+ AI 模型稳定运行，大幅缩短传统模型适配周期。
+          - paragraph [ref=f56e71]
+          - paragraph [ref=f56e72]: 目前，FlagOS已经完成针对Qwen3.8-2.4T-A95B开源模型的精度对齐与部署验证，开发者可直接获取开箱即用方案。未来，沐曦股份将持续推进GPU硬件与全栈软件技术的迭代升级，深化与FlagOS等人工智能企业的生态协作，以Day 0适配为标准，持续完善“国产芯片-国产大模型-产业落地”的完整技术链条。共同打造从底层算力到上层应用的无缝衔接生态，为人工智能技术在各行各业的规模化落地提供坚实支撑。
+          - paragraph [ref=f56e73]
+          - heading "开发者速用指南" [level=2] [ref=f56e74]
+          - paragraph [ref=f56e75]
+          - paragraph [ref=f56e76]: FlagOS 为 Qwen3.8-2.4T 提供了沐曦GPU的推理插件，包括 vLLM-plugin-FL 和 SGLang-plugin-FL 两种推理框架插件。目前在 FlagOS 推理插件的支持下，沐曦股份完成 Qwen3.8-2.4T 的推理部署及评测验证，业务代码与标准调用接口无需修改。
+          - paragraph [ref=f56e77]
+          - paragraph [ref=f56e78]: 使用源码安装部署，可参考以下官方文档：
+          - paragraph [ref=f56e79]
+          - heading "1、vLLM-plugin-FL" [level=3] [ref=f56e80]
+          - paragraph [ref=f56e81]
+          - paragraph [ref=f56e82]:
+            - strong [ref=f56e83]: GitHub
+            - text: ：https://github.com/flagos-ai/vllm-plugin-FL/blob/main/README.md
+          - paragraph [ref=f56e84]
+          - paragraph [ref=f56e85]:
+            - strong [ref=f56e86]: GitCode
+            - text: ：https://gitcode.com/flagos-ai/vllm-plugin-FL/blob/main/README.md
+          - paragraph [ref=f56e87]
+          - heading "2、SGLang-plugin-FL" [level=3] [ref=f56e88]
+          - paragraph [ref=f56e89]
+          - paragraph [ref=f56e90]:
+            - strong [ref=f56e91]: GitHub
+            - text: ：https://github.com/flagos-ai/sglang-plugin-FL/blob/main/README.md
+          - paragraph [ref=f56e92]
+          - paragraph [ref=f56e93]:
+            - strong [ref=f56e94]: GitCode
+            - text: ：https://gitcode.com/flagos-ai/sglang-plugin-FL/blob/main/README.md
+          - paragraph [ref=f56e95]
+          - heading "FlagOS 安装部署" [level=2] [ref=f56e96]
+          - paragraph [ref=f56e97]
+          - heading "快速安装（以 vLLM 为例）" [level=3] [ref=f56e98]
+          - paragraph [ref=f56e99]
+          - paragraph [ref=f56e100]: 安装步骤如下：
+          - paragraph [ref=f56e101]
+          - generic [ref=f56e102]: "Shell # 1. 安装 vLLM git clone git@github.com:vllm-project/vllm.git cd vllm git checkout v0.24.0 VLLM_TARGET_DEVICE=empty pip install -v --no-build-isolation --no-deps # 2. 安装 vllm-plugin-FL git clone https://github.com/flagos-ai/vllm-plugin-FL cd vllm-plugin-FL git checkout v0.3.0-dev pip install --no-build-isolation -e . # 3. 安装 FlagGems 算子库 git clone https://github.com/flagos-ai/FlagGems cd FlagGems && git checkout v5.3.0 pip install --no-build-isolation -e . # 4. (可选) 安装 FlagTree 跨芯编译器 # 5. (可选) 安装 FlagCX 跨芯通信库 # 详见 https://github.com/flagos-ai/FlagCX"
+          - paragraph [ref=f56e103]
+          - paragraph [ref=f56e104]
+          - heading "运行推理" [level=3] [ref=f56e105]
+          - paragraph [ref=f56e106]
+          - paragraph [ref=f56e107]: 以下为沐曦平台 INT8 版本的示例，模型路径、tensor_parallel_size、max_num_batched_tokens、max_num_seqs 等参数需按卡数与服务配置调整：
+          - paragraph [ref=f56e108]
+          - generic [ref=f56e109]: "Python from vllm import LLM, SamplingParams prompts = [\"请介绍下阿里巴巴开源最新模型QWen3.8\"] sampling_params = SamplingParams(max_tokens=10, temperature=0.0) llm = LLM( model=\"FlagRelease/Qwen3.8-2.4T-A95B-INT8-metax-FlagOS\", max_num_batched_tokens=8192, max_num_seqs=32, tensor_parallel_size=16, pipeline_parallel_size=2) outputs = llm.generate(prompts, sampling_params) for output in outputs: print(f\"Prompt: {output.prompt!r}\") print(f\"Generated: {output.outputs[0].text!r}\")"
+          - paragraph [ref=f56e110]
+          - paragraph [ref=f56e111]: 双方合作的模型适配版本链接见下，欢迎体验！
+          - paragraph [ref=f56e112]
+          - paragraph [ref=f56e113]:
+            - strong [ref=f56e114]: 魔搭平台
+            - text: ：
+            - emphasis [ref=f56e115]: https://modelscope.cn/models/FlagRelease/Qwen3.8-2.4T-A95B-INT8-metax-FlagOS
+          - paragraph [ref=f56e116]
+          - paragraph [ref=f56e117]:
+            - strong [ref=f56e118]: HuggingFace
+            - text: ：
+            - emphasis [ref=f56e119]: https://huggingface.co/FlagRelease/Qwen3.8-2.4T-A95B-INT8-metax-FlagOS
+      - generic [ref=f56e120]:
+        - list [ref=f56e122]:
+          - listitem [ref=f56e123]:
+            - link [ref=f56e124] [cursor=pointer]:
+              - /url: news.html?cid=11
+              - paragraph [ref=f56e125]: 企业新闻
+          - listitem [ref=f56e126]:
+            - link [ref=f56e127] [cursor=pointer]:
+              - /url: news.html?cid=76
+              - paragraph [ref=f56e128]: 媒体报道
+          - listitem [ref=f56e129]:
+            - link [ref=f56e130] [cursor=pointer]:
+              - /url: news.html?cid=77
+              - paragraph [ref=f56e131]: 智算芯闻
+        - generic [ref=f56e132]:
+          - heading "相关新闻" [level=4] [ref=f56e133]
+          - list [ref=f56e134]:
+            - listitem [ref=f56e135]:
+              - 'link "Token经济下的开源答卷: 沐曦股份 CCF 中国开源大会之行圆满收官 2026-08-20" [ref=f56e136] [cursor=pointer]':
+                - /url: ndetail/12643.html
+                - paragraph [ref=f56e137]: "Token经济下的开源答卷: 沐曦股份 CCF 中国开源大会之行圆满收官"
+                - generic [ref=f56e138]: 2026-08-20
+            - listitem [ref=f56e139]:
+              - link "沐曦携手EDA国创中心联合命题，国产GPU加速EDA仿真创新 2026-08-17" [ref=f56e140] [cursor=pointer]:
+                - /url: ndetail/12642.html
+                - paragraph [ref=f56e141]: 沐曦携手EDA国创中心联合命题，国产GPU加速EDA仿真创新
+                - generic [ref=f56e142]: 2026-08-17
+            - listitem [ref=f56e143]:
+              - link "Transformer实战营开启报名：21天，带你在沐曦国产GPU上手搓大模型 2026-08-14" [ref=f56e144] [cursor=pointer]:
+                - /url: ndetail/12640.html
+                - paragraph [ref=f56e145]: Transformer实战营开启报名：21天，带你在沐曦国产GPU上手搓大模型
+                - generic [ref=f56e146]: 2026-08-14
+    - generic [ref=f56e147]:
+      - paragraph [ref=f56e148]:
+        - link "返回" [ref=f56e149] [cursor=pointer]:
+          - /url: javascript:history.back(-1)
+      - paragraph [ref=f56e150]:
+        - link "下一篇" [ref=f56e151] [cursor=pointer]:
+          - /url: /ndetail/12637.html
+      - paragraph [ref=f56e152]:
+        - link "上一篇" [ref=f56e153] [cursor=pointer]:
+          - /url: /ndetail/12640.html
+  - generic [ref=f56e156]:
+    - generic [ref=f56e157]:
+      - list [ref=f56e161]:
+        - listitem [ref=f56e162]:
+          - generic [ref=f56e163]: 商务合作
+          - emphasis [ref=f56e164]: Business@metax-tech.com
+        - listitem [ref=f56e165]:
+          - generic [ref=f56e166]: 投资者联系
+          - emphasis [ref=f56e167]: ir@metax-tech.com
+      - generic [ref=f56e169]:
+        - link "招贤纳士" [ref=f56e170] [cursor=pointer]:
+          - /url: join2.html
+        - link "关于我们" [ref=f56e171] [cursor=pointer]:
+          - /url: about.html
+    - generic [ref=f56e172]:
+      - generic [ref=f56e173]:
+        - link [ref=f56e178] [cursor=pointer]:
+          - /url: https://space.bilibili.com/1251791492
+        - link "开发者社区" [ref=f56e180] [cursor=pointer]:
+          - /url: https://developer.metax-tech.com
+        - link "Gitee" [ref=f56e181] [cursor=pointer]:
+          - /url: https://gitee.com/metax-maca
+        - link "Github" [ref=f56e182] [cursor=pointer]:
+          - /url: https://github.com/metax-maca
+        - link "CSDN" [ref=f56e183] [cursor=pointer]:
+          - /url: https://blog.csdn.net/weixin_72169639
+        - link [ref=f56e184] [cursor=pointer]:
+          - /url: https://www.zhihu.com/org/mu-xi-gu-fen-metax
+      - list [ref=f56e191]:
+        - link "隐私政策" [ref=f56e192] [cursor=pointer]:
+          - /url: privacy.html
+        - link "法律声明" [ref=f56e193] [cursor=pointer]:
+          - /url: statement.html
+        - link "联系我们" [ref=f56e194] [cursor=pointer]:
+          - /url: contact.html
+      - generic [ref=f56e196]:
+        - text: ©沐曦股份
+        - link "沪ICP备2020031767号-1" [ref=f56e197] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn/#/Integrated/index
+        - text: .
+        - link "Digital BY VTHINK" [ref=f56e198] [cursor=pointer]:
+          - /url: https://www.vthinks.net/

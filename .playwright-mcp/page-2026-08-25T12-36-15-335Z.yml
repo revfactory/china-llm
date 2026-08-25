@@ -1,0 +1,210 @@
+- generic [ref=f8e4]:
+  - generic [ref=f8e6]:
+    - heading "SuperCLUE" [level=2] [ref=f8e8]
+    - paragraph [ref=f8e9]: 正在加载中文大模型测评数据...
+  - banner [ref=f8e10]:
+    - generic [ref=f8e11]:
+      - link "返回主页" [ref=f8e12] [cursor=pointer]:
+        - /url: /homepage
+        - img "SuperCLUE" [ref=f8e13]
+      - navigation [ref=f8e14]:
+        - link "主页" [ref=f8e15] [cursor=pointer]:
+          - /url: /homepage
+        - generic [ref=f8e17] [cursor=pointer]:
+          - link "中文竞技场" [ref=f8e18]:
+            - /url: /arena?type=coding&tab=webcodingarena
+          - generic [ref=f8e19]: ▼
+        - link "通用榜" [ref=f8e20] [cursor=pointer]:
+          - /url: /generalpage
+        - generic [ref=f8e22] [cursor=pointer]:
+          - link "专项榜" [ref=f8e23]:
+            - /url: /benchmarkselection?category=specialized
+          - generic [ref=f8e24]: ▼
+        - generic [ref=f8e26] [cursor=pointer]:
+          - link "多模态榜" [ref=f8e27]:
+            - /url: /benchmarkselection?category=multimodal
+          - generic [ref=f8e28]: ▼
+        - generic [ref=f8e30] [cursor=pointer]:
+          - link "智能体榜" [ref=f8e31]:
+            - /url: /benchmarkselection?category=agent
+          - generic [ref=f8e32]: ▼
+        - generic [ref=f8e34] [cursor=pointer]:
+          - link "具身智能榜" [ref=f8e35]:
+            - /url: /benchmarkselection?category=embodied
+          - generic [ref=f8e36]: ▼
+        - generic [ref=f8e38] [cursor=pointer]:
+          - link "OpenClaw榜" [ref=f8e39]:
+            - /url: /benchmarkselection?category=openclaw
+          - generic [ref=f8e40]: ▼
+        - link "基准" [ref=f8e41] [cursor=pointer]:
+          - /url: /benchmark-list
+        - link "关于" [ref=f8e42] [cursor=pointer]:
+          - /url: /aboutpage
+        - button "搜索基准" [ref=f8e44] [cursor=pointer]:
+          - img "搜索基准" [ref=f8e45]
+        - button [ref=f8e46] [cursor=pointer]:
+          - img "招募专家" [ref=f8e47]
+          - text: 招募专家
+        - button "EN" [ref=f8e48] [cursor=pointer]
+  - generic [ref=f8e49]:
+    - generic [ref=f8e50]:
+      - generic [ref=f8e52]:
+        - generic [ref=f8e53]:
+          - heading "SuperCLUE智能指数" [level=1] [ref=f8e55]
+          - paragraph [ref=f8e57]:
+            - text: SuperCLUE 2026年7月测评涵盖了数学推理、科学推理、智能体编程、精确指令遵循、幻觉控制、智能体(任务规划)六大任务，其中数学推理、科学推理、智能体编程为推理能力，精确指令遵循、幻觉控制、智能体(任务规划)为应用能力。本次测评共测评12个国内外大模型。点击查看
+            - link "测评结果推送" [ref=f8e58] [cursor=pointer]:
+              - /url: https://mp.weixin.qq.com/s/DxbQqdENH-PNjUE0CIk3cw
+            - text: 。补测结果推送请至
+            - link "公众号" [ref=f8e59] [cursor=pointer]:
+              - /url: /aboutpage
+            - text: 查看。
+        - generic [ref=f8e61]:
+          - strong [ref=f8e63]: 📢 最近更新：2026年8月21日
+          - generic [ref=f8e64]:
+            - paragraph [ref=f8e65]:
+              - text: • SuperCLUE-OnDevice 手机端侧大模型8月榜单已更新，
+              - link "点击查看" [ref=f8e66] [cursor=pointer]:
+                - /url: /specialized/Ondevice
+              - text: 。
+            - paragraph [ref=f8e67]:
+              - text: • AgentCLUE-Mobile 手机助手智能体评测基准8月榜单已更新，
+              - link "点击查看" [ref=f8e68] [cursor=pointer]:
+                - /url: /agent/AgentCLUE-Mobile
+              - text: 。
+            - paragraph [ref=f8e69]:
+              - text: • 中文大模型测评基准已更新，新增DeepSeek-V4-Pro正式版，
+              - link "点击查看" [ref=f8e70] [cursor=pointer]:
+                - /url: https://mp.weixin.qq.com/s/CtK0hL6-gSXDLx_dAT8how
+              - text: 。
+            - paragraph [ref=f8e71]:
+              - text: • SuperCLUE-Terminal 智能体终端任务测评8月榜单已更新，Qwen3.8与DeepSeek系列价格更新，
+              - link "点击查看" [ref=f8e72] [cursor=pointer]:
+                - /url: https://mp.weixin.qq.com/s/bkO_VO7W2Y_Wre8KAyCEcA
+              - text: 。
+            - paragraph [ref=f8e73]:
+              - text: • AI竞技场七大榜单已更新至2026年8月11日，涵盖图像、视频、语音和网页编程赛道，
+              - link "点击查看" [ref=f8e74] [cursor=pointer]:
+                - /url: /arena?type=image&tab=board
+              - text: 。
+            - paragraph [ref=f8e75]:
+              - text: • 我们正招纳专家人才，远程参与、时间灵活、报酬丰厚！
+              - link "加入我们" [ref=f8e76] [cursor=pointer]:
+                - /url: https://mp.weixin.qq.com/s/oyTcvXAkDfogaypbRiN59w
+      - generic [ref=f8e78]:
+        - generic [ref=f8e79]:
+          - heading "智能指数" [level=3] [ref=f8e81]
+          - generic [ref=f8e82]: 满分100分，分数越高综合能力越强。
+        - generic [ref=f8e86]:
+          - heading "推理效能" [level=3] [ref=f8e88]
+          - generic [ref=f8e89]: 推理时间越短，推理效能越高。
+        - generic [ref=f8e93]:
+          - heading "模型价格" [level=3] [ref=f8e95]
+          - generic [ref=f8e96]: 元/百万tokens，综合输入与输出整体估算，价格均用人民币表示。
+    - generic [ref=f8e103]:
+      - table [ref=f8e104]:
+        - rowgroup [ref=f8e105]:
+          - row [ref=f8e106]
+        - rowgroup
+      - button "点击跳转至页面底部查看完整榜单 ↓" [ref=f8e109] [cursor=pointer]
+    - generic [ref=f8e110]:
+      - generic [ref=f8e111]:
+        - generic [ref=f8e112]: 智能指数
+        - generic [ref=f8e113]:
+          - generic [ref=f8e116]:
+            - generic [ref=f8e117]:
+              - generic [ref=f8e118]: SuperCLUE智能指数（Jul 2026）
+              - button "下载图片" [ref=f8e120] [cursor=pointer]
+              - generic [ref=f8e121]: 中文通用大模型评测基准—SuperCLUE是大模型时代背景下CLUE基准的发展和延续，是独立、领先的通用大模型的综合性测评基准。SuperCLUE智能指数即SuperCLUE通用测评总分，是幻觉控制、数学推理、科学推理、精确指令遵循、智能体编程、智能体(任务规划)六种任务的综合分数，可以直观地看到各个模型的综合表现。
+            - generic [ref=f8e124]:
+              - generic [ref=f8e125]:
+                - generic [ref=f8e126]: 已选择 0/0 模型
+                - button "选择模型 ▼" [ref=f8e128] [cursor=pointer]:
+                  - generic [ref=f8e129]: 选择模型
+                  - generic [ref=f8e130]: ▼
+              - generic [ref=f8e131]: 中文语言理解测评基准CLUE（The Chinese Language Understanding Evaluation）是致力于科学、客观、中立的语言模型评测基准，发起于2019年。陆续推出CLUE、FewCLUE、KgCLUE、DataCLUE等广为引用的测评基准。SuperCLUE是大模型时代CLUE基准的发展和延续。聚焦于通用大模型的综合性测评。SuperCLUE根据多年的测评经验，基于通用大模型在学术、产业与用户侧的广泛应用，构建了多层次、多维度的综合性测评基准。
+          - generic [ref=f8e133]:
+            - generic [ref=f8e134]: 六大任务榜单
+            - generic [ref=f8e135]: 基于大模型技术和应用发展趋势以及基准测评专业经验，SuperCLUE构建出多领域、多层次的大模型综合性测评基准框架。本次测评聚焦通用能力测评，由六大维度构成，覆盖数学推理、科学推理、智能体编程、精确指令遵循、幻觉控制与智能体任务规划，便于发现不同场景下的优势与短板。题目均为原创新题，总量为702道简答题。
+            - generic [ref=f8e136]:
+              - generic [ref=f8e137]: 已选择 0/0 模型
+              - button "选择模型 ▼" [ref=f8e139] [cursor=pointer]:
+                - generic [ref=f8e140]: 选择模型
+                - generic [ref=f8e141]: ▼
+      - generic [ref=f8e142]:
+        - generic [ref=f8e143]: 推理效能
+        - generic [ref=f8e144]:
+          - generic [ref=f8e147]:
+            - generic [ref=f8e148]:
+              - generic [ref=f8e149]: 推理效能 - 推理时间
+              - button "下载图片" [ref=f8e151] [cursor=pointer]
+              - generic [ref=f8e152]: 推理时间反映模型完成一次问答所需的平均时间。我们基于 SuperCLUE 通用测评的实际测试，统计每题的推理时长并取平均，更短的推理时间代表着更快的响应效率与更好的交互体验。
+            - generic [ref=f8e154]:
+              - generic [ref=f8e155]:
+                - generic [ref=f8e156]: 已选择 0/0 模型
+                - button "选择模型 ▼" [ref=f8e158] [cursor=pointer]:
+                  - generic [ref=f8e159]: 选择模型
+                  - generic [ref=f8e160]: ▼
+              - generic [ref=f8e161]: 中文通用大模型评测中，推理时间指模型完成一次问答的平均用时。我们基于 SuperCLUE 通用测评的真实任务，统计每题从开始到推理完毕的时间并取平均，用于衡量模型的响应效率与交互体验。
+          - generic [ref=f8e163]:
+            - generic [ref=f8e164]: 各任务推理时间
+            - generic [ref=f8e165]: 细分到六大任务场景，我们统计每题生成所需时长并取平均，以评估不同能力方向下的响应效率，为真实业务中的体验优化提供参考。
+            - generic [ref=f8e166]:
+              - generic [ref=f8e167]: 已选择 0/0 模型
+              - button "选择模型 ▼" [ref=f8e169] [cursor=pointer]:
+                - generic [ref=f8e170]: 选择模型
+                - generic [ref=f8e171]: ▼
+      - generic [ref=f8e172]:
+        - generic [ref=f8e173]: 模型价格
+        - generic [ref=f8e174]:
+          - generic [ref=f8e177]:
+            - generic [ref=f8e178]:
+              - generic [ref=f8e179]: 模型综合价格(元/百万tokens)
+              - button "下载图片" [ref=f8e181] [cursor=pointer]
+              - generic [ref=f8e182]: 模型价格以官方公开的标准价为准（不含优惠），我们按照输入与输出 tokens 3:1 的比例估算整体调用成本。该指标有助于在性能之外衡量模型的经济性，便于在实际应用中进行成本优化与选型。
+            - generic [ref=f8e184]:
+              - generic [ref=f8e185]:
+                - generic [ref=f8e186]: 已选择 0/0 模型
+                - button "选择模型 ▼" [ref=f8e188] [cursor=pointer]:
+                  - generic [ref=f8e189]: 选择模型
+                  - generic [ref=f8e190]: ▼
+              - generic [ref=f8e191]: 在通用大模型的应用落地中，成本同样关键。部分模型的 API 定价分别基于输入与输出 tokens 数量确定。我们参考输入:输出=3:1 的权重估算综合价格（元/百万 tokens），所用价格均为官方标准价（非优惠），以便更客观地进行成本对比与选型。
+          - generic [ref=f8e193]:
+            - generic [ref=f8e194]: 模型价格 - 详情(元/百万tokens)
+            - generic [ref=f8e195]: 价格维度进一步拆分 Input 与 Output 成本，帮助在不同调用结构下进行更精细的成本评估，并结合综合价格进行更贴近实际的选型决策。
+            - generic [ref=f8e196]:
+              - generic [ref=f8e197]: 已选择 0/0 模型
+              - button "选择模型 ▼" [ref=f8e199] [cursor=pointer]:
+                - generic [ref=f8e200]: 选择模型
+                - generic [ref=f8e201]: ▼
+      - generic [ref=f8e202]:
+        - generic [ref=f8e203]: 数字排行榜
+        - generic [ref=f8e206]:
+          - generic [ref=f8e207]:
+            - button "开源/闭源 ▼" [ref=f8e209] [cursor=pointer]:
+              - text: 开源/闭源
+              - generic [ref=f8e210]: ▼
+            - button "测评使用方式 ▼" [ref=f8e212] [cursor=pointer]:
+              - text: 测评使用方式
+              - generic [ref=f8e213]: ▼
+          - generic [ref=f8e214]: SuperCLUE通用榜-总排行榜-2026年7月测评
+          - generic [ref=f8e215]: 为减少波动影响，榜单将分差1分值内的模型视为并列排名。国外模型与部分国内模型不参与排名，只做参考。
+          - generic [ref=f8e218]:
+            - generic [ref=f8e219]: 🔍
+            - generic [ref=f8e220]: 没有找到匹配的结果
+            - generic [ref=f8e221]: 请尝试调整筛选条件
+            - button "重置所有筛选" [ref=f8e222] [cursor=pointer]
+  - contentinfo [ref=f8e223]:
+    - generic [ref=f8e224]:
+      - generic [ref=f8e226]:
+        - link "常见问题" [ref=f8e227] [cursor=pointer]:
+          - /url: /faq
+        - link "意见反馈" [ref=f8e228] [cursor=pointer]:
+          - /url: /feedback
+        - link "联系我们" [ref=f8e229] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=f8e231]:
+        - heading "合作" [level=4] [ref=f8e232]
+        - link "申请评测" [ref=f8e233] [cursor=pointer]:
+          - /url: /evaluation
+      - paragraph [ref=f8e235]: © 2023-2026 SuperCLUE. 保留所有权利。

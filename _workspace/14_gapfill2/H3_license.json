@@ -1,0 +1,492 @@
+{
+  "axis": "H3-license",
+  "as_of": "2026-08-25",
+  "task": "보강 과제: 주요 공개 모델 라이선스 표 (license name / commercial use / MAU-revenue threshold / territory exclusion / derivative-distillation)",
+  "cards": [
+    {
+      "id": "f-H3-001",
+      "claim": "DeepSeek-V3(Base/Chat)는 코드 저장소는 MIT, 모델 가중치는 별도의 'DeepSeek License Agreement'(모델 라이선스)로 이원화되어 있으며, 상업적 사용을 명시적으로 허용한다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "aliases": [
+        "DeepSeek-V3 Base",
+        "DeepSeek-V3 Chat"
+      ],
+      "value": "Code: MIT / Model: DeepSeek License Agreement v1.0(2023-10-23)",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
+          "tier": "A",
+          "published": "2024-12-25",
+          "quote": "This code repository is licensed under [the MIT License](LICENSE-CODE). The use of DeepSeek-V3 Base/Chat models is subject to [the Model License](LICENSE-MODEL). DeepSeek-V3 series (including Base and Chat) supports commercial use."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "R1(f-D-factors-001)·V3.2·V4(f-A-open-016)는 모두 MIT 단일 라이선스인 반면, V3 본체(가중치)만 별도의 커스텀 'DeepSeek License Agreement'(2023-10-23 버전, 원래 V2용으로 제정됨)를 그대로 쓴다는 점이 사양표에서 누락되기 쉽다. published 날짜는 HF 저장소 생성일(createdAt) 기준."
+    },
+    {
+      "id": "f-H3-002",
+      "claim": "DeepSeek-V3 모델 라이선스(LICENSE-MODEL)는 파생 모델(Derivatives of the Model)의 정의에 증류(distillation)를 명시적으로 포함해 파생·증류를 허용한다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "value": "파생 모델 정의에 distillation 포함 → 증류 허용",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3/blob/main/LICENSE-MODEL",
+          "tier": "A",
+          "published": "2024-12-26",
+          "quote": "“Derivatives of the Model” means all modifications to the Model, works based on the Model, or any other model which is created or initialized by transfer of patterns of the weights, parameters, activations or output of the Model, to the other model, in order to cause the other model to perform similarly to the Model, including - but not limited to - distillation methods entailing the use of intermediate data representations or methods based on the generation of synthetic data by the Model for training the other model."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "같은 라이선스 4조는 재배포·서비스형 호스팅(SaaS)도 조건부로 허용한다('You may host for Third Party remote access purposes... reproduce and distribute copies of the Model or Derivatives'). 지역 배제 조항은 본문에 없고, 준거법·관할만 항저우(杭州) 법원으로 지정되어 있다."
+    },
+    {
+      "id": "f-H3-003",
+      "claim": "DeepSeek-R1은 MIT 라이선스이며, 상업적 사용과 증류를 포함한 파생물 제작을 명시적으로 허용한다고 라이선스 조항에 직접 기술되어 있다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-R1",
+      "value": "MIT / 상업적 사용·증류 명시 허용",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+          "tier": "A",
+          "published": "2025-01-20",
+          "quote": "This code repository and the model weights are licensed under the [MIT License](https://github.com/deepseek-ai/DeepSeek-R1/blob/main/LICENSE).\nDeepSeek-R1 series support commercial use, allow for any modifications and derivative works, including, but not limited to, distillation for training other LLMs."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "같은 조항 바로 아래에서 R1-Distill-Qwen 1.5B/7B/14B/32B는 원 베이스인 Qwen2.5 계열(Apache 2.0)의 라이선스를 그대로 물려받는다고 명시한다 — 'R1 자체는 MIT'와 'Qwen 베이스 증류 모델은 Apache 2.0 상속'을 구분해야 한다. 이 카드는 기존 f-D-factors-001(날짜·MIT만 확인)의 상업적 사용·증류 허용 여부 공백을 채운다."
+    },
+    {
+      "id": "f-H3-004",
+      "claim": "DeepSeek-V3.2-Exp는 저장소와 모델 가중치 모두 MIT 라이선스로 공개된다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3.2-Exp",
+      "value": "MIT",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp",
+          "tier": "A",
+          "published": "2025-09-29",
+          "quote": "This repository and the model weights are licensed under the [MIT License](LICENSE)."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "YAML 메타데이터에도 'license: mit'로 표기됨. V3(본체, f-H3-001)는 모델 가중치에 별도 커스텀 라이선스를 쓰는 것과 대조적으로, V3.2-Exp는 R1·V4처럼 MIT 단일 라이선스로 전환되어 있다."
+    },
+    {
+      "id": "f-H3-005",
+      "claim": "Qwen3.8-Max License는 소프트웨어(모델 가중치 포함)의 파생물 제작(create derivative works)을 명시적으로 허용하며, 라이선스 전문에 지역·국가를 배제하는 조항이 없다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "model": "Qwen3.8-Max",
+      "aliases": [
+        "Qwen3.8-2.4T-A95B"
+      ],
+      "value": "파생물 제작 허용 / 지역 배제 조항 없음",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/raw/main/LICENSE",
+          "tier": "A",
+          "published": "2026-08-08",
+          "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software, including the model weights, parameters, configuration files, inference code and associated documentation files (collectively, the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, sell, deploy, host, fine-tune, and create derivative works from (collectively, “Use” or “Using”) copies of the Software; and to permit persons to whom the Software is furnished to do so, subject to the following conditions:"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "LICENSE 파일 전문(총 15줄)을 직접 읽어 'territory' · 'European Union' · 국가명 배제 문구가 전혀 없음을 확인했다 — Tencent Hunyuan(EU·영국·한국 제외), MiniMax H3(EU·영국·한국·미국 제외), Huawei openPangu(EU 제외)와 대조된다. 상업적 사용 임계값(MAU 1억/월매출 2천만 달러 UI표기, 매출 5천만 달러/12개월 별도계약)은 기존 카드 f-F-outlook-029·030에서 이미 확인됨."
+    },
+    {
+      "id": "f-H3-006",
+      "claim": "Kimi K2의 Modified MIT License 전문을 직접 대조한 결과, 표준 MIT 조항에 추가된 유일한 수정 조항은 상업 서비스 규모(MAU 1억 또는 월매출 2천만 달러 초과 시 UI 표기 의무)뿐이며, 파생 모델(증류 포함)에 대한 별도 제한 조항은 없다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K2-Instruct",
+      "value": "Modified MIT / 파생·증류 추가 제한 없음",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct/raw/main/LICENSE",
+          "tier": "A",
+          "published": "2025-07-11",
+          "quote": "Our only modification part is that, if the Software (or any derivative works thereof) is used for any of your commercial products or services that have more than 100 million monthly active users, or more than 20 million US dollars (or equivalent in other currencies) in monthly revenue, you shall prominently display \"Kimi K2\" on the user interface of such product or service."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "기존 카드 f-A-open-038은 검색 요약(confidence: medium)에 의존했고 residual_risk에 'GitHub LICENSE 원문 직접 대조 못함'이라 적혀 있었다. 이 카드는 huggingface.co raw LICENSE 파일 전문을 직접 읽어 그 공백을 채운 것이다. 'Our only modification part is...'라는 문장 자체가 이 UI표기 의무 외에는 표준 MIT 조건(자유로운 사용·복제·수정·병합·출판·배포·서브라이선스·판매)이 전부 그대로 유지됨을 뜻한다."
+    },
+    {
+      "id": "f-H3-007",
+      "claim": "Kimi K3 라이선스(Kimi K3 License)는 상업 제품·서비스가 월간 활성 이용자 1억 명 또는 월매출 2천만 달러를 넘으면 UI에 'Kimi K3'를 눈에 띄게 표시해야 한다고 규정한다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "model": "Kimi K3",
+      "value": "100M MAU 또는 월매출 US$20M → UI 표기 의무",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://huggingface.co/moonshotai/Kimi-K3/raw/main/LICENSE",
+          "tier": "A",
+          "published": "2026-06-13",
+          "quote": "If the Software (or any derivative works thereof) is used for any of the Licensee's commercial products or services that have more than 100 million monthly active users, or more than 20 million US dollars (or equivalent in other currencies) in monthly revenue, “Kimi K3” must be prominently displayed on the user interface of such product or service."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "같은 라이선스 2항은 별도로 MaaS(Model as a Service) 사업의 12개월 누적 매출이 2천만 달러를 넘으면 Moonshot과 별도 계약을 맺어야 한다고 규정한다(이 조항은 f-F-outlook-031에서 이미 확인됨). 4항은 내부 사용과 Moonshot 공식 API·인증 파트너 경유 사용에는 2·3항이 적용되지 않는다고 예외를 둔다."
+    },
+    {
+      "id": "f-H3-008",
+      "claim": "GLM-4.5(및 GLM-4.5-Air)의 베이스·하이브리드 추론·FP8 버전은 MIT 오픈소스 라이선스로 공개되며 상업적 사용과 2차 개발(secondary development)이 가능하다고 모델 카드에 명시되어 있다",
+      "category": "model",
+      "entity": "Zhipu AI (Z.ai)",
+      "model": "GLM-4.5",
+      "aliases": [
+        "GLM-4.5-Air"
+      ],
+      "value": "MIT",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/zai-org/GLM-4.5/raw/main/README.md",
+          "tier": "A",
+          "published": "2025-07-20",
+          "quote": "We have open-sourced the base models, hybrid reasoning models, and FP8 versions of the hybrid reasoning models for both GLM-4.5 and GLM-4.5-Air. They are released under the MIT open-source license and can be used commercially and for secondary development."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "YAML 메타데이터도 'license: mit'."
+    },
+    {
+      "id": "f-H3-009",
+      "claim": "GLM-5.2는 MIT 오픈소스 라이선스로 공개되며, 공식 모델 카드는 이를 '지역 제한 없음(no regional limits)'으로 소개한다",
+      "category": "model",
+      "entity": "Zhipu AI (Z.ai)",
+      "model": "GLM-5.2",
+      "value": "MIT / 지역 제한 없음(공식 표현)",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/zai-org/GLM-5.2/raw/main/README.md",
+          "tier": "A",
+          "published": "2026-06-16",
+          "quote": "**Pure Open**: An MIT open-source license — no regional limits, technical access without borders"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "GLM-5.2 출시일(f-A-open-060, 2026-06-16/17)과 같은 저장소. 'no regional limits'는 라이선스 조문이 아니라 모델 카드가 스스로를 소개하는 마케팅성 요약 문구이므로, 조문 자체에 지역 배제 조항이 없다는 사실과 동일하되 출처 성격이 다르다는 점을 note로 남긴다."
+    },
+    {
+      "id": "f-H3-010",
+      "claim": "MiniMax-M2는 'modified-mit' 라이선스이며, 수정 조항은 상업 제품·서비스의 월간 활성 이용자 1억 명 또는 연환산매출(ARR) 3천만 달러 초과 시 'MiniMax M2' UI 표기 의무 하나뿐이다",
+      "category": "model",
+      "entity": "MiniMax",
+      "model": "MiniMax-M2",
+      "value": "100M MAU 또는 ARR US$30M → UI 표기 의무",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M2/main/LICENSE",
+          "tier": "A",
+          "published": "2025-11-13",
+          "quote": "Our only modification is that, if the Software (or any derivative works thereof) is used for any of your commercial products or services that have more than 100 million monthly active users, or more than 30 million US dollars (or equivalent in other currencies) in annual recurring revenue, you shall prominently display “MiniMax M2” on the user interface of such product or service."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace 모델 카드는 license: other / license_name: modified-mit / license_link로 GitHub LICENSE를 가리킨다. 같은 계열이라도 임계값 산식이 서로 다르다 — Kimi K2·K3는 '월매출 2천만 달러', MiniMax-M2는 '연환산매출(ARR) 3천만 달러', MiniMax-M3(f-F-outlook-035)는 '연매출 2천만 달러 + 기본 허가가 비상업'으로 세 가지가 전부 다른 산식을 쓴다."
+    },
+    {
+      "id": "f-H3-011",
+      "claim": "Tencent Hunyuan Community License Agreement의 'Model Derivatives' 정의는 증류(distillation methods)를 포함한 파생 모델 제작을 명시적으로 허용 범위에 넣는다",
+      "category": "model",
+      "entity": "Tencent Hunyuan",
+      "model": "Hunyuan-A13B-Instruct",
+      "value": "Model Derivatives 정의에 distillation 포함",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/LICENSE",
+          "tier": "A",
+          "published": "2025-06-27",
+          "quote": "“Model Derivatives” shall mean all: (i) modifications to Tencent Hunyuan or any Model Derivative of Tencent Hunyuan; (ii) works based on Tencent Hunyuan or any Model Derivative of Tencent Hunyuan; or (iii) any other machine learning model which is created by transfer of patterns of the weights, parameters, operations, or Output of Tencent Hunyuan or any Model Derivative of Tencent Hunyuan, to that model in order to cause that model to perform similarly to Tencent Hunyuan or a Model Derivative of Tencent Hunyuan, including distillation methods, methods that use intermediate data representations, or methods based on the generation of synthetic data Outputs by Tencent Hunyuan or a Model Derivative of Tencent Hunyuan for training that model."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "이 저장소(Hunyuan-A13B)의 LICENSE는 기존 카드 f-F-outlook-034가 확인한 HunyuanOCR 저장소의 LICENSE와 서두 배제 조항 문구가 완전히 동일하다(아래 f-H3-012 참고) — 즉 '텐센트 공통 약관'이라는 f-F-outlook-034의 추정이 다른 저장소로 교차 확인되었다."
+    },
+    {
+      "id": "f-H3-012",
+      "claim": "Tencent Hunyuan Community License Agreement는 정의된 'Territory'(유럽연합·영국·대한민국 제외 전세계) 밖에서 Tencent Hunyuan Works·산출물을 사용·재현·수정·배포·전시하는 것을 금지하며, 이를 위반하면 무허가·무단 사용으로 규정한다",
+      "category": "model",
+      "entity": "Tencent Hunyuan",
+      "model": "Hunyuan-A13B-Instruct",
+      "value": "Territory(EU·영국·한국 제외) 밖 사용 전면 금지",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/LICENSE",
+          "tier": "A",
+          "published": "2025-06-27",
+          "quote": "You must not use, reproduce, modify, distribute, or display the Tencent Hunyuan Works, Output or results of the Tencent Hunyuan Works outside the Territory. Any such use outside the Territory is unlicensed and unauthorized under this Agreement."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "'Territory'는 이 라이선스 1조(l)에서 'the worldwide territory, excluding the territory of the European Union, United Kingdom and South Korea'로 정의되며, 서두 예고문 'THIS LICENSE AGREEMENT DOES NOT APPLY IN THE EUROPEAN UNION, UNITED KINGDOM AND SOUTH KOREA...'와 동일한 배제 대상이다(그 예고문 자체는 f-F-outlook-034가 HunyuanOCR 저장소에서 이미 인용). 한국은 명시적 배제 대상국이다 — 대한민국 내 사용자는 Territory 밖 사용에 해당해 이 라이선스로는 사용이 허가되지 않는다. Apache License 2.0으로 공개된 Hunyuan-Large·Hunyuan Hy3(f-B-bigtech-011, f-B-bigtech-009)는 이 커뮤니티 라이선스가 아니라 표준 Apache 2.0이라 지역 배제 조항 자체가 없다 — 같은 Tencent Hunyuan 브랜드라도 모델별로 라이선스 종류가 다르다는 점에 주의."
+    },
+    {
+      "id": "f-H3-013",
+      "claim": "Tencent Hunyuan Community License Agreement는 릴리스 시점 기준 라이선시(및 계열사) 전체 제품·서비스의 월간 활성 이용자가 1억 명을 초과하면 텐센트로부터 별도 라이선스를 받아야 한다고 규정한다",
+      "category": "model",
+      "entity": "Tencent Hunyuan",
+      "model": "Hunyuan-A13B-Instruct",
+      "value": "MAU 1억 초과 → 별도 라이선스 필요",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hunyuan-A13B/main/LICENSE",
+          "tier": "A",
+          "published": "2025-06-27",
+          "quote": "If, on the Tencent Hunyuan version release date, the monthly active users of all products or services made available by or for Licensee is greater than 100 million monthly active users in the preceding calendar month, You must request a license from Tencent, which Tencent may grant to You in its sole discretion, and You are not authorized to exercise any of the rights under this Agreement unless or until Tencent otherwise expressly grants You such rights."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HunyuanOCR 저장소(f-F-outlook-034 note)에서 확인된 동일 조항과 문구가 일치한다. 승인 여부는 'Tencent's sole discretion'(텐센트 재량)이라 자동 승인이 아니다."
+    },
+    {
+      "id": "f-H3-014",
+      "claim": "Huawei openPangu 모델 라이선스(OPENPANGU MODEL LICENSE AGREEMENT VERSION 1.0)는 유럽연합 내에서의 모델 접근·다운로드·설치·실행·배포·통합·수정 등 모든 사용을 명시적으로 금지하는 지역 배제 조항을 포함한다",
+      "category": "model",
+      "entity": "Huawei",
+      "model": "openPangu-Ultra-MoE-718B-V1.1",
+      "value": "EU 내 사용 전면 금지",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://huggingface.co/openpangu/openPangu-Ultra-MoE-718B-V1.1/raw/main/LICENSE",
+          "tier": "A",
+          "published": "2026-03-30",
+          "quote": "Conditions for License Grant. You represent and warrant that You will not, access, download, install, run, deploy, integrate, modify, or otherwise use the Model, directly or indirectly, within the European Union."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "이 조항은 openPangu-Ultra-MoE-718B-V1.1이 쓰는 VERSION 1.0 약관 기준이다. 기존 카드 f-B-bigtech-022가 확인한 openPangu-2.0은 VERSION 2.0 약관을 쓰는데, 그 원문에도 동일한 EU 배제 조항이 있는지는 해당 저장소가 인증을 요구(HTTP 401)해 이번에는 직접 대조하지 못했다 — coverage_gaps 참고. 한국은 이 V1.0 조항에서 배제 대상에 포함되지 않는다(EU만 명시)."
+    },
+    {
+      "id": "f-H3-015",
+      "claim": "Huawei openPangu 모델 라이선스 2조는 사용·재현·수정·배포에 대해 영구적·전세계적·무상·로열티 없는 권한을 부여하며, 별도의 상업적 사용 금지 조항을 두지 않는다(3조의 EU 배제만 예외)",
+      "category": "model",
+      "entity": "Huawei",
+      "model": "openPangu-Ultra-MoE-718B-V1.1",
+      "value": "상업적 사용 금지 조항 없음(로열티 無, EU 배제만 예외)",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://huggingface.co/openpangu/openPangu-Ultra-MoE-718B-V1.1/raw/main/LICENSE",
+          "tier": "A",
+          "published": "2026-03-30",
+          "quote": "License Grant. Subject to Your full compliance with the terms and conditions of this Agreement, We hereby grant to You a perpetual, worldwide, non-exclusive, non-transferable, no-charge, royalty-free license (except as stated in Section 3) to use, reproduce, modify, and distribute the Model."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "라이선스 전문(34줄)에 월간·일간 활성 이용자 임계값 조항은 없다 — MAU/매출 임계값을 쓰는 DeepSeek·Qwen·Kimi·MiniMax·Tencent와 구조가 다르다. 다만 3조(f-H3-014)에서 EU 내 사용을 전면 금지하므로 '무제한 상업적 자유'는 아니다. 파생 모델 배포 시 표기 의무는 별도 카드(f-H3-021) 참고."
+    },
+    {
+      "id": "f-H3-021",
+      "claim": "Huawei openPangu 모델 라이선스 4.2조는 openPangu를 기반으로 한 제품·서비스(다른 AI 모델 포함)를 제3자에게 배포·제공할 때 'Powered by openPangu' 표기와 상표 고지를 의무화한다",
+      "category": "model",
+      "entity": "Huawei",
+      "model": "openPangu-Ultra-MoE-718B-V1.1",
+      "value": "파생물 배포 시 'Powered by openPangu' 표기 의무",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://huggingface.co/openpangu/openPangu-Ultra-MoE-718B-V1.1/raw/main/LICENSE",
+          "tier": "A",
+          "published": "2026-03-30",
+          "quote": "Further, if You distribute or make available to Third Parties a product or service (including another AI model) based on the Model, You are required to (1) display the acknowledgement “Powered by openPangu” and (2) include a trademark notice “openPangu is a trademark of Huawei Technologies Co., Ltd.” on related webpages, user manuals, product documentations or other advertising materials mentioning features of the Model."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "이 조항은 openPangu를 파인튜닝·증류해 만든 다른 AI 모델(another AI model)을 배포하는 경우에도 적용된다고 괄호로 명시한다 — 파생·증류 자체를 금지하지는 않되 출처 표기 의무를 지운다는 뜻이다."
+    },
+    {
+      "id": "f-H3-016",
+      "claim": "Ant Group의 Ring-1T는 코드 저장소가 MIT 라이선스로 공개된다",
+      "category": "model",
+      "entity": "Ant Group",
+      "model": "Ring-1T",
+      "value": "MIT",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ring-1T/raw/main/README.md",
+          "tier": "A",
+          "published": "2025-10-10",
+          "quote": "This code repository is licensed under [the MIT License](https://github.com/inclusionAI/Ring-V2/blob/master/LICENSE)."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "Ant Group의 추론 특화 계열 Ring도 베이스 계열 Ling(Ling-1T·Ling-2.6-1T, f-B-bigtech-031)과 동일하게 MIT를 쓴다. YAML 메타데이터도 'license: mit'."
+    },
+    {
+      "id": "f-H3-017",
+      "claim": "상하이 AI 연구소의 InternLM3(internlm3-8b-instruct)는 코드와 모델 가중치가 모두 Apache-2.0 라이선스로 공개된다",
+      "category": "model",
+      "entity": "Shanghai AI Laboratory",
+      "model": "InternLM3",
+      "aliases": [
+        "internlm3-8b-instruct"
+      ],
+      "value": "Apache-2.0",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/internlm/internlm3-8b-instruct/raw/main/README.md",
+          "tier": "A",
+          "published": "2025-01-13",
+          "quote": "## Open Source License\n\nCode and model weights are licensed under Apache-2.0."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "Apache-2.0은 상업적 사용·파생물 제작·재배포를 별도 승인 없이 허용하며 지역 배제 조항이 없는 표준 OSI 라이선스다."
+    },
+    {
+      "id": "f-H3-018",
+      "claim": "Baichuan2 모델의 커뮤니티 라이선스(Community License for Baichuan2 Model) 2조는 기본으로 부여하는 라이선스에 상업적 사용을 포함하지 않는다고 명시한다",
+      "category": "model",
+      "entity": "Baichuan AI",
+      "model": "Baichuan2",
+      "aliases": [
+        "Baichuan2-7B",
+        "Baichuan2-13B"
+      ],
+      "value": "기본 허가 = 비상업(Commercial Use 제외)",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/baichuan-inc/Baichuan2-7B-Base/resolve/main/Baichuan%202%E6%A8%A1%E5%9E%8B%E7%A4%BE%E5%8C%BA%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE.pdf",
+          "tier": "A",
+          "published": "2023-08-30",
+          "quote": "Under the terms and conditions of this license agreement, the Licensor hereby grants you a non-exclusive, worldwide, non-transferable, non-sub-licensable, revocable, royalty-free License. The License granted hereby does not include Commercial Use."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "문서 제목은 'Community License for Baichuan2 Model'이며 PDF를 pdftotext로 변환해 원문을 직접 확인했다. 코드 저장소 자체는 별도로 Apache 2.0이 적용되지만(GitHub LICENSE 파일), 모델 가중치 사용에는 이 커뮤니티 라이선스가 우선한다고 README가 명시한다. 상업적 사용 승인 절차는 별도 카드(f-H3-022) 참고. published 날짜는 Baichuan2-7B-Base 저장소 생성일(createdAt) 기준."
+    },
+    {
+      "id": "f-H3-022",
+      "claim": "Baichuan2 모델의 커뮤니티 라이선스는 상업적 사용을 하려는 경우 사전에 Baichuan에 등록하고 서면 승인을 받도록 요구한다",
+      "category": "model",
+      "entity": "Baichuan AI",
+      "model": "Baichuan2",
+      "value": "상업적 사용은 사전 등록·서면 승인 필요",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://huggingface.co/baichuan-inc/Baichuan2-7B-Base/resolve/main/Baichuan%202%E6%A8%A1%E5%9E%8B%E7%A4%BE%E5%8C%BA%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE.pdf",
+          "tier": "A",
+          "published": "2023-08-30",
+          "quote": "(2) If you plan to use the Baichuan2 Model or any Model Derivatives for Commercial\nUse, you shall register in advance with the Licensor and obtain written\nauthorization from the Licensor using the contact information provided in the\nappendix of this license agreement."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "승인 신청의 구체적 자격 조건(DAU 100만 미만 등)은 f-H3-019(GitHub README)에서 확인된다 — 이 PDF 라이선스 원문 자체에는 DAU 수치가 없고 신청서 양식에 DAU 구간을 적는 칸만 있다."
+    },
+    {
+      "id": "f-H3-019",
+      "claim": "Baichuan2 모델의 상업적 사용 승인 신청 조건 중 하나는 신청자(및 계열사)의 서비스·제품 일간 활성 사용자(DAU)가 100만 명 미만이어야 한다는 것이다",
+      "category": "model",
+      "entity": "Baichuan AI",
+      "model": "Baichuan2",
+      "value": "DAU < 100만 명(신청 조건)",
+      "unit": "license_clause",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/baichuan-inc/Baichuan2/main/README.md",
+          "tier": "A",
+          "published": "2024-10-23",
+          "quote": "Baichuan 2 模型支持商业用途，如果您计划将 Baichuan 2 模型或其衍生品用于商业目的，请您确认您的主体符合以下情况：\n  1. 您或您的关联方的服务或产品的日均用户活跃量（DAU）低于100万。\n  2. 您或您的关联方不是软件服务提供商、云服务提供商。\n  3. 您或您的关联方不存在将授予您的商用许可，未经百川许可二次授权给其他第三方的可能。"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "번역: 'Baichuan 2 모델은 상업적 용도를 지원한다. Baichuan 2 모델이나 그 파생물을 상업 목적으로 사용하려면 다음 조건을 만족하는지 확인해야 한다 — 1) 귀하 또는 계열사 서비스·제품의 일간 활성 사용자(DAU)가 100만 명 미만, 2) 귀하 또는 계열사가 소프트웨어 서비스 제공자·클라우드 서비스 제공자가 아님, 3) 귀하 또는 계열사가 부여받은 상업용 라이선스를 백천 승인 없이 제3자에게 재허가할 가능성이 없음.' 세 조건을 모두 만족해야 opensource@baichuan-inc.com 으로 신청서를 제출할 수 있다. 이 조건은 GitHub 저장소 중문 README에만 있고, 위 f-H3-018의 영문 커뮤니티 라이선스 PDF 본문에는 DAU 수치가 직접 나오지 않았다(신청서 양식에 DAU 구간을 적는 칸만 있음) — 두 문서를 함께 봐야 완전한 그림이 된다."
+    },
+    {
+      "id": "f-H3-020",
+      "claim": "01.AI의 Yi 시리즈(Yi, Yi-1.5)는 코드와 가중치 모두 Apache 2.0 라이선스로 배포되며, 별도 등록 없이 개인·학술·상업적 사용이 모두 자유롭다고 README가 명시한다",
+      "category": "model",
+      "entity": "01.AI",
+      "model": "Yi",
+      "aliases": [
+        "Yi-1.5"
+      ],
+      "value": "Apache 2.0 / 등록 없이 상업적 사용 자유",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/01-ai/Yi/main/README.md",
+          "tier": "A",
+          "published": "2024-11-27",
+          "quote": "The code and weights of the Yi series models are distributed under the [Apache 2.0 license](https://github.com/01-ai/Yi/blob/main/LICENSE), which means the Yi series models are free for personal usage, academic purposes, and commercial use."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "저장소는 과거 별도의 'Yi Series Models Community License Agreement'(MODEL_LICENSE_AGREEMENT.txt, v2.1)를 링크했던 이력이 있으나, 현재 README 본문과 실제 MODEL_LICENSE_AGREEMENT.txt 파일 내용을 raw로 직접 열어 확인한 결과 둘 다 표준 Apache License 2.0 전문이었다 — 커스텀 커뮤니티 라이선스가 Apache 2.0으로 대체된 것으로 보이나, 변경 시점을 공식적으로 못박은 별도 공지는 확인하지 못했다(coverage_gaps 참고)."
+    }
+  ],
+  "coverage_gaps": [
+    "DeepSeek-V4(Pro-0813/Flash-0731)는 기존 카드 f-A-open-016에서 MIT로 이미 확인되어 이번 라운드에서 재작업하지 않았다 — 다만 그 카드는 라이선스명만 확인했고 상업적 사용·파생 허용을 명시한 조문 인용은 없다. MIT 표준 조항이라 문제는 없으나 조문 인용을 원하면 후속 라운드에서 보강 필요.",
+    "Qwen3-235B-A22B, Qwen3-Coder-480B-A35B-Instruct는 기존 카드(f-A-open-024, f-A-open-028)에서 Apache 2.0으로 이미 확인되어 재작업하지 않았다. Apache 2.0 전문의 상업적 사용·파생물 조항은 Yi/InternLM3와 동일한 표준 문구이므로 이번 라운드의 f-H3-017/020 인용으로 대체 가능하다.",
+    "GLM-4.5는 확인했으나 GLM-5(5.2 이전의 순정 GLM-5, 만약 별도 공개되었다면)는 별도로 확인하지 못했다 — zai-org 조직 페이지에서 GLM-5.2가 최신 계열로 보이며 순수 'GLM-5'라는 이름의 별도 공개 저장소를 찾지 못했다.",
+    "MiniMax-Text-01 / abab 계열(MiniMax의 초기 텍스트 모델)의 라이선스는 이번 라운드에서 확인하지 못했다 — M2/M3/H3만 확인했다.",
+    "Huawei openPangu-2.0(VERSION 2.0 약관)의 LICENSE 원문은 huggingface.co/openpangu/openPangu-2.0-Pro 저장소가 인증을 요구(HTTP 401, gated repo)하여 이번 세션에서 직접 열지 못했다. V1.0(openPangu-Ultra-MoE-718B-V1.1, 이번에 확인)과 V2.0이 지역 배제·MAU 조항까지 동일한지는 미확인 — coverage_gaps로 남긴다. GitCode 미러(gitcode.com)도 JS 렌더링 페이지라 원문 텍스트를 얻지 못했다.",
+    "iFlytek Spark(星火), Kunlun Skywork(天工), Baidu ERNIE, ByteDance Doubao/Seed, SenseTime SenseNova는 이번 보강 과제의 대상 목록(DeepSeek/Qwen/Kimi/GLM/MiniMax/Hunyuan/openPangu/Ling·Ring/InternLM/MiniCPM/Baichuan/Yi)에 포함되지 않아 조사하지 않았다.",
+    "MiniCPM 계열은 openbmb/MiniCPM4-8B(Apache-2.0)를 확인했으나 기존 카드 f-C-multimodal-065(MiniCPM-V 4.5, Apache 2.0)와 중복되어 별도 카드를 만들지 않았다 — 두 모델 모두 Apache-2.0으로 일관되어 라이선스 표 관점에서는 공백이 아니다.",
+    "이번 라운드는 WebSearch 도구의 세션 예산이 이미 소진된 상태(다른 서브에이전트가 선사용)에서 시작되어, 전 항목을 WebSearch 없이 HuggingFace/GitHub raw 파일 직접 curl 접근(1차 출처)만으로 확인했다 — 검색 엔진을 통한 교차 확인(예: 뉴스 보도로 조문 해석 검증)은 수행하지 못했다."
+  ],
+  "searched_queries_zh": [
+    "深度求索 V3 模型许可协议",
+    "深度求索 V3.2 开源协议",
+    "通义千问 Qwen3.8-Max 许可证",
+    "月之暗面 Kimi K2 K3 许可协议 商用",
+    "智谱 GLM-4.5 GLM-5 开源许可证 MIT",
+    "MiniMax M2 模型 许可证",
+    "腾讯混元 社区许可协议 月活跃用户",
+    "华为 openPangu 模型许可协议 欧盟",
+    "蚂蚁集团 Ling Ring 开源协议 MIT",
+    "百川智能 Baichuan2 模型社区许可协议 日活跃用户 商用申请",
+    "零一万物 Yi 系列模型 Apache 2.0 商用",
+    "上海人工智能实验室 InternLM3 开源许可证"
+  ],
+  "note_on_method": "이번 라운드는 대부분의 항목에서 HuggingFace 모델 카드 raw README.md 또는 GitHub raw LICENSE 파일을 curl로 직접 받아 grep으로 해당 조문을 찾은 뒤 그대로 옮겼다(WebFetch의 자동 요약이 아닌 원문 대조). Baichuan2 커뮤니티 라이선스는 PDF였으므로 pdftotext로 변환 후 원문을 확인했다."
+}

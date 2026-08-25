@@ -1,0 +1,103 @@
+[
+  {
+    "slot": "img-hero-poster",
+    "aspect": "16:9",
+    "alt": "어두운 바탕에서 수백 개의 빛 입자가 왼쪽에서 오른쪽으로 갈수록 촘촘해지며 성좌처럼 모여드는 장면",
+    "path": "assets/img/img-hero-poster.webp",
+    "width": 1536,
+    "height": 864,
+    "bytes": 53446,
+    "status": "ok",
+    "lqip": "assets/img/img-hero-poster-lqip.webp"
+  },
+  {
+    "slot": "img-timeline-2023",
+    "aspect": "4:3",
+    "alt": "좁은 입구 하나에서 수십 개의 작은 모듈 도형이 한꺼번에 쏟아져 나와 흩어지고, 그중 셋만 청록빛으로 빛나는 모습",
+    "path": "assets/img/img-timeline-2023.webp",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 87908,
+    "status": "ok"
+  },
+  {
+    "slot": "img-r1-moment",
+    "aspect": "16:9",
+    "alt": "고요한 검은 수면에 돌 하나가 떨어져 동심원 파문이 화면 끝까지 번지고 안쪽 두 겹만 청록으로 빛나는 순간",
+    "path": "assets/img/img-r1-moment.webp",
+    "width": 1536,
+    "height": 864,
+    "bytes": 51716,
+    "status": "ok"
+  },
+  {
+    "slot": "img-players",
+    "aspect": "4:3",
+    "alt": "어두운 탁자 위에 같은 크기의 카드 여덟 장이 부채꼴로 펼쳐지고 각 카드에는 꺾은선·칩·파형 같은 작은 도형만 그려진 위에서 내려다본 장면",
+    "path": "assets/img/img-players.webp",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 46702,
+    "status": "ok"
+  },
+  {
+    "slot": "img-multimodal",
+    "aspect": "16:9",
+    "alt": "필름 스트립과 청록빛 음파, 빈 사진 프레임이 한 줄로 번갈아 이어지며 화면을 가로지르는 띠",
+    "path": "assets/img/img-multimodal.webp",
+    "width": 1536,
+    "height": 864,
+    "bytes": 12410,
+    "status": "ok"
+  },
+  {
+    "slot": "img-why-pricewar",
+    "aspect": "4:3",
+    "alt": "빈 가격표 다섯 장이 왼쪽 위에서 오른쪽 아래로 계단처럼 점점 낮고 흐리게 떨어지는 모습",
+    "path": "assets/img/img-why-pricewar.webp",
+    "width": 1365,
+    "height": 1024,
+    "bytes": 24458,
+    "status": "ok"
+  },
+  {
+    "slot": "img-tech-experts",
+    "aspect": "16:9",
+    "alt": "수많은 스위치가 격자로 늘어선 커다란 배전반에서 단 세 개만 청록빛으로 켜져 있는 정면 장면",
+    "path": "assets/img/img-tech-experts.webp",
+    "width": 1536,
+    "height": 864,
+    "bytes": 72720,
+    "status": "ok"
+  },
+  {
+    "slot": "img-chips-wafer",
+    "aspect": "4:3",
+    "alt": "원형 실리콘 웨이퍼 표면이 똑같은 사각 다이 격자로 나뉘어 있고 굽은 가장자리에 청록 간섭빛이 도는 근접 장면",
+    "path": "assets/img/img-chips-wafer.webp",
+    "width": 1365,
+    "height": 1024,
+    "bytes": 171100,
+    "status": "ok"
+  },
+  {
+    "slot": "img-outlook-crossroads",
+    "aspect": "21:9",
+    "alt": "안개 낀 평원에서 길 하나가 두 갈래로 갈라져 지평선 쪽으로 사라지고, 그중 한 갈래에만 옅은 빛이 남은 장면",
+    "path": "assets/img/img-outlook-crossroads.webp",
+    "width": 1536,
+    "height": 658,
+    "bytes": 83672,
+    "status": "ok"
+  },
+  {
+    "slot": "img-method-desk",
+    "aspect": "4:3",
+    "alt": "어두운 책상 위에서 백지 카드 더미가 높이가 다른 세 무더기로 갈리고 각 무더기 위에 동그라미·세모·가위표가 떠 있으며 옆에 돋보기 하나가 놓인 위에서 내려다본 장면",
+    "path": "assets/img/img-method-desk.webp",
+    "width": 1365,
+    "height": 1024,
+    "bytes": 125482,
+    "status": "ok"
+  }
+]

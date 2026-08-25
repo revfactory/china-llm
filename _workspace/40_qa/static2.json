@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "findings": [
+    {
+      "id": "qa-002",
+      "axis": "사실",
+      "severity": "major",
+      "where": "data/research_meta.json",
+      "expected": "fact_ids 로 근거 추적 가능",
+      "actual": "없음",
+      "repro": ""
+    },
+    {
+      "id": "qa-001",
+      "axis": "사실",
+      "severity": "minor",
+      "where": "data/adoption_share.json",
+      "expected": "정정값(corrected_value)을 쓴 것이 맞는지 확인",
+      "actual": "기각 후 정정된 카드 사용: f-F-outlook-022",
+      "repro": "원래 claim 의 값을 그대로 쓰면 틀린다. 정정값인지 대조할 것"
+    }
+  ],
+  "checked": [
+    ".nojekyll 존재",
+    "lang·viewport·title",
+    "자산 참조 경로와 파일 존재",
+    "img alt 속성",
+    "canvas 대체 설명",
+    "제목 단계 순서",
+    "import map 위치",
+    "CSS·JS 내 절대 경로",
+    "data/*.json 형식과 출처 표기",
+    "vendor 버전 기록"
+  ],
+  "not_checked": [
+    "브라우저 콘솔 오류",
+    "3D·스크롤·슬라이드의 실제 동작",
+    "폭별 레이아웃 넘침·겹침",
+    "실제 렌더링 후의 색 대비"
+  ]
+}

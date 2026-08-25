@@ -1,0 +1,69 @@
+{
+  "started_at": "2026-08-25T10:48:40Z",
+  "today": "2026-08-25",
+  "mode": "initial",
+  "intensity": "basic-6axes",
+  "axes": [
+    "A-open",
+    "B-bigtech",
+    "C-multimodal",
+    "D-factors",
+    "E-tech",
+    "F-outlook"
+  ],
+  "runId": "wf_63d554bd-ea9",
+  "phases": {
+    "1_recon": "done",
+    "2_research": "verified-round1-done",
+    "3_design": "pending",
+    "4_copy_visual": "pending",
+    "5_build": "pending",
+    "6_qa": "pending",
+    "7_deploy": "pending"
+  },
+  "script_path": "(로컬 경로 — 공개본에서 제외)",
+  "transcript_dir": "(로컬 경로 — 공개본에서 제외)",
+  "previous_runs": [
+    {
+      "runId": "wf_82ae664f-cf3",
+      "result": "failed",
+      "cause": "커스텀 에이전트 타입이 워크플로우 실행 시점의 에이전트 목록에 미등록 — 6개 축 전부 agent type not found",
+      "dropped_axes": 6
+    }
+  ],
+  "runs": [
+    {
+      "runId": "wf_63d554bd-ea9",
+      "result": "partial",
+      "note": "A·B·C 조사 완료, 나머지 세션 리밋"
+    },
+    {
+      "runId": "wf_cb0990ea-882",
+      "result": "success",
+      "note": "F축 조사 + 6축 검증 + 완전성 비평"
+    },
+    {
+      "runId": "wf_2e8881f0-87f",
+      "result": "running",
+      "note": "공백 보강 3건 + 잔여 80장 검증 + 2차 완전성"
+    }
+  ],
+  "counts_round1": {
+    "cards_total": 433,
+    "verified": 184,
+    "refuted": 56,
+    "unverified": 193,
+    "salvageable": 52
+  },
+  "deploy": {
+    "authorized_at": "2026-08-25",
+    "authorized_by_user": true,
+    "repo_owner": "revfactory",
+    "repo_name": "china-llm",
+    "visibility": "public",
+    "pages_url": "https://revfactory.github.io/china-llm/",
+    "scope": "저장소 전체 공개 — 하네스(.claude), 조사 산출물(_workspace), 사이트",
+    "pages_source": "main 브랜치의 /docs (site/ 를 docs/ 로 옮겨 배포)",
+    "note": "사용자가 Phase 7 을 사전 승인함. 저장소명은 폴더명 china-llm."
+  }
+}

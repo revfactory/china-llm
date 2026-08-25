@@ -1,0 +1,91 @@
+- generic [ref=f27e5]:
+  - generic [ref=f27e9]:
+    - generic [ref=f27e10]: 互联网信息服务算法备案系统
+    - generic [ref=f27e11]:
+      - generic [ref=f27e13] [cursor=pointer]:
+        - combobox [ref=f27e15]
+        - generic "主体名称" [ref=f27e16]
+      - generic [ref=f27e19]:
+        - textbox "请输入主体名称" [ref=f27e24]
+        - button "搜 索" [ref=f27e27] [cursor=pointer]
+  - generic [ref=f27e36]:
+    - generic [ref=f27e37]:
+      - generic [ref=f27e38]:
+        - generic [ref=f27e39]: 信息公告
+        - generic [ref=f27e41] [cursor=pointer]:
+          - text: 查看更多
+          - img "right" [ref=f27e42]
+      - generic [ref=f27e45]:
+        - generic [ref=f27e46] [cursor=pointer]:
+          - generic [ref=f27e47]: 置顶
+          - link "关于注销“云智手机生成式算法”等10个算法备案编号的公告" [ref=f27e49]:
+            - /url: api/file/fileDownLoad?noticeId=notice_0055998e-e20f-43ed-ae52-253600f8b8d7
+          - link [ref=f27e51]:
+            - /url: api/file/fileDownLoad?noticeId=notice_0055998e-e20f-43ed-ae52-253600f8b8d7
+        - generic [ref=f27e54]: 2026-07-17
+      - generic [ref=f27e55]:
+        - generic [ref=f27e56] [cursor=pointer]:
+          - generic [ref=f27e57]: 置顶
+          - link "国家互联网信息办公室关于发布第十八批深度合成服务算法备案信息的公告" [ref=f27e59]:
+            - /url: https://www.cac.gov.cn/2026-07/17/c_1786032856662750.htm
+          - link [ref=f27e61]:
+            - /url: https://www.cac.gov.cn/2026-07/17/c_1786032856662750.htm
+        - generic [ref=f27e64]: 2026-07-17
+      - generic [ref=f27e65]:
+        - generic [ref=f27e66] [cursor=pointer]:
+          - generic [ref=f27e67]: 置顶
+          - link "国家互联网信息办公室关于发布互联网信息服务算法备案信息的公告" [ref=f27e69]:
+            - /url: https://www.cac.gov.cn/2022-08/12/c_1661927474338504.htm
+          - link [ref=f27e71]:
+            - /url: https://www.cac.gov.cn/2022-08/12/c_1661927474338504.htm
+        - generic [ref=f27e74]: 2026-05-06
+      - generic [ref=f27e75]:
+        - generic [ref=f27e76] [cursor=pointer]:
+          - generic [ref=f27e77]: 置顶
+          - link "《互联网信息服务深度合成管理规定》备案填报指南" [ref=f27e79]:
+            - /url: api/file/fileDownLoad?noticeId=notice_4b62813c-b5cd-4bf0-b1ff-5c140decda7f
+          - link [ref=f27e81]:
+            - /url: api/file/fileDownLoad?noticeId=notice_4b62813c-b5cd-4bf0-b1ff-5c140decda7f
+        - generic [ref=f27e84]: 2022-12-22
+      - generic [ref=f27e85]:
+        - generic [ref=f27e86] [cursor=pointer]:
+          - link "关于注销“生成无限多模态大模型算法-1”等5个算法备案编号的公告" [ref=f27e88]:
+            - /url: api/file/fileDownLoad?noticeId=notice_df4ab109-7f7c-494a-8d8c-a032f21a5026
+          - link [ref=f27e90]:
+            - /url: api/file/fileDownLoad?noticeId=notice_df4ab109-7f7c-494a-8d8c-a032f21a5026
+        - generic [ref=f27e93]: 2026-05-06
+      - generic [ref=f27e94]:
+        - generic [ref=f27e95] [cursor=pointer]:
+          - link "国家互联网信息办公室关于发布第十七批深度合成服务算法备案信息的公告" [ref=f27e97]:
+            - /url: https://www.cac.gov.cn/2026-05/06/c_1779809434590762.htm
+          - link [ref=f27e99]:
+            - /url: https://www.cac.gov.cn/2026-05/06/c_1779809434590762.htm
+        - generic [ref=f27e102]: 2026-05-06
+      - generic [ref=f27e103]:
+        - generic [ref=f27e104] [cursor=pointer]:
+          - link "关于注销“书链鲸咕噜大模型算法”等算法备案编号的公告" [ref=f27e106]:
+            - /url: api/file/fileDownLoad?noticeId=notice_99369406-f1f4-4042-a0d7-b9ab61f06fd1
+          - link [ref=f27e108]:
+            - /url: api/file/fileDownLoad?noticeId=notice_99369406-f1f4-4042-a0d7-b9ab61f06fd1
+        - generic [ref=f27e111]: 2026-03-12
+    - generic [ref=f27e113]:
+      - generic [ref=f27e114]: 填报人员入口
+      - generic [ref=f27e115] [cursor=pointer]:
+        - text: 开始填报
+        - img "right" [ref=f27e116]
+  - generic [ref=f27e120]:
+    - generic [ref=f27e121]:
+      - generic [ref=f27e122]:
+        - img "mail" [ref=f27e123]
+        - text: 邮箱：pingguchu@cac.gov.cn
+      - generic [ref=f27e126]:
+        - img "phone" [ref=f27e127]
+        - text: 咨询电话：(010)82990520 (010)82990521
+      - generic [ref=f27e130]:
+        - img "clock-circle" [ref=f27e131]
+        - text: 工作时间：09:00-17:00（工作日）
+    - generic [ref=f27e135]:
+      - text: 中共中央网络安全和信息化委员会办公室 中华人民共和国国家互联网信息办公室
+      - generic [ref=f27e136]:
+        - img "copyright" [ref=f27e137]
+        - text: 版权所有

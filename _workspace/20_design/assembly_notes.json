@@ -1,0 +1,55 @@
+{
+ "as_of": "2026-08-26",
+ "note": "원고 조립·구현 단계에서 반드시 처리할 항목. 집필자들이 반환값으로 넘긴 것과 내가 발견한 것.",
+ "items": [
+  {
+   "id": "A1",
+   "kind": "용어 정리",
+   "owner": "조립(메인)",
+   "what": "중문명 병기가 섹션마다 첫 등장 기준이라 페이지 전체로 보면 중복된다. 페이지 순서(hero → timeline → players → position → why → tech → chips → outlook → method)로 훑어 회사별 첫 등장 한 곳만 남기고 나머지는 이름만.",
+   "why": "같은 회사에 중문명이 두 번 붙으면 독자가 다른 회사로 오해하거나 산만해진다."
+  },
+  {
+   "id": "A2",
+   "kind": "차트 조건 병기",
+   "owner": "web-builder",
+   "what": "ch-tech-savings 스탯 카드에 Kimi Linear 의 KV -75%·디코딩 6배를 넣는다면 기준선을 반드시 병기 — '동일 레시피로 학습한 full-MLA 대조군, 48B/3B 연구 규모'.",
+   "why": "기준선 없이 쓰면 프로덕션 모델의 절감폭으로 읽힌다."
+  },
+  {
+   "id": "A3",
+   "kind": "표 보강",
+   "owner": "web-builder",
+   "what": "tb-license 표에 MiniMax-M2 라이선스 변천을 시점과 함께 넣는다 — 2025-10-25 Apache 2.0 → 이틀 뒤 MIT → 2025-11-13 커밋에서 ARR 3,000만 달러 표기 조항 추가.",
+   "why": "축 간 표기 상충(modified-mit vs MIT)의 원인이 시점 차이였다. 시점을 적어야 상충이 해소된다."
+  },
+  {
+   "id": "A4",
+   "kind": "자리표시자 치환",
+   "owner": "조립(메인)",
+   "what": "원고의 {{VERIFIED_COUNT}} 등을 확정값으로 치환. 최종: 검증 통과 426, 기각 86, 미검증 113, 정정값 확보 82, 중국 개발사·칩 업체 32곳, 조사 기준일 2026-08-25.",
+   "why": "검증이 여러 라운드로 나뉘어 집필 시점에 수치가 확정되지 않았다."
+  },
+  {
+   "id": "A5",
+   "kind": "method 갱신",
+   "owner": "조립(메인)",
+   "what": "method 의 '확인하지 못한 것' 목록에서 보강으로 메워진 항목을 뺀다 — 코딩·에이전트 벤치마크(H5 로 21장 확보), 2023~2024 타임라인(H2 로 19장 확보). 영상·이미지 모델 세계 위치, 랩 재무, 한국 AI 기본법은 그대로 남긴다.",
+   "why": "method 는 hero·why 와 함께 보강 검증 전에 쓰였다. 이제 사실과 어긋난다."
+  },
+  {
+   "id": "A6",
+   "kind": "범위 한정 유지",
+   "owner": "web-builder / qa",
+   "what": "Hunyuan 지역 조항은 Hunyuan-A13B·HunyuanOCR 두 저장소 조문만 확인됐다. 브랜드 전체로 확장하지 말 것. openPangu 는 VERSION 1.0 한정(2.0 약관 미확인).",
+   "why": "라이선스는 저장소마다 다를 수 있다. 확인한 범위를 넘겨 쓰면 틀린 실무 조언이 된다."
+  }
+ ],
+ "needs_fact_unresolved": [
+  "강화학습 알고리즘 계보(GRPO → GSPO·CISPO) — 근거 카드 없음. tech 에서 뺐다",
+  "옵티마이저 계보(MuonClip·Muon, V4 의 QK-Clip 미채택) — 분량 문제로 뺐다",
+  "MiniMax-M3 의 1M 컨텍스트 토큰당 연산 1/20 — claim 이 아니라 residual_risk 에만 있어 안 씀",
+  "Hunyuan-Large·Hy3 의 Apache 2.0 여부 미확인",
+  "openPangu VERSION 2.0 약관 EU 조항 유무 미확인(저장소 401)"
+ ]
+}

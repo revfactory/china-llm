@@ -1,0 +1,1197 @@
+{
+ "axis": "E-tech",
+ "cards": [
+  {
+   "id": "f-E-tech-029",
+   "claim": "Baidu ERNIE 5.0 은 2.4T 파라미터 MoE 이며 추론당 활성 파라미터가 3% 미만이라고 발표되었다",
+   "category": "tech",
+   "entity": "Baidu",
+   "model": "ERNIE 5.0",
+   "value": "2.4T MoE, <3% active per inference",
+   "sources": [
+    {
+     "url": "https://x.com/Baidu_Inc/status/2014252300018254054",
+     "tier": "B",
+     "published": "2026-01-22",
+     "quote": "With a 2.4T-parameter MoE architecture and under 3% active parameters per inference, ERNIE 5.0 balances strong"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "Baidu 공식 계정 게시물이지만 이번 라운드에서 원문 페이지를 직접 열지 못하고 검색 스냅샷으로만 확인했다. 기술 리포트는 확인하지 못했다. 폐쇄형 모델."
+  },
+  {
+   "id": "f-E-tech-036",
+   "claim": "SemiAnalysis 는 DeepSeek 의 총 서버 자본지출을 약 16억 달러, GPU 누적 지출을 5억 달러 이상으로 추정하며 555만 달러 수치가 총비용이 아니라고 반박했다",
+   "category": "tech",
+   "entity": "SemiAnalysis",
+   "model": "DeepSeek-V3 (비용 논쟁)",
+   "value": "~$1.6B total server capex, >$500M on GPUs",
+   "sources": [
+    {
+     "url": "https://newsletter.semianalysis.com/p/deepseek-debates",
+     "tier": "B",
+     "published": "2025-01-31",
+     "quote": "DeepSeek has spent well over $500 million on GPUs over the history of the company"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "추정치이며 산출 근거가 완전히 공개되지 않았다. 논문의 555만 달러와 다투는 값이 아니라 '무엇을 포함한 비용인가'가 다른 값이다. 양쪽을 함께 적어야 오해가 없다."
+  },
+  {
+   "id": "f-E-tech-022",
+   "claim": "MiniMax-M3 는 총 약 428B·활성 약 23B 이며 1M 컨텍스트를 지원한다",
+   "category": "tech",
+   "entity": "MiniMax",
+   "model": "MiniMax-M3",
+   "value": "~428B total / ~23B active, 1M context",
+   "sources": [
+    {
+     "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+     "tier": "A",
+     "published": "2026-06-11",
+     "quote": "A high-performance sparse attention operator designed for million-token contexts"
+    },
+    {
+     "url": "https://www.minimax.io/blog/minimax-m3",
+     "tier": "A",
+     "published": "2026-06-01",
+     "quote": "per-token compute is just 1/20 that of the previous-generation model"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "파라미터 수는 HF 모델 카드 요약에서 얻었고 공식 기술 리포트에는 아직 명시가 확인되지 않았다. 공식 블로그는 파라미터를 공개하지 않는다."
+  },
+  {
+   "id": "f-E-tech-059",
+   "claim": "DeepSeek API 는 시간대에 따라 실시간 요청 단가를 절반으로 낮추는 오프피크 할인을 운영한다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek API",
+   "value": "off-peak = 50% of peak rates",
+   "sources": [
+    {
+     "url": "https://api-docs.deepseek.com/quick_start/pricing",
+     "tier": "A",
+     "published": "2026-08-25",
+     "quote": "Off-peak rates are half of the peak rates"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "조회 시 추출된 피크 구간 표기는 '01:00-04:00, 06:00-10:00 UTC, 월~금'이었으나 이 시간 구간은 재확인이 필요하다. 할인율 50%는 명시 문장으로 확인했다. published 는 조회일."
+  },
+  {
+   "id": "f-E-tech-070",
+   "claim": "DeepSeek-V3.2 는 GPT-5 와 비슷한 수준이며 고연산 변형 Speciale 은 2025년 IMO·IOI 에서 금메달급 성적을 냈다고 보고되었다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3.2 / V3.2-Speciale",
+   "value": "IMO 2025 및 IOI 2025 gold-medal performance",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2512.02556",
+     "tier": "A",
+     "published": "2025-12-02",
+     "quote": "our high-compute variant, DeepSeek-V3.2-Speciale, surpasses GPT-5 and exhibits reasoning proficiency on par with Gemini-3.0-Pro, achieving gold-medal performance in both the 2025 International Mathematical Olympiad (IMO) and the International Olympiad in Informatics (IOI)"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준이며 독립 검증 결과는 확인하지 못했다. '테스트 타임 연산을 늘린 변형'이라는 조건이 붙은 성적이다."
+  },
+  {
+   "id": "f-E-tech-001",
+   "claim": "DeepSeek-V3 는 총 파라미터 671B, 토큰당 활성 파라미터 37B 의 MoE 모델이다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "671B total / 37B active",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2412.19437",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "활성 비율 약 5.5%. 이후 중국 프론티어 모델의 희소성 기준선이 된 수치."
+  },
+  {
+   "id": "f-E-tech-004",
+   "claim": "DeepSeek-V3 의 멀티 토큰 예측 깊이는 1 로, 다음 토큰 외에 한 토큰만 더 예측한다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "MTP depth D = 1",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2412.19437v1",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "The multi-token prediction depth D is set to 1, i.e., besides the exact next token, each token will predict one additional token"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "MTP 모듈은 학습 목적이자 추론 시 추측 디코딩(speculative decoding) 초안기로도 쓰인다."
+  },
+  {
+   "id": "f-E-tech-005",
+   "claim": "멀티 토큰 예측(MTP) 기법의 원 논문은 Meta FAIR 소속 연구진이 2024년 4월에 발표했다",
+   "category": "tech",
+   "entity": "Meta (FAIR)",
+   "model": "multi-token prediction (기법)",
+   "value": "2024-04-30, FAIR at Meta",
+   "sources": [
+    {
+     "url": "https://huggingface.co/papers/2404.19737",
+     "tier": "A",
+     "published": "2024-04-30",
+     "quote": "Better & Faster Large Language Models via Multi-token Prediction ... Fabian Gloeckle (FAIR at Meta), Badr Youbi Idrissi (FAIR at Meta), Baptiste Rozière (FAIR at Meta), David Lopez-Paz (FAIR at Meta), Gabriel Synnaeve (FAIR at Meta)"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "MTP 를 '중국 모델 고유 기법'으로 쓰면 틀린다. 기법의 출처는 서구, 프론티어 MoE 에 상시 탑재한 쪽이 중국 랩이다."
+  },
+  {
+   "id": "f-E-tech-006",
+   "claim": "DeepSeek-V3.2 의 DSA 는 쿼리당 상위 2048개 키·값만 선택해 어텐션 복잡도를 O(L²)에서 O(Lk)로 낮춘다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3.2",
+   "value": "top-k = 2048, O(L²) → O(Lk)",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2512.02556v1",
+     "tier": "A",
+     "published": "2025-12-02",
+     "quote": "reduces the core attention complexity of the main model from O(L²) to O(L k), where k (≪L) is the number of selected tokens"
+    },
+    {
+     "url": "https://arxiv.org/html/2512.02556v1",
+     "tier": "A",
+     "published": "2025-12-02",
+     "quote": "select 2048 key-value tokens for each query token"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "선택기(lightning indexer) 자체는 여전히 O(L²)이지만 FP8 로 구현 가능하다고 논문이 밝힌다. 컨텍스트는 128K."
+  },
+  {
+   "id": "f-E-tech-008",
+   "claim": "DeepSeek 는 2025년 2월 학습 가능한 희소 어텐션 NSA 를 논문으로 공개했다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "NSA (Native Sparse Attention)",
+   "value": "arXiv 2502.11089, 2025-02-16",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2502.11089",
+     "tier": "A",
+     "published": "2025-02-16",
+     "quote": "We present NSA, a Natively trainable Sparse Attention mechanism that integrates algorithmic innovations with hardware-aligned optimizations to achieve efficient long-context modeling."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "'사후에 붙이는 희소화'가 아니라 '처음부터 희소하게 학습'이라는 점이 DSA·MSA 계열의 공통 전제다."
+  },
+  {
+   "id": "f-E-tech-009",
+   "claim": "Moonshot 의 MoBA 는 블록 단위 희소 어텐션이며 논문 시점에 이미 Kimi 서비스의 롱컨텍스트 요청에 투입되어 있었다",
+   "category": "tech",
+   "entity": "Moonshot AI",
+   "model": "MoBA",
+   "value": "arXiv 2502.13189, 2025-02-18",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2502.13189",
+     "tier": "A",
+     "published": "2025-02-18",
+     "quote": "MoBA has already been deployed to support Kimi's long-context requests and demonstrates significant advancements in efficient attention computation for LLMs."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "DeepSeek NSA 와 이틀 차이로 공개됐다. 두 랩이 같은 시기에 같은 문제를 서로 다른 방식으로 실전 투입했다는 근거."
+  },
+  {
+   "id": "f-E-tech-010",
+   "claim": "DeepSeek-V4-Pro 는 총 1.6T·활성 49B, V4-Flash 는 총 284B·활성 13B 이며 둘 다 100만 토큰 컨텍스트를 지원한다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V4",
+   "value": "Pro 1.6T/49B, Flash 284B/13B, 1M context",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2606.19348",
+     "tier": "A",
+     "published": "2026-04-26",
+     "quote": "DeepSeek-V4-Pro with 1.6T parameters (49B activated) and DeepSeek-V4-Flash with 284B parameters (13B activated) -- both supporting a context length of one million tokens"
+    },
+    {
+     "url": "https://fe-static.deepseek.com/chat/transparency/deepseek-V4-model-card-EN.pdf",
+     "tier": "A",
+     "published": "2026-04-27",
+     "quote": "Pro: 1.6T parameters, of which 49B are activated for each token / Flash: 285B parameters, of which 13B are activated for each token"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "arXiv 는 Flash 총 파라미터를 284B, 공식 모델 카드는 285B 로 적는다. 두 값을 모두 남긴다. 출시일 2026-04-24, 기술 문서 공개 2026-04-27."
+  },
+  {
+   "id": "f-E-tech-012",
+   "claim": "100만 토큰 조건에서 DeepSeek-V4-Pro 의 토큰당 추론 FLOPs 는 V3.2 대비 27%, KV 캐시는 10% 다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V4-Pro",
+   "value": "27% FLOPs / 10% KV cache vs DeepSeek-V3.2 @1M",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2606.19348v1",
+     "tier": "A",
+     "published": "2026-04-26",
+     "quote": "In the one-million-token context setting, DeepSeek-V4-Pro requires only 27% of single-token inference FLOPs and 10% of KV cache compared with DeepSeek-V3.2."
+    },
+    {
+     "url": "https://arxiv.org/html/2606.19348v1",
+     "tier": "A",
+     "published": "2026-04-26",
+     "quote": "DeepSeek-V4-Flash... achieves only 10% of the single-token FLOPs and 7% of the KV cache size compared with DeepSeek-V3.2."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준. 측정 조건은 '100만 토큰 컨텍스트, 토큰 1개 생성' 이다."
+  },
+  {
+   "id": "f-E-tech-014",
+   "claim": "Qwen3.5-397B-A17B 은 60개 층을 '게이티드 DeltaNet 3층 + 게이티드 어텐션 1층' 패턴으로 15번 반복한다",
+   "category": "tech",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3.5-397B-A17B",
+   "value": "15 * (3 * (Gated DeltaNet -> MoE) -> 1 * (Gated Attention -> MoE))",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+     "tier": "A",
+     "published": "2026-02-16",
+     "quote": "15 * (3 * (Gated DeltaNet -> MoE) -> 1 * (Gated Attention -> MoE))"
+    },
+    {
+     "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+     "tier": "A",
+     "published": "2026-02-16",
+     "quote": "397B in total and 17B activated"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "선형 어텐션 대 완전 어텐션 비율 3:1. 전문가는 512개 중 라우팅 10개 + 공유 1개. Apache-2.0."
+  },
+  {
+   "id": "f-E-tech-015",
+   "claim": "Qwen3.5-397B-A17B 의 컨텍스트는 기본 262,144 토큰이며 1,010,000 토큰까지 확장 가능하다",
+   "category": "tech",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3.5-397B-A17B",
+   "value": "262,144 native / 1,010,000 extended",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+     "tier": "A",
+     "published": "2026-02-16",
+     "quote": "262,144 natively and extensible up to 1,010,000 tokens"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "학습 길이와 확장 지원 길이를 구분해 적은 사례. 확장 조건(YaRN 등)은 모델 카드에서 별도 확인 필요."
+  },
+  {
+   "id": "f-E-tech-016",
+   "claim": "Kimi Linear 는 KDA 와 MLA 를 층별로 섞어 1M 컨텍스트에서 KV 캐시를 최대 75% 줄이고 디코딩 처리량을 최대 6배 높였다",
+   "category": "tech",
+   "entity": "Moonshot AI",
+   "model": "Kimi Linear (48B total / 3B active)",
+   "value": "KV cache -75%, decoding throughput up to 6x @1M",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2510.26692",
+     "tier": "A",
+     "published": "2025-10-30",
+     "quote": "reducing KV cache usage by up to 75% and achieving up to 6 times decoding throughput for a 1M context"
+    },
+    {
+     "url": "https://arxiv.org/abs/2510.26692",
+     "tier": "A",
+     "published": "2025-10-30",
+     "quote": "A Kimi Linear model with 3B activated parameters and 48B total parameters was pretrained based on a layerwise hybrid of KDA and Multi-Head Latent Attention (MLA)."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "KDA 는 Gated DeltaNet 에 더 세밀한 게이팅을 붙인 변형이라고 논문이 밝힌다. 개발사 발표 기준."
+  },
+  {
+   "id": "f-E-tech-017",
+   "claim": "Kimi K3 는 총 2.8T·활성 104B 이며 93개 층 중 69개가 KDA, 24개가 Gated MLA 다",
+   "category": "tech",
+   "entity": "Moonshot AI",
+   "model": "Kimi K3",
+   "value": "2.8T total / 104B active, 69 KDA + 24 Gated MLA layers",
+   "sources": [
+    {
+     "url": "https://huggingface.co/moonshotai/Kimi-K3",
+     "tier": "A",
+     "published": "2026-07-16",
+     "quote": "Total: 2.8T / Activated: 104B / Layers: 93 / 69 KDA + 24 Gated MLA"
+    },
+    {
+     "url": "https://github.com/MoonshotAI/Kimi-K3",
+     "tier": "A",
+     "published": "2026-07-16",
+     "quote": "Stable LatentMoE framework that activates 16 out of 896 experts"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "전문가 896개 중 16개 라우팅 + 공유 2개, 컨텍스트 1,048,576 토큰. 라이선스는 자체 'Kimi K3 License'로 MIT/Apache 가 아니다."
+  },
+  {
+   "id": "f-E-tech-018",
+   "claim": "Kimi K2 Thinking 은 총 1T·활성 32B, 전문가 384개 중 8개 선택, 어텐션은 MLA 다",
+   "category": "tech",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2 Thinking",
+   "value": "1T total / 32B active, 384 experts (8 selected), MLA, 256K context",
+   "sources": [
+    {
+     "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
+     "tier": "A",
+     "published": "2025-11-06",
+     "quote": "Total Parameters: 1T / Activated Parameters: 32B / Number of Experts: 384 / Selected Experts per Token: 8 / Attention Mechanism: MLA / Context Length: 256K"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "DeepSeek 가 만든 MLA 를 다른 랩이 프론티어급에서 그대로 채택한 사례."
+  },
+  {
+   "id": "f-E-tech-019",
+   "claim": "MiniMax-01 은 라이트닝 어텐션과 MoE 를 결합해 총 456B·활성 45.9B 로 학습 시 100만, 추론 시 400만 토큰까지 다룬다",
+   "category": "tech",
+   "entity": "MiniMax",
+   "model": "MiniMax-Text-01",
+   "value": "456B total / 45.9B active, 32 experts, 1M train / 4M inference",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2501.08313",
+     "tier": "A",
+     "published": "2025-01-14",
+     "quote": "creating a model with 32 experts and 456 billion total parameters, of which 45.9 billion are activated for each token"
+    },
+    {
+     "url": "https://arxiv.org/abs/2501.08313",
+     "tier": "A",
+     "published": "2025-01-14",
+     "quote": "The context window of MiniMax-Text-01 can reach up to 1 million tokens during training and extrapolate to 4 million tokens during inference at an affordable cost."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "선형 어텐션을 프론티어 규모에서 처음 대규모로 밀어붙인 사례."
+  },
+  {
+   "id": "f-E-tech-020",
+   "claim": "MiniMax-M2 는 효율 어텐션을 버리고 전 층에 완전 어텐션(GQA)을 다시 채택했다",
+   "category": "tech",
+   "entity": "MiniMax",
+   "model": "MiniMax-M2",
+   "value": "full multi-head attention, 48 query heads / 8 KV heads",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2605.26494v2",
+     "tier": "A",
+     "published": "2026-05-26",
+     "quote": "Linear and sparse attention infrastructure remains less mature than full attention. Many linear architectures are memory-bound even during training. For inference, key challenges remain: sensitivity to low-precision storage, lack of native prefix caching support, and unclear integration with speculative decoding."
+    },
+    {
+     "url": "https://arxiv.org/html/2605.26494v2",
+     "tier": "A",
+     "published": "2026-05-26",
+     "quote": "on benchmarks exceeding 32K context (agent tasks and complex long-context evaluations), SWA variants performed significantly worse than full attention"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "'효율 어텐션이 항상 이긴다'는 서사의 직접 반증. 같은 랩이 M1(라이트닝 어텐션)→M2(완전 어텐션)→M3(희소 어텐션)로 방향을 두 번 바꿨다."
+  },
+  {
+   "id": "f-E-tech-021",
+   "claim": "MiniMax Sparse Attention 은 109B 모델 기준 1M 컨텍스트에서 토큰당 어텐션 연산을 28.4배 줄였다",
+   "category": "tech",
+   "entity": "MiniMax",
+   "model": "MSA (MiniMax Sparse Attention)",
+   "value": "28.4x attention compute reduction @1M; 14.2x prefill / 7.6x decoding on H800",
+   "sources": [
+    {
+     "url": "https://huggingface.co/papers/2606.13392",
+     "tier": "A",
+     "published": "2026-06-11",
+     "quote": "MSA performs on par with GQA while reducing per-token attention compute by 28.4× at 1M context"
+    },
+    {
+     "url": "https://huggingface.co/papers/2606.13392",
+     "tier": "A",
+     "published": "2026-06-11",
+     "quote": "14.2× prefill and 7.6× decoding wall-clock speedups on H800"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "MSA 는 GQA 위에 블록 단위 인덱스 분기를 얹는 구조라 MLA 위에 얹는 DSA 와 토대가 다르다. 논문에는 NVIDIA·화중과기대·베이징대 공저자가 함께 올라 있다."
+  },
+  {
+   "id": "f-E-tech-023",
+   "claim": "GLM-5.2 는 희소 어텐션의 인덱서를 네 층마다 재사용하는 IndexShare 로 1M 컨텍스트에서 토큰당 FLOPs 를 2.9배 줄였다",
+   "category": "tech",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5.2",
+   "value": "IndexShare, per-token FLOPs 2.9x reduction @1M",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/GLM-5.2",
+     "tier": "A",
+     "published": "2026-06-13",
+     "quote": "We propose IndexShare, which reuses the same indexer across every four sparse attention layers, reducing per-token FLOPs by 2.9× at a 1M context length."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "DSA 계열의 파생. 인덱서 자체의 O(L²) 비용을 층 간 공유로 상각한다는 접근이다. 개발사 발표 기준."
+  },
+  {
+   "id": "f-E-tech-024",
+   "claim": "GLM-5.2 설정 파일은 78개 층, 라우팅 전문가 256개 중 8개 + 공유 1개, 인덱서 top-k 2048, MTP 층 1개를 명시한다",
+   "category": "tech",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5.2",
+   "value": "78 layers / 256 routed experts (8 per token) + 1 shared / index_topk 2048 / num_nextn_predict_layers 1 / max_position_embeddings 1048576",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/GLM-5.2/raw/main/config.json",
+     "tier": "A",
+     "published": "2026-06-13",
+     "quote": "num_hidden_layers: 78, n_routed_experts: 256, num_experts_per_tok: 8, n_shared_experts: 1, hidden_size: 6144, max_position_embeddings: 1048576, index_topk: 2048, index_n_heads: 32, num_nextn_predict_layers: 1"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "index_topk 2048 이 DeepSeek DSA 와 같은 값이라는 점이 눈에 띈다. 총 753B·활성 약 40B 라는 보도가 있으나 활성 파라미터는 1차 문헌으로 확인하지 못했다."
+  },
+  {
+   "id": "f-E-tech-025",
+   "claim": "LongCat-Flash 는 '연산 없는 전문가'를 두어 토큰마다 18.6B~31.3B(평균 27B) 사이에서 활성 파라미터를 다르게 쓴다",
+   "category": "tech",
+   "entity": "Meituan",
+   "model": "LongCat-Flash",
+   "value": "560B total, 18.6B–31.3B active (avg 27B)",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2509.01322",
+     "tier": "A",
+     "published": "2025-09-01",
+     "quote": "Zero-computation Experts, which enables dynamic computational budget allocation and activates 18.6B-31.3B (27B on average) per token depending on contextual demands, optimizing resource usage."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "활성 파라미터가 고정값이 아니라 구간이라는 점이 다른 MoE 와 다르다."
+  },
+  {
+   "id": "f-E-tech-027",
+   "claim": "StepFun Step-3 는 MFA 어텐션과 어텐션·FFN 분리 서빙(AFD)으로 GPU당 디코딩 4,039 토큰/초를 기록해 같은 조건 DeepSeek-V3 의 2,324 를 넘었다",
+   "category": "tech",
+   "entity": "StepFun",
+   "model": "Step-3 (321B total / 38B active)",
+   "value": "4,039 tokens/s/GPU vs DeepSeek-V3 2,324 (50ms TPOT, 4K context, FP8, no MTP)",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2507.19427",
+     "tier": "A",
+     "published": "2025-07-25",
+     "quote": "Our implementation on Hopper GPUs achieves a decoding throughput of up to 4,039 tokens per second per GPU under 50ms TPOT SLA (4K context, FP8, no MTP). It is higher than DeepSeek-V3's 2,324 in the same setup"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "활성 파라미터는 38B 로 DeepSeek-V3(37B)보다 오히려 많은데도 디코딩이 싸다는 점을 논문이 강조한다. 개발사 발표 기준."
+  },
+  {
+   "id": "f-E-tech-028",
+   "claim": "Ant Group 의 Ling-1T 는 총 1T·활성 약 50B 로 활성 비율 1/32 를 쓴다",
+   "category": "tech",
+   "entity": "Ant Group (inclusionAI)",
+   "model": "Ling-1T",
+   "value": "1T total / ≈50B active, 1/32 activation ratio",
+   "sources": [
+    {
+     "url": "https://huggingface.co/inclusionAI/Ling-1T",
+     "tier": "A",
+     "published": "2025-10-09",
+     "quote": "1 trillion total parameters ... ≈ 50 billion active parameters per token ... 1/32 MoE activation ratio"
+    },
+    {
+     "url": "https://arxiv.org/abs/2510.22115",
+     "tier": "A",
+     "published": "2025-10-25",
+     "quote": "achieving up to 7-fold active-compute efficiency compared with dense counterparts"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "20T+ 토큰 학습, 컨텍스트 128K(32K→128K YaRN), MIT 라이선스. MTP 층 포함."
+  },
+  {
+   "id": "f-E-tech-030",
+   "claim": "OpenAI gpt-oss-120b 는 총 117B·활성 5.1B 로, 활성 비율이 중국 프론티어 MoE 와 같은 수준이다",
+   "category": "tech",
+   "entity": "OpenAI",
+   "model": "gpt-oss-120b",
+   "value": "117B total / 5.1B active (≈4.4%)",
+   "sources": [
+    {
+     "url": "https://huggingface.co/openai/gpt-oss-120b",
+     "tier": "A",
+     "published": "2025-08-05",
+     "quote": "117B parameters ... 5.1B active parameters ... MXFP4 quantization of the MoE weights"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "비교 확인용 카드. '희소성 비율 자체'는 중국 고유가 아니라는 반례."
+  },
+  {
+   "id": "f-E-tech-031",
+   "claim": "Meta Llama 4 Maverick 은 총 400B·활성 17B(전문가 128개), Scout 은 총 109B·활성 17B(전문가 16개)다",
+   "category": "tech",
+   "entity": "Meta",
+   "model": "Llama 4 Scout / Maverick",
+   "value": "Scout 109B/17B (16 experts), Maverick 400B/17B (128 experts)",
+   "sources": [
+    {
+     "url": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
+     "tier": "A",
+     "published": "2025-04-05",
+     "quote": "17 billion active parameters...128 experts ... 400 billion total parameters"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "비교 확인용. Maverick 활성 비율 약 4.3% 로 Qwen3.5(4.3%)와 거의 같다."
+  },
+  {
+   "id": "f-E-tech-032",
+   "claim": "NVIDIA Nemotron-H 는 자기 어텐션 대부분을 Mamba 층으로 교체한 하이브리드 모델로 2025년 4월에 공개되었다",
+   "category": "tech",
+   "entity": "NVIDIA",
+   "model": "Nemotron-H (8B/47B/56B)",
+   "value": "hybrid Mamba-Transformer, up to 3x faster inference",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2504.03624",
+     "tier": "A",
+     "published": "2025-04-04",
+     "quote": "replaces the majority of self-attention layers in the common Transformer model architecture with Mamba layers that perform constant computation and require constant memory per generated token"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "비교 확인용. '선형/상태공간 층과 어텐션을 섞는다'는 발상은 중국 고유가 아니다. 차이는 적용 규모(2.8T급)와 프론티어 투입 여부다."
+  },
+  {
+   "id": "f-E-tech-033",
+   "claim": "DeepSeek-V3 는 FP8 혼합 정밀도 학습 프레임워크를 설계해 초대규모 모델에서 FP8 학습의 타당성을 처음 검증했다고 밝힌다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "FP8 mixed precision training",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2412.19437v1",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "for the first time, validate the feasibility and effectiveness of FP8 training on an extremely large-scale model"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "'처음'은 개발사 자체 표현이다. 반례 확인이 필요한 문장으로 분류한다."
+  },
+  {
+   "id": "f-E-tech-035",
+   "claim": "DeepSeek-V3 의 전체 학습은 2.788M H800 GPU 시간, 환산 555.76만 달러로 보고되었다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "value": "2.788M H800 GPU hours / $5.576M",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2412.19437v1",
+     "tier": "A",
+     "published": "2024-12-27",
+     "quote": "training DeepSeek-V3 costs only 2.788M GPU hours...total training costs amount to only $5.576M"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "논문 자체가 '공식 학습만 포함하며 선행 연구와 아키텍처·알고리즘·데이터 실험 비용은 제외'라고 단서를 단다. 시간당 2달러 임대 가정 기준 환산값이다."
+  },
+  {
+   "id": "f-E-tech-037",
+   "claim": "Meta 는 Llama 4 Behemoth 사전학습에 FP8 정밀도와 GPU 32K 장을 써서 GPU당 390 TFLOPs 를 달성했다고 밝혔다",
+   "category": "tech",
+   "entity": "Meta",
+   "model": "Llama 4 Behemoth",
+   "value": "FP8, 32K GPUs, 390 TFLOPs/GPU",
+   "sources": [
+    {
+     "url": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
+     "tier": "A",
+     "published": "2025-04-05",
+     "quote": "achieved 390 TFLOPs/GPU ... FP8 precision ... 32K GPUs"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "비교 확인용. FP8 학습은 서구 대형 랩도 쓴다. 차별점은 기법이 아니라 레시피 공개 여부와 적용 규모다."
+  },
+  {
+   "id": "f-E-tech-038",
+   "claim": "Ling-1T 는 전 구간 FP8 혼합 정밀도로 학습되어 1T 토큰 구간에서 BF16 대비 손실 편차 0.1% 이하, 학습 15% 이상 가속을 보고했다",
+   "category": "tech",
+   "entity": "Ant Group (inclusionAI)",
+   "model": "Ling-1T",
+   "value": "≤0.1% loss deviation vs BF16 over 1T tokens, 15%+ end-to-end speedup",
+   "sources": [
+    {
+     "url": "https://huggingface.co/inclusionAI/Ling-1T",
+     "tier": "A",
+     "published": "2025-10-09",
+     "quote": "Ling-1T is the largest FP8-trained foundation model known to date. FP8 mixed-precision training yields 15%+ end-to-end speedup ... ≤ 0.1% loss deviation from BF16 across 1T tokens"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "'현재까지 알려진 최대 FP8 학습 모델'은 개발사 자체 표현이다. BF16 대조군을 1T 토큰까지 돌려 비교했다는 점이 근거로서 강하다."
+  },
+  {
+   "id": "f-E-tech-039",
+   "claim": "DeepSeek-V4 는 라우팅 전문가 파라미터를 FP4 정밀도로 학습한다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V4",
+   "value": "FP4 for routed expert parameters",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2606.19348v1",
+     "tier": "A",
+     "published": "2026-04-26",
+     "quote": "the routed expert parameters utilize FP4 precision"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "FP8(2024년 말) → FP4(2026년) 로 학습 정밀도가 한 단계 더 내려간 지점. 기울기 동기화는 BF16 을 유지한다."
+  },
+  {
+   "id": "f-E-tech-040",
+   "claim": "Kimi K2 는 MuonClip 옵티마이저로 15.5T 토큰을 손실 스파이크 없이 사전학습했다",
+   "category": "tech",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2",
+   "value": "MuonClip + QK-clip, 15.5T tokens, zero loss spike",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2507.20534",
+     "tier": "A",
+     "published": "2025-07-28",
+     "quote": "We propose the MuonClip optimizer, which improves upon Muon with a novel QK-clip technique to address training instability while enjoying the advanced token efficiency of Muon. Based on MuonClip, K2 was pre-trained on 15.5 trillion tokens with zero loss spike."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "옵티마이저 교체는 아키텍처보다 눈에 덜 띄지만 토큰 효율을 직접 바꾼다."
+  },
+  {
+   "id": "f-E-tech-041",
+   "claim": "Moonshot 은 Muon 옵티마이저를 대규모로 확장해 AdamW 대비 약 2배의 연산 효율을 보고했다",
+   "category": "tech",
+   "entity": "Moonshot AI",
+   "model": "Moonlight (3B/16B MoE)",
+   "value": "~2x computational efficiency vs AdamW",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2502.16982",
+     "tier": "A",
+     "published": "2025-02-24",
+     "quote": "Scaling law experiments indicate that Muon achieves ~2× computational efficiency compared to AdamW with compute optimal training."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "논문 서술 자체가 Muon 을 '기존에 소규모에서 성과를 보인 옵티마이저'로 전제한다. 즉 기법의 출처는 Moonshot 이 아니고, 대규모 검증이 Moonshot 의 기여다. 원 저자·최초 공개 시점은 1차 문헌으로 확인하지 못했다."
+  },
+  {
+   "id": "f-E-tech-043",
+   "claim": "DeepSeek-R1 은 사람이 만든 추론 과정 데이터 없이 순수 강화학습(GRPO)으로 추론 능력을 끌어올렸고 그 논문이 2025년 9월 Nature 에 실렸다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-R1",
+   "value": "pure RL with GRPO; AIME 2024 pass@1 15.6% → 71.0%",
+   "sources": [
+    {
+     "url": "https://www.nature.com/articles/s41586-025-09422-z",
+     "tier": "A",
+     "published": "2025-09-17",
+     "quote": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning"
+    },
+    {
+     "url": "https://arxiv.org/html/2501.12948v1",
+     "tier": "A",
+     "published": "2025-01-22",
+     "quote": "the pass@1 score on AIME 2024 increases from 15.6% to 71.0%"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "동료 심사를 통과한 주요 LLM 논문이라는 점이 별도 의미를 갖는다. 벤치마크 수치는 개발사 발표 기준."
+  },
+  {
+   "id": "f-E-tech-046",
+   "claim": "MiniMax-M1 의 전체 강화학습은 H800 512장으로 3주, 임대 비용 534,700달러에 끝났다고 보고되었다",
+   "category": "tech",
+   "entity": "MiniMax",
+   "model": "MiniMax-M1",
+   "value": "512 H800, 3 weeks, $534,700",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2506.13585",
+     "tier": "A",
+     "published": "2025-06-16",
+     "quote": "MiniMax-M1's full RL training on 512 H800 GPUs to complete in only three weeks, with a rental cost of just $534,700"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "강화학습 단계만의 임대 환산 비용이다. 사전학습 비용은 포함되지 않는다. CISPO 는 토큰 갱신이 아니라 중요도 샘플링 가중치를 잘라내는 방식이라고 논문이 설명한다."
+  },
+  {
+   "id": "f-E-tech-047",
+   "claim": "DeepSeek-V3.2 는 에이전트 학습용으로 1,827개 환경과 4,417개 과제를 합성 파이프라인으로 만들어 썼다",
+   "category": "tech",
+   "entity": "DeepSeek",
+   "model": "DeepSeek-V3.2",
+   "value": "1,827 environments / 4,417 tasks / 85,000 complex prompts",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2512.02556v1",
+     "tier": "A",
+     "published": "2025-12-02",
+     "quote": "over 1,800 distinct environments and 85,000 complex prompts"
+    },
+    {
+     "url": "https://arxiv.org/html/2512.02556v1",
+     "tier": "A",
+     "published": "2025-12-02",
+     "quote": "1,827 environments and their corresponding tasks (4,417 in total)"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "합성 데이터가 '문장'이 아니라 '환경'으로 만들어진다는 점이 이전 세대와 다르다."
+  },
+  {
+   "id": "f-E-tech-050",
+   "claim": "LongCat-Flash 는 20T 토큰 이상을 30일 안에 학습했다고 보고한다",
+   "category": "tech",
+   "entity": "Meituan",
+   "model": "LongCat-Flash",
+   "value": ">20T tokens in 30 days",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2509.01322",
+     "tier": "A",
+     "published": "2025-09-01",
+     "quote": "we complete model training on more than 20 trillion tokens within 30 days"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "사용 GPU 수는 초록에 없다. 기간만으로 비용을 환산하면 틀린다."
+  }
+ ],
+ "theses": [
+  {
+   "id": "t-E-tech-01",
+   "title": "긴 컨텍스트 단가를 어텐션 설계로 깎아 내렸다",
+   "statement": "2025~2026년 중국 상위 랩은 KV 캐시 압축(MLA)과 토큰 선택형 희소 어텐션(NSA·MoBA·DSA·MSA·IndexShare)을 실제 서비스 모델에 얹었고, 그 결과 100만 토큰 조건의 토큰당 연산과 캐시가 이전 세대의 10~30% 수준으로 내려갔다.",
+   "mechanism": "어텐션 비용은 컨텍스트 길이의 제곱으로 늘어나므로, 쿼리마다 볼 토큰을 상위 k개(예: 2048)로 제한하면 비용이 길이에 비례하는 수준으로 바뀐다. 여기에 MLA·CSA 같은 KV 압축이 겹치면 메모리 쪽 병목까지 함께 줄어든다. 줄어든 비용은 API 단가 인하로 바로 이어졌다(V3.2-Exp 발표와 50%+ 인하가 같은 날).",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/html/2512.02556v1",
+     "tier": "A",
+     "quote": "reduces the core attention complexity of the main model from O(L²) to O(L k)"
+    },
+    {
+     "url": "https://arxiv.org/html/2606.19348v1",
+     "tier": "A",
+     "quote": "DeepSeek-V4-Pro requires only 27% of single-token inference FLOPs and 10% of KV cache compared with DeepSeek-V3.2"
+    },
+    {
+     "url": "https://api-docs.deepseek.com/news/news250929/",
+     "tier": "A",
+     "quote": "DSA achieves fine-grained sparse attention with minimal impact on output quality"
+    }
+   ],
+   "counterpoint": "희소·선형 어텐션이 항상 이기지는 않는다. MiniMax 는 M2 에서 완전 어텐션으로 되돌아가면서 32K 이상 에이전트·롱컨텍스트 과제에서 슬라이딩 윈도우 변형이 확연히 나빴고, 선형·희소 어텐션 인프라가 프리픽스 캐시·추측 디코딩과 잘 맞물리지 않는다고 명시했다.",
+   "confidence": "high",
+   "explain_hint": "'책 전체를 매번 다시 읽는 대신 색인을 보고 필요한 쪽만 편다' 정도의 재료. 다만 색인을 만드는 비용 자체는 남는다는 점(indexer 는 여전히 O(L²))을 빼먹으면 과장이 된다."
+  },
+  {
+   "id": "t-E-tech-02",
+   "title": "희소성 비율은 서구와 비슷하고, 다른 것은 총 규모와 공개 여부다",
+   "statement": "중국 프론티어 MoE 의 활성 파라미터 비율(3~5%)은 서구 공개 모델(gpt-oss-120b 4.4%, Llama 4 Maverick 4.3%)과 같은 수준이며, 갈리는 지점은 총 파라미터 규모(1.6T~2.8T)와 그 규모를 가중치째 공개한다는 점이다.",
+   "mechanism": "활성 비율은 토큰당 연산량을, 총 규모는 담을 수 있는 지식량을 정한다. 두 값을 분리하면 '연산은 소형 모델처럼, 지식은 초대형 모델처럼'이 된다. 중국 랩은 이 조합을 공개 가중치로 내보내 외부에서 그대로 재현·서빙할 수 있게 했다.",
+   "evidence": [
+    {
+     "url": "https://huggingface.co/moonshotai/Kimi-K3",
+     "tier": "A",
+     "quote": "Total: 2.8T / Activated: 104B"
+    },
+    {
+     "url": "https://huggingface.co/openai/gpt-oss-120b",
+     "tier": "A",
+     "quote": "117B parameters ... 5.1B active parameters"
+    },
+    {
+     "url": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
+     "tier": "A",
+     "quote": "17 billion active parameters...128 experts ... 400 billion total parameters"
+    }
+   ],
+   "counterpoint": "총 규모가 큰 쪽이 반드시 강한 것은 아니다. MiniMax-M2 는 229.9B/9.8B 로 훨씬 작은 활성값을 쓰면서 실사용 성능을 앞세웠고, Step-3 는 활성 38B 로 DeepSeek-V3(37B)보다 많은데도 디코딩 단가가 더 싸다고 보고했다. 활성 파라미터 수만으로 비용을 추정하면 틀린다.",
+   "confidence": "high",
+   "explain_hint": "'전 직원 2,800명 회사인데 회의에는 매번 104명만 들어온다' 식 재료. 서구도 같은 비율로 회의를 한다는 점을 반드시 함께 적어야 과장이 아니다."
+  },
+  {
+   "id": "t-E-tech-03",
+   "title": "학습 정밀도가 FP8을 지나 FP4로 내려갔다",
+   "statement": "DeepSeek-V3(2024-12)이 초대규모 FP8 학습을 공개 검증한 뒤 Ling-1T(2025-10)가 1T 규모 FP8 학습을 BF16 대비 손실 편차 0.1% 이하로 재현했고, DeepSeek-V4(2026-04)는 라우팅 전문가 파라미터를 FP4 로 학습했다.",
+   "mechanism": "정밀도를 낮추면 같은 GPU 로 더 많은 연산을 돌리고 메모리와 통신량이 줄어 학습 단가가 내려간다. 대신 수치 불안정이 커져 손실 스파이크가 나기 쉬운데, 세밀한 단위로 스케일을 나누는 기법과 BF16 을 남겨 둘 지점을 고르는 설계로 이를 막는다.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/html/2412.19437v1",
+     "tier": "A",
+     "quote": "for the first time, validate the feasibility and effectiveness of FP8 training on an extremely large-scale model"
+    },
+    {
+     "url": "https://huggingface.co/inclusionAI/Ling-1T",
+     "tier": "A",
+     "quote": "≤ 0.1% loss deviation from BF16 across 1T tokens"
+    },
+    {
+     "url": "https://arxiv.org/html/2606.19348v1",
+     "tier": "A",
+     "quote": "the routed expert parameters utilize FP4 precision"
+    }
+   ],
+   "counterpoint": "FP8 학습은 중국만의 것이 아니다. Meta 는 Llama 4 Behemoth 를 FP8 로 GPU 32K 장에서 학습했다고 밝혔고, 4비트 배포도 OpenAI 가 gpt-oss(2025-08)에서 먼저 공개했다. 차이는 기법이 아니라 레시피를 어디까지 문서로 공개했느냐다.",
+   "confidence": "high",
+   "explain_hint": "'같은 계산을 소수점 자리를 줄여서 한다'는 재료. 단, 자리를 줄이면 오차가 쌓여 학습이 터지므로 어디서 자리를 지킬지 고르는 일이 본체라는 점을 넣을 것."
+  },
+  {
+   "id": "t-E-tech-04",
+   "title": "추론 학습용 강화학습 알고리즘 계보가 중국 랩에서 갈라져 나왔다",
+   "statement": "GRPO(DeepSeek)를 뿌리로 GSPO(Qwen, 시퀀스 단위 클리핑), CISPO(MiniMax, 중요도 가중치 클리핑) 같은 변형이 2025년에 잇달아 나왔고, 각 랩이 자사 프론티어 모델의 후학습에 그대로 썼다.",
+   "mechanism": "가치 신경망을 따로 두지 않고 같은 프롬프트의 응답 묶음 안에서 상대 비교로 이득을 계산하면 강화학습 비용과 구현 복잡도가 내려간다. MoE 모델은 라우팅이 흔들려 학습이 불안정해지는데, 클리핑 단위를 토큰에서 시퀀스로 옮기거나 가중치 쪽을 자르는 변형이 그 불안정을 겨눈다.",
+   "evidence": [
+    {
+     "url": "https://www.nature.com/articles/s41586-025-09422-z",
+     "tier": "A",
+     "quote": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning"
+    },
+    {
+     "url": "https://arxiv.org/abs/2507.18071",
+     "tier": "A",
+     "quote": "GSPO defines the importance ratio based on sequence likelihood and performs sequence-level clipping, rewarding, and optimization"
+    },
+    {
+     "url": "https://arxiv.org/abs/2506.13585",
+     "tier": "A",
+     "quote": "MiniMax-M1's full RL training on 512 H800 GPUs to complete in only three weeks, with a rental cost of just $534,700"
+    }
+   ],
+   "counterpoint": "GRPO 계열은 이미 서구 오픈소스 학습 라이브러리의 기본 선택지가 되어 '중국 고유 기법'이 아니다. 또한 강화학습만으로 격차가 좁혀졌다고 보기 어렵다. DeepSeek-V3.2 의 후학습 연산은 사전학습 대비 10%가 넘는 규모이며, 성능은 합성 환경 1,827개 같은 데이터 쪽 투자와 함께 나온 결과다.",
+   "confidence": "high",
+   "explain_hint": "'정답지 없이 같은 문제를 여러 번 풀게 하고 그중 잘 푼 답을 기준으로 스스로를 고친다' 정도. '보상 모델을 없앴다'가 아니라 '가치 신경망을 없앴다'로 적어야 정확하다."
+  },
+  {
+   "id": "t-E-tech-05",
+   "title": "추론 단가 인하의 절반은 모델이 아니라 서빙 시스템에서 나왔다",
+   "statement": "DeepSeek 는 프리필·디코딩 분리와 대규모 전문가 병렬(EP144)로 노드당 초당 1.48만 토큰 출력을 내는 시스템을 공개했고, Moonshot 은 KV 캐시를 중심에 둔 Mooncake 로 실제 워크로드 처리량을 75% 늘렸다. 두 사례 모두 모델 가중치가 아니라 서빙 코드와 운영 수치를 공개했다.",
+   "mechanism": "MoE 는 전문가가 여러 장비에 흩어져 있어 통신이 병목이다. 프리필과 디코딩은 요구 자원이 달라(전자는 연산, 후자는 메모리 대역폭) 한 클러스터에 묶으면 둘 다 손해다. 둘을 분리하고 각각에 맞는 병렬도를 주면 같은 GPU 로 더 많은 요청을 처리할 수 있고, 이것이 토큰 단가로 내려온다.",
+   "evidence": [
+    {
+     "url": "https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md",
+     "tier": "A",
+     "quote": "~73.7k tokens/s input...during prefilling ... ~14.8k tokens/s output during decoding"
+    },
+    {
+     "url": "https://arxiv.org/abs/2407.00079",
+     "tier": "A",
+     "quote": "Under real workloads, Mooncake's innovative architecture enables Kimi to handle 75% more requests."
+    },
+    {
+     "url": "https://arxiv.org/abs/2507.19427",
+     "tier": "A",
+     "quote": "a decoding throughput of up to 4,039 tokens per second per GPU under 50ms TPOT SLA"
+    }
+   ],
+   "counterpoint": "DeepSeek 가 함께 공개한 '비용 대비 545%' 수치는 R1 단가로 전량 환산한 이론값이며, 문서 자체가 무료 사용·낮은 V3 단가·야간 할인 때문에 실제 매출이 훨씬 낮다고 적었다. 이 숫자를 실제 이익률로 옮기는 인용이 반복되는데 그것은 원문과 다르다.",
+   "confidence": "high",
+   "explain_hint": "'주문 받는 창구와 음식 만드는 주방을 나누고 각각 인원을 다르게 배치한다' 정도. 545% 를 쓸 거라면 반드시 '이론값'이라는 단서와 함께."
+  },
+  {
+   "id": "t-E-tech-06",
+   "title": "캐시 과금의 시점 우위는 이미 사라졌다",
+   "statement": "DeepSeek 가 2024년 8월 디스크 기반 자동 컨텍스트 캐시로 적중 단가를 미적중의 10분의 1로 매긴 것은 당시 앞선 구조였지만, 2026년 현재 OpenAI 와 Anthropic 도 캐시 읽기를 기본 입력가의 0.1배로 매긴다.",
+   "mechanism": "동일한 프롬프트 앞부분을 반복해 보내는 에이전트·긴 문서 작업에서는 프리필 연산이 비용의 대부분이다. 앞부분의 KV 를 저장해 두고 재사용하면 그 연산이 통째로 사라지므로 제공사는 큰 폭의 할인을 줄 수 있다. 남는 차이는 할인율이 아니라 자동 적용 여부, 쓰기 프리미엄, 캐시 유지 기간이다.",
+   "evidence": [
+    {
+     "url": "https://api-docs.deepseek.com/news/news0802/",
+     "tier": "A",
+     "quote": "The disk caching service is now available for all users, requiring no code or interface changes. The cache service runs automatically."
+    },
+    {
+     "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+     "tier": "A",
+     "quote": "0.1× the uncached input-token rate"
+    },
+    {
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+     "tier": "A",
+     "quote": "Cache read tokens: 0.1× the base input token price"
+    }
+   ],
+   "counterpoint": "그래도 차이가 남는 지점이 있다. DeepSeek 는 캐시 쓰기에 프리미엄이 없고 캐시를 몇 시간~며칠 유지하는 반면 Anthropic 은 쓰기에 1.25~2배를 매기고 기본 TTL 이 5분이다. 또 DeepSeek 는 실시간 요청에 시간대 할인(50%)을 주는데, 서구의 같은 폭 할인은 비동기 배치에 붙는다.",
+   "confidence": "high",
+   "explain_hint": "'같은 서류를 다시 낼 때 앞장은 접수된 걸로 치고 넘어간다' 정도. '중국만 캐시가 싸다'는 문장은 2026년 기준으로 틀리다는 점을 반드시 반영할 것."
+  },
+  {
+   "id": "t-E-tech-07",
+   "title": "학습 비용 숫자는 공개되지만 정의가 좁다",
+   "statement": "중국 랩은 학습 비용을 숫자로 내놓는 관행이 있다(DeepSeek-V3 555.76만 달러, MiniMax-M1 강화학습 53.47만 달러). 다만 이 숫자는 최종 학습 구간의 GPU 임대 환산값이며 선행 연구·실험·인건비는 빠져 있다.",
+   "mechanism": "임대 단가(시간당 2달러) × GPU 시간으로 환산한 값이라 조건이 명시된 반면, 실패한 실험과 데이터 구축 비용은 포함되지 않는다. 그래서 같은 회사의 총투자 추정치와 자릿수가 달라진다.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/html/2412.19437v1",
+     "tier": "A",
+     "quote": "training DeepSeek-V3 costs only 2.788M GPU hours...total training costs amount to only $5.576M"
+    },
+    {
+     "url": "https://arxiv.org/abs/2506.13585",
+     "tier": "A",
+     "quote": "with a rental cost of just $534,700"
+    },
+    {
+     "url": "https://newsletter.semianalysis.com/p/deepseek-debates",
+     "tier": "B",
+     "quote": "DeepSeek has spent well over $500 million on GPUs over the history of the company"
+    }
+   ],
+   "counterpoint": "SemiAnalysis 는 총 서버 자본지출을 약 16억 달러로 추정하며 555만 달러가 총비용이 아니라고 반박했다. 다만 이 추정치도 산출 근거가 완전히 공개되지 않은 값이다. 두 숫자는 서로를 반증하는 관계가 아니라 포함 범위가 다른 값이다.",
+   "confidence": "high",
+   "explain_hint": "'집 지은 자재비만 적은 영수증과 땅값·설계비까지 넣은 견적서'의 차이. 어느 한쪽을 거짓말이라고 부르면 둘 다 놓친다."
+  },
+  {
+   "id": "t-E-tech-08",
+   "title": "국산 가속기에 맞춰 아키텍처를 바꾼 사례는 중국에서만 확인된다",
+   "statement": "Huawei 의 Pangu Pro MoE 는 전문가를 그룹으로 나눠 그룹마다 같은 수를 활성화하는 MoGE 구조로 Ascend NPU 여러 장에 부하가 고르게 걸리게 설계했고, 같은 논문이 Ascend 800I A2 기준 카드당 1,148 토큰/초의 서빙 수치를 함께 보고한다.",
+   "mechanism": "일반 MoE 는 토큰마다 선택되는 전문가가 달라 장비별 부하가 들쭉날쭉해지고, 가장 느린 장비가 전체 속도를 정한다. 선택 단위를 그룹으로 묶어 장비마다 같은 수의 전문가가 돌게 만들면 이 불균형이 구조적으로 사라진다. 이는 특정 칩의 분산 실행 특성을 전제로 한 설계다.",
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2505.21411",
+     "tier": "A",
+     "quote": "constraining tokens to activate an equal number of experts within each predefined expert group"
+    },
+    {
+     "url": "https://arxiv.org/abs/2505.21411",
+     "tier": "A",
+     "quote": "The inference performance of Pangu Pro MoE achieves 1148 tokens/s per card"
+    }
+   ],
+   "counterpoint": "이 항목은 '중국이 더 잘한다'가 아니라 '중국은 그렇게 해야 했다'에 가깝다. 서구 랩은 NVIDIA 위에서 돌리므로 칩에 맞춰 아키텍처를 바꿀 유인이 약하다. 성능 우위의 근거가 아니라 제약 대응의 근거로 써야 한다.",
+   "confidence": "medium",
+   "explain_hint": "'창고 선반 규격에 맞춰 상자 크기를 바꾼다' 정도. 이 사례는 하드웨어 제약(D축)과 이어 붙이면 설명이 산다."
+  }
+ ],
+ "tech_features": [
+  {
+   "name": "초희소 MoE (총/활성 3~5%)",
+   "what_it_does": "총 파라미터의 3~5%만 토큰마다 켜서 연산량을 총 규모와 분리한다",
+   "why_it_matters": "지식 용량은 키우면서 토큰당 계산비와 서빙 단가는 소형 모델 수준으로 유지한다",
+   "who_uses_it": "DeepSeek-V4-Pro(1.6T/49B), Kimi K3(2.8T/104B), Qwen3.5(397B/17B), GLM-5.2(753B), Ling-1T(1T/50B), MiniMax-M2(229.9B/9.8B), ERNIE 5.0(2.4T, 3% 미만) / 서구: gpt-oss-120b(117B/5.1B), Llama 4 Maverick(400B/17B)",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/abs/2606.19348",
+    "https://huggingface.co/moonshotai/Kimi-K3",
+    "https://huggingface.co/openai/gpt-oss-120b",
+    "https://ai.meta.com/blog/llama-4-multimodal-intelligence/"
+   ]
+  },
+  {
+   "name": "MLA — 잠재 어텐션 KV 캐시 압축",
+   "what_it_does": "키와 값을 저랭크 잠재 벡터로 합쳐 압축해 저장하고 필요할 때 복원한다",
+   "why_it_matters": "KV 캐시가 줄면 같은 GPU 메모리로 더 긴 컨텍스트와 더 큰 배치를 처리해 토큰 단가가 내려간다",
+   "who_uses_it": "DeepSeek-V2/V3/V3.2(DSA 의 토대), Kimi K2(MLA), Kimi K3(Gated MLA), Kimi Linear(KDA+MLA 혼합)",
+   "is_china_specific": "yes",
+   "source_urls": [
+    "https://arxiv.org/html/2412.19437v1",
+    "https://arxiv.org/html/2512.02556v1",
+    "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
+    "https://arxiv.org/abs/2510.26692"
+   ]
+  },
+  {
+   "name": "MTP — 멀티 토큰 예측",
+   "what_it_does": "다음 토큰 하나가 아니라 여러 토큰을 함께 예측하도록 학습하고, 추론에서는 추측 디코딩 초안기로 재사용한다",
+   "why_it_matters": "같은 토큰 수로 더 많은 학습 신호를 얻고, 배포 시 생성 속도를 높인다",
+   "who_uses_it": "DeepSeek-V3(D=1)·V4, GLM-5.2(num_nextn_predict_layers 1), Ling-1T, Qwen3.5(NEXTN) / 원 기법: Meta FAIR (2024-04)",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://huggingface.co/papers/2404.19737",
+    "https://arxiv.org/html/2412.19437v1",
+    "https://huggingface.co/zai-org/GLM-5.2/raw/main/config.json",
+    "https://huggingface.co/Qwen/Qwen3.5-397B-A17B"
+   ]
+  },
+  {
+   "name": "학습 가능한 미세 입자 희소 어텐션 (NSA / MoBA / DSA / MSA / IndexShare)",
+   "what_it_does": "쿼리마다 볼 토큰(또는 블록)을 인덱서가 골라 상위 k개만 어텐션한다. 사후 근사가 아니라 처음부터 그렇게 학습한다",
+   "why_it_matters": "긴 컨텍스트에서 어텐션 비용이 길이의 제곱이 아니라 거의 비례로 늘어난다. 100만 토큰 서비스의 가격 근거가 된다",
+   "who_uses_it": "DeepSeek(NSA 논문·V3.2/V4 의 DSA·CSA), Moonshot(MoBA, Kimi 배포), MiniMax(MSA, M3), Zhipu(GLM-5.2 DSA+IndexShare)",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/abs/2502.11089",
+    "https://arxiv.org/abs/2502.13189",
+    "https://arxiv.org/html/2512.02556v1",
+    "https://huggingface.co/papers/2606.13392",
+    "https://huggingface.co/zai-org/GLM-5.2"
+   ]
+  },
+  {
+   "name": "선형·완전 어텐션 혼합 구조",
+   "what_it_does": "대부분의 층을 상수 메모리 선형 어텐션으로 두고 일정 간격으로만 완전 어텐션 층을 끼운다",
+   "why_it_matters": "KV 캐시가 층 수에 비례해 늘지 않아 100만 토큰 디코딩이 실용 범위에 들어온다",
+   "who_uses_it": "Qwen3.5(Gated DeltaNet:Gated Attention = 3:1), Kimi Linear·Kimi K3(KDA 69층 + Gated MLA 24층), MiniMax-01(라이트닝 어텐션) / 서구: NVIDIA Nemotron-H(Mamba 하이브리드)",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+    "https://arxiv.org/abs/2510.26692",
+    "https://huggingface.co/moonshotai/Kimi-K3",
+    "https://arxiv.org/abs/2501.08313",
+    "https://arxiv.org/abs/2504.03624"
+   ]
+  },
+  {
+   "name": "보조 손실 없는 전문가 부하 분산",
+   "what_it_does": "라우팅 편향값을 조정해 전문가 부하를 맞추고, 성능을 깎는 보조 손실 항을 없앤다",
+   "why_it_matters": "부하 균형과 모델 품질을 맞바꾸지 않아도 되어 희소성을 더 밀어붙일 수 있다",
+   "who_uses_it": "DeepSeek-V3 이후 DeepSeek 계열",
+   "is_china_specific": "yes",
+   "source_urls": [
+    "https://arxiv.org/html/2412.19437v1"
+   ]
+  },
+  {
+   "name": "동적 연산 배분 (연산 없는 전문가)",
+   "what_it_does": "토큰의 중요도에 따라 활성 파라미터를 18.6B~31.3B 사이에서 다르게 쓴다",
+   "why_it_matters": "쉬운 토큰에 큰 연산을 쓰지 않아 평균 단가가 내려간다",
+   "who_uses_it": "Meituan LongCat-Flash",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/abs/2509.01322"
+   ]
+  },
+  {
+   "name": "국산 NPU 정렬 아키텍처 (MoGE)",
+   "what_it_does": "전문가를 그룹으로 나눠 그룹마다 같은 수를 활성화해 장비 간 부하를 구조적으로 균등하게 만든다",
+   "why_it_matters": "가장 느린 장비가 전체 속도를 정하는 MoE 분산 실행의 병목을 설계 단계에서 없앤다",
+   "who_uses_it": "Huawei Pangu Pro MoE (Ascend 300I Duo / 800I A2)",
+   "is_china_specific": "yes",
+   "source_urls": [
+    "https://arxiv.org/abs/2505.21411"
+   ]
+  },
+  {
+   "name": "FP8 저정밀 학습",
+   "what_it_does": "순전파·역전파의 상당 부분을 8비트 부동소수점으로 계산한다",
+   "why_it_matters": "같은 GPU 로 더 많은 연산을 돌리고 메모리·통신량을 줄여 학습 단가를 낮춘다",
+   "who_uses_it": "DeepSeek-V3, Ling-1T(1T 규모 전 구간 FP8), Step-3(FP8 서빙) / 서구: Meta Llama 4 Behemoth",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/html/2412.19437v1",
+    "https://huggingface.co/inclusionAI/Ling-1T",
+    "https://ai.meta.com/blog/llama-4-multimodal-intelligence/"
+   ]
+  },
+  {
+   "name": "4비트 학습·양자화 인식 배포 (FP4 / MXFP4 / INT4)",
+   "what_it_does": "가중치를 4비트로 두고 학습 또는 후학습 중에 그 정밀도에 맞춰 모델을 맞춰 간다",
+   "why_it_matters": "1T 이상 모델을 현실적인 장비 수로 서빙할 수 있게 하고, 저지연 모드 속도를 높인다",
+   "who_uses_it": "DeepSeek-V4(라우팅 전문가 FP4), Kimi K3(MXFP4 가중치/MXFP8 활성값 QAT), Kimi K2 Thinking(INT4 QAT) / 서구: OpenAI gpt-oss(MXFP4, 2025-08)",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/html/2606.19348v1",
+    "https://huggingface.co/moonshotai/Kimi-K3",
+    "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
+    "https://huggingface.co/openai/gpt-oss-120b"
+   ]
+  },
+  {
+   "name": "Muon / MuonClip 옵티마이저",
+   "what_it_does": "행렬 직교화 기반 갱신으로 AdamW 를 대체하고, QK-clip 으로 어텐션 로짓 폭주를 막는다",
+   "why_it_matters": "같은 연산으로 더 많은 학습 효과를 얻고(스케일링 실험 기준 약 2배), 손실 스파이크 없이 15.5T 토큰을 돌렸다",
+   "who_uses_it": "Moonshot(Moonlight, Kimi K2 의 MuonClip), DeepSeek-V4(대부분 모듈) / 기법 자체는 중국 랩 밖에서 제안됨",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://arxiv.org/abs/2502.16982",
+    "https://arxiv.org/abs/2507.20534",
+    "https://arxiv.org/html/2606.19348v1"
+   ]
+  },
+  {
+   "name": "GRPO 계열 강화학습 (GRPO / GSPO / CISPO)",
+   "what_it_does": "가치 신경망 없이 같은 프롬프트의 응답 묶음 안에서 상대 비교로 이득을 계산해 정책을 갱신한다",
+   "why_it_matters": "강화학습 비용과 구현 복잡도를 줄이고 MoE 후학습을 안정화한다",
+   "who_uses_it": "DeepSeek-R1·V3.2(GRPO), Qwen(GSPO), MiniMax-M1(CISPO)",
+   "is_china_specific": "partly",
+   "source_urls": [
+    "https://www.nature.com/articles/s41586-025-09422-z",
+    "https://arxiv.org/html/2512.02556v1",
+    "https://arxiv.org/abs/2507.18071",
+    "https://arxiv.org/abs/2506.13585"
+   ]
+  }
+ ]
+}

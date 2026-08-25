@@ -1,0 +1,503 @@
+{
+  "axis": "H2-timeline",
+  "as_of": "2026-08-25",
+  "cards": [
+    {
+      "id": "f-H2-001",
+      "claim": "ChatGLM-6B는 GitHub 저장소가 2023년 3월 13일(UTC) 최초 커밋되며 공개되었다",
+      "category": "model",
+      "entity": "Zhipu AI (Z.ai)",
+      "sources": [
+        {
+          "url": "https://github.com/zai-org/ChatGLM-6B/commit/6ff2b4b8",
+          "tier": "A",
+          "published": "2023-03-13",
+          "quote": "Init commit"
+        },
+        {
+          "url": "https://huggingface.co/api/models/THUDM/chatglm-6b",
+          "tier": "A",
+          "published": "2023-03-13",
+          "quote": "\"createdAt\":\"2023-03-13T16:28:04.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "ChatGLM-6B",
+      "aliases": [
+        "THUDM/ChatGLM-6B"
+      ],
+      "note": "원 저장소 THUDM/ChatGLM-6B는 이후 zai-org/ChatGLM-6B로 이관되었다(302 redirect 확인, 2026-08-25). GitHub API full_name이 zai-org/ChatGLM-6B로 표시됨. 커밋 시각은 UTC 2023-03-13T12:06:14Z(베이징 시간 2023-03-13 20:06)이며, 통상 알려진 '2023년 3월 14일 공개'라는 일부 보도와 하루 오차가 있을 수 있다 — 저장소 최초 커밋 기준으로는 3월 13일이 맞다."
+    },
+    {
+      "id": "f-H2-002",
+      "claim": "Qwen-7B와 Qwen-7B-Chat은 2023년 8월 3일 ModelScope와 Hugging Face에 공개되었다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "sources": [
+        {
+          "url": "https://github.com/QwenLM/Qwen/blob/main/README.md",
+          "tier": "A",
+          "published": "2023-08-03",
+          "quote": "2023.8.3 We release both **Qwen-7B** and **Qwen-7B-Chat** on ModelScope and Hugging Face. We also provide a technical memo for more details about the model, including training details and model performance."
+        },
+        {
+          "url": "https://huggingface.co/api/models/Qwen/Qwen-7B",
+          "tier": "A",
+          "published": "2023-08-03",
+          "quote": "\"createdAt\":\"2023-08-03T02:51:18.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "Qwen-7B",
+      "aliases": [
+        "通义千问-7B"
+      ]
+    },
+    {
+      "id": "f-H2-003",
+      "claim": "Baichuan-7B는 2023년 6월 15일 GitHub 저장소 Initial commit으로 공개되었다",
+      "category": "model",
+      "entity": "Baichuan AI",
+      "sources": [
+        {
+          "url": "https://github.com/baichuan-inc/Baichuan-7B/commit/43b2ca19",
+          "tier": "A",
+          "published": "2023-06-15",
+          "quote": "Initial commit"
+        },
+        {
+          "url": "https://huggingface.co/api/models/baichuan-inc/Baichuan-7B",
+          "tier": "A",
+          "published": "2023-06-13",
+          "quote": "\"createdAt\":\"2023-06-13T07:47:16.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "Baichuan-7B",
+      "note": "GitHub 저장소 Initial commit은 2023-06-15(UTC 05:57)이나, Hugging Face 저장소 생성 시각은 이틀 앞선 2023-06-13이다 — 비공개 준비 기간과 공개 발표 시점의 차이로 보인다. 공개 발표(README 최초 게시) 기준은 GitHub 쪽인 6월 15일을 채택."
+    },
+    {
+      "id": "f-H2-004",
+      "claim": "Baichuan-13B(Base/Chat)는 2023년 7월 10일 GitHub 저장소 first commit으로 공개되었다",
+      "category": "model",
+      "entity": "Baichuan AI",
+      "sources": [
+        {
+          "url": "https://github.com/baichuan-inc/Baichuan-13B/commit/3e4bbdd5",
+          "tier": "A",
+          "published": "2023-07-10",
+          "quote": "first commit"
+        },
+        {
+          "url": "https://huggingface.co/api/models/baichuan-inc/Baichuan-13B-Base",
+          "tier": "A",
+          "published": "2023-07-08",
+          "quote": "\"createdAt\":\"2023-07-08T16:55:46.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "Baichuan-13B"
+    },
+    {
+      "id": "f-H2-005",
+      "claim": "01.AI의 Yi-6B와 Yi-34B 베이스 모델은 2023년 11월 2일 최초 공개되었다",
+      "category": "model",
+      "entity": "01.AI",
+      "sources": [
+        {
+          "url": "https://github.com/01-ai/Yi/blob/main/README.md",
+          "tier": "A",
+          "published": "2023-11-02",
+          "quote": "2023-11-02: The base models, Yi-6B and Yi-34B, are open-sourced and available to the public. The first public release contains two bilingual (English/Chinese) base models with the context window of 4K, 16K and 32K."
+        },
+        {
+          "url": "https://huggingface.co/api/models/01-ai/Yi-34B",
+          "tier": "A",
+          "published": "2023-11-01",
+          "quote": "\"createdAt\":\"2023-11-01T07:03:50.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "Yi-34B",
+      "aliases": [
+        "零一万物 Yi-34B"
+      ],
+      "note": "GitHub README 원문에는 컨텍스트 창 표기(4K/16K/32K)가 이어지지만 quote는 날짜와 공개 사실이 담긴 문장까지만 인용. HF 저장소 생성은 하루 전날인 11월 1일."
+    },
+    {
+      "id": "f-H2-006",
+      "claim": "InternLM-7B는 2023년 7월 6일 GitHub 저장소 initial commit으로 공개되었다",
+      "category": "model",
+      "entity": "Shanghai AI Laboratory",
+      "sources": [
+        {
+          "url": "https://github.com/InternLM/InternLM/commit/fa7337b3",
+          "tier": "A",
+          "published": "2023-07-06",
+          "quote": "initial commit"
+        },
+        {
+          "url": "https://huggingface.co/api/models/internlm/internlm-7b",
+          "tier": "A",
+          "published": "2023-07-06",
+          "quote": "\"createdAt\":\"2023-07-06T01:37:10.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "InternLM-7B",
+      "aliases": [
+        "书生·浦语",
+        "InternLM"
+      ]
+    },
+    {
+      "id": "f-H2-007",
+      "claim": "DeepSeek LLM 7B/67B(Base·Chat)는 2023년 11월 29일 공개되었다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://github.com/deepseek-ai/DeepSeek-LLM",
+          "tier": "A",
+          "published": "2023-11-29",
+          "quote": "We release the DeepSeek LLM 7B/67B, including both base and chat models, to the public."
+        },
+        {
+          "url": "https://huggingface.co/api/models/deepseek-ai/deepseek-llm-67b-base",
+          "tier": "A",
+          "published": "2023-11-29",
+          "quote": "\"createdAt\":\"2023-11-29T03:23:47.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "DeepSeek LLM 67B",
+      "aliases": [
+        "深度求索 LLM"
+      ],
+      "note": "DeepSeek이 공개한 첫 대규모 언어모델. DeepSeek-V2(2024-05) 이전, DeepSeek의 오픈웨이트 전략이 시작된 시점을 보여주는 카드로 타임라인에 포함."
+    },
+    {
+      "id": "f-H2-008",
+      "claim": "ChatGLM2-6B는 2023년 6월 25일 ChatGLM-6B의 업그레이드판으로 공개되었다",
+      "category": "model",
+      "entity": "Zhipu AI (Z.ai)",
+      "sources": [
+        {
+          "url": "https://github.com/zai-org/ChatGLM-6B/blob/main/README.md",
+          "tier": "A",
+          "published": "2023-06-25",
+          "quote": "**[2023/06/25]** 发布 [ChatGLM2-6B](https://github.com/THUDM/ChatGLM2-6B)，ChatGLM-6B 的升级版本"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "ChatGLM2-6B",
+      "note": "원문은 중국어 발표문. 번역: '[2023/06/25] ChatGLM2-6B(ChatGLM-6B의 업그레이드 버전)를 발표했다.' 1세대 공개(3월) 이후 3개월여 만에 2세대가 나온 속도를 보여주는 카드."
+    },
+    {
+      "id": "f-H2-009",
+      "claim": "Baichuan 2(7B·13B)는 2023년 9월 6일 공개되었다",
+      "category": "model",
+      "entity": "Baichuan AI",
+      "sources": [
+        {
+          "url": "https://github.com/baichuan-inc/Baichuan-7B/blob/main/README.md",
+          "tier": "A",
+          "published": "2023-09-06",
+          "quote": "- [2023.09.06] 我们发布了新一代开源模型 [Baichuan 2](https://github.com/baichuan-inc/Baichuan2)，包含 7B、13B 尺寸 🔥🔥🔥"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "Baichuan 2",
+      "note": "번역: '[2023.09.06] 신세대 오픈소스 모델 Baichuan 2를 발표했다. 7B, 13B 크기를 포함한다.' Baichuan-7B 저장소 자체의 공지 문구에서 확인."
+    },
+    {
+      "id": "f-H2-010",
+      "claim": "InternLM-20B는 2023년 9월 20일 베이스·채팅 버전으로 공개되었다",
+      "category": "model",
+      "entity": "Shanghai AI Laboratory",
+      "sources": [
+        {
+          "url": "https://github.com/InternLM/InternLM/blob/main/README.md",
+          "tier": "A",
+          "published": "2023-09-20",
+          "quote": "\\[2023.09.20\\] InternLM-20B is released with base and chat versions."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "InternLM-20B"
+    },
+    {
+      "id": "f-H2-011",
+      "claim": "「生成式人工智能服务管理暂行办法」은 2023년 7월 10일 서명·공포되고 2023년 8월 15일부터 시행되었다",
+      "category": "outlook",
+      "entity": "중국 국가인터넷정보판공실(CAC) 등 7개 부처",
+      "sources": [
+        {
+          "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+          "tier": "A",
+          "published": "2023-07-13",
+          "quote": "《生成式人工智能服务管理暂行办法》已经2023年5月23日国家互联网信息办公室2023年第12次室务会会议审议通过，并经国家发展和改革委员会、教育部、科学技术部、工业和信息化部、公安部、国家广播电视总局同意，现予公布，自2023年8月15日起施行。"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "공포 2023-07-10(서명일) / 시행 2023-08-15",
+      "aliases": [
+        "생성형 인공지능 서비스 관리 잠정 방법"
+      ],
+      "note": "문서 말미에 서명일 '2023年7月10日'가 별도로 명기되어 있고, 국가网信办 웹사이트 게시일은 2023-07-13이다. 제24조: '本办法自2023年8月15日起施行'(본 방법은 2023년 8월 15일부터 시행한다). 국가인터넷정보판공실·국가발전개혁위원회·교육부·과학기술부·공업정보화부·공안부·국가라디오영화TV총국 7개 부처 공동 공포."
+    },
+    {
+      "id": "f-H2-012",
+      "claim": "생성형 AI 서비스에 대한 备案(알고리즘 등록) 의무는 「生成式人工智能服务管理暂行办法」 제17조가 「互联网信息服务算法推荐管理规定」에 따른 备案 절차를 준용하도록 규정하며 2023년 8월 15일 시행일부터 발효했다",
+      "category": "factor",
+      "entity": "중국 국가인터넷정보판공실(CAC) 등 7개 부처",
+      "sources": [
+        {
+          "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+          "tier": "A",
+          "published": "2023-07-13",
+          "quote": "第十七条 提供具有舆论属性或者社会动员能力的生成式人工智能服务的，应当按照国家有关规定开展安全评估，并按照《互联网信息服务算法推荐管理规定》履行算法备案和变更、注销备案手续。"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "value": "施行日 2023-08-15 (제17조 근거)",
+      "note": "번역: '제17조 여론 속성 또는 사회 동원 능력을 가진 생성형 인공지능 서비스를 제공하는 자는 국가 관련 규정에 따라 안전평가를 실시하고, 「인터넷 정보서비스 알고리즘 추천 관리 규정」에 따라 알고리즘 备案(등록) 및 변경·말소 备案 절차를 이행해야 한다.' 이 조항이 생성형 AI 서비스에 备案 의무를 명문화한 근거 조항이다. 실제 개별 서비스(예: 문심일언 등)의 최초 备案 승인 목록·날짜는 이번 라운드에서 1차 출처를 찾지 못해 별도 카드로 만들지 않고 coverage_gaps에 남긴다."
+    },
+    {
+      "id": "f-H2-013",
+      "claim": "DeepSeek-V2는 2024년 5월 6일 공개되었다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://github.com/deepseek-ai/DeepSeek-V2/blob/main/README.md",
+          "tier": "A",
+          "published": "2024-05-06",
+          "quote": "- 2024.05.06: We released the DeepSeek-V2."
+        },
+        {
+          "url": "https://arxiv.org/abs/2405.04434",
+          "tier": "A",
+          "published": "2024-05-07",
+          "quote": "[Submitted on 7 May 2024 ( v1 ), last revised 19 Jun 2024 (this version, v5)] Title: DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "DeepSeek-V2",
+      "note": "GitHub 공개일(5/6)과 arXiv 기술보고서 제출일(5/7)이 하루 차이로 일치. 가격 발표는 공개와 동시에 이루어졌다는 것이 아래 카드(f-H2-014)의 근거."
+    },
+    {
+      "id": "f-H2-014",
+      "claim": "DeepSeek-V2는 공개 당시 API 가격을 100만 토큰당 입력(전처리) 1위안, 출력(추론) 2위안으로 책정해 중국 LLM 가격 전쟁의 방아쇠가 되었다",
+      "category": "factor",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+          "tier": "B",
+          "published": "2024-05-30",
+          "quote": "On May 6, DeepSeek released the V2 version of its large model, boasting 236 billion parameters. It ranked among the top domestic models based on performance and price, offering API pricing at just RMB 1 per million tokens for computation and RMB 2 per million tokens for inference. For comparison, Baidu's Wenxin 4.0-8K model was charging RMB 120 (USD 16.5) per million tokens for inference at the time."
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "value": "RMB 1/M(입력) · RMB 2/M(출력)",
+      "note": "보도 기준(kr-asia.com, 36Kr 원문 번역·재게재). 기사의 'computation/inference'는 중국어 원문 输入/输出(입력/출력)을 옮긴 것으로 보이나 DeepSeek 공식 가격 공지 원문 자체는 이번 라운드에서 직접 대조하지 못했다. 같은 기사가 비교 대상으로 '당시 바이두 원신 4.0-8K는 100만 토큰당 120위안'이라고 적어, DeepSeek-V2가 약 60~120배 저렴했음을 보여준다."
+    },
+    {
+      "id": "f-H2-015",
+      "claim": "즈푸(Zhipu AI)는 2024년 5월 11일 GLM-3-Turbo 가격을 100만 토큰당 5위안에서 1위안으로 내렸다",
+      "category": "factor",
+      "entity": "Zhipu AI (Z.ai)",
+      "sources": [
+        {
+          "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+          "tier": "B",
+          "published": "2024-05-30",
+          "quote": "Following this, Zhipu AI also reduced its price for the GLM-3-Turbo model on May 11, from RMB 5 (USD 0.69) per million tokens to just RMB 1 (USD 0.14) per million tokens."
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "model": "GLM-3-Turbo",
+      "value": "RMB 5 → RMB 1 /M tokens",
+      "note": "보도 기준(kr-asia.com/36Kr). DeepSeek-V2 공개(5/6) 닷새 뒤 즈푸가 응답한 순서로 기사에 서술되어 있다."
+    },
+    {
+      "id": "f-H2-016",
+      "claim": "바이트댄스는 2024년 5월 15일 두바오(Doubao) 모델 가격을 100만 토큰당 0.8위안으로 책정했다",
+      "category": "factor",
+      "entity": "ByteDance Seed",
+      "sources": [
+        {
+          "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+          "tier": "B",
+          "published": "2024-05-30",
+          "quote": "This move undercut ByteDance's Doubao model, which had set its price at RMB 0.8 (USD 0.11) per million tokens on May 15."
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "model": "Doubao",
+      "value": "RMB 0.8 /M tokens",
+      "note": "보도 기준(kr-asia.com/36Kr). 기사에는 입력·출력 구분 없이 '100만 토큰당 0.8위안'으로만 적혀 있다."
+    },
+    {
+      "id": "f-H2-017",
+      "claim": "알리바바 클라우드는 2024년 5월 21일 가격 인하를 발표했고, 그중 Qwen-Long은 100만 토큰당 20위안에서 0.5위안으로 97% 인하되었다",
+      "category": "factor",
+      "entity": "Alibaba Qwen",
+      "sources": [
+        {
+          "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+          "tier": "B",
+          "published": "2024-05-30",
+          "quote": "On May 21, Alibaba Cloud announced a significant price drop for its large models, offering varying levels of free access and price reductions for both open- and closed-source versions. Among them, The most notable change was for the Qwen-Long large language model (LLM), which saw a 97% price cut from RMB 20 (USD 2.7) to just RMB 0.5 (USD 0.06) per million tokens."
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "model": "Qwen-Long",
+      "value": "RMB 20 → RMB 0.5 /M tokens (-97%)",
+      "note": "보도 기준(kr-asia.com/36Kr). 5월 21일이라는 날짜가 '알리바바 클라우드의 가격 인하 발표' 문장에 직접 붙어 있고, 바로 다음 문장이 Qwen-Long 97% 인하를 그 발표의 일부로 서술한다 — 날짜와 수치가 한 문단 안에서 명확히 연결된다."
+    },
+    {
+      "id": "f-H2-018",
+      "claim": "바이두는 알리바바 클라우드의 2024년 5월 21일 가격 인하 발표 약 4시간 뒤 Ernie Speed와 Ernie Lite 모델을 무료로 전환해 대응했다",
+      "category": "factor",
+      "entity": "Baidu ERNIE",
+      "sources": [
+        {
+          "url": "https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray",
+          "tier": "B",
+          "published": "2024-05-30",
+          "quote": "However, only four hours after Alibaba Cloud's announcement, domestic rival Baidu responded by making its Ernie Speed and Ernie Lite models free to use."
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "model": "Ernie Speed / Ernie Lite",
+      "value": "4시간 후 Ernie Speed·Ernie Lite 무료 전환",
+      "note": "보도 기준(kr-asia.com/36Kr). '4시간'이라는 표현 자체가 이 기사의 서술이며 바이두 공식 발표 시각과의 직접 대조는 하지 못했다. DeepSeek-V2(5/6) → 즈푸(5/11) → 바이트댄스(5/15) → 알리바바(5/21) → 바이두(5/21, 4시간 후) 순으로 2024년 5월 가격전쟁의 전체 연쇄가 이 한 기사 안에서 확인된다."
+    },
+    {
+      "id": "f-H2-019",
+      "claim": "Qwen3 시리즈는 2025년 4월 29일 공개되었다",
+      "category": "model",
+      "entity": "Alibaba Qwen",
+      "sources": [
+        {
+          "url": "https://github.com/QwenLM/Qwen3/blob/main/README.md",
+          "tier": "A",
+          "published": "2025-04-29",
+          "quote": "- 2025.04.29: We released the Qwen3 series. Check our [blog](https://qwenlm.github.io/blog/qwen3) for more details!"
+        },
+        {
+          "url": "https://huggingface.co/api/models/Qwen/Qwen3-235B-A22B",
+          "tier": "A",
+          "published": "2025-04-27",
+          "quote": "\"createdAt\":\"2025-04-27T03:53:46.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "Qwen3",
+      "note": "GitHub README 공식 발표일은 4/29. 플래그십 모델(Qwen3-235B-A22B) HF 저장소는 이틀 앞선 4/27에 생성되어 있어(비공개 업로드 후 공개 전환으로 추정) 실제 접근 가능 시점은 저장소별로 다를 수 있다."
+    },
+    {
+      "id": "f-H2-020",
+      "claim": "Kimi K2(Base·Instruct)는 2025년 7월 11일 공개되었다",
+      "category": "model",
+      "entity": "Moonshot AI",
+      "sources": [
+        {
+          "url": "https://github.com/MoonshotAI/Kimi-K2/commit/d778e270",
+          "tier": "A",
+          "published": "2025-07-11",
+          "quote": "initial commit"
+        },
+        {
+          "url": "https://huggingface.co/api/models/moonshotai/Kimi-K2-Instruct",
+          "tier": "A",
+          "published": "2025-07-11",
+          "quote": "\"createdAt\":\"2025-07-11T00:55:12.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "Kimi K2",
+      "aliases": [
+        "月之暗面 Kimi K2"
+      ],
+      "note": "GitHub 저장소(MoonshotAI/Kimi-K2) 자체는 2025-07-03에 먼저 생성되었으나(API created_at) 실제 코드·모델카드가 올라간 initial commit은 7/11이며 HF 저장소 생성 시각도 동일하게 7/11이다 — 공개 시점은 7/11로 판단. 기술보고서(arXiv:2507.20534, 'Kimi K2: Open Agentic Intelligence')는 이보다 늦은 2025-07-28 제출."
+    },
+    {
+      "id": "f-H2-021",
+      "claim": "GLM-4.5는 2025년 7월 20일 공개되었다",
+      "category": "model",
+      "entity": "Zhipu AI (Z.ai)",
+      "sources": [
+        {
+          "url": "https://github.com/zai-org/GLM-4.5/commit/87c5d175",
+          "tier": "A",
+          "published": "2025-07-20",
+          "quote": "Initial commit"
+        },
+        {
+          "url": "https://huggingface.co/api/models/zai-org/GLM-4.5",
+          "tier": "A",
+          "published": "2025-07-20",
+          "quote": "\"createdAt\":\"2025-07-20T03:25:36.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "GLM-4.5",
+      "note": "GitHub 저장소(zai-org/GLM-4.5) API created_at도 동일하게 2025-07-20. 기술보고서(arXiv:2508.06471, 'GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models')는 2025-08-08 제출로 모델 공개보다 약 3주 늦다. 현재 이 저장소 README는 이후 나온 GLM-4.6·GLM-4.7 내용까지 덮어써져 있어(2026-08-25 기준), 최초 공개 시점 확인은 저장소 생성일·initial commit 기준으로 판단했다."
+    },
+    {
+      "id": "f-H2-022",
+      "claim": "DeepSeek-R1(및 DeepSeek-R1-Zero)은 2025년 1월 20일 공개되었다",
+      "category": "model",
+      "entity": "DeepSeek",
+      "sources": [
+        {
+          "url": "https://github.com/deepseek-ai/DeepSeek-R1/commit/162aa4dd",
+          "tier": "A",
+          "published": "2025-01-20",
+          "quote": "Initial commit"
+        },
+        {
+          "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-R1",
+          "tier": "A",
+          "published": "2025-01-20",
+          "quote": "\"createdAt\":\"2025-01-20T03:46:07.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "model": "DeepSeek-R1",
+      "note": "GitHub initial commit(UTC 02:27)과 HF 저장소 생성(UTC 03:46)이 같은 날 근접한 시각에 이루어져 공개 시점이 명확하다. 기술보고서 arXiv:2501.12948('DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning')."
+    }
+  ],
+  "coverage_gaps": [
+    "2023년 百模大战(모델 난립) 국면의 '중국 내 대모델 수' 공식 집계치를 1차 출처로 확정하지 못함. 이번 라운드에서 WebSearch 예산이 세션 시작 전 이미 소진되어(200/200) 검색 엔진 질의를 전혀 수행하지 못했고, 대체 수단(curl 직접 접근, Bing/DuckDuckGo HTML, Google News RSS, r.jina.ai 프록시)으로 시도했으나 中国科技网(2023-09-28, '百模大战打响，我们究竟需要什么样的大模型')·科技部/工信部 발표 등 후보 출처의 원문 페이지를 열람하지 못했다(주요 검색엔진이 자동화 요청을 챌린지 페이지로 차단). 다음 라운드는 Google News RSS로 찾은 후보 기사(예: 中国科技网 2023-09-28)를 브라우저 기반 도구(claude-in-chrome 등)로 직접 열람하는 방식을 우선 시도할 것.",
+    "바이두 ERNIE Bot(文心一言)의 2023년 3월 공식 발표일을 1차 출처(바이두 공식 발표·PR Newswire)로 확정하지 못함. Google News RSS 조회 결과 MIT Technology Review·Time·CBS News·PR Newswire(제목 'Baidu Unveils ERNIE Bot...') 등 복수 매체가 2023-03-16~17을 발표일로 보도했음을 확인했으나, Google News의 리디렉트가 JS 기반이라 실제 기사 URL을 열지 못했고 Reuters/The Verge는 WebFetch 도구에서 접근이 차단되었으며 PR Newswire 자체 검색에서도 해당 기사를 찾지 못했다. 후보일 2023-03-16을 다음 라운드 확인 대상으로 남긴다.",
+    "알리바바 클라우드 통이첸원(通义千问)의 2023년 4월 공식 발표일을 1차 출처로 확정하지 못함. Wikipedia가 인용한 Reuters(Horwitz & Ye, 2023-04-11, 'Alibaba to roll out generative AI across apps')가 유력 후보이나 reuters.com 자체가 WebFetch에서 차단되어 원문 대조를 하지 못했다. alizila.com(알리바바 공식 뉴스룸)·alibabacloud.com 프레스룸도 403/빈 페이지로 접근 실패. 후보일 2023-04-11을 다음 라운드 확인 대상으로 남긴다.",
+    "생성형 AI 서비스 备案(등록) 제도의 '최초 시행'을 보여주는 실제 사례(예: 문심일언 등 첫 备案 승인 목록·번호·날짜)는 CAC의 개별 공고 페이지를 찾지 못해 카드화하지 못했다. 법적 근거 조항(제17조, f-H2-012)만 확정했다.",
+    "DeepSeek-V2 가격 발표 및 뒤이은 즈푸·바이트댄스·알리바바·바이두의 대응은 kr-asia.com(36Kr 재게재, B급) 단일 기사에 의존했다. 각 사의 공식 가격 공지 페이지(DeepSeek platform.deepseek.com 가격표, 阿里云 공식 공지 등) 원문 대조는 이번 라운드에서 하지 못했다 — 다음 라운드에서 A급으로 격상 가능."
+  ]
+}

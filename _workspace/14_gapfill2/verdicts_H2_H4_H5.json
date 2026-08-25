@@ -1,0 +1,486 @@
+{
+ "results": [
+  {
+   "axis": "H2-timeline",
+   "verdicts": [
+    {
+     "id": "f-H2-001",
+     "refuted": false,
+     "reason": "GitHub API로 커밋 6ff2b4b8 확인: sha 6ff2b4b832, author date 2023-03-13T12:06:14Z, 메시지 'Init commit' — quote 축자 일치. HF API createdAt도 '2023-03-13T16:28:04.000Z'로 카드 quote와 문자 단위 일치(현 id는 zai-org/chatglm-6b로 이관 확인). 노트의 UTC→베이징 환산(20:06)도 정확.",
+     "residual_risk": "HF 저장소의 실제 가중치 업로드 커밋('Add chatglm-6b')은 2023-03-13T16:21Z로 베이징 시간 3월 14일 00:21이다. 이용자가 실제로 내려받을 수 있게 된 시점은 현지 기준 3월 14일이며 통상 보도되는 '3월 14일 공개'와 일치한다. 타임라인에 '3월 13일'만 단독 표기하지 말고 '저장소 최초 커밋 3/13(UTC), 현지 공개 3/14'처럼 기준을 병기할 것."
+    },
+    {
+     "id": "f-H2-002",
+     "refuted": false,
+     "reason": "QwenLM/Qwen README 원문(raw.githubusercontent.com, HTTP 200) 71행에 '* 2023.8.3 We release both **Qwen-7B** and **Qwen-7B-Chat** on ModelScope and Hugging Face. We also provide a technical memo for more details about the model, including training details and model performance.' 존재 — 선행 불릿 '* '를 제외하면 quote 축자 일치. HF API createdAt '2023-08-03T02:51:18.000Z'도 정확히 일치(베이징 10:51, 같은 날). 두 A급 출처가 같은 날짜를 지지.",
+     "residual_risk": "UTC·베이징 모두 8월 3일이라 시차 뒤집힘은 없다. 다만 README news 절은 사후 편집이 가능한 문서라 원 커밋 시점까지 대조하지는 않았다."
+    },
+    {
+     "id": "f-H2-003",
+     "refuted": false,
+     "reason": "GitHub API로 커밋 43b2ca19 확인: 2023-06-15T05:57:31Z, 'Initial commit' — quote 일치. HF createdAt '2023-06-13T07:47:16.000Z'도 일치. 추가로 HF 커밋 이력을 조회한 결과 6/13 커밋은 빈 저장소 생성 커밋이고 실제 README·라이선스·모델 파일은 2023-06-15T02:14~02:50Z에 올라갔다 — 두 출처가 모두 6월 15일 공개를 가리키며 카드의 '6월 15일 채택' 판단과 노트 설명이 실증적으로 옳다.",
+     "residual_risk": "6/15 커밋 시각은 UTC 05:57(베이징 13:57)로 시차 뒤집힘이 없다. 잔여 위험 낮음."
+    },
+    {
+     "id": "f-H2-004",
+     "refuted": true,
+     "reason": "quote 자체는 일치하나(커밋 3e4bbdd5ec, 'first commit') 날짜 기준이 무너진다. 커밋 시각은 2023-07-10T17:04:37Z이며 이는 베이징 시간 2023-07-11 01:04이다 — 개발사 현지 기준으로는 7월 11일이지 7월 10일이 아니다. 더 큰 문제는 카드가 제시한 두 A급 출처가 2일 차로 어긋난다는 점이다: HF Baichuan-13B-Base는 createdAt 2023-07-08T16:55:46Z, 실제 가중치 업로드('Upload BaichuanForCausalLM')가 2023-07-08T17:25:04Z(베이징 7/09 01:25)로 GitHub보다 이틀 먼저 다운로드 가능 상태였다. 즉 '7월 10일'은 최초 이용 가능 시점(7/8~9)도 아니고 현지 기준 커밋일(7/11)도 아닌 중간값이다. f-H2-001은 '(UTC)'를 명시하고 f-H2-003은 노트로 불일치를 해명했는데 이 카드만 시간대 기준도 노트도 없어 같은 파일 안에서 기준이 일관되지 않는다.",
+     "corrected_value": "GitHub first commit 2023-07-10T17:04:37Z(UTC) = 베이징 2023-07-11 01:04 / HF Baichuan-13B-Base 가중치 업로드 2023-07-08T17:25:04Z = 베이징 2023-07-09 01:25. 기준을 명시해 '2023-07-11(개발사 현지 기준 GitHub 최초 공개)' 또는 '2023-07-09(HF 최초 가중치 배포)' 중 하나로 재제출할 것.",
+     "residual_risk": "이번 라운드에 WebSearch 예산이 소진되어 바이촨(百川智能) 공식 발표문으로 발표일을 직접 대조하지 못했다. 재제출 시 공식 발표 1차 출처를 붙이면 확정 가능하다."
+    },
+    {
+     "id": "f-H2-005",
+     "refuted": true,
+     "reason": "quote 후반부가 원문에 존재하지 않는다. 01-ai/Yi README 원문(raw, HTTP 200) 218~221행 실제 텍스트는 '<summary>🎯 <b>2023-11-02</b>: <a href=\"#base-models\">The base models, </a><code>Yi-6B</code> and <code>Yi-34B</code>, are open-sourced and available to the public.</summary>' 다음 '<br>The first public release contains two bilingual (English/Chinese) base models with the parameter sizes of 6B and 34B. Both of them are trained with 4K sequence length and can be extended to 32K during inference time.'이다. 카드는 이를 '...with the context window of 4K, 16K and 32K.'로 적었는데 원문은 '파라미터 크기 6B/34B'를 말하고 있고 '4K, 16K and 32K'라는 표현은 README 어디에도 없다. 축자 불일치일 뿐 아니라 파라미터 규모→컨텍스트 길이로 의미가 뒤바뀐 오기다. 게다가 note는 'quote는 날짜와 공개 사실이 담긴 문장까지만 인용'했다고 적어 자신이 쓴 quote와 정면으로 모순된다.",
+     "corrected_value": "정확한 원문 인용: 'The base models, Yi-6B and Yi-34B, are open-sourced and available to the public.'(원문은 HTML <summary> 태그 내부). 이어지는 문장은 'The first public release contains two bilingual (English/Chinese) base models with the parameter sizes of 6B and 34B. Both of them are trained with 4K sequence length and can be extended to 32K during inference time.'",
+     "residual_risk": "2023-11-02이라는 날짜 자체는 README와 일치하므로 quote만 원문대로 교체하면 통과 가능하다. 다만 HF 01-ai/Yi-34B는 createdAt 2023-11-01T07:03:50Z, 가중치 업로드 2023-11-01T07:32:48Z로 하루 앞서 있어 '공개 11/1 vs 발표 11/2' 구분을 노트에 남겨야 한다."
+    },
+    {
+     "id": "f-H2-006",
+     "refuted": false,
+     "reason": "GitHub API로 커밋 fa7337b3 확인: 2023-07-06T04:55:23Z, 'initial commit' — quote 일치. HF createdAt '2023-07-06T01:37:10.000Z' 문자 일치이고 실제 모델 업로드 커밋('internlm-7b')도 2023-07-06T01:56:07Z로 같은 날. UTC·베이징(12:55/09:56) 모두 7월 6일이라 시차 뒤집힘이 없고 두 A급 출처가 독립적으로 같은 날을 지지한다.",
+     "residual_risk": "잔여 위험 낮음. 상하이 AI Lab의 공식 발표 채널(블로그·보도자료) 대조는 하지 않았다."
+    },
+    {
+     "id": "f-H2-007",
+     "refuted": false,
+     "reason": "DeepSeek-LLM README 원문 79행에 'We release the DeepSeek LLM 7B/67B, including both base and chat models, to the public.'가 그대로 존재(이후 문장이 이어지는 부분 인용). HF deepseek-llm-67b-base createdAt '2023-11-29T03:23:47.000Z' 문자 일치이며 가중치 업로드도 같은 날 04:51Z, README 생성 11:34Z로 11월 29일 하루 안에 완결된다.",
+     "residual_risk": "GitHub quote 문장 자체에는 날짜가 없어 '2023-11-29'를 지지하는 것은 사실상 HF createdAt 단일 근거다. 아카이브 기술보고서(arXiv:2401.02954)는 2024년 1월 제출이라 날짜 교차검증에 쓸 수 없다. DeepSeek 공식 공지로 보강하면 더 견고해진다."
+    },
+    {
+     "id": "f-H2-008",
+     "refuted": false,
+     "reason": "zai-org/ChatGLM-6B README 원문 54행에 '**[2023/06/25]** 发布 [ChatGLM2-6B](https://github.com/THUDM/ChatGLM2-6B)，ChatGLM-6B 的升级版本' 존재 — 마크다운 링크 표기까지 quote와 축자 일치하고 번역도 정확하다.",
+     "residual_risk": "원문은 '...的升级版本，在保留了了初代模型对话流畅、部署门槛较低等众多优秀特性的基础之上...'로 이어지는 긴 문장인데 카드는 앞부분만 잘라 마침표 없이 끝냈다. 노트에서 완결 문장처럼 번역한 것은 축자 인용 원칙상 약점이라 말줄임표 표기를 권장한다. 또 이 문구는 ChatGLM2-6B 저장소가 아니라 1세대 저장소의 공지 절이므로 사후 편집 가능성이 남는다."
+    },
+    {
+     "id": "f-H2-009",
+     "refuted": false,
+     "reason": "baichuan-inc/Baichuan-7B README 원문 26행에 '- [2023.09.06] 我们发布了新一代开源模型 [Baichuan 2](https://github.com/baichuan-inc/Baichuan2)，包含 7B、13B 尺寸 🔥🔥🔥' 존재 — 이모지·링크 포함 축자 일치이고 번역도 정확하다.",
+     "residual_risk": "1차 출처가 Baichuan 2 자체 저장소가 아니라 이전 세대(Baichuan-7B) 저장소의 news 절이다. Baichuan2 저장소 최초 커밋이나 공식 발표문으로 보강하면 신뢰도가 올라간다."
+    },
+    {
+     "id": "f-H2-010",
+     "refuted": false,
+     "reason": "InternLM/InternLM README 원문 69행에 '\\[2023.09.20\\] InternLM-20B is released with base and chat versions.'가 백슬래시 이스케이프까지 포함해 그대로 존재 — quote 축자 일치.",
+     "residual_risk": "단일 출처(README news 절)이고 HF internlm/internlm-20b 저장소 생성 시각으로 교차검증하지 않았다. news 절은 사후 편집 가능하다는 한계가 남는다."
+    },
+    {
+     "id": "f-H2-011",
+     "refuted": false,
+     "reason": "cac.gov.cn 원문 페이지를 직접 취득(HTTP 200)해 태그 제거 후 대조한 결과 quote가 축자 일치했다. 문서 말미 서명일 '2023年7月10日'와 7개 부처 수장 서명(庄荣文·郑栅洁·怀进鹏·王志刚·金壮龙·王小洪·曹淑敏), 페이지 게시일 '2023年07月13日 15:00', 令第15号 표기를 모두 확인했다. 노트가 인용한 제24조도 원문에 '第二十四条 本办法自2023年8月15日起施行。'로 존재하며 부처 수 7개도 정확하다.",
+     "residual_risk": "claim이 '7월 10일 서명·공포'로 서명과 공포를 한 단어로 묶은 점이 쟁점으로 남는다. 원문에서 7월 10일은 부령 서명일이고 网信网 게시는 7월 13일이며, 중국 법령 DB에 따라 公布日을 7/13으로 적는 사례도 있다. value·note에 두 날짜가 분리되어 있어 통과시키되, 본문은 '서명 7/10 → 공포·공개 7/13 → 시행 8/15' 3단으로 쓰는 편이 안전하다."
+    },
+    {
+     "id": "f-H2-012",
+     "refuted": false,
+     "reason": "cac.gov.cn 원문에서 제17조 전문을 대조한 결과 quote가 축자 일치했다('第十七条 提供具有舆论属性或者社会动员能力的生成式人工智能服务的，应当按照国家有关规定开展安全评估，并按照《互联网信息服务算法推荐管理规定》履行算法备案和变更、注销备案手续。'). 한국어 번역도 정확하고 시행일 2023-08-15는 같은 문서 제24조로 뒷받침된다. claim이 '제17조가 준용하도록 규정'이라고 범위를 한정한 점도 원문과 부합한다.",
+     "residual_risk": "이 카드가 '备案 제도의 시작'으로 읽히지 않도록 주의해야 한다. 알고리즘 备案 자체는 2022-03-01 시행 「互联网信息服务算法推荐管理规定」에서 이미 존재했고 제17조는 그 절차를 생성형 AI에 준용시킨 조항이다. 본문에 '중국 최초의 등록제'류 표현이 붙으면 반례로 무너진다. 또한 의무 범위가 '여론 속성 또는 사회 동원 능력'을 가진 서비스로 한정된다는 점도 명시해야 한다."
+    },
+    {
+     "id": "f-H2-013",
+     "refuted": false,
+     "reason": "DeepSeek-V2 README 원문 72행 '- 2024.05.06: We released the DeepSeek-V2.' 축자 일치. arXiv 2405.04434 abs 페이지를 직접 취득해 대조한 결과 'Submitted on 7 May 2024 ( v1 ), last revised 19 Jun 2024 (this version, v5)'와 제목 'DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model'이 이례적인 공백 표기('( v1 )')까지 카드 quote와 일치했다. 두 출처가 하루 차로 서로를 지지한다.",
+     "residual_risk": "HF deepseek-ai/DeepSeek-V2 저장소 생성 시각으로 3중 교차검증은 하지 않았다. 노트 마지막 문장('가격 발표는 공개와 동시에 이루어졌다')은 이 카드의 두 출처가 직접 뒷받침하지 않는 서술이므로 f-H2-014의 B급 근거에 의존한다는 점을 유지해야 한다."
+    },
+    {
+     "id": "f-H2-014",
+     "refuted": false,
+     "reason": "kr-asia.com 기사 원문을 직접 취득(HTTP 200)해 본문을 대조한 결과 quote가 축자 일치했다(아포스트로피 모양 차이만 있음). '가격 전쟁의 방아쇠'라는 표현도 같은 기사의 'The catalyst for this price drop was the release of the DeepSeek V2 model'이 뒷받침한다. 기사 게시일 '30 May 2024', 작성 주체 '36Kr English', 원저자 Zhou Xinyu 표기도 확인됐다.",
+     "residual_risk": "기사 영문 'computation/inference'를 카드가 입력/출력으로 해석한 것은 DeepSeek 실제 가격 체계(입력 1위안, 출력 2위안)와 부합하지만 어디까지나 해석이다. platform.deepseek.com 공식 가격 공지 대조가 남아 있다. 또 기사가 비교 대상으로 든 '원신 4.0-8K 120위안'은 출력가 기준이라 DeepSeek 입력가 1위안과 나란히 놓으면 조건이 다른 값의 비교가 된다 — 노트의 '60~120배' 중 120배는 입력 대 출력 비교이므로 본문에서는 출력끼리 비교한 60배만 쓰는 편이 안전하다."
+    },
+    {
+     "id": "f-H2-015",
+     "refuted": false,
+     "reason": "kr-asia 기사 본문에서 quote가 축자 일치함을 확인했다: 'Following this, Zhipu AI also reduced its price for the GLM-3-Turbo model on May 11, from RMB 5 (USD 0.69) per million tokens to just RMB 1 (USD 0.14) per million tokens.' 날짜(5/11), 모델명, 인하 전후 값이 모두 한 문장 안에 있어 카드 주장과 어긋나는 부분이 없다.",
+     "residual_risk": "B급 단일 출처이며 즈푸 공식 가격 공지(open.bigmodel.cn)로 대조하지 못했다. 기사에 입력·출력 구분이 없어 5→1위안이 어느 방향 토큰 가격인지 확정되지 않는다 — 본문에서 '입력 기준'으로 단정하지 말 것."
+    },
+    {
+     "id": "f-H2-016",
+     "refuted": false,
+     "reason": "kr-asia 기사 본문에서 quote가 축자 일치함을 확인했다: 'This move undercut ByteDance's Doubao model, which had set its price at RMB 0.8 (USD 0.11) per million tokens on May 15.'(아포스트로피 모양 차이만 있음) 날짜와 값이 한 문장 안에 함께 있고 카드도 기사 범위를 넘지 않았다.",
+     "residual_risk": "B급 단일 출처. 기사에 입출력 구분이 없고 두바오는 등급별(Pro-32k, Lite 등) 가격이 달라 '두바오 모델 가격 = 0.8위안'이라는 뭉뚱그린 표현이 특정 등급 가격을 전체로 일반화할 위험이 있다. 火山引擎 공식 가격표 대조가 남아 있다."
+    },
+    {
+     "id": "f-H2-017",
+     "refuted": false,
+     "reason": "kr-asia 기사 첫 문단에서 quote가 축자 일치함을 확인했다. 원문에 있는 어색한 대문자 표기 'Among them, The most notable change...'까지 카드 quote와 동일해 실제 원문을 인용했음이 확인된다. 20→0.5는 97.5% 인하로 기사의 '97%' 표기와 모순되지 않는다.",
+     "residual_risk": "B급 단일 출처. 20→0.5위안은 실제로는 입력 토큰 가격 기준으로 알려져 있고 출력가는 별도다 — 기사와 카드 모두 이 구분을 하지 않으므로 본문에서 '가격이 97% 내렸다'로 일반화하면 조건이 다른 값을 뭉개는 서술이 된다. 阿里云 공식 공지 대조가 필요하다."
+    },
+    {
+     "id": "f-H2-018",
+     "refuted": false,
+     "reason": "kr-asia 기사 본문에서 quote가 축자 일치함을 확인했다: 'However, only four hours after Alibaba Cloud's announcement, domestic rival Baidu responded by making its Ernie Speed and Ernie Lite models free to use.' 카드가 '기사의 서술'임을 note에 명시했고 기사 범위 밖으로 단정하지 않았다. 노트가 정리한 5월 연쇄(5/6→5/11→5/15→5/21→5/21+4h)도 이 한 기사 안에서 모두 확인된다.",
+     "residual_risk": "'4시간'은 36Kr 기자의 서술이며 바이두 공식 발표 시각과 대조되지 않았다 — 정밀한 간격이라기보다 '같은 날 즉각 대응' 정도로 읽는 편이 안전하다. 무료 전환 대상이 Ernie Speed/Lite 경량 모델에 한정된다는 점도 본문에 남겨야 '바이두가 전 모델을 무료화했다'는 오독을 막는다."
+    },
+    {
+     "id": "f-H2-019",
+     "refuted": false,
+     "reason": "QwenLM/Qwen3 README 원문 73행 '- 2025.04.29: We released the Qwen3 series. Check our [blog](https://qwenlm.github.io/blog/qwen3) for more details!' 축자 일치. HF Qwen3-235B-A22B createdAt '2025-04-27T03:53:46.000Z'도 문자 일치. 반증을 시도하려 공식 블로그(qwenlm.github.io/blog/qwen3/)를 직접 취득해 JSON-LD를 확인한 결과 datePublished가 '2025-04-29T04:00:00+08:00'로 나와 4월 29일을 오히려 독립적으로 확증했다.",
+     "residual_risk": "HF 실제 가중치 업로드는 2025-04-28T09:09Z로 발표(베이징 4/29 04:00) 전날 오후부터 파일이 올라가 있었다. 노트가 이를 이미 밝혔다. Qwen3는 이후 갱신판이 이어지므로 본문에서는 '2025-04-29 최초 공개'임을 명시해야 세대만 적힌 문장이 되지 않는다."
+    },
+    {
+     "id": "f-H2-020",
+     "refuted": false,
+     "reason": "GitHub API로 커밋 d778e270 확인: 2025-07-11T14:28:08Z, 'initial commit' — quote 일치. HF moonshotai/Kimi-K2-Instruct createdAt '2025-07-11T00:55:12.000Z' 문자 일치. GLM-4.5에서 잡아낸 '저장소만 먼저 만들고 나중에 공개' 함정을 이 카드에도 적용해 HF 커밋 이력을 조회했으나, 실제 가중치 업로드('Add files using upload-large-folder tool')가 2025-07-11T02:09:51Z로 저장소 생성 한 시간 남짓 뒤에 이루어져 7월 11일 공개가 독립적으로 확증된다. 노트의 '저장소는 7/03 생성, 실제 공개는 7/11' 판단도 이 증거와 부합한다.",
+     "residual_risk": "GitHub initial commit(14:28Z=베이징 22:28)과 HF(00:55Z=베이징 08:55)가 같은 날 안에 들어 시차 뒤집힘은 없다. 무샷 공식 발표문(블로그) 대조는 하지 않았다."
+    },
+    {
+     "id": "f-H2-021",
+     "refuted": true,
+     "reason": "'7월 20일'은 저장소를 만든 날이지 모델을 공개한 날이 아니다. (1) GitHub 커밋 87c5d175의 .patch를 직접 받아 내용을 본 결과 이 'Initial commit'은 LICENSE(Apache 201줄)와 1줄짜리 README.md만 들어 있는 빈 껍데기다 — 모델도 코드도 없다. (2) 결정적으로 HF zai-org/GLM-4.5 커밋 이력을 조회하니 2025-07-20T03:25:36Z 'initial commit'은 HF가 빈 저장소 생성 시 자동 생성하는 커밋이고, 실제 가중치는 2025-07-28T04:44:00Z부터 'Add files using upload-large-folder tool'로 올라갔으며 README도 2025-07-28T11:57~12:15Z에 추가됐다. 즉 GLM-4.5가 대중에게 공개된 날은 2025-07-28이다. (3) 카드 note는 'README가 GLM-4.6·4.7 내용으로 덮어써져 저장소 생성일·initial commit 기준으로 판단했다'고 적었는데, 바로 그 대체 기준이 8일 이른 값을 만들어 낸 원인이다.",
+     "corrected_value": "GLM-4.5 공개일 = 2025-07-28 (HF zai-org/GLM-4.5 가중치 업로드 2025-07-28T04:44:00Z, README 2025-07-28T11:57Z). 2025-07-20은 GitHub·HF 저장소가 LICENSE·빈 파일만 갖고 미리 생성된 날이다. 노트의 '기술보고서(arXiv:2508.06471, 2025-08-08)가 모델 공개보다 약 3주 늦다'도 '약 11일 늦다'로 수정해야 한다.",
+     "residual_risk": "WebSearch 예산 소진으로 z.ai 공식 블로그(z.ai/blog/glm-4.5)는 JS 렌더링 페이지라 게시일 메타데이터를 추출하지 못했고 GitHub API는 rate limit으로 두 번째 커밋 시각을 확인하지 못했다. 재제출 시 공식 블로그 게시일 또는 GitHub의 실제 README 투입 커밋을 A급 근거로 붙여 2025-07-28을 확정할 것."
+    },
+    {
+     "id": "f-H2-022",
+     "refuted": false,
+     "reason": "GitHub API가 rate limit에 걸려 커밋 162aa4dd의 .patch를 직접 받아 검증했다: 'From 162aa4dd636524a5ffb060a1f347f1ff42a2ebbe / Date: Mon, 20 Jan 2025 10:27:33 +0800 / Subject: [PATCH] Initial commit' — quote 'Initial commit' 일치이고 노트의 'UTC 02:27' 환산도 정확하다. HF deepseek-ai/DeepSeek-R1 createdAt '2025-01-20T03:46:07.000Z' 문자 일치. GLM-4.5식 빈 저장소 함정을 확인하려 HF 커밋 이력도 조회했으나 실제 가중치가 같은 날 06:55~07:02Z에 업로드되어 1월 20일 공개가 확증된다. UTC·베이징 모두 1월 20일.",
+     "residual_risk": "arXiv:2501.12948 제출일은 별도 대조하지 않았다. 이후 DeepSeek-R1-0528 갱신판이 있으므로 본문에서는 '2025-01-20 최초 공개'임을 명시해야 한다."
+    }
+   ]
+  },
+  {
+   "axis": "H4-export",
+   "verdicts": [
+    {
+     "id": "f-H4-001",
+     "refuted": false,
+     "reason": "govinfo 원문(FR-2022-10-13, FR Doc 2022-21658, 87 FR 62186)을 직접 내려받아 DATES 절 대조. 인용된 a항(10/7)·c항(10/21) 모두 축자 일치(원문의 'Sec.  740.2' 이중 공백만 정규화됨). 누락된 b항도 원문에 실재하므로 '세 갈래' 주장 성립.",
+     "corrected_value": "",
+     "residual_risk": "claim 은 10월 12일을 포함한 세 갈래를 주장하는데 sources 에는 10/12 quote 가 없다. 다음 quote 를 추가해야 claim-근거가 1:1로 맞는다: \"b. Effective on October 12, 2022, is the following instruction: 15 (Sec.  744.6).\" 또한 이 문서 DATES 절에는 'Comments must be received by BIS no later than December 12, 2022' 라는 네 번째 항목이 있어 '시행일 세 갈래'를 '날짜가 넷'으로 오독할 여지가 있다."
+    },
+    {
+     "id": "f-H4-002",
+     "refuted": false,
+     "reason": "원문 3378~3448행에서 두 quote 모두 축자 일치 확인. 3A090.a 는 '600 Gbyte/s or more ... and any of the following: a.1~a.4(각 4800 이상)' 구조로 두 조건의 AND 결합이 맞고, 같은 문서 3457행의 'b. [Reserved]' 로 2022년 시점 3A090 이 a항뿐이었다는 점도 뒷받침된다.",
+     "corrected_value": "",
+     "residual_risk": "claim 의 '…만 통제했다'가 '2022년 규정 전체가 이것만 통제했다'로 오독될 수 있다. 같은 규칙은 4A090(3A090 탑재 컴퓨터), Sec. 744.23 최종용도 통제, 3A991.p(AT 사유, 150 Gbyte/s 또는 8 TOPS) 등을 함께 신설했으므로 원고에서는 'ECCN 3A090.a 의 문턱값 구조'로 범위를 박아야 한다. note 의 'A800·H800 이 이 구조에서 합법적으로 성립했다'는 규정 문언이 아니라 해석이다."
+    },
+    {
+     "id": "f-H4-003",
+     "refuted": false,
+     "reason": "SEC EDGAR 원문(nvda-20231017.htm, accession 0001045810-23-000217)을 받아 대조. Item 8.01 본문에 quote 가 아포스트로피 U+2019 까지 포함해 축자 일치. 제품 목록 A100/A800/H100/H800/L40/L40S/RTX 4090 도 원문 그대로.",
+     "corrected_value": "",
+     "residual_risk": "원문은 '2023-10-17 에 USG 가 IFR 을 관보 게재용으로 제출했다고 발표'한 사실을 적은 것이지 그날 규칙이 발효했다는 뜻이 아니다(실제 시행일은 f-H4-005 의 11/17, 개별 통보는 f-H4-004 의 10/23). note 의 'A800·H800 이 이 시점에 처음 명시적으로 허가 대상에 들어갔다'는 최초성 서술은 1차 출처로 확정하지 않았다 — 2022-08-26 NVIDIA 8-K(A100/H100 통보) 등 선행 문서를 한 번 더 확인해야 안전하다."
+    },
+    {
+     "id": "f-H4-004",
+     "refuted": false,
+     "reason": "SEC 원문(nvda-20231023.htm, accession 0001045810-23-000221) Item 8.01 에서 두 quote 모두 축자 일치. 바로 앞 문장 'On October 23, 2023, the United States Government informed NVIDIA Corporation...' 으로 통보일과 즉시 발효, 영향 제품(A100/A800/H100/H800/L40S), 원래 30일 유예였다는 점까지 모두 확인.",
+     "corrected_value": "",
+     "residual_risk": "published 를 접수일(2023-10-24)로 적었으나 SEC 인덱스 페이지가 자동화 차단(403)되어 접수일 자체를 EDGAR 메타데이터로 재확인하지는 못했다. 문서 내 이벤트일(10-23)은 확정."
+    },
+    {
+     "id": "f-H4-005",
+     "refuted": false,
+     "reason": "govinfo 원문(FR-2023-10-25, FR Doc 2023-23055) 119~121행 DATES 절에서 quote 축자 일치. 헤더의 88 FR 73458-73517, 게재일 2023-10-25 도 note 서술과 일치.",
+     "corrected_value": "",
+     "residual_risk": "'시행일 2023-11-17' 은 규칙 본문 기준이며 같은 DATES 절에 supplement no.1 to part 736 에 대한 2026-01-01 종료 단서가 붙는다. 개별 기업 통보(10-23)와 혼용 금지라는 note 경고는 타당하다."
+    },
+    {
+     "id": "f-H4-006",
+     "refuted": false,
+     "reason": "같은 원문 2055행과 2108행에서 두 quote 모두 축자 일치. 앞뒤 문맥('performance density parameter prevents the workaround of simply purchasing a larger number of smaller datacenter AI chips')도 claim 과 어긋나지 않는다.",
+     "corrected_value": "",
+     "residual_risk": "note 가 인용을 피한 수치 기준(TPP 4800, TPP 1600 + 성능밀도 5.92)은 이번 검증에서 대조하지 않았다. 원고에서 수치를 쓰려면 별도 카드가 필요하다. note 의 '상호연결 대역폭 단독 기준이 사라진 것이 A800·H800 이 걸린 구조적 이유'는 규정문이 명시한 인과가 아니라 해석이다."
+    },
+    {
+     "id": "f-H4-007",
+     "refuted": false,
+     "reason": "govinfo 원문(FR-2024-12-05, FR Doc 2024-28270) 113행·1272행·1293행에서 세 quote 모두 축자 일치. 89 FR 96790, 시행일 2024-12-02, 게재일 2024-12-05 확인. 1291~1293행에서 3A090.c 가 'memory bandwidth density greater than 2 GB per second per square millimeter' 를 통제하며 양산 중인 모든 HBM 스택이 이 문턱을 넘는다는 서술도 확인.",
+     "corrected_value": "",
+     "residual_risk": "같은 DATES 절이 '시행일과 별개로 조항별 compliance date 가 있다'고 명시하므로 '2024-12-02부터 HBM 수출이 즉시 막혔다'로 단순화하면 틀린다. HBM 관련 준수기한은 이번에도 확정하지 않았다."
+    },
+    {
+     "id": "f-H4-008",
+     "refuted": false,
+     "reason": "NVIDIA 10-Q(nvda-20250727.htm) 본문에서 두 quote 모두 큰따옴표 U+201C/U+201D 포함 축자 일치. 추가로 govinfo FR-2025-01-15/2025-00636 을 직접 열어 note 의 관보 정보도 검증했다: 제목 'Framework for Artificial Intelligence Diffusion; Interim Final Rule', DATES 절 'Effective date: This rule is effective January 13. 2025.'(원문에 마침표 오탈자), 준수기한 2025-05-15.",
+     "corrected_value": "",
+     "residual_risk": "claim 은 NVIDIA 공시라는 2차 서술에 의존한다. '폐기하겠다고 발표'의 근거인 BIS 발표 자체는 1차 출처로 대조하지 않았고, 대체 규칙의 내용·시기는 이 출처로 미확정이라는 note 서술이 맞다. 이 규칙은 대중국 직접 통제가 아니라 제3국 확산 통제이므로 중국 서사에 바로 붙이면 과장이 된다."
+    },
+    {
+     "id": "f-H4-009",
+     "refuted": false,
+     "reason": "nvda-20250727.htm 본문에서 quote 축자 일치(H20's 의 U+2019 포함). 통보일 2025-04-09, 대상이 제품명이 아니라 'any other circuits achieving the H20's memory bandwidth, interconnect bandwidth, or combination thereof' 라는 범위 서술까지 원문대로.",
+     "corrected_value": "",
+     "residual_risk": "이는 NVIDIA 가 받은 개별 통보에 대한 회사 측 서술이며, 대응하는 BIS 규정문·서한 원문은 확인하지 못했다. '후속 파생품 우회가 막혔다'는 note 의 함의는 문서에 없는 해석이다."
+    },
+    {
+     "id": "f-H4-010",
+     "refuted": false,
+     "reason": "두 quote 모두 축자 일치. 같은 문단에서 note 의 부가 사실도 확인된다: 'we recognized approximately $650 million of H20 revenue from sales to an unrestricted customer outside of China' 및 15% 관련 서술 'the USG has not published a regulation codifying such requirement'.",
+     "corrected_value": "",
+     "residual_risk": "원문은 '2025-07-27 종료 분기까지'가 아니라 'to date'(제출일 2025-08-27 기준)로 적는다. 8월 허가는 분기 종료 후 사건이므로 '분기까지 출하 0'라는 claim 의 시점 프레이밍은 원문보다 좁다. 원고에서는 '10-Q 제출 시점까지'로 적는 편이 정확하다."
+    },
+    {
+     "id": "f-H4-011",
+     "refuted": false,
+     "reason": "SEC 원문(nvda-20260426.htm, accession 0001045810-26-000052)이 실제로 200 응답으로 열리고 두 quote 모두 축자 일치. XBRL 헤더에서 회계기간 2026-01-26~2026-04-26(FY2027 Q1) 확인. note 의 '미국 내 검사 절차와 25% 관세' 서술도 같은 문단('subject to a 25% tariff upon importation into the United States')에서 확인.",
+     "corrected_value": "",
+     "residual_risk": "published(2026-05-20)는 문서 본문으로 확정하지 못했다(EDGAR 인덱스 403). 문서 표지의 주식수 기준일은 2026-05-15 이므로 접수일은 그 이후로 추정된다. 'to date' 는 제출일 기준이라 f-H4-010 과 같은 시점 프레이밍 주의가 필요하다."
+    },
+    {
+     "id": "f-H4-012",
+     "refuted": false,
+     "reason": "gov.cn 통지문 HTML(content_6907900.htm)에서 두 번째 quote 축자 일치, 발문기관 6부처(工业和信息化部·中央网信办·教育部·国家卫生健康委·中国人民银行·国务院国资委), 발문번호 工信部联通信〔2023〕180号, 成文日期 2023年10月08日 모두 확인. 첨부 PDF(18쪽)도 200 으로 열리고 본문에 '到 2025 年，计算力方面，算力规模超过 300 EFLOPS，智能算力占比达到 35%，东西部算力平衡协调发展。' 가 존재한다.",
+     "corrected_value": "",
+     "residual_risk": "PDF 텍스트 추출 결과에는 숫자 앞뒤에 조판 공백이 들어가 있어(예: '超过 300 EFLOPS') 카드의 무공백 quote 와 문자 단위로는 어긋난다. 인용 출처를 PDF 대신 공백 없는 HTML 판으로 바꾸는 편이 안전하다. 300 EFLOPS 의 측정 정밀도 기준이 문서에 없어 타 수치와 나란히 비교하면 안 되며, '수출 통제 대응'이라는 인과는 문서에 없다."
+    },
+    {
+     "id": "f-H4-013",
+     "refuted": false,
+     "reason": "arXiv 2408.14158v2 본문에서 두 quote 모두 축자 일치. 나아가 claim 의 시점 요소('수출 통제 이전 확보')도 같은 논문이 직접 뒷받침한다: '...we deemed it prudent to incorporate PCIe A100 GPUs, which proved to be sufficient during its construction in 2021.' 2021년 구축이므로 2022-10 통제 이전이 성립한다.",
+     "corrected_value": "카드 note 의 '논문은 클러스터 구축 시점을 명시하지 않는다'와 coverage_gaps 6번('조달 시점을 1차 출처로 확정하지 못했다')은 사실과 다르므로 수정해야 한다. 다음 quote 를 sources 에 추가할 것: \"Therefore, when designing a cluster primarily for deep learning model training, and with insights gleaned from our Fire-Flyer 1 experiments, we deemed it prudent to incorporate PCIe A100 GPUs, which proved to be sufficient during its construction in 2021.\"",
+     "residual_risk": "'construction in 2021' 은 클러스터 구축 시점이지 GPU 1만 장 전량의 조달 완료 시점은 아니다. 또 논문은 2024-08 시점에도 이 클러스터가 가동 중인지 명시하지 않아 '운영했다'의 현재성은 확정되지 않는다."
+    },
+    {
+     "id": "f-H4-014",
+     "refuted": false,
+     "reason": "arXiv 2412.19437v1 본문에서 두 quote 모두 축자 일치. 노드당 8 GPU, NVLink/NVSwitch 노드 내 연결 서술도 원문대로.",
+     "corrected_value": "",
+     "residual_risk": "'2048장 클러스터'는 학습에 쓴 클러스터 규모이지 DeepSeek 보유 H800 총량이 아니다. note 의 '통제 이전에 확보된 것으로 보인다'는 추정이며 논문에 근거가 없다."
+    },
+    {
+     "id": "f-H4-015",
+     "refuted": false,
+     "reason": "arXiv 2505.09343v1 4.1절에서 두 quote 모두 축자 일치. 바로 앞 문장 'The NVIDIA H800 GPU SXM architecture we currently use ... is built on the Hopper architecture, similar to the H100 GPU.' 로 claim 의 'H100 과 같은 Hopper 계열' 부분까지 원문이 직접 뒷받침한다.",
+     "corrected_value": "",
+     "residual_risk": "논문은 'regulatory compliance' 라고만 적고 어느 규정인지 특정하지 않는다(note 가 이미 명시). 900→400 GB/s 는 SXM 노드 기준이며 엔비디아 1차 사양으로 교차 확인되지 않았다."
+    },
+    {
+     "id": "f-H4-016",
+     "refuted": false,
+     "reason": "같은 논문 4.1~4.2절에서 두 quote 축자 일치. 4.2절 불릿 목록이 TP 회피 / DualPipe(PP) / EP 세 항목이고 4.3절이 Node-Limited Routing 이라 note 의 '하드웨어 제약과 직접 연결한 설계 항목 3가지' 서술과도 부합한다.",
+     "corrected_value": "",
+     "residual_risk": "note 는 세 항목을 '텐서 병렬화 회피, DualPipe, 노드 제한 라우팅'으로 적었으나 논문 4.2절 세 번째 불릿은 Expert Parallelism 가속이고 노드 제한 라우팅은 별도 절(4.3)이다. 항목을 원고에 옮길 때 절 구조를 확인할 것."
+    },
+    {
+     "id": "f-H4-017",
+     "refuted": false,
+     "reason": "같은 논문 5.1절에서 두 quote 축자 일치. 문맥이 DeepSeek-V3 학습용 MPFT 스케일아웃 망 설명이라 '이론 16,384 / 실제 2천여 장' 대비가 claim 그대로 성립한다.",
+     "corrected_value": "",
+     "residual_risk": "원문은 'policy and regulatory constraints' 로만 적어 미국 수출 통제로 특정하지 않는다. note 의 경고를 원고에 반드시 반영할 것. '유일한 문장에 가깝다'는 note 표현은 검증 불가한 최상급이므로 원고에서는 빼는 편이 낫다."
+    },
+    {
+     "id": "f-H4-018",
+     "refuted": false,
+     "reason": "quote 축자 일치. 부정 주장('수출 통제를 이유로 들지 않는다')을 검증하기 위해 두 1차 문헌을 전문 검색했다: 2505.09343 에는 'export' 0건, 'regulat' 어간 2건(H800 사양의 regulatory compliance, 혼잡제어의 regulate)로 FP8 논의와 무관하고, 2412.19437 에는 'export'·'regulat'·'sanction' 모두 0건이다.",
+     "corrected_value": "",
+     "residual_risk": "DeepSeek 의 다른 문헌(후속 모델 리포트, 블로그, 인터뷰)까지 전수 확인한 것은 아니므로 '어떤 DeepSeek 문헌도 FP8-수출통제를 연결한 적이 없다'로 확장하면 안 된다. 카드 범위인 '이 하드웨어 논문'에 한정해 쓸 것."
+    },
+    {
+     "id": "f-H4-019",
+     "refuted": false,
+     "reason": "arXiv 2412.19437v1 본문에서 quote 축자 일치. 교차 확인으로 2505.09343 4.3절이 'NVLink provides 200GB/s bandwidth (of which about 160GB/s can actually be achieved)' 라고 적어, 160 GB/s 가 실제 달성치라는 note 의 구분이 다른 1차 문헌으로도 뒷받침된다.",
+     "corrected_value": "",
+     "residual_risk": "f-H4-015 의 400 GB/s(양방향 총량)와 이 카드의 160 GB/s(단방향 달성치)는 축이 다르다. 나란히 놓으면 '400이 160으로 줄었다'는 오독이 생기므로 단위·방향을 반드시 병기해야 한다. 두 논문이 같은 링크를 200GB/s와 160GB/s 로 다르게 표기한다는 점도 위험 요소다."
+    },
+    {
+     "id": "f-H4-020",
+     "refuted": false,
+     "reason": "arXiv 2507.20534v1 2.4.1절에서 quote 축자 일치. 이어지는 문장에서 노드당 2TB RAM·8 GPU(NVLink/NVSwitch), 노드 간 8x400Gbps RoCE 도 확인돼 note 서술과 일치한다.",
+     "corrected_value": "",
+     "residual_risk": "GPU 수량이 없어 '대규모 H800 클러스터'로 확대 해석하면 안 된다. 조달 경로는 논문에 없고 note 의 '기존 재고 활용 가능성 시사'는 해석이다. H800 통제 시점(2023-10-23)과 K2 공개(2025-07) 사이 간극을 인과로 서술하지 말 것."
+    },
+    {
+     "id": "f-H4-021",
+     "refuted": true,
+     "reason": "quote 자체는 arXiv 2412.19437v1 본문과 축자 일치하지만 claim 의 한글 금액 표기가 원문 값과 다르다. 논문은 총 2.788M H800 GPU-hours 에 $2/GPU-hour 를 곱해 $5.576M 이라고 적고, Table 1 도 $5.328M+$0.238M+$0.01M=$5.576M 로 맞춘다. $5.576M 은 557.6만 달러이지 555.76만 달러가 아니다. value 필드('$5.576M')는 맞고 claim 본문만 자릿수가 틀렸으므로 이대로 원고에 실리면 잘못된 숫자가 인용된다.",
+     "corrected_value": "557.6만 달러($5.576M). claim 수정안: 'DeepSeek-V3 의 557.6만 달러(2.788M H800 GPU-시간) 학습 비용은 실제 지출액이 아니라 H800 임대료를 GPU 시간당 2달러로 가정해 환산한 값이다'",
+     "residual_risk": "수정 후에도 남는 위험: 논문은 임대 단가 $2 의 근거를 제시하지 않으며, 'DeepSeek 이 실제 지불액을 공개한 적이 없다'는 note 의 문장은 논문의 침묵에 근거한 추론이다."
+    },
+    {
+     "id": "f-H4-022",
+     "refuted": false,
+     "reason": "arXiv 2412.19437v1 본문에서 quote 축자 일치. 바로 앞 문장이 $5.576M 서술이라 '제외 항목' 문맥도 정확하다.",
+     "corrected_value": "",
+     "residual_risk": "논문이 명시한 제외 항목은 선행 연구·절제 실험뿐이다. note 가 덧붙인 '클러스터 자본지출과 인건비는 애초에 계산에 없다'는 논문 진술이 아니라 추론이므로 원고에서 논문 인용처럼 쓰면 안 된다. SemiAnalysis 약 16억 달러 추정과 병치할 때는 '측정 대상이 다르다'는 단서를 반드시 달 것."
+    }
+   ]
+  },
+  {
+   "axis": "H5-bench",
+   "verdicts": [
+    {
+     "id": "f-H5-001",
+     "refuted": false,
+     "reason": "epoch.ai/publications/open-models-report 원문(HTML 태그 제거)에서 'The best open model today is on par with closed models in performance and training compute, but with a lag of about one year.' 를 대문자 T 포함 축자 확인. 게시일 2024-11-04, 저자 Ben Cottier / Josh You / Natalia Martemianova / David Owen 모두 일치. Epoch AI 자체 조사이므로 '3자 측정' 분류도 맞다.",
+     "corrected_value": "",
+     "residual_risk": "'약 1년'은 보고서의 요약 문장이고, 같은 보고서는 벤치마크 기준으로는 '5~22개월'이라는 훨씬 넓은 구간을 별도로 제시한다. 원고에서 '1년'을 단일 수치처럼 쓰면 보고서가 인정한 편차를 지우게 된다. 'Epoch 요약 기준 약 1년(벤치마크별로는 5~22개월)' 형태로 병기하는 편이 안전하다."
+    },
+    {
+     "id": "f-H5-002",
+     "refuted": false,
+     "reason": "epoch.ai/data-insights/open-weights-vs-closed-weights-models 원문에서 'Frontier open-weight models lag behind the most capable models by an average of 3 months in the Epoch Capabilities Index (ECI), our holistic measure of model capability.' 를 꼬리 수식절('our holistic measure of model capability')까지 축자 확인. 게시일 2025-10-30, 저자 Luke Emberson 일치. f-H5-001 과 지표가 다르다는 경고를 note 에 스스로 달아 둔 점도 적절하다.",
+     "corrected_value": "",
+     "residual_risk": "'평균 3개월'의 산정 기간이 원문에 명시돼 있지 않다. f-H5-004 는 'Since January 2026'라는 창을 명시하므로, 두 값은 같은 지표(ECI)라도 평균을 낸 기간이 다를 수 있다. 3개월→4개월을 '같은 자로 잰 연속 시계열'로 그리면 이 창 차이가 숨는다."
+    },
+    {
+     "id": "f-H5-003",
+     "refuted": false,
+     "reason": "같은 페이지 원문에서 'That corresponds to an average ECI gap of around 7 points, similar to the gap between o3 and GPT-5.' 를 축자 확인. f-H5-002 인용문 바로 다음 문장으로, note 가 말한 '같은 문단 병기'도 사실이다.",
+     "corrected_value": "",
+     "residual_risk": "'o3 와 GPT-5 사이'라는 비유는 2025-10 시점의 독자를 전제한 것이다. 한국어 독자에게 이 앵커를 그대로 옮기면 두 모델의 체감 차이를 모르는 경우 오히려 이해를 방해할 수 있다."
+    },
+    {
+     "id": "f-H5-004",
+     "refuted": false,
+     "reason": "epoch.ai/data-insights/open-closed-eci-gap 원문에서 'Since January 2026, the most capable open-weight models have lagged frontier closed models by an average of four months in the Epoch Capabilities Index (ECI), our aggregate measure of model capability.' 를 축자 확인. 페이지 제목 'Open models lag state-of-the-art closed models by 4 months', 게시일 May 29, 2026, 저자 Jack Edwards / Luke Emberson 모두 일치.",
+     "corrected_value": "",
+     "residual_risk": "f-H5-002 는 ECI 를 'holistic measure', 이 글은 'aggregate measure'로 달리 부른다. 같은 이름의 지수라도 7개월 사이에 구성 평가가 개정됐을 가능성을 Epoch 가 명시적으로 부정한 문장은 확인하지 못했다. '3개월 → 4개월'을 소수점 단위 변화처럼 정밀하게 해석하지 말 것."
+    },
+    {
+     "id": "f-H5-005",
+     "refuted": false,
+     "reason": "같은 페이지에서 'The average ECI gap was 8 points, similar to the gap between GPT-5 and GPT-5.5.' 를 축자 확인. f-H5-004 바로 다음 문장이다. f-H5-003 의 7점과 동일 지표·동일 기관이라는 비교 조건도 성립한다.",
+     "corrected_value": "",
+     "residual_risk": "7점→8점은 1점 차이라 ECI 의 측정 오차 범위 안일 수 있는데 Epoch 는 신뢰구간을 제시하지 않는다. '벌어졌다'를 단정하지 말고 '좁혀지지 않았다' 수준으로 쓰는 편이 안전하다."
+    },
+    {
+     "id": "f-H5-006",
+     "refuted": false,
+     "reason": "epoch.ai/data-insights/us-vs-china-eci 원문에서 두 인용문을 모두 축자 확인했고, 실제 원문에서 두 번째 인용문이 앞, 첫 번째가 뒤에 연달아 나온다. 페이지 제목은 'Chinese AI models have lagged the US frontier by 7 months on average since 2023', 게시일 Jan. 2, 2026, 저자 Luke Emberson 일치. '2023년 이후 프론티어 1위는 언제나 미국'이라는 강한 주장에 대해 ECI 축 안에서는 반례를 찾을 수 없음을 확인했다.",
+     "corrected_value": "",
+     "residual_risk": "'프론티어 1위는 언제나 미국'은 ECI라는 단일 지표의 결론이다. 같은 파일의 f-H5-022(영상 아레나 오픈웨이트 1위 MiniMax H3)처럼 다른 자에서는 중국 모델이 1위인 사례가 있으므로, 원고에서 이 문장을 '중국이 어떤 지표에서도 1위였던 적이 없다'로 확대하면 반례에 무너진다. 반드시 'ECI 기준'을 붙일 것."
+    },
+    {
+     "id": "f-H5-007",
+     "refuted": false,
+     "reason": "swebench.com 원문 HTML 에서 'Show only runs in the mini-SWE-agent environment, so scores compare models rather than harnesses'를 축자 확인. 인라인 script id=leaderboard-data JSON 을 파싱해 bash-only 탭 47개 행이 모두 agent='mini-SWE-agent'임도 직접 확인했다.",
+     "corrected_value": "published(2026-02-19) 근거가 틀렸다. bash-only 표의 최신 제출 행은 GPT 5.2 Codex(2026-02-19)가 아니라 Gemini 3 Pro(2026-02-26, resolved 69.6)다. published 를 2026-02-26 으로 고칠 것. 같은 오류가 coverage_gaps 의 'bash-only 표의 최신 실행은 2026-02-19' 문장에도 있다.",
+     "residual_risk": "'하네스 고정'은 도구가 같다는 뜻이지 버전이 같다는 뜻이 아니다. bash-only 47개 행의 mini-SWE-agent 버전은 0.0.0 부터 2.0.0 까지 섞여 있다. '동일한 환경'이라는 표현을 원고에 그대로 옮기면 버전 차이가 숨는다."
+    },
+    {
+     "id": "f-H5-008",
+     "refuted": false,
+     "reason": "인용문 두 개를 swebench.com 원본 HTML 에 대해 부분문자열 일치로 확인(둘 다 FOUND). JSON 파싱 결과 MiniMax M2.5 (high) resolved=75.8, Claude 4.5 Opus (high) resolved=76.8 로 격차 1.0%p 정확. 47개 행을 점수순 정렬해 Claude 4.5 Opus 가 실제 최고점임을 확인했고, MiniMax M2.5 의 os_model=true 로 오픈웨이트 분류도 맞다. 동점 2위 Gemini 3 Flash(75.8) 존재도 note 에 이미 밝혀져 있다.",
+     "corrected_value": "",
+     "residual_risk": "'3위'는 동점 처리 방식에 따라 2위로도 읽힌다. 원고에서는 순위 대신 '최고점과 1.0%p 차'로 쓰는 편이 안전하다. 또 이 값은 2026-02-17 단일 실행(Attempts=1) 결과이므로 재실행 시 변동 폭을 알 수 없다."
+    },
+    {
+     "id": "f-H5-009",
+     "refuted": false,
+     "reason": "'\"cost\": 36.644993922, \"date\": \"2026-02-17\"' 문자열을 원본 HTML 에서 축자 확인. JSON 파싱으로 MiniMax M2.5 cost=36.644993922, Claude 4.5 Opus cost=376.9539985 확인(배율 10.29). note 가 든 GLM 5 267.19456811, Kimi K2.5 73.276870372, DeepSeek V3.2 223.92324825 도 전부 일치했다. '중국 모델은 다 싸다'로 일반화하지 말라는 경고도 데이터와 부합한다.",
+     "corrected_value": "",
+     "residual_risk": "cost 는 실행 시점의 API 정가 기준이라 모델 가격 개정 시 비교가 무너진다. 또 리더보드에 cost=null 인 행(Devstral 계열)과 cost=0 인 행(Gemini 2.0 Flash)이 있어 비용 열 자체의 집계 방식이 일관되지 않는다."
+    },
+    {
+     "id": "f-H5-010",
+     "refuted": false,
+     "reason": "세 인용문 모두 원본 HTML 에서 확인했고, JSON 파싱값도 GLM 5 (high) 72.8 / Kimi K2.5 (high) 70.8 / DeepSeek V3.2 (high) 70.0 으로 일치. 세 모델 모두 os_model=true. note 의 대조군 GPT 5.2 (high) 72.8, GPT 5.2 Codex 72.8, Claude 4.5 Sonnet (high) 71.4 도 실제 값과 일치했다.",
+     "corrected_value": "",
+     "residual_risk": "GPT 5.2 Codex(72.8)만 제출일이 2026-02-19 로 다르고 나머지는 2026-02-17 이다. 같은 날 배치 실행이라는 인상을 주지 않도록 주의."
+    },
+    {
+     "id": "f-H5-011",
+     "refuted": false,
+     "reason": "두 인용문 모두 원본에서 확인. 2025-08-02 제출분에서 Qwen3-Coder-480B-A35B-Instruct 55.4, claude-4-opus-20250514 67.6 이며, 그 시점까지 제출된 bash-only 행을 전수 정렬한 결과 Claude 4 Opus 가 실제 최고점(다음이 Claude 4 Sonnet 64.9), Qwen3-Coder 가 실제 중국 최고점(GLM-4.5 54.2 는 2025-08-22 제출로 이후)임을 확인했다. 12.2%p·1.0%p 계산도 맞다. 한계 세 가지를 note 에서 이미 스스로 밝히고 confidence 를 medium 으로 낮췄다.",
+     "corrected_value": "",
+     "residual_risk": "note 의 '하네스 변수는 통제된다'는 문장은 과하다. 같은 bash-only 표 안에서도 Claude 4.5 Sonnet 은 mini 1.13.3 에서 70.6, 2.0.0 에서 71.4 로 오르고 GPT 5 mini 는 1.7.0 에서 59.8, 2.0.0 에서 56.2 로 오히려 내려간다 — 버전 교체가 점수를 양방향으로 움직인다. '하네스 종류는 같지만 버전은 다르다'로 낮춰 쓸 것."
+    },
+    {
+     "id": "f-H5-012",
+     "refuted": false,
+     "reason": "tbench.ai/leaderboard/terminal-bench/2.1 을 직접 받아 표 17행을 전수 확인. 'Showing 17 entries' 표기, 17행 = Claude Code / GLM-5.1 / max / 58.7% ± 1.2% / May 1, 2026 / Anthropic / Z.ai 로 인용문과 일치. Model Org 열을 17행 전부 훑어 중국 조직은 Z.ai 하나뿐임을 반례 탐색 차원에서 직접 확인했다(나머지는 Anthropic·OpenAI·Google·xAI·Meta). 1위 Claude Code + Fable 5 83.8% ± 1.2%, Jun 7 2026 도 일치. 두 번째 인용문과 최신 제출일 2026-07-11(GPT-5.6 Terra/Luna)도 일치.",
+     "corrected_value": "",
+     "residual_risk": "'최하위 17위'는 사실이지만 표본 편향이 크다. 17행 중 5행이 Gemini 3 / 3.1 Pro 의 하네스별 중복 제출이고 중국 모델은 GLM-5.1 단 한 번의 제출뿐이다. '중국 모델이 꼴찌'가 아니라 '중국 모델 제출이 한 건뿐이며 그 한 건이 꼴찌'로 써야 한다."
+    },
+    {
+     "id": "f-H5-013",
+     "refuted": false,
+     "reason": "HuggingFace raw README 를 내려받아 두 인용문을 공백 정렬까지 포함해 부분문자열 일치로 확인. 38행 헤더가 'GLM-5 | GLM-4.7 | DeepSeek-V3.2 | Kimi K2.5 | Claude Opus 4.5 | Gemini 3 Pro | GPT-5.2 (xhigh)' 로 note 의 열 순서 주장과 일치하므로 77.8=GLM-5, 80.9=Claude Opus 4.5, 80.0=GPT-5.2(xhigh) 매핑이 옳다. HF API 로 저장소 생성일 2026-02-11T04:55:46Z, 최종수정 2026-08-11T07:36:34Z 확인 — note 와 정확히 일치.",
+     "corrected_value": "",
+     "residual_risk": "경쟁사 점수(80.9, 80.0)가 Z.ai 자체 재측정인지 인용인지 모델 카드에 적혀 있지 않다. OpenHands 통일 서술이 자사 모델에만 적용됐을 가능성이 남는다. 이 표를 '동일 조건 비교'로 소개하면 안 된다."
+    },
+    {
+     "id": "f-H5-014",
+     "refuted": false,
+     "reason": "인용문을 raw README 48행에서 축자 확인. 열 순서는 f-H5-013 에서 확인한 헤더와 동일하므로 56.2=GLM-5, 59.3=Claude Opus 4.5, 54.0=GPT-5.2(xhigh) 매핑이 옳다. 61행 각주 '†: A verified version of Terminal-Bench 2.0 that fixes some ambiguous instructions.' 와 69행 측정 조건(Terminus framework, timeout=2h, temperature=0.7, top_p=1.0, max_new_tokens=8192, 128K, 16 CPU/32GB) 모두 note 서술과 일치했다.",
+     "corrected_value": "",
+     "residual_risk": "같은 모델 카드 49행에 'Terminal-Bench 2.0 (Claude Code)' 행이 따로 있고 거기서는 GLM-5 56.2 대 Claude Opus 4.5 57.9 로 격차가 3.1점에서 1.7점으로 줄어든다. 어느 하네스 행을 인용하느냐로 결론의 강도가 달라지므로 원고에 'Terminus 2 행 기준'을 명시할 것."
+    },
+    {
+     "id": "f-H5-015",
+     "refuted": false,
+     "reason": "deepseek-ai/DeepSeek-V4-Pro raw README 에서 세 인용문 모두 축자 확인. 헤더 행이 'Opus-4.6 Max | GPT-5.4 xHigh | Gemini-3.1-Pro High | K2.6 Thinking | GLM-5.1 Thinking | DS-V4-Pro Max' 이므로 SWE Verified 80.6(DS, 6번째 열) 대 80.8(Opus-4.6 Max) → 0.2점, Terminal Bench 2.0 67.9 대 75.1(GPT-5.4 xHigh) → 7.2점 계산이 정확하다. HF API 로 저장소 생성일 2026-04-22T06:04:45Z 확인. README 전체를 harness/OpenHands/scaffold 로 grep 한 결과 하네스 표기가 실제로 없어 note 의 '하네스 표기 없음' 서술도 사실이다.",
+     "corrected_value": "",
+     "residual_risk": "SWE Verified 행에서 Opus-4.6 Max 가 80.8 로 굵게 표시된 최고값이고 DS-V4-Pro Max 는 80.6 이다. '사실상 동률'은 해석이며 0.2점 차의 통계적 의미는 알 수 없다. 또 하네스 미표기 때문에 SWE Verified 80.6 을 f-H5-008 의 bash-only 75.8 계열과 나란히 놓을 수 없다."
+    },
+    {
+     "id": "f-H5-016",
+     "refuted": false,
+     "reason": "moonshotai/Kimi-K3 raw README 에서 각주와 HTML 표 셀 인용문 두 개를 줄바꿈 포함해 축자 확인. 표 헤더를 직접 추출한 결과 열 순서가 'Kimi K3 (max) | Claude Fable 5 (max, w/ fallback) | GPT-5.6 Sol (max) | Claude Opus 4.8 (max) | GPT-5.5 (xhigh) | GLM-5.2 (max)' 이고 Terminal-Bench 2.1 행이 88.3 / 88.0 / 88.8 / 84.6 / 83.4 / 82.7 이므로 note 의 값 매핑이 전부 정확하다. HF API 저장소 생성일 2026-06-13T06:42:57Z 일치.",
+     "corrected_value": "",
+     "residual_risk": "같은 표에서 Kimi K3 는 GPT-5.6 Sol(88.8)에 0.5점 뒤진다. '88.3 발표'만 떼어 쓰면 자사 1위처럼 읽히므로 열 전체를 같이 보여줄 것."
+    },
+    {
+     "id": "f-H5-017",
+     "refuted": false,
+     "reason": "두 출처를 모두 직접 대조했다. Qwen 측정조건 각주는 raw README 에서 축자 일치. tbench 리더보드 1행 '1Claude CodeFable 5xhigh83.8% ± 1.2%Jun 7, 2026AnthropicAnthropic' 도 2026-08-26 재조회 시점에 그대로 남아 있어 83.8% 가 여전히 1위다. 88.3(f-H5-016 검증 완료)과 86.6(f-H5-018 검증 완료)이 83.8 보다 높다는 산술도 참. '높다≠부풀렸다'는 유보가 note 에 이미 달려 있다.",
+     "corrected_value": "",
+     "residual_risk": "Qwen 은 avg@10, Kimi 는 시도 횟수 미표기다. 즉 두 자체발표 값끼리도 조건이 달라 88.3 과 86.6 을 나란히 놓는 것 자체가 엄밀하지 않다. 한 문장에 묶을 때 '조건이 서로 다른 자체발표'임을 함께 적을 것."
+    },
+    {
+     "id": "f-H5-018",
+     "refuted": false,
+     "reason": "Qwen/Qwen3.8-2.4T-A95B raw README 에서 두 HTML 셀 인용문을 축자 확인했고, 86.6 하이라이트 셀 문자열은 문서 전체에서 정확히 1회만 등장해 위치 특정이 가능함을 직접 셌다(파일 내 '86.6' 자체가 1회). 표를 태그 제거로 펼친 결과 헤더가 'Opus 4.8 | Fable 5 | GPT 5.6 Sol (max) | Qwen3.7-Max | Qwen3.8-Max' 이고 Terminal Bench 2.1 행이 84.6 / 84.6 / 88.8 / 74.5 / 86.6 이라 note 의 열 매핑과 12.1점 상승 서술이 모두 정확하다. HF API 저장소 생성일 2026-08-08T01:50:52Z 일치.",
+     "corrected_value": "",
+     "residual_risk": "바로 아래 SWE-bench Pro 행에서는 Qwen3.8-Max 67.7 로 Fable 5 80.0 에 12.3점 뒤진다. Terminal Bench 행만 뽑으면 체리피킹이 된다. 또 첫 인용문이 앞 셀 style 속성 꼬리에서 시작하므로 원고에는 '표 행'으로 표기할 것."
+    },
+    {
+     "id": "f-H5-019",
+     "refuted": false,
+     "reason": "CDN JSON 을 직접 받아(88,585바이트) 두 인용문이 들여쓰기까지 포함해 각각 정확히 1회 존재함을 확인. CodeTable 15개 행을 Comprehensive_Coding_Ability 로 내림차순 정렬한 결과 GPT-5.5 (high) 96.5 > GPT-5.6-Sol (high) 96.3 > Qwen3.8-Max 95.5 순으로 note 의 '점수 기준 순서' 서술과 정확히 일치했다(key 값을 순위로 오해하지 말라는 경고도 적절). 중국 모델 대조값 Doubao 90.8 / Kimi-K3 88.0 / Hy3-preview 82.0 / DeepSeek-V4-Flash 79.0 / GLM-5.3 76.5 / Kimi-K2.6 74.5 / MiniMax-M3 72.5 전부 일치, 23.0점 폭도 맞다.",
+     "corrected_value": "",
+     "residual_risk": "官方自建 榜은 비공개 자체 평가셋으로 채점해 외부 재현이 불가능하고 중국 기관이 운영하므로 자국 모델 유리 편향을 배제할 수 없다(tier B 가 적절). URL 이 날짜 고정 파일명이라 링크 자체는 안정적이지만 이 스냅샷은 '2026-08-24 회차'로만 유효하다."
+    },
+    {
+     "id": "f-H5-020",
+     "refuted": true,
+     "reason": "2026-08-26 재조회 결과 인용문이 원문과 다르다. 현재 원문은 'The top Text to Video models with audio by Elo rating are: 1. Wan 3.0 (Elo 1241), 2. Gemini Omni Flash (Elo 1237), 3. MiniMax H3 (Elo 1225), 4. Dreamina Seedance 2.0 720p (Elo 1220), 5. Wan2.7-260612 (Elo 1156).' 로, 카드가 적은 1240/1227/1221/1157 중 네 개가 하루 만에 어긋났다. value 필드의 수치가 출처에서 확인되지 않으므로 기각한다. 두 번째 인용문(Elo 산정 방식 설명)은 축자 일치했고, 상위 5위 중 4개가 중국 모델·1위 Wan 3.0 이라는 구조적 주장과 'Added to the leaderboard in the last month' 목록도 그대로 확인됐다 — 무너진 것은 구조가 아니라 숫자다.",
+     "corrected_value": "2026-08-26 조회 기준: 1. Wan 3.0 1241, 2. Gemini Omni Flash 1237, 3. MiniMax H3 1225, 4. Dreamina Seedance 2.0 720p 1220, 5. Wan2.7-260612 1156. 다만 이 값도 하루 뒤면 다시 달라진다. 재제출 시 Elo 절대값을 value 에 박지 말고 '순위 구조 + 조회 시각' 형태로 바꾸고, 1~2위는 신뢰구간이 겹치므로 '사실상 동률'로만 기술할 것을 권한다.",
+     "residual_risk": "이 아레나는 갱신일 표기가 없고 값이 매일 움직인다. 같은 문제가 f-H5-021·022·023 에 공통으로 걸린다."
+    },
+    {
+     "id": "f-H5-021",
+     "refuted": true,
+     "reason": "2026-08-26 재조회에서 Veo 3.1 의 순위와 Elo 가 모두 바뀌었다. 현재 표는 '1312-16GoogleVeo 3.11,088-6/69,225Jan 2026$24.00 /min' 로 13위·Elo 1,088 이며, 12위 자리는 새로 올라온 Veo 3.1 Lite(1,089)가 차지했다. 카드의 '12위(Elo 1090)'와 인용문 '1212-16GoogleVeo 3.11,090-6/69,196...' 모두 원문에서 사라졌다. Kling 3.0 1080p (Pro) 쪽도 순위 9·Elo 1,106 은 유지됐으나 표본 수가 20,845→20,995 로 달라져 인용문이 축자 일치하지 않는다. 카드의 핵심 서술('Veo 3.1 이 Kling 보다 아래')은 여전히 성립하지만 인용한 값 자체가 검증되지 않으므로 기각한다.",
+     "corrected_value": "2026-08-26 조회 기준: Kling 3.0 1080p (Pro) 9위(Range 8-9), Elo 1,106, 표본 20,995 / Veo 3.1 13위(Range 12-16), Elo 1,088, 표본 9,225. 그 위 12위는 Veo 3.1 Lite(Elo 1,089).",
+     "residual_risk": "Range 열이 '8-9', '12-16' 으로 넓어 순위 단정이 애초에 위험하다. 특히 Veo 3.1 의 12-16 구간은 다섯 모델이 통계적으로 구분되지 않는다는 뜻이므로, 재제출하더라도 '9위/13위'보다 '상위권-중위권' 수준의 서술이 안전하다."
+    },
+    {
+     "id": "f-H5-022",
+     "refuted": true,
+     "reason": "2026-08-26 재조회에서 두 인용문 모두 숫자가 어긋났다. 현재 원문은 텍스트-투-비디오 'MiniMax H3 currently leads among open weights ... with an Elo score of 1225, followed by LTX-2.5 Fast (Elo 1061) and LTX-2.5 Pro (Elo 1060).', 이미지-투-비디오 '... an Elo score of 1186, followed by MAGI-2 Preview (Elo 1101) and LTX-2.5 Fast (Elo 1044).' 다. 카드의 1227/1062/1058 및 1185/1100/1043 은 모두 현재 원문에 없고, 파생 계산값 '165점 차'도 164점으로 바뀐다. 오픈웨이트 1위라는 최상급 주장 자체는 두 부문 모두 원문 문장으로 확인돼 반례가 없었다 — 기각 사유는 최상급이 아니라 수치 불일치다.",
+     "corrected_value": "2026-08-26 조회 기준: 텍스트-투-비디오 오픈웨이트 1위 MiniMax H3 1225, 2위 LTX-2.5 Fast 1061(차이 164점), 3위 LTX-2.5 Pro 1060. 이미지-투-비디오 오픈웨이트 1위 MiniMax H3 1186, 2위 MAGI-2 Preview 1101, 3위 LTX-2.5 Fast 1044. 참고로 '오디오 미포함' 부문의 오픈웨이트 1위 Elo 는 1303(텍스트)·1347(이미지)로 값 자체가 완전히 달라지므로 오디오 조건 명시가 필수다.",
+     "residual_risk": "'오픈웨이트 1위'는 Artificial Analysis 의 오픈웨이트 분류에 의존하는데, note 가 지적한 대로 MiniMax H3 라이선스는 한국을 적용 지역에서 제외한다. 원고에서 '누구나 쓸 수 있는 1위'로 읽히지 않게 할 것."
+    },
+    {
+     "id": "f-H5-023",
+     "refuted": true,
+     "reason": "2026-08-26 재조회 결과 인용문이 원문과 다르다. 현재 원문은 '1. Dreamina Seedance 2.0 720p (Elo 1192), 2. MiniMax H3 (Elo 1186), 3. Gemini Omni Flash (Elo 1183), 4. grok-imagine-video-1.5 (Elo 1111), 5. HappyHorse-1.1 (Elo 1107)' 로 다섯 값이 전부 카드(1191/1185/1180/1109/1106)와 다르다. 순위 구조와 '상위 3위 중 2개가 중국 모델'은 유지되지만 인용 수치가 검증되지 않아 기각한다. 추가로 note 의 '오디오 없는 부문 ... Seedance 2.0 1337 이 3위'는 이번 조회에서 근거 문장을 찾지 못했다(원문은 Gemini Omni Flash 1365 전체 1위와 오픈웨이트 1위 1347 만 밝힌다).",
+     "corrected_value": "2026-08-26 조회 기준: 1. Dreamina Seedance 2.0 720p 1192, 2. MiniMax H3 1186, 3. Gemini Omni Flash 1183, 4. grok-imagine-video-1.5 1111, 5. HappyHorse-1.1 1107. 1~3위 간격이 9점으로 더 좁아져 note 의 '통계적으로 구분되지 않는다'는 해석은 오히려 강화된다.",
+     "residual_risk": "note 의 오디오 미포함 3위 값(Seedance 1337)은 근거 문장을 확보하지 못했으니 재제출 시 해당 수치를 빼거나 별도 인용을 붙일 것."
+    },
+    {
+     "id": "f-H5-024",
+     "refuted": false,
+     "reason": "artificialanalysis.ai/models/open-source 원본 HTML 에서 'Artificial Analysis Intelligence Index v4.1.1 incorporates 9 evaluations: GDPval-AA v2, 𝜏³-Banking, Terminal-Bench v2.1, SciCode, Humanity&#x27;s Last Exam, GPQA Diamond, CritPt, AA-Omniscience, AA-LCR' 를 확인(어퍼스트로피 엔티티만 차이). 나열된 평가를 세어 정확히 9개임을 직접 확인했고 Terminal-Bench v2.1 이 그중 하나인 것도 맞다. 이 문장은 정적 HTML 에 들어 있어 렌더링 없이도 재확인 가능하다.",
+     "corrected_value": "",
+     "residual_risk": "버전 문자열이 페이지에 인라인으로만 박혀 있고 변경 이력 페이지가 없어, v4.1.2 등으로 올라가면 조용히 바뀐다. 원고에 'v4.1.1(2026-08-26 확인)'처럼 확인 시점을 함께 적을 것. 이 지수는 f-H5-025 의 근거이므로 버전이 바뀌면 두 카드가 함께 흔들린다."
+    },
+    {
+     "id": "f-H5-025",
+     "refuted": false,
+     "reason": "페이지에 박힌 데이터 배열을 직접 추출해 Kimi K3 (max) 59.699, Qwen3.8 2.4T A95B 57.704, DeepSeek V4 Pro 0813 (max) 53.198, Qwen3.8 27B (xhigh) 52.025, Motif 3 47.360, MiniMax-M3 45.397, Inkling 42.295 를 확인했다. 반올림값 60/58/53/52/47 이 카드와 정확히 일치하고, 상위 4개가 모두 중국(Moonshot·Alibaba·DeepSeek·Alibaba), 5위 Motif 3(Motif Technologies, 한국)이 실제로 최상위 비중국 모델임을 전수 확인했다 — '비중국 최고 = 미국이 아니다'라는 note 의 반례 지적도 옳다. 'x of 353 models' 표기와 Thinking Machines Inkling 42점도 확인. Elo 아레나와 달리 지수값은 하루 사이 변동이 없었다.",
+     "corrected_value": "note 의 '17개 오픈웨이트 모델만 담고 있다'는 서술은 오해 소지가 있다. 페이지 표기 '17 of 353 models'의 17 은 전체 오픈웨이트 목록이 아니라 화면 필터 결과다. 원고에서는 '전체 353개 중 표시된 17개'임을 밝힐 것.",
+     "residual_risk": "카드의 인용문은 표를 태그 제거로 이어 붙인 문자열인데, 그 안에 섞인 출력 속도·가격 값이 하루 사이 바뀌었다($2.335→$2.336, $1.219→$1.221, $0.774→$0.765). 지능 지수 자체는 변하지 않았으므로 주장은 살아 있으나, 이 인용문을 축자 인용으로 재사용할 수는 없다. 재제출 시 인용 범위를 지능 지수 열로 좁힐 것. 또 gpt-oss-120b 24점은 이번 조회에서 확인하지 못했다."
+    }
+   ]
+  }
+ ],
+ "pass": 61,
+ "fail": 8,
+ "dropped": 0
+}

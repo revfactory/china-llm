@@ -1,0 +1,229 @@
+- generic [active] [ref=f13e1]:
+  - banner [ref=f13e2]:
+    - button "跳至内容" [ref=f13e4] [cursor=pointer]
+    - button "辅助功能反馈" [ref=f13e7] [cursor=pointer]
+    - generic [ref=f13e10]:
+      - link [ref=f13e11] [cursor=pointer]:
+        - /url: /?FORM=Z9FD1
+        - heading "返回到必应搜索" [level=1] [ref=f13e12]
+      - search [ref=f13e13]:
+        - button "搜索" [ref=f13e16] [cursor=pointer]
+        - searchbox "在此处输入你的搜索 — 输入时会显示搜索建议" [ref=f13e17]: "\"昇腾 950PR\" \"Atlas 950\" 超节点"
+    - complementary "帐户奖励和偏好设置" [ref=f13e18]:
+      - button "Microsoft Rewards"
+      - link "登录" [ref=f13e19] [cursor=pointer]:
+        - /url: javascript:void(0)
+    - generic:
+      - generic "国内版" [ref=f13e21]
+      - generic "国际版" [ref=f13e22] [cursor=pointer]
+    - navigation "主菜单" [ref=f13e23]:
+      - list [ref=f13e24]:
+        - listitem [ref=f13e25]:
+          - link "网页" [ref=f13e26] [cursor=pointer]:
+            - /url: /?scope=web&FORM=HDRSC1
+        - listitem [ref=f13e27]:
+          - link "网页" [ref=f13e28] [cursor=pointer]:
+            - /url: /search?q=%22%e6%98%87%e8%85%be+950PR%22+%22Atlas+950%22+%e8%b6%85%e8%8a%82%e7%82%b9&webscp=1&FORM=HDRWSC
+        - listitem [ref=f13e29]:
+          - link "图片" [ref=f13e30] [cursor=pointer]:
+            - /url: /images/search?q=%22%e6%98%87%e8%85%be+950PR%22+%22Atlas+950%22+%e8%b6%85%e8%8a%82%e7%82%b9&FORM=HDRSC2
+        - listitem [ref=f13e31]:
+          - link "视频" [ref=f13e32] [cursor=pointer]:
+            - /url: /videos/search?q=%22%e6%98%87%e8%85%be+950PR%22+%22Atlas+950%22+%e8%b6%85%e8%8a%82%e7%82%b9&FORM=HDRSC3
+        - listitem [ref=f13e33]:
+          - link "学术" [ref=f13e34] [cursor=pointer]:
+            - /url: /academic/search?q=%22%e6%98%87%e8%85%be+950PR%22+%22Atlas+950%22+%e8%b6%85%e8%8a%82%e7%82%b9&FORM=HDRSC4
+        - listitem [ref=f13e35]:
+          - link "词典" [ref=f13e36] [cursor=pointer]:
+            - /url: /dict/search?q=%22%e6%98%87%e8%85%be+950PR%22+%22Atlas+950%22+%e8%b6%85%e8%8a%82%e7%82%b9&FORM=HDRSC6
+        - listitem [ref=f13e37]:
+          - link "地图" [ref=f13e38] [cursor=pointer]:
+            - /url: /maps?q=%22%e6%98%87%e8%85%be+950PR%22+%22Atlas+950%22+%e8%b6%85%e8%8a%82%e7%82%b9&FORM=HDRSC7
+        - listitem [ref=f13e39]:
+          - button [ref=f13e40] [cursor=pointer]
+  - generic [ref=f13e44]:
+    - main "搜索结果" [ref=f13e45]:
+      - generic [ref=f13e46]: 约 91,900 个结果
+      - list [ref=f13e48]:
+        - listitem [ref=f13e49]:
+          - link "baidu.com" [ref=f13e51] [cursor=pointer]:
+            - /url: https://baike.baidu.com/item/%E6%98%87/14735121
+            - generic [ref=f13e56]:
+              - generic [ref=f13e57]: baidu.com
+              - generic [ref=f13e58]: https://baike.baidu.com › item
+          - heading [level=2] [ref=f13e61]:
+            - link [ref=f13e62] [cursor=pointer]:
+              - /url: https://baike.baidu.com/item/%E6%98%87/14735121
+              - strong [ref=f13e63]: 昇
+              - text: _百度百科
+          - paragraph [ref=f13e65]: 昇，汉语三级字，读作shēng，本义同“升”，指容器单位。 其字形结构为上下组合，部首“日”加“升”声旁，总笔画8画，五笔编码JTAJ。 …
+        - listitem [ref=f13e66]:
+          - link "chagushici.com" [ref=f13e68] [cursor=pointer]:
+            - /url: https://www.chagushici.com/zidian/%E6%98%87
+            - generic [ref=f13e73]:
+              - generic [ref=f13e74]: chagushici.com
+              - generic [ref=f13e75]: https://www.chagushici.com › zidian
+          - heading [level=2] [ref=f13e78]:
+            - link [ref=f13e79] [cursor=pointer]:
+              - /url: https://www.chagushici.com/zidian/%E6%98%87
+              - strong [ref=f13e80]: 昇
+              - text: _
+              - strong [ref=f13e81]: 昇
+              - text: 怎么读_
+              - strong [ref=f13e82]: 昇
+              - text: 的意思 - 汉语字典
+          - paragraph [ref=f13e84]: 同“ 升 ”。 基本字义. 昇. shēng ㄕㄥˉ. 同“ 升 ”。 英语 rise, ascent; peaceful; peace. 上升。 南朝梁·江淹〈石劫赋〉：「日照水而东 …
+        - listitem [ref=f13e85]:
+          - link "gushici.net" [ref=f13e87] [cursor=pointer]:
+            - /url: https://zidian.gushici.net/8/6607.html
+            - generic [ref=f13e92]:
+              - generic [ref=f13e93]: gushici.net
+              - generic [ref=f13e94]: https://zidian.gushici.net
+          - heading [level=2] [ref=f13e97]:
+            - link [ref=f13e98] [cursor=pointer]:
+              - /url: https://zidian.gushici.net/8/6607.html
+              - strong [ref=f13e99]: 昇
+              - text: 怎么读_
+              - strong [ref=f13e100]: 昇
+              - text: 的拼音 - 新华字典
+          - paragraph [ref=f13e102]: 4 天之前 · 昇的拼音shēng，昇的部首日，昇怎么读音、笔画和更多的解释，欢迎收藏查看。
+        - listitem [ref=f13e103]:
+          - link "baidu.com" [ref=f13e105] [cursor=pointer]:
+            - /url: https://baike.baidu.com/item/%E5%8D%87/34373
+            - generic [ref=f13e110]:
+              - generic [ref=f13e111]: baidu.com
+              - generic [ref=f13e112]: https://baike.baidu.com › item
+          - heading [level=2] [ref=f13e115]:
+            - link [ref=f13e116] [cursor=pointer]:
+              - /url: https://baike.baidu.com/item/%E5%8D%87/34373
+              - strong [ref=f13e117]: 升
+              - text: （汉语文字）_百度百科
+          - paragraph [ref=f13e119]: 2024年12月15日 · 升（拼音：shēng）是汉语一级通用规范汉字（常用字） [1]。 此字始见于商代甲骨文，其古字形像一个盛东西的有 …
+        - listitem [ref=f13e120]:
+          - link "hanyuguoxue.com" [ref=f13e122] [cursor=pointer]:
+            - /url: https://www.hanyuguoxue.com/zidian/zi-26119
+            - generic [ref=f13e127]:
+              - generic [ref=f13e128]: hanyuguoxue.com
+              - generic [ref=f13e129]: https://www.hanyuguoxue.com › zidian
+          - heading [level=2] [ref=f13e132]:
+            - link [ref=f13e133] [cursor=pointer]:
+              - /url: https://www.hanyuguoxue.com/zidian/zi-26119
+              - strong [ref=f13e134]: 昇
+              - text: 的意思,
+              - strong [ref=f13e135]: 昇
+              - text: 的解释,
+              - strong [ref=f13e136]: 昇
+              - text: 的拼音,
+              - strong [ref=f13e137]: 昇
+              - text: 的部首,
+              - strong [ref=f13e138]: 昇
+              - text: 的笔顺-汉语国学
+          - paragraph [ref=f13e140]: 昇的拼音是shēng，昇字共8画，部首是日部，本页介绍昇字的意思，昇的详细解释，昇的读音、笔顺，还包括昇的翻译、输入法、异 …
+        - listitem [ref=f13e141]:
+          - link "wiktionary.org" [ref=f13e143] [cursor=pointer]:
+            - /url: https://zh.wiktionary.org/zh-hans/%E6%98%87
+            - generic [ref=f13e148]:
+              - generic [ref=f13e149]: wiktionary.org
+              - generic [ref=f13e150]: https://zh.wiktionary.org › zh-hans
+          - heading [level=2] [ref=f13e153]:
+            - link [ref=f13e154] [cursor=pointer]:
+              - /url: https://zh.wiktionary.org/zh-hans/%E6%98%87
+              - strong [ref=f13e155]: 昇
+              - text: "- 维基词典，自由的多语言词典"
+          - paragraph [ref=f13e157]: 2026年2月16日 · 昇 （日部 +4画，共8画， 仓颉码：日竹廿（AHT）， 四角号码： 6044 0， 部件组合： ⿱ 日 升） 日上也。 从日升 …
+        - listitem [ref=f13e158]:
+          - link "zhihu.com" [ref=f13e160] [cursor=pointer]:
+            - /url: https://zhuanlan.zhihu.com/p/667476220
+            - generic [ref=f13e165]:
+              - generic [ref=f13e166]: zhihu.com
+              - generic [ref=f13e167]: https://zhuanlan.zhihu.com
+          - heading [level=2] [ref=f13e170]:
+            - link [ref=f13e171] [cursor=pointer]:
+              - /url: https://zhuanlan.zhihu.com/p/667476220
+              - text: 405“
+              - strong [ref=f13e172]: 昇
+              - text: ”和“
+              - strong [ref=f13e173]: 升
+              - text: ”这两个字到底是什么关系？ - 知乎
+          - paragraph [ref=f13e175]: 2023年11月18日 · “昇”读shēng ㄕㄥˉ。 “升”读shēng ㄕㄥˉ。 由“日”、“升”组合。
+        - listitem [ref=f13e176]:
+          - link "gsw6.com" [ref=f13e178] [cursor=pointer]:
+            - /url: https://zi.gsw6.com/%E6%98%87
+            - generic [ref=f13e183]:
+              - generic [ref=f13e184]: gsw6.com
+              - generic [ref=f13e185]: https://zi.gsw6.com
+          - heading [level=2] [ref=f13e188]:
+            - link [ref=f13e189] [cursor=pointer]:
+              - /url: https://zi.gsw6.com/%E6%98%87
+              - strong [ref=f13e190]: 昇
+              - text: _
+              - strong [ref=f13e191]: 昇
+              - text: 怎么读_
+              - strong [ref=f13e192]: 昇
+              - text: 的意思_汉语字典_古诗文网
+          - paragraph [ref=f13e194]: 南朝梁·江淹〈石劫赋〉：「日照水而东升，山出波而隐没。 晋级、登进。 《旧唐书·卷七十四·马周传》：「自古郡守、县令，皆妙选 …
+        - listitem [ref=f13e195]:
+          - link "shidianguji.com" [ref=f13e197] [cursor=pointer]:
+            - /url: https://www.shidianguji.com/character/%E6%98%87
+            - generic [ref=f13e202]:
+              - generic [ref=f13e203]: shidianguji.com
+              - generic [ref=f13e204]: https://www.shidianguji.com › character
+          - heading [level=2] [ref=f13e207]:
+            - link [ref=f13e208] [cursor=pointer]:
+              - /url: https://www.shidianguji.com/character/%E6%98%87
+              - strong [ref=f13e209]: 昇
+              - text: "-字典-意思-解释-拼音-注音-读音-部首-出处"
+          - paragraph [ref=f13e211]: 【正字通】升，平也。 【类篇】或作升。 十合也。 十合各本作十龠。 误。 今正。 律历志曰。 合龠为合。 十合为升。 十升为斗。 十 …
+        - listitem [ref=f13e212]:
+          - link "hanzidaquan.com" [ref=f13e214] [cursor=pointer]:
+            - /url: https://www.hanzidaquan.com/zidian/%E6%98%87.html
+            - generic [ref=f13e219]:
+              - generic [ref=f13e220]: hanzidaquan.com
+              - generic [ref=f13e221]: https://www.hanzidaquan.com › zidian › 昇.html
+          - heading [level=2] [ref=f13e224]:
+            - link [ref=f13e225] [cursor=pointer]:
+              - /url: https://www.hanzidaquan.com/zidian/%E6%98%87.html
+              - strong [ref=f13e226]: 昇
+              - text: 的意思解释,
+              - strong [ref=f13e227]: 昇
+              - text: 拼音怎么读,部首,笔画,笔顺-汉语字典-汉字大全网
+          - paragraph [ref=f13e229]: 2026年4月22日 · 汉字大全网为您提供昇字的意思解释,同时您还可以查询昇的读音怎么读,部首,笔顺,笔画等内容。
+        - listitem [ref=f13e230]:
+          - link "某些结果已被删除" [ref=f13e231] [cursor=pointer]:
+            - /url: http://go.microsoft.com/fwlink/?LinkID=617350
+        - listitem [ref=f13e232]:
+          - navigation "\"昇腾 950PR\" \"Atlas 950\" 超节点 的更多搜索结果":
+            - list:
+              - listitem [ref=f13e233]:
+                - generic "第 1 页" [ref=f13e234]: "1"
+              - listitem [ref=f13e235]:
+                - link "第 2 页" [ref=f13e236] [cursor=pointer]:
+                  - /url: /search?q=%22%e6%98%87%e8%85%be+950PR%22+%22Atlas+950%22+%e8%b6%85%e8%8a%82%e7%82%b9&setlang=zh-CN&cc=CN&ensearch=0&FPIG=BBC67A030AB34673BEE025CD3CA0E879&first=11&FORM=PERE
+                  - text: "2"
+              - listitem [ref=f13e237]:
+                - link "第 3 页" [ref=f13e238] [cursor=pointer]:
+                  - /url: /search?q=%22%e6%98%87%e8%85%be+950PR%22+%22Atlas+950%22+%e8%b6%85%e8%8a%82%e7%82%b9&setlang=zh-CN&cc=CN&ensearch=0&FPIG=BBC67A030AB34673BEE025CD3CA0E879&first=21&FORM=PERE1
+                  - text: "3"
+              - listitem [ref=f13e239]:
+                - link "下一页" [ref=f13e240] [cursor=pointer]:
+                  - /url: /search?q=%22%e6%98%87%e8%85%be+950PR%22+%22Atlas+950%22+%e8%b6%85%e8%8a%82%e7%82%b9&setlang=zh-CN&cc=CN&ensearch=0&FPIG=BBC67A030AB34673BEE025CD3CA0E879&first=11&FORM=PORE
+    - complementary "更多结果" [ref=f13e241]:
+      - list
+    - complementary "浏览更多"
+  - contentinfo [ref=f13e242]:
+    - list [ref=f13e244]:
+      - listitem [ref=f13e245]:
+        - link "增值电信业务经营许可证：合字B2-20090007" [ref=f13e246] [cursor=pointer]:
+          - /url: https://dxzhgl.miit.gov.cn/dxxzsp/xkz/xkzgl/resource/qiyereport.jsp?num=caf04fa4-bd8a-4d9e-80b6-2aa1b86c1509&type=yreport
+      - listitem [ref=f13e247]:
+        - link "京ICP备10036305号-7" [ref=f13e248] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn
+      - listitem [ref=f13e249]:
+        - link "京公网安备11010802047360号" [ref=f13e250] [cursor=pointer]:
+          - /url: https://beian.mps.gov.cn/#/query/webSearch?code=11010802047360
+      - listitem [ref=f13e251]:
+        - link "隐私" [ref=f13e252] [cursor=pointer]:
+          - /url: http://go.microsoft.com/fwlink/?LinkId=521839
+      - listitem [ref=f13e253]:
+        - link "条款" [ref=f13e254] [cursor=pointer]:
+          - /url: http://go.microsoft.com/fwlink/?LinkID=246338

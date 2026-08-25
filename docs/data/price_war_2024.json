@@ -1,0 +1,51 @@
+{
+  "chart_id": "ch-price-war",
+  "title": "2024년 5월, 보름 사이의 가격 인하",
+  "source": "KrASIA 보도(2024-05-30) 기준, 2026-08-25 조회",
+  "as_of": "2026-08-25",
+  "fact_ids": ["f-D-factors-031", "f-D-factors-032", "f-D-factors-033", "f-D-factors-034"],
+  "unit": "위안 / 100만 토큰",
+  "rows": [
+    {
+      "vendor": "DeepSeek",
+      "model": "DeepSeek-V2",
+      "date": "2024-05-06",
+      "before_cny_per_m": null,
+      "after_cny_per_m": 1,
+      "kind": "entry",
+      "basis": "입력 기준(출력은 2위안)",
+      "fact_id": "f-D-factors-031"
+    },
+    {
+      "vendor": "Zhipu AI",
+      "model": "GLM-3-Turbo",
+      "date": "2024-05-11",
+      "before_cny_per_m": 5,
+      "after_cny_per_m": 1,
+      "kind": "cut",
+      "basis": "입력·출력 구분 없음(보도 기준)",
+      "fact_id": "f-D-factors-032"
+    },
+    {
+      "vendor": "ByteDance Seed",
+      "model": "Doubao",
+      "date": "2024-05-15",
+      "before_cny_per_m": null,
+      "after_cny_per_m": 0.8,
+      "kind": "entry",
+      "basis": "입력·출력 구분 없음(보도 기준)",
+      "fact_id": "f-D-factors-033"
+    },
+    {
+      "vendor": "Alibaba Qwen",
+      "model": "Qwen-Long",
+      "date": "2024-05-21",
+      "before_cny_per_m": 20,
+      "after_cny_per_m": 0.5,
+      "kind": "cut",
+      "basis": "입력 기준, 97% 인하",
+      "fact_id": "f-D-factors-034"
+    }
+  ],
+  "caption": "회색 점이 인하 전, 청록 점이 인하 후다. DeepSeek-V2와 두바오는 인하가 아니라 진입가여서 점 하나로 표시했다. 네 값 모두 보도 기준이고, 입력·출력을 나눠 적은 곳과 그러지 않은 곳이 섞여 있어 회사끼리 곧바로 비교할 수 없다."
+}

@@ -1,0 +1,50 @@
+{
+ "as_of": "2026-08-26",
+ "note": "이 페이지를 다시 갱신할 때 가장 먼저 확인할 항목. 밝혀지면 본문 결론이 바뀐다.",
+ "priority": [
+  {
+   "rank": 1,
+   "card": "f-I1-009",
+   "section": "chips",
+   "what": "美团이 LongCat-2.0 학습에 쓴 AI ASIC 의 제조사를 밝히는지",
+   "why": "밝혀지고 그것이 중국산이면 '프론티어급 모델을 국산 칩으로 학습한 사례가 없다'는 결론이 뒤집힌다. 현재 모델카드는 'AI ASIC 슈퍼팟'이라고만 적는다.",
+   "where": "https://huggingface.co/meituan-longcat/LongCat-2.0, longcat.chat/blog/longcat-2.0"
+  },
+  {
+   "rank": 2,
+   "card": "f-I1-007",
+   "section": "chips",
+   "what": "iFlytek 星火X2-Flash 의 昇腾910B 학습 완료를 1차 자료로 확인",
+   "why": "Ascend 학습 사례를 셋에서 넷으로 늘리는 근거인데 현재는 기자 서술이다. 게다가 f-I1-003·004·007·008 네 장이 같은 南都 기사 한 건에 걸려 있어 그 기사가 틀리면 함께 무너진다.",
+   "where": "科大讯飞 공식 발표, 星火X2-Flash 모델카드"
+  },
+  {
+   "rank": 3,
+   "card": "f-I1-008",
+   "section": "chips",
+   "what": "Enflame 상장 서류의 '预训练' 이 처음부터의 사전학습인지 계속사전학습인지",
+   "why": "이미 공개된 Qwen 가중치를 이어받은 것이라면 학습 사례로 셀 수 없다.",
+   "where": "燧原科技 招股说明书 원문(상하이거래소)"
+  },
+  {
+   "rank": 4,
+   "card": "f-F-outlook-018",
+   "section": "position",
+   "what": "Cloudflare Workers AI 카탈로그의 중국 모델 수를 올바른 집계 규칙으로 재산정",
+   "why": "구성이 틀려 차트에서 제외했다. 제대로 세면 행을 되살릴 수 있다.",
+   "where": "Cloudflare Workers AI 모델 카탈로그"
+  },
+  {
+   "rank": 5,
+   "card": "f-G3-017",
+   "section": "chips",
+   "what": "MetaX 128B MoE 사전학습의 수행 주체(고객사·모델명)",
+   "why": "현재 원문이 '等' 으로 가려 제3자 확인 경로가 없다.",
+   "where": "证券日报 원문, 沐曦股份 互动易"
+  }
+ ],
+ "structural_risk": [
+  "국산 칩 학습 사례 네 건(f-I1-003·004·007·008)이 같은 南都 기사 한 건에 근거한다. 개별 카드는 검증을 통과했으나 뿌리가 하나다.",
+  "검증 상한(축당 40건)으로 113장이 미검증으로 남았다. 틀렸다는 뜻이 아니라 이번에 확인하지 못했다는 뜻이다."
+ ]
+}

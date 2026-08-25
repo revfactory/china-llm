@@ -1,0 +1,563 @@
+- generic [active] [ref=f26e1]:
+  - link "欢迎进入 百度一下，你就知道，盲人用户进入读屏幕模式请按快捷键Ctrl加Alt加R；阅读详细操作说明请按快捷键Ctrl加Alt加问号键。":
+    - /url: javascript:void(0)
+  - generic [ref=f26e2]:
+    - generic [ref=f26e4]:
+      - generic [ref=f26e5]:
+        - generic:
+          - link [ref=f26e6] [cursor=pointer]:
+            - /url: /
+            - img "到百度首页" [ref=f26e7]
+          - generic [ref=f26e10]:
+            - textbox [ref=f26e12]: 发改委 首个全国产10万卡 人工智能超集群 正式投用
+            - generic [ref=f26e14]:
+              - generic [ref=f26e15]:
+                - generic [ref=f26e16] [cursor=pointer]
+                - generic [ref=f26e21] [cursor=pointer]
+                - generic [ref=f26e30]:
+                  - generic [ref=f26e31] [cursor=pointer]
+                  - generic [ref=f26e36] [cursor=pointer]
+              - button "百度一下" [ref=f26e43] [cursor=pointer]
+      - generic [ref=f26e45]:
+        - link "百度首页" [ref=f26e46] [cursor=pointer]:
+          - /url: /
+        - link "设置" [ref=f26e47] [cursor=pointer]:
+          - /url: javascript:;
+        - link "登录" [ref=f26e48] [cursor=pointer]:
+          - /url: https://passport.baidu.com/v2/?login&tpl=mn&u=http%3A%2F%2Fwww.baidu.com%2F
+    - generic [ref=f26e51]:
+      - link [ref=f26e52] [cursor=pointer]:
+        - /url: https://chat.baidu.com/search?word=%E5%8F%91%E6%94%B9%E5%A7%94+%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4+%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&pd=csaitab&setype=csaitab&extParamsJson=%7B%22enter_type%22%3A%22search_a_tab%22%2C%22sa%22%3A%22vs_tab%22%2C%22apagelid%22%3A%2213588008126212507885%22%2C%22ori_lid%22%3A%2213588008126212507885%22%7D
+      - generic [ref=f26e54]: 网页
+      - link "图片" [ref=f26e55] [cursor=pointer]:
+        - /url: http://image.baidu.com/i?tn=baiduimage&ps=1&ct=201326592&lm=-1&cl=2&nc=1&ie=utf-8&lid=bc924d66000488ed&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E5%8F%91%E6%94%B9%E5%A7%94+%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4+%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8
+      - link "资讯" [ref=f26e56] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?rtt=1&bsst=1&cl=2&tn=news&ie=utf-8&word=%E5%8F%91%E6%94%B9%E5%A7%94+%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4+%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8
+      - link "视频" [ref=f26e57] [cursor=pointer]:
+        - /url: /sf/vsearch?pd=video&tn=vsearch&lid=bc924d66000488ed&ie=utf-8&wd=%E5%8F%91%E6%94%B9%E5%A7%94+%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4+%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_spt=7&rsv_bp=1&f=8&oq=%E5%8F%91%E6%94%B9%E5%A7%94+%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4+%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8
+      - link "笔记" [ref=f26e58] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?pd=note&rpf=pc&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E5%8F%91%E6%94%B9%E5%A7%94+%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4+%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8
+      - link "地图" [ref=f26e59] [cursor=pointer]:
+        - /url: https://map.baidu.com/?newmap=1&ie=utf-8&from=pstab&s=s%26wd%3D%E5%8F%91%E6%94%B9%E5%A7%94+%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4+%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8
+      - link "贴吧" [ref=f26e60] [cursor=pointer]:
+        - /url: http://tieba.baidu.com/f?fr=wwwt&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&kw=%E5%8F%91%E6%94%B9%E5%A7%94+%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4+%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8
+      - link "文库" [ref=f26e61] [cursor=pointer]:
+        - /url: http://wenku.baidu.com/search?lm=0&od=0&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E5%8F%91%E6%94%B9%E5%A7%94+%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4+%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8
+      - link "更多" [ref=f26e62] [cursor=pointer]:
+        - /url: http://www.baidu.com/more/
+      - generic [ref=f26e63] [cursor=pointer]: 搜索工具
+    - generic [ref=f26e64]:
+      - generic [ref=f26e65]:
+        - table [ref=f26e67]:
+          - rowgroup [ref=f26e68]:
+            - row [ref=f26e69]:
+              - cell "   换一换 热搜榜 民生榜 财经榜  为民造福是最大政绩 1 官方：征集火箭军部队违规采购问题 热 2 自动驾驶违法 车企担责 新 3 中国成功发射一箭七星 4 钟睒睒捐出9.27亿市值公司股份 5 50国发表反俄声明 美国未参与 新 6 榴莲价格彻底“崩了” 7 宇树研发费用或比牧原养猪经费还低 8 8.86秒！人形机器人百米再破纪录 新 9 赵丽颖突发身体不适 取消直播活动 10 赵心童vs琼斯 新 11 武汉轮椅老人上高架蓄意碰瓷不实 12 第一个1000公里地铁城市要来了 热 13 梭子蟹上市第一批“受害者”出现 热 14 丢掉的塑料瓶被做成饼干了 15 8个月身体年轻近15岁 他做了什么" [ref=f26e70]:
+                - generic [ref=f26e75]:
+                  - generic "百度热搜" [ref=f26e76]:
+                    - link " " [ref=f26e77] [cursor=pointer]:
+                      - /url: https://top.baidu.com/board?platform=pc&sa=pcindex_a_right
+                      - generic [ref=f26e78]: 
+                      - generic [ref=f26e79]: 
+                    - link " 换一换" [ref=f26e81] [cursor=pointer]:
+                      - /url: javascript:void(0);
+                      - generic [ref=f26e82]: 
+                      - text: 换一换
+                  - generic [ref=f26e83]:
+                    - generic [ref=f26e84] [cursor=pointer]: 热搜榜
+                    - generic [ref=f26e85] [cursor=pointer]: 民生榜
+                    - generic [ref=f26e86] [cursor=pointer]: 财经榜
+                  - generic [ref=f26e88]:
+                    - generic [ref=f26e90]:
+                      - generic [ref=f26e91]: 
+                      - link "为民造福是最大政绩" [ref=f26e93] [cursor=pointer]:
+                        - /url: /s?wd=%E4%B8%BA%E6%B0%91%E9%80%A0%E7%A6%8F%E6%98%AF%E6%9C%80%E5%A4%A7%E6%94%BF%E7%BB%A9&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=421f4oJ%2BBUjrihnvlr5dI%2BXWQ%2ByMqHzec4SU8%2Ft7Bso0Vm0EgyFCH1LqFUw&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_1&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f26e95]:
+                      - generic [ref=f26e96]: "1"
+                      - link "官方：征集火箭军部队违规采购问题" [ref=f26e97] [cursor=pointer]:
+                        - /url: /s?wd=%E5%AE%98%E6%96%B9%EF%BC%9A%E5%BE%81%E9%9B%86%E7%81%AB%E7%AE%AD%E5%86%9B%E9%83%A8%E9%98%9F%E8%BF%9D%E8%A7%84%E9%87%87%E8%B4%AD%E9%97%AE%E9%A2%98&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=421f4oJ%2BBUjrihnvlr5dI%2BXWQ%2ByMqHzec4SU8%2Ft7Bso0Vm0EgyFCH1LqFUw&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_2&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f26e98]: 热
+                    - generic [ref=f26e100]:
+                      - generic [ref=f26e101]: "2"
+                      - link "自动驾驶违法 车企担责" [ref=f26e102] [cursor=pointer]:
+                        - /url: /s?wd=%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E8%BF%9D%E6%B3%95%20%E8%BD%A6%E4%BC%81%E6%8B%85%E8%B4%A3&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=421f4oJ%2BBUjrihnvlr5dI%2BXWQ%2ByMqHzec4SU8%2Ft7Bso0Vm0EgyFCH1LqFUw&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_3&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f26e103]: 新
+                    - generic [ref=f26e105]:
+                      - generic [ref=f26e106]: "3"
+                      - link "中国成功发射一箭七星" [ref=f26e107] [cursor=pointer]:
+                        - /url: /s?wd=%E4%B8%AD%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E4%B8%83%E6%98%9F&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=421f4oJ%2BBUjrihnvlr5dI%2BXWQ%2ByMqHzec4SU8%2Ft7Bso0Vm0EgyFCH1LqFUw&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_4&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f26e109]:
+                      - generic [ref=f26e110]: "4"
+                      - link "钟睒睒捐出9.27亿市值公司股份" [ref=f26e111] [cursor=pointer]:
+                        - /url: /s?wd=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90%E5%87%BA9.27%E4%BA%BF%E5%B8%82%E5%80%BC%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=421f4oJ%2BBUjrihnvlr5dI%2BXWQ%2ByMqHzec4SU8%2Ft7Bso0Vm0EgyFCH1LqFUw&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_5&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f26e113]:
+                      - generic [ref=f26e114]: "5"
+                      - link "50国发表反俄声明 美国未参与" [ref=f26e115] [cursor=pointer]:
+                        - /url: /s?wd=50%E5%9B%BD%E5%8F%91%E8%A1%A8%E5%8F%8D%E4%BF%84%E5%A3%B0%E6%98%8E%20%E7%BE%8E%E5%9B%BD%E6%9C%AA%E5%8F%82%E4%B8%8E&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=421f4oJ%2BBUjrihnvlr5dI%2BXWQ%2ByMqHzec4SU8%2Ft7Bso0Vm0EgyFCH1LqFUw&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_6&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f26e116]: 新
+                    - generic [ref=f26e118]:
+                      - generic [ref=f26e119]: "6"
+                      - link "榴莲价格彻底“崩了”" [ref=f26e120] [cursor=pointer]:
+                        - /url: /s?wd=%E6%A6%B4%E8%8E%B2%E4%BB%B7%E6%A0%BC%E5%BD%BB%E5%BA%95%E2%80%9C%E5%B4%A9%E4%BA%86%E2%80%9D&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=421f4oJ%2BBUjrihnvlr5dI%2BXWQ%2ByMqHzec4SU8%2Ft7Bso0Vm0EgyFCH1LqFUw&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_7&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f26e122]:
+                      - generic [ref=f26e123]: "7"
+                      - link "宇树研发费用或比牧原养猪经费还低" [ref=f26e124] [cursor=pointer]:
+                        - /url: /s?wd=%E5%AE%87%E6%A0%91%E7%A0%94%E5%8F%91%E8%B4%B9%E7%94%A8%E6%88%96%E6%AF%94%E7%89%A7%E5%8E%9F%E5%85%BB%E7%8C%AA%E7%BB%8F%E8%B4%B9%E8%BF%98%E4%BD%8E&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=421f4oJ%2BBUjrihnvlr5dI%2BXWQ%2ByMqHzec4SU8%2Ft7Bso0Vm0EgyFCH1LqFUw&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_8&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f26e126]:
+                      - generic [ref=f26e127]: "8"
+                      - link "8.86秒！人形机器人百米再破纪录" [ref=f26e128] [cursor=pointer]:
+                        - /url: /s?wd=8.86%E7%A7%92%EF%BC%81%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E7%B1%B3%E5%86%8D%E7%A0%B4%E7%BA%AA%E5%BD%95&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=c64fOmE6A%2BYdOSOJdsLlvqXlPdwtt4a9sJJhV31UKy3esFlC3E7I1NGktLY&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_9&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f26e129]: 新
+                    - generic [ref=f26e131]:
+                      - generic [ref=f26e132]: "9"
+                      - link "赵丽颖突发身体不适 取消直播活动" [ref=f26e133] [cursor=pointer]:
+                        - /url: /s?wd=%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%20%E5%8F%96%E6%B6%88%E7%9B%B4%E6%92%AD%E6%B4%BB%E5%8A%A8&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=c64fOmE6A%2BYdOSOJdsLlvqXlPdwtt4a9sJJhV31UKy3esFlC3E7I1NGktLY&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_10&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f26e135]:
+                      - generic [ref=f26e136]: "10"
+                      - link "赵心童vs琼斯" [ref=f26e137] [cursor=pointer]:
+                        - /url: /s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A5vs%E7%90%BC%E6%96%AF&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=c64fOmE6A%2BYdOSOJdsLlvqXlPdwtt4a9sJJhV31UKy3esFlC3E7I1NGktLY&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_11&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f26e138]: 新
+                    - generic [ref=f26e140]:
+                      - generic [ref=f26e141]: "11"
+                      - link "武汉轮椅老人上高架蓄意碰瓷不实" [ref=f26e142] [cursor=pointer]:
+                        - /url: /s?wd=%E6%AD%A6%E6%B1%89%E8%BD%AE%E6%A4%85%E8%80%81%E4%BA%BA%E4%B8%8A%E9%AB%98%E6%9E%B6%E8%93%84%E6%84%8F%E7%A2%B0%E7%93%B7%E4%B8%8D%E5%AE%9E&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=c64fOmE6A%2BYdOSOJdsLlvqXlPdwtt4a9sJJhV31UKy3esFlC3E7I1NGktLY&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_12&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f26e144]:
+                      - generic [ref=f26e145]: "12"
+                      - link "第一个1000公里地铁城市要来了" [ref=f26e146] [cursor=pointer]:
+                        - /url: /s?wd=%E7%AC%AC%E4%B8%80%E4%B8%AA1000%E5%85%AC%E9%87%8C%E5%9C%B0%E9%93%81%E5%9F%8E%E5%B8%82%E8%A6%81%E6%9D%A5%E4%BA%86&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=c64fOmE6A%2BYdOSOJdsLlvqXlPdwtt4a9sJJhV31UKy3esFlC3E7I1NGktLY&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_13&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f26e147]: 热
+                    - generic [ref=f26e149]:
+                      - generic [ref=f26e150]: "13"
+                      - link "梭子蟹上市第一批“受害者”出现" [ref=f26e151] [cursor=pointer]:
+                        - /url: /s?wd=%E6%A2%AD%E5%AD%90%E8%9F%B9%E4%B8%8A%E5%B8%82%E7%AC%AC%E4%B8%80%E6%89%B9%E2%80%9C%E5%8F%97%E5%AE%B3%E8%80%85%E2%80%9D%E5%87%BA%E7%8E%B0&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=c64fOmE6A%2BYdOSOJdsLlvqXlPdwtt4a9sJJhV31UKy3esFlC3E7I1NGktLY&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_14&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f26e152]: 热
+                    - generic [ref=f26e154]:
+                      - generic [ref=f26e155]: "14"
+                      - link "丢掉的塑料瓶被做成饼干了" [ref=f26e156] [cursor=pointer]:
+                        - /url: /s?wd=%E4%B8%A2%E6%8E%89%E7%9A%84%E5%A1%91%E6%96%99%E7%93%B6%E8%A2%AB%E5%81%9A%E6%88%90%E9%A5%BC%E5%B9%B2%E4%BA%86&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=c64fOmE6A%2BYdOSOJdsLlvqXlPdwtt4a9sJJhV31UKy3esFlC3E7I1NGktLY&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_1_15_15&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                    - generic [ref=f26e158]:
+                      - generic [ref=f26e159]: "15"
+                      - link "8个月身体年轻近15岁 他做了什么" [ref=f26e160] [cursor=pointer]:
+                        - /url: /s?wd=8%E4%B8%AA%E6%9C%88%E8%BA%AB%E4%BD%93%E5%B9%B4%E8%BD%BB%E8%BF%9115%E5%B2%81%20%E4%BB%96%E5%81%9A%E4%BA%86%E4%BB%80%E4%B9%88&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=c64fOmE6A%2BYdOSOJdsLlvqXlPdwtt4a9sJJhV31UKy3esFlC3E7I1NGktLY&rqid=bc924d66000488ed&rsf=21b3e9eb7868e4fe81f411e8de5d1f4b_16_30_16&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+        - generic [ref=f26e161]:
+          - generic [ref=f26e168]:
+            - generic [ref=f26e170]:
+              - generic [ref=f26e179]:
+                - heading [level=2] [ref=f26e180]:
+                  - mark [ref=f26e181]:
+                    - link "曙光 8000（登峰）" [ref=f26e182] [cursor=pointer]:
+                      - /url: /s?wd=%E6%9B%99%E5%85%89%208000%EF%BC%88%E7%99%BB%E5%B3%B0%EF%BC%89&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=c64fOmE6A%2BYdOSOJdsLlvqXlPdwtt4a9sJJhV31UKy3esFlC3E7I1NGktLY&rsv_dl=re_dqa_generate&sa=re_dqa_generate
+                      - text: 曙光 8000（登峰
+                      - generic [ref=f26e183]: ） 
+                - paragraph [ref=f26e184]:
+                  - text: 我国首个全国产 10 万卡人工智能超集群名为
+                  - mark [ref=f26e185]:
+                    - text: ‌
+                    - strong [ref=f26e186]: 曙光 8000（登峰）
+                    - text: ‌
+                  - text: ，已于 2026 年 7 月在河南郑州正式落成投用，并同步接入国家超算互联网郑州核心节点 。‌‌
+                  - button "参考文档，单指双击即可执行" [ref=f26e187]:
+                    - generic [ref=f26e188]: 官媒
+                  - text: ‌
+                  - generic [ref=f26e191]: 
+              - generic [ref=f26e197]:
+                - generic [ref=f26e200]:
+                  - generic [ref=f26e201]:
+                    - generic [ref=f26e202]:
+                      - generic [ref=f26e203]: 这套系统有什么特别之处
+                      - text: 
+                    - list [ref=f26e214]:
+                      - listitem [ref=f26e215]:
+                        - mark [ref=f26e216]:
+                          - text: ‌
+                          - strong [ref=f26e217]: 全链路全国产化
+                          - text: ‌
+                        - text: ：从底层芯片、计算系统到存储、网络、散热，均采用国产自研产品，打破了过去大型算力中心依赖海外芯片和高速互联设备的现状 。
+                      - listitem [ref=f26e218]:
+                        - mark [ref=f26e219]:
+                          - text: ‌
+                          - strong [ref=f26e220]: 超智融合架构
+                          - text: ‌
+                        - text: ：摈弃传统分区方式，一套硬件平台即可兼顾高精度科学计算（如 FP64）和低精度智能计算（如 INT8），实现算力资源复用 。
+                      - listitem [ref=f26e221]:
+                        - mark [ref=f26e222]:
+                          - text: ‌
+                          - strong [ref=f26e223]: 规模与能效领先
+                          - text: ‌
+                        - text: ：部署十万张 AI 加速卡，采用
+                        - link "浸没式相变液冷技术" [ref=f26e224] [cursor=pointer]:
+                          - /url: /s?wd=%E6%B5%B8%E6%B2%A1%E5%BC%8F%E7%9B%B8%E5%8F%98%E6%B6%B2%E5%86%B7%E6%8A%80%E6%9C%AF&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=cd3blNSWKP%2BUWZjbByqUFTGSMkY8SOjbd2VroaQAnDPVQ3PW5ujH0oPOs90&rsv_dl=re_dqa_generate&sa=re_dqa_generate
+                          - text: 浸没式相变液冷技
+                          - generic [ref=f26e225]: 术 
+                        - text: ，全年自然冷却状态下 PUE 低至 1.04，并在 2026 全球
+                        - link "IO500" [ref=f26e226] [cursor=pointer]:
+                          - /url: /s?wd=IO500&usm=1&ie=utf-8&rsv_pq=bc924d66000488ed&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&rsv_t=cd3blNSWKP%2BUWZjbByqUFTGSMkY8SOjbd2VroaQAnDPVQ3PW5ujH0oPOs90&rsv_dl=re_dqa_generate&sa=re_dqa_generate
+                          - text: IO50
+                          - generic [ref=f26e227]: 0 
+                        - text: 榜单中获得生产型全节点和 10 节点性能双榜第一 。‌‌‌
+                        - button "参考文档，单指双击即可执行"
+                        - text: ‌
+                        - generic [ref=f26e228]: 
+                  - generic [ref=f26e234]:
+                    - generic [ref=f26e235]:
+                      - generic [ref=f26e236]: 投用后运行情况如何
+                      - text: 
+                    - list [ref=f26e247]:
+                      - listitem [ref=f26e248]:
+                        - mark [ref=f26e249]:
+                          - text: ‌
+                          - strong [ref=f26e250]: 满载运行
+                          - text: ‌
+                        - text: ：投用首周已实现满载运行，日均处理作业数突破 15 万个，单日处理作业峰值超过 50 万个 。
+                      - listitem [ref=f26e251]:
+                        - mark [ref=f26e252]:
+                          - text: ‌
+                          - strong [ref=f26e253]: 应用适配广泛
+                          - text: ‌
+                        - text: ：已完成 300 余项重点应用深度适配，覆盖大模型训练、高通量推理、科学计算等场景，涵盖气象、能源、生物医药、工业仿真等 20 多个行业领域 。
+                      - listitem [ref=f26e254]:
+                        - mark [ref=f26e255]:
+                          - text: ‌
+                          - strong [ref=f26e256]: 服务能力
+                          - text: ‌
+                        - text: ：可稳定承接全国 5% 至 10% 的大模型 Token 访问流量，大幅压缩科研迭代周期，如流体力学模拟任务依托十万卡并行算力仅需一日即可完成 。‌‌
+                        - button "参考文档，单指双击即可执行" [ref=f26e257]:
+                          - generic [ref=f26e258]: 官媒
+                        - text: ‌
+                        - generic [ref=f26e261]: 
+                  - generic [ref=f26e267]:
+                    - generic [ref=f26e268]:
+                      - generic [ref=f26e269]: 对国家算力网络意味着什么
+                      - text: 
+                    - list [ref=f26e280]:
+                      - listitem [ref=f26e281]:
+                        - mark [ref=f26e282]:
+                          - text: ‌
+                          - strong [ref=f26e283]: 迈入新阶段
+                          - text: ‌
+                        - text: ：标志着我国算力基础设施建设正式迈入 10 万卡级部署阶段，补齐了国内超大规模自主算力供给短板 。
+                      - listitem [ref=f26e284]:
+                        - mark [ref=f26e285]:
+                          - text: ‌
+                          - strong [ref=f26e286]: 融入国家网络
+                          - text: ‌
+                        - text: ：依托国家超算互联网接入全国一体化算力网，面向科研院所和产业用户提供普惠算力服务，推动算力向更广泛的用户群体渗透 。
+                      - listitem [ref=f26e287]:
+                        - mark [ref=f26e288]:
+                          - text: ‌
+                          - strong [ref=f26e289]: 生态协同
+                          - text: ‌
+                        - text: ：中科曙光围绕国产通用计算平台构建产业生态系统联合体，汇聚超过 6000 家产业合作伙伴，共同推动我国计算产业发展 。‌‌
+                        - button "参考文档，单指双击即可执行" [ref=f26e290]:
+                          - generic [ref=f26e291]: 官媒
+                        - text: ‌
+                        - generic [ref=f26e294]: 
+                - paragraph [ref=f26e306]: 需要我帮你梳理曙光8000登峰在气象、能源、生物医药等领域的具体应用案例吗？可以直观感受它如何赋能行业。
+              - generic [ref=f26e310]:
+                - textbox "👌好的，继续吧" [ref=f26e311]
+                - generic [ref=f26e312]: 
+            - generic [ref=f26e322] [cursor=pointer]:
+              - generic [ref=f26e323]: 展开剩余51%内容
+              - generic [ref=f26e324]: 
+            - generic [ref=f26e325]:
+              - generic [ref=f26e326]: AI总结52篇结果生成
+              - generic [ref=f26e327]:
+                - generic [ref=f26e331] [cursor=pointer]:
+                  - generic [ref=f26e332]: 
+                  - generic [ref=f26e336]: 
+                  - generic [ref=f26e340]:
+                    - generic [ref=f26e341]: 
+                    - generic [ref=f26e347]:
+                      - generic [ref=f26e348]: 发改委 首个全国产10万卡 人工智能超集群 正式投用
+                      - generic [ref=f26e353]:
+                        - generic [ref=f26e354]: 长按识别，即刻体验百度AI
+                        - generic [ref=f26e355]: 以上内容均由AI生成
+                  - generic [ref=f26e357]: 
+                  - generic [ref=f26e361]: 
+                - generic [ref=f26e368]:
+                  - text: 
+                  - generic [ref=f26e369]: 
+          - generic [ref=f26e373]:
+            - generic [ref=f26e375]:
+              - heading [level=3] [ref=f26e376]:
+                - link [ref=f26e377] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=kyL7J8rmQ369TsOrLMHNnWT7BnU6Zjp2tX8c3d_GkfVIoibYBUm1hUD4mr71KBbKnQHloi9OpMi9xvuoV5T53i_U4TIPJJd_wxIxxmyAik163bBtKXkJJanQ6prr4Y2H
+                  - generic [ref=f26e379]:
+                    - emphasis [ref=f26e380]: 首个全国产10万卡人工智能超集群正式投用
+                    - text: “超级大脑”运转起来-新华网...
+              - link [ref=f26e381] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=kyL7J8rmQ369TsOrLMHNnWT7BnU6Zjp2tX8c3d_GkfVIoibYBUm1hUD4mr71KBbKnQHloi9OpMi9xvuoV5T53i_U4TIPJJd_wxIxxmyAik163bBtKXkJJanQ6prr4Y2H
+            - generic [ref=f26e382]:
+              - link [ref=f26e384] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=kyL7J8rmQ369TsOrLMHNnWT7BnU6Zjp2tX8c3d_GkfVIoibYBUm1hUD4mr71KBbKnQHloi9OpMi9xvuoV5T53i_U4TIPJJd_wxIxxmyAik163bBtKXkJJanQ6prr4Y2H
+              - generic [ref=f26e389]:
+                - generic [ref=f26e395] [cursor=pointer]:
+                  - text: 2026年7月27日
+                  - generic [ref=f26e396]:
+                    - text: 近日,我国
+                    - emphasis [ref=f26e397]: 首个全国产10万卡人工智能超集群
+                    - text: ——曙光8000正式落成投用,并同步接入国家超算互联网郑州核心节点。这标志着我国算力基础设施建设正式迈入10万卡级部署阶段。曙光8000投用首周已实现满载运行,日均处理作业数突破15万个,单日处理作业峰值超过50万个,已完成多项超智融合应用适配,覆盖大模型训练、高通量推理...
+                - generic [ref=f26e399]:
+                  - link "头像 新华网" [ref=f26e402] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=kyL7J8rmQ369TsOrLMHNnWT7BnU6Zjp2tX8c3d_GkfVIoibYBUm1hUD4mr71KBbKnQHloi9OpMi9xvuoV5T53i_U4TIPJJd_wxIxxmyAik163bBtKXkJJanQ6prr4Y2H
+                    - img "头像" [ref=f26e405]
+                    - generic [ref=f26e406]: 新华网
+                    - generic [ref=f26e407]: 
+                  - generic [ref=f26e409]: 权威媒体
+          - generic [ref=f26e414]:
+            - generic [ref=f26e416]:
+              - heading [level=3] [ref=f26e417]:
+                - link [ref=f26e418] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=Ztd4n2ErJo8myzvpLwftRIZnrduLFlI9_4-b5dTQEIHzWu5YAjxfgtpZxTI7bMzOEokHD_8Dbt_5DSOysBPsdnWoZjhFsHcRY6fjcqQiRjq
+                  - generic [ref=f26e420]:
+                    - emphasis [ref=f26e421]: 首个全国产10万卡人工智能超集群正式投用
+                    - text: “超级大脑”运转起来
+              - link [ref=f26e422] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=Ztd4n2ErJo8myzvpLwftRIZnrduLFlI9_4-b5dTQEIHzWu5YAjxfgtpZxTI7bMzOEokHD_8Dbt_5DSOysBPsdnWoZjhFsHcRY6fjcqQiRjq
+            - generic [ref=f26e427] [cursor=pointer]:
+              - text: 2026年7月27日
+              - generic [ref=f26e428]:
+                - text: 近日,我国
+                - emphasis [ref=f26e429]: 首个全国产10万卡人工智能超集群
+                - text: ——曙光8000正式落成投用,并同步接入国家超算互联网郑州核心节点。这标志着我国算力基础设施建设正式迈入10万卡级部署阶段。曙光8000投用首周已实现满载运行,日均处理作业数突破15万个,单日处理作业峰值超过50万个,已完成多项超智融合应用适配,覆盖大模型训练、高通量推理、...
+            - generic [ref=f26e431]:
+              - link "党建网" [ref=f26e434] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=Ztd4n2ErJo8myzvpLwftRIZnrduLFlI9_4-b5dTQEIHzWu5YAjxfgtpZxTI7bMzOEokHD_8Dbt_5DSOysBPsdnWoZjhFsHcRY6fjcqQiRjq
+                - generic [ref=f26e436]: 
+              - generic [ref=f26e438]: 权威媒体
+          - generic [ref=f26e443]:
+            - generic [ref=f26e445]:
+              - heading [level=3] [ref=f26e446]:
+                - link [ref=f26e447] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHKg7G-lqWCdetgINjzQYd8WxkM5Y5B8jTjZZIkNURvAAcdw1H-LrZsE0k8Brj5b6Oq
+                  - generic [ref=f26e449]:
+                    - text: 国家发展改革
+                    - emphasis [ref=f26e450]: 委
+                    - text: ":"
+                    - emphasis [ref=f26e451]: 首个全国产10万卡人工智能超集群投用
+              - link [ref=f26e452] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHKg7G-lqWCdetgINjzQYd8WxkM5Y5B8jTjZZIkNURvAAcdw1H-LrZsE0k8Brj5b6Oq
+            - generic [ref=f26e453]:
+              - link [ref=f26e455] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHKg7G-lqWCdetgINjzQYd8WxkM5Y5B8jTjZZIkNURvAAcdw1H-LrZsE0k8Brj5b6Oq
+              - generic [ref=f26e460]:
+                - generic [ref=f26e466] [cursor=pointer]:
+                  - text: 2026年7月31日
+                  - generic [ref=f26e467]:
+                    - text: 7月31日上午，国家发展改革委举行7月份新闻发布会。国家发展改革委政策研究室主任、新闻发言人蒋毅介绍，我国
+                    - emphasis [ref=f26e468]: 首个全国产10万卡人工智能超集群正式投用
+                    - text: ，截至6月底，全国智能算力规模达到去年同期的2.8倍。发布会现场。刚刚落幕的2026年世界人工智能大会上，351款展品是“全球首发”，大批创新成果集中亮相，是我国人工智...
+                - link "头像  顶端新闻" [ref=f26e473] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHKg7G-lqWCdetgINjzQYd8WxkM5Y5B8jTjZZIkNURvAAcdw1H-LrZsE0k8Brj5b6Oq
+                  - generic [ref=f26e474]:
+                    - img "头像" [ref=f26e476]
+                    - generic [ref=f26e477]: 
+                  - generic [ref=f26e479]: 顶端新闻
+                  - generic [ref=f26e480]: 
+          - generic [ref=f26e485]:
+            - generic [ref=f26e487]:
+              - heading [level=3] [ref=f26e488]:
+                - link [ref=f26e489] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM7g8y_JFYudcpsET3aVwtgR07J8KWcbXOhmyzpR4lBwKQu21vS8v1aqH-LJbhHYOu
+                  - generic [ref=f26e491]:
+                    - emphasis [ref=f26e492]: 首个全国产10万卡AI超集群投用
+                    - text: 全国算力“一张网”加速成形
+              - link [ref=f26e493] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM7g8y_JFYudcpsET3aVwtgR07J8KWcbXOhmyzpR4lBwKQu21vS8v1aqH-LJbhHYOu
+            - generic [ref=f26e494]:
+              - link [ref=f26e496] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM7g8y_JFYudcpsET3aVwtgR07J8KWcbXOhmyzpR4lBwKQu21vS8v1aqH-LJbhHYOu
+              - generic [ref=f26e501]:
+                - generic [ref=f26e507] [cursor=pointer]:
+                  - text: 2026年8月9日
+                  - generic [ref=f26e508]:
+                    - text: 记者从国家发展改革委了解到，今年以来，我国算力底座进一步夯实，
+                    - emphasis [ref=f26e509]: 首个全国产10万卡人工智能超集群
+                    - text: 日前
+                    - emphasis [ref=f26e510]: 正式投用
+                    - text: 。标志着我国算力基础设施建设迈入10万卡级部署新阶段。万卡集群密集上新 算力节点加速扩容 全国多个算力节点迎来新一轮算力扩容。在国家超算互联网郑州核心节点，首个全国产10万卡人工智能超集群投入运行。工作...
+                - link "头像  北青网" [ref=f26e515] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM7g8y_JFYudcpsET3aVwtgR07J8KWcbXOhmyzpR4lBwKQu21vS8v1aqH-LJbhHYOu
+                  - generic [ref=f26e516]:
+                    - img "头像" [ref=f26e518]
+                    - generic [ref=f26e519]: 
+                  - generic [ref=f26e521]: 北青网
+                  - generic [ref=f26e522]: 
+          - generic [ref=f26e527]:
+            - generic [ref=f26e529]:
+              - heading [level=3] [ref=f26e530]:
+                - link [ref=f26e531] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=u5q6uzDKZ_YPmq-Mr0jEMXEOO64tC8wAIIm9WPSgW2K-coM9Mihay__hdPpF6bxU3xc4kRhOi6MSV1ew7OsKRfXicFpbKxUiUKGg6yt24Rm
+                  - generic [ref=f26e533]:
+                    - emphasis [ref=f26e534]: 首个全国产10万卡AI超集群投用
+                    - text: 算力基础设施迈入新阶段_新闻频道...
+              - link [ref=f26e535] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=u5q6uzDKZ_YPmq-Mr0jEMXEOO64tC8wAIIm9WPSgW2K-coM9Mihay__hdPpF6bxU3xc4kRhOi6MSV1ew7OsKRfXicFpbKxUiUKGg6yt24Rm
+            - generic [ref=f26e540] [cursor=pointer]:
+              - text: 2026年8月9日
+              - generic [ref=f26e541]:
+                - text: 国家发展改革委透露,今年我国算力基础进一步加强,
+                - emphasis [ref=f26e542]: 首个全国产10万卡人工智能超集群
+                - text: 已正式投入使用。这标志着我国算力基础设施建设进入了10万卡级部署的新阶段。多个地区的算力节点正在进行新一轮的算力扩容。在郑州核心节点,这一全国产的人工智能超集群已经开始运行。工作人员指出,该集群的独特之处在于它结合了科学计算与...
+            - link "中华网·新闻" [ref=f26e547] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=u5q6uzDKZ_YPmq-Mr0jEMXEOO64tC8wAIIm9WPSgW2K-coM9Mihay__hdPpF6bxU3xc4kRhOi6MSV1ew7OsKRfXicFpbKxUiUKGg6yt24Rm
+              - generic [ref=f26e549]: 
+          - generic [ref=f26e554]:
+            - generic [ref=f26e556]:
+              - heading [level=3] [ref=f26e557]:
+                - link [ref=f26e558] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=u5q6uzDKZ_YPmq-Mr0jEMTc86m6mNzFIaRanlQn9kGeiCIVzKFc4FOSxKPyQFyrPLHHSt2V4zW3ch60ciCM4oOkVk2byW7itaSHGgWuB5x3
+                  - generic [ref=f26e560]:
+                    - emphasis [ref=f26e561]: 首个全国产
+                    - text: 十万
+                    - emphasis [ref=f26e562]: 卡AI超集群
+                    - text: ——曙光8000(登峰)真机首次面向全球...
+              - link [ref=f26e563] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=u5q6uzDKZ_YPmq-Mr0jEMTc86m6mNzFIaRanlQn9kGeiCIVzKFc4FOSxKPyQFyrPLHHSt2V4zW3ch60ciCM4oOkVk2byW7itaSHGgWuB5x3
+            - generic [ref=f26e564]:
+              - link [ref=f26e566] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=u5q6uzDKZ_YPmq-Mr0jEMTc86m6mNzFIaRanlQn9kGeiCIVzKFc4FOSxKPyQFyrPLHHSt2V4zW3ch60ciCM4oOkVk2byW7itaSHGgWuB5x3
+              - generic [ref=f26e571]:
+                - generic [ref=f26e577] [cursor=pointer]:
+                  - text: 2026年7月17日
+                  - generic [ref=f26e578]:
+                    - text: 大会期间,中国
+                    - emphasis [ref=f26e579]: 首个全国产
+                    - text: 十万
+                    - emphasis [ref=f26e580]: 卡AI超集群
+                    - text: ——曙光8000(登峰)真机首次面向全球公开亮相,并入...
+                - link "头像 中国发展网" [ref=f26e585] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=u5q6uzDKZ_YPmq-Mr0jEMTc86m6mNzFIaRanlQn9kGeiCIVzKFc4FOSxKPyQFyrPLHHSt2V4zW3ch60ciCM4oOkVk2byW7itaSHGgWuB5x3
+                  - img "头像" [ref=f26e588]
+                  - generic [ref=f26e589]: 中国发展网
+                  - generic [ref=f26e590]: 
+          - generic [ref=f26e595]:
+            - generic [ref=f26e597]:
+              - heading [level=3] [ref=f26e598]:
+                - link [ref=f26e599] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM7g8y_JFYudcpsET3aVwtgjbI2UG2hIAvtWlrlzi3K20i2ttynEa-rW7VFUo0JhOS
+                  - generic [ref=f26e601]:
+                    - emphasis [ref=f26e602]: 首个全国产10万卡AI超集群
+                    - text: 全面
+                    - emphasis [ref=f26e603]: 投用
+                    - text: :每秒峰值算力=全人类持续计算...
+              - link [ref=f26e604] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM7g8y_JFYudcpsET3aVwtgjbI2UG2hIAvtWlrlzi3K20i2ttynEa-rW7VFUo0JhOS
+            - generic [ref=f26e605]:
+              - link [ref=f26e607] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM7g8y_JFYudcpsET3aVwtgjbI2UG2hIAvtWlrlzi3K20i2ttynEa-rW7VFUo0JhOS
+              - generic [ref=f26e612]:
+                - generic [ref=f26e618] [cursor=pointer]:
+                  - text: 2026年8月9日
+                  - generic [ref=f26e619]:
+                    - text: 郑州龙湖北岸，一栋棕红色的建筑里，30亿颗电子元器件正在全速奔腾。这是中国
+                    - emphasis [ref=f26e620]: 首个全国产
+                    - text: 十万
+                    - emphasis [ref=f26e621]: 卡AI超集群
+                    - text: ，曙光8000（登峰）。7月10日落成，8月9日央视报道全面投用。国家高性能计算机工程技术研究中心总工程师卜景德说了一组让人坐不住的数字：“每秒钟的峰值计算能力，相当于全人类持续计算200年。”什么意思？你...
+                - link "头像 智慧驿站" [ref=f26e626] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM7g8y_JFYudcpsET3aVwtgjbI2UG2hIAvtWlrlzi3K20i2ttynEa-rW7VFUo0JhOS
+                  - img "头像" [ref=f26e629]
+                  - generic [ref=f26e630]: 智慧驿站
+                  - generic [ref=f26e631]: 
+          - generic [ref=f26e636]:
+            - generic [ref=f26e638]:
+              - heading [level=3] [ref=f26e639]:
+                - link [ref=f26e640] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM0ICyFUgRJLBz_8mD1zAkJLKD1uYVNoHjin4rJvL7bjSk0c-BY1q4m1LPRPQOnqky
+                  - generic [ref=f26e642]:
+                    - text: 视频丨我国
+                    - emphasis [ref=f26e643]: 首个全国产
+                    - text: 十万
+                    - emphasis [ref=f26e644]: 卡AI超集群正式
+                    - text: 落成
+              - link [ref=f26e645] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM0ICyFUgRJLBz_8mD1zAkJLKD1uYVNoHjin4rJvL7bjSk0c-BY1q4m1LPRPQOnqky
+            - generic [ref=f26e646]:
+              - link [ref=f26e648] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM0ICyFUgRJLBz_8mD1zAkJLKD1uYVNoHjin4rJvL7bjSk0c-BY1q4m1LPRPQOnqky
+              - generic [ref=f26e653]:
+                - generic [ref=f26e659] [cursor=pointer]:
+                  - generic [ref=f26e660]: 视频
+                  - text: 2026年7月10日
+                  - generic [ref=f26e662]:
+                    - text: 7月10日，我国
+                    - emphasis [ref=f26e663]: 首个全国产
+                    - text: 十万
+                    - emphasis [ref=f26e664]: 卡AI超集群
+                    - text: ——曙光8000（登峰）正式落成，并同步接入国家超算互联网。这标志着AI基础设施建设开始从万卡级迈向十万卡级部署阶段。十万卡落地 AI基础设施新标准 随着大模型、科学智能和智能体应用加速发展，算力基础设施正从千卡、万卡集群向更大规模演进。面向高并发、高吞吐、多精度、多...
+                - link "baijiahao.baidu.com/s?id..." [ref=f26e669] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=xkDuzV49eV1wpLKUhV0tFvtITHyvqX6JphyyPP51wHM0ICyFUgRJLBz_8mD1zAkJLKD1uYVNoHjin4rJvL7bjSk0c-BY1q4m1LPRPQOnqky
+                  - generic [ref=f26e671]: 
+          - generic [ref=f26e676]:
+            - generic [ref=f26e678]:
+              - heading [level=3] [ref=f26e679]:
+                - link [ref=f26e680] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=vL9ZJlFUUH9ntOixDWJ40IMaiohLYAdI92JqOmnh1-Szr4sY0xY8M2aqbVmd687DE-qKBJVQrAF4XgtRubBbOu-k4k3b-BFR2PA7oY-d4M7
+                  - generic [ref=f26e682]:
+                    - emphasis [ref=f26e683]: 首个全国产10万卡AI超集群投用
+                    - text: ;今年上半年人形机器人领域新设企业11.6万...
+              - link [ref=f26e684] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=vL9ZJlFUUH9ntOixDWJ40IMaiohLYAdI92JqOmnh1-Szr4sY0xY8M2aqbVmd687DE-qKBJVQrAF4XgtRubBbOu-k4k3b-BFR2PA7oY-d4M7
+            - generic [ref=f26e689] [cursor=pointer]:
+              - text: 2026年8月10日
+              - generic [ref=f26e690]:
+                - text: 丨2026年8月10日 星期一丨 NO.1
+                - emphasis [ref=f26e691]: 首个全国产10万卡AI超集群
+                - text: 投用 日前,
+                - emphasis [ref=f26e692]: 首个全国产10万卡人工智能超集群正式投用
+                - text: ",标志着我国算力基础设施建设迈入10万卡级部署新阶段。全国多个算力节点迎来新一轮算力扩容。在国家超算互联网郑州核心节点,首个全国产10万卡人工智能超集群投入运行,科学计算加智能计算的融合算力,为未..."
+            - link "每日经济新闻" [ref=f26e697] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=vL9ZJlFUUH9ntOixDWJ40IMaiohLYAdI92JqOmnh1-Szr4sY0xY8M2aqbVmd687DE-qKBJVQrAF4XgtRubBbOu-k4k3b-BFR2PA7oY-d4M7
+              - generic [ref=f26e699]: 
+        - generic [ref=f26e703]:
+          - generic [ref=f26e704]: 相关搜索
+          - table [ref=f26e705]:
+            - rowgroup [ref=f26e706]:
+              - row [ref=f26e707]:
+                - cell [ref=f26e708]:
+                  - link "人工智能发展" [ref=f26e709] [cursor=pointer]:
+                    - /url: /s?wd=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%8F%91%E5%B1%95&tn=baidu&rsf=101631202&rsp=0&f=1&rs_src=0&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&rsv_dl=brs_28338_1
+                - cell [ref=f26e712]:
+                  - link "首个人工智能" [ref=f26e713] [cursor=pointer]:
+                    - /url: /s?wd=%E9%A6%96%E4%B8%AA%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&tn=baidu&rsf=101631202&rsp=1&f=1&rs_src=0&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&rsv_dl=brs_28338_2
+              - row [ref=f26e716]:
+                - cell [ref=f26e717]:
+                  - link "人工智能ai是指什么" [ref=f26e718] [cursor=pointer]:
+                    - /url: /s?wd=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BDai%E6%98%AF%E6%8C%87%E4%BB%80%E4%B9%88&tn=baidu&rsf=101631202&rsp=2&f=1&rs_src=0&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&rsv_dl=brs_28338_3
+                - cell [ref=f26e721]:
+                  - link "强人工智能或超人工智能" [ref=f26e722] [cursor=pointer]:
+                    - /url: /s?wd=%E5%BC%BA%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%88%96%E8%B6%85%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&tn=baidu&rsf=101631202&rsp=3&f=1&rs_src=0&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&rsv_dl=brs_28338_4
+      - generic [ref=f26e727]:
+        - link:
+          - /url: ""
+        - strong [ref=f26e728]:
+          - generic [ref=f26e729]: "1"
+        - link "2" [ref=f26e730] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=10&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=
+        - link "3" [ref=f26e732] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=20&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=
+        - link "4" [ref=f26e734] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=30&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=
+        - link "5" [ref=f26e736] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=40&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=
+        - link "6" [ref=f26e738] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=50&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=
+        - link "7" [ref=f26e740] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=60&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=
+        - link "8" [ref=f26e742] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=70&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=
+        - link "9" [ref=f26e744] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=80&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=
+        - link "10" [ref=f26e746] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=90&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=
+        - link [ref=f26e748] [cursor=pointer]:
+          - /url: /s?wd=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&pn=10&oq=%E5%8F%91%E6%94%B9%E5%A7%94%20%E9%A6%96%E4%B8%AA%E5%85%A8%E5%9B%BD%E4%BA%A710%E4%B8%87%E5%8D%A1%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%B6%85%E9%9B%86%E7%BE%A4%20%E6%AD%A3%E5%BC%8F%E6%8A%95%E7%94%A8&ie=utf-8&usm=1&rsv_pq=bc924d66000488ed&rsv_t=875ahgDaazt5%2FvJXnf8Wm8xm9UokjPhUq7Rq6H4F4XTn4ABn4bDVWz6CGY8&topic_pn=&rsv_page=1
+      - generic [ref=f26e753]:
+        - link "帮助" [ref=f26e754] [cursor=pointer]:
+          - /url: https://help.baidu.com/question?prod_id=1
+        - link "举报" [ref=f26e755] [cursor=pointer]:
+          - /url: https://help.baidu.com/jubao?source=search
+        - link "用户反馈" [ref=f26e756] [cursor=pointer]:
+          - /url: javascript:;
+        - link "企业推广" [ref=f26e757] [cursor=pointer]:
+          - /url: https://e.baidu.com/lp/search/?refer=1298

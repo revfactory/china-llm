@@ -1,0 +1,194 @@
+- generic [active] [ref=f55e1]:
+  - paragraph [ref=f55e7]:
+    - link "激活卡" [ref=f55e8] [cursor=pointer]:
+      - /url: https://app.eeo.com.cn/?app=member&controller=index&action=card
+    - text: "|"
+    - link "电子版" [ref=f55e9] [cursor=pointer]:
+      - /url: https://www.eeo.com.cn/epaper/eeocover/1.shtml
+    - text: "|"
+    - link "购物车" [ref=f55e10] [cursor=pointer]:
+      - /url: javascript:void(0);
+    - text: "|"
+    - link "注册" [ref=f55e12] [cursor=pointer]:
+      - /url: https://app.eeo.com.cn/?app=member&controller=index&action=register
+    - text: "|"
+    - link "登录" [ref=f55e13] [cursor=pointer]:
+      - /url: javascript:void(0);
+  - generic [ref=f55e16]:
+    - list [ref=f55e17]:
+      - listitem [ref=f55e18]:
+        - link "推荐" [ref=f55e19] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn
+      - listitem [ref=f55e20]: "|"
+      - listitem [ref=f55e21]:
+        - link "快讯" [ref=f55e22] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/kuaixun/
+      - listitem [ref=f55e23]: "|"
+      - listitem [ref=f55e24]:
+        - link "科技+" [ref=f55e25] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/keji/
+      - listitem [ref=f55e26]: "|"
+      - listitem [ref=f55e27]:
+        - link "金融" [ref=f55e28] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/jinrong/
+      - listitem [ref=f55e29]: "|"
+      - listitem [ref=f55e30]:
+        - link "产业" [ref=f55e31] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/chanye/
+      - listitem [ref=f55e32]: "|"
+      - listitem [ref=f55e33]:
+        - link "观察家" [ref=f55e34] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/guanchajia/
+      - listitem [ref=f55e35]: "|"
+      - listitem [ref=f55e36]:
+        - link "ESG" [ref=f55e37] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/esg/
+      - listitem [ref=f55e38]: "|"
+      - listitem [ref=f55e39]:
+        - link "出海" [ref=f55e40] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/chuhai/
+      - listitem [ref=f55e41]: "|"
+      - listitem [ref=f55e42]:
+        - link "书评" [ref=f55e43] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/shuping/
+      - listitem [ref=f55e44]: "|"
+      - listitem [ref=f55e45]:
+        - link "专题" [ref=f55e46] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/zhuanti/
+      - listitem [ref=f55e47]: "|"
+      - listitem [ref=f55e48]:
+        - link "视频" [ref=f55e49] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/shipin/
+      - listitem [ref=f55e50]: "|"
+      - listitem [ref=f55e51]:
+        - link "直播" [ref=f55e52] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/zhibo/
+      - listitem [ref=f55e53]: "|"
+      - listitem [ref=f55e54]:
+        - link "图片社" [ref=f55e55] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/jg/tupian/
+    - link [ref=f55e57] [cursor=pointer]:
+      - /url: https://www.eeo.com.cn/search/index.shtml
+  - generic [ref=f55e60]:
+    - generic [ref=f55e61]:
+      - generic [ref=f55e62]:
+        - heading "壁仞科技2025年营收10.35亿元，同比增长207.2%" [level=1] [ref=f55e63]
+        - paragraph [ref=f55e64]:
+          - text: 经观智讯2026-03-31 10:48
+          - link [ref=f55e65] [cursor=pointer]:
+            - /url: "javascript:"
+          - link [ref=f55e66] [cursor=pointer]:
+            - /url: "javascript:"
+      - generic [ref=f55e68]:
+        - generic [ref=f55e69]:
+          - paragraph [ref=f55e70]:
+            - strong [ref=f55e71]: 经济观察网
+            - text: 壁仞科技于2026年3月30日盘后发布的2025年全年业绩报告，是其2026年1月港股上市后的首份年报，其中多项关键指标表现突出。
+          - paragraph [ref=f55e72]:
+            - strong [ref=f55e73]: 业绩经营情况
+          - paragraph [ref=f55e74]: 报告期内，公司实现收入10.35亿元人民币，同比增长207.2%；毛利达到5.57亿元，同比增长210.8%，毛利率为53.8%，同比提升63个基点。这一增长主要得益于旗舰通用GPU产品BR106及BR166在下半年实现全形态量产与规模交付。
+          - paragraph [ref=f55e75]:
+            - strong [ref=f55e76]: 财务状况
+          - paragraph [ref=f55e77]: 公司2025年研发开支为14.76亿元，同比增长78.5%，主要用于产品技术迭代和新一代产品量产准备。经调整年内亏损为8.74亿元，亏损同比扩大13.9%，反映出公司在收入高增长的同时，持续进行高强度研发投入。
+          - paragraph [ref=f55e78]:
+            - strong [ref=f55e79]: 业务进展情况
+          - paragraph [ref=f55e80]: 2025年，壁仞科技成功交付了多个大规模智算集群项目，包括2048卡光互连光交换GPU超节点集群和多个市场化的数千卡级智算集群。客户群体涵盖国家级算力平台、电信运营商、商业AIDC、AI/大模型公司及企业客户，显示其商业化落地能力显著增强。
+          - paragraph [ref=f55e81]:
+            - strong [ref=f55e82]: 经营状况
+          - paragraph [ref=f55e83]: 为应对下游旺盛需求，截至2025年末，公司存货余额达9.49亿元，同比大幅增长520.4%。同时，公司资金储备充裕，为后续技术研发和产能扩张提供了保障。
+          - paragraph [ref=f55e84]: 以上内容基于公开资料整理，不构成投资建议。
+        - link "收藏" [ref=f55e86] [cursor=pointer]:
+          - /url: javascript:addFavorite();
+    - generic [ref=f55e87]:
+      - heading "热新闻" [level=1] [ref=f55e88]
+      - list [ref=f55e89]:
+        - listitem [ref=f55e90]:
+          - link "进一步完善新股配售机制" [ref=f55e91] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0823/1008089.shtml
+        - listitem [ref=f55e92]:
+          - link "人形机器人决胜“大脑”" [ref=f55e93] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0823/1008088.shtml
+        - listitem [ref=f55e94]:
+          - link "财政“引水渠”，撬动20万亿" [ref=f55e95] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0824/1009549.shtml
+        - listitem [ref=f55e96]:
+          - link "数智时代的分配正义——基于“总体工人”理" [ref=f55e97] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0823/1008090.shtml
+        - listitem [ref=f55e98]:
+          - link "险企加入垂直大模型赛场" [ref=f55e99] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0823/1008067.shtml
+        - listitem [ref=f55e100]:
+          - link "泰康30年司庆人事变阵：陈东升专注战略 刘" [ref=f55e101] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0823/1008953.shtml
+        - listitem [ref=f55e102]:
+          - link "重要会议频提“新旧动能转换”的背后" [ref=f55e103] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0824/1009630.shtml
+        - listitem [ref=f55e104]:
+          - link "蓝帆医疗2026半年报：净利润大增290%，第二" [ref=f55e105] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0825/1009821.shtml
+        - listitem [ref=f55e106]:
+          - link "加大AI投入的Keep越来越像消费品公司" [ref=f55e107] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0824/1009655.shtml
+        - listitem [ref=f55e108]:
+          - link "希尔顿集团与交通银行及万事达卡携手 让旅" [ref=f55e109] [cursor=pointer]:
+            - /url: http://www.eeo.com.cn/2026/0824/1009468.shtml
+      - generic [ref=f55e110]:
+        - heading "视频推荐" [level=1] [ref=f55e111]
+        - generic [ref=f55e113]:
+          - link [ref=f55e114] [cursor=pointer]:
+            - /url: https://www.eeo.com.cn/2026/0825/1010838.shtml
+            - heading [level=5] [ref=f55e115]
+            - paragraph [ref=f55e118]: 数据-模型-本体-场景全链条，具身大脑的完整拼图
+          - link [ref=f55e119] [cursor=pointer]:
+            - /url: https://www.eeo.com.cn/2026/0825/1010644.shtml
+            - heading [level=5] [ref=f55e120]
+            - paragraph [ref=f55e123]: 看懂灵巧手，就看懂机器人的下半场
+          - link [ref=f55e124] [cursor=pointer]:
+            - /url: https://www.eeo.com.cn/2026/0825/1010639.shtml
+            - heading [level=5] [ref=f55e125]
+            - paragraph [ref=f55e128]: 农村老人和中小学生，可以免费打流感疫苗了
+      - generic [ref=f55e129]:
+        - heading "电子刊物" [level=1] [ref=f55e130]
+        - link "点击进入" [ref=f55e133] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/epaper/eeocover/1.shtml
+    - emphasis
+  - generic [ref=f55e135]:
+    - list [ref=f55e137]:
+      - listitem [ref=f55e138]: 地址：北京市朝阳区小关北里217号越界锦荟园B座西侧501
+      - listitem [ref=f55e139]: 邮编：100029 电话：010-50953088
+      - listitem [ref=f55e140]:
+        - text: 举报邮箱：jubao@eeo.com.cn
+        - link "举报受理处置规则" [ref=f55e141] [cursor=pointer]:
+          - /url: /jubao.html
+      - listitem [ref=f55e142]: Copyright @ 经济观察网 2001-2026
+      - listitem [ref=f55e143]:
+        - link "京ICP备18019893号" [ref=f55e144] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn/#/Integrated/index
+        - link "京公网安备 11010802028547号" [ref=f55e145] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802028547
+      - listitem [ref=f55e147]: 广播电视节目制作经营许可证 (京)字第12950号
+      - listitem [ref=f55e148]: 增值电信业务经营许可证 B2-20214402
+      - listitem [ref=f55e149]: 京网文[2024]1990-097号
+      - listitem [ref=f55e150]:
+        - link [ref=f55e151] [cursor=pointer]:
+          - /url: https://xyt.xcc.cn/getpcInfo?sn=1557666160340566016&language=CN&certType=8&url=*.eeo.com.cn
+    - list [ref=f55e153]:
+      - listitem [ref=f55e154]:
+        - link "版权声明 Copyright" [ref=f55e155] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/aboutus/banquan.html
+      - listitem [ref=f55e156]:
+        - link "联系我们 Contact Us" [ref=f55e157] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/aboutus/lianxi.html
+      - listitem [ref=f55e158]:
+        - link "关于我们 About Us" [ref=f55e159] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/aboutus/aboutus.html
+      - listitem [ref=f55e160]:
+        - link "友情链接 Links" [ref=f55e161] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/friendlink/
+    - list [ref=f55e162]:
+      - listitem [ref=f55e163]:
+        - link "经观招聘 EEO Jobs" [ref=f55e164] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/aboutus/job.html
+      - listitem [ref=f55e165]:
+        - link "订购中心 Subscribe" [ref=f55e166] [cursor=pointer]:
+          - /url: https://www.eeo.com.cn/epaper/eeocover/1.shtml

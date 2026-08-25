@@ -1,0 +1,183 @@
+- generic [active] [ref=f33e1]:
+  - generic [ref=f33e2]:
+    - list [ref=f33e5]:
+      - listitem [ref=f33e6]:
+        - link "首页" [ref=f33e7] [cursor=pointer]:
+          - /url: /index.html
+      - listitem [ref=f33e8]:
+        - link "基础资源服务" [ref=f33e9] [cursor=pointer]:
+          - /url: /2/3/index.html
+      - listitem [ref=f33e10]:
+        - link "安全云服务" [ref=f33e11] [cursor=pointer]:
+          - /url: /7/32/index.html
+      - listitem [ref=f33e12]:
+        - link "互联网发展研究" [ref=f33e13] [cursor=pointer]:
+          - /url: /6/index.html
+      - listitem [ref=f33e14]:
+        - link "科技研究" [ref=f33e15] [cursor=pointer]:
+          - /url: /5/index.html
+      - listitem [ref=f33e16]:
+        - link "国际交流" [ref=f33e17] [cursor=pointer]:
+          - /url: /8/index.html
+      - listitem [ref=f33e18]:
+        - link "公众服务" [ref=f33e19] [cursor=pointer]:
+          - /url: /9/index.html
+      - listitem [ref=f33e20]:
+        - link "党建文化" [ref=f33e21] [cursor=pointer]:
+          - /url: /177/index.html
+      - listitem [ref=f33e22]:
+        - link "关于我们" [ref=f33e23] [cursor=pointer]:
+          - /url: /10/index.html
+    - generic [ref=f33e25]:
+      - link "首页" [ref=f33e26] [cursor=pointer]:
+        - /url: /index.html
+      - text: ">>"
+      - link "互联网发展研究" [ref=f33e27] [cursor=pointer]:
+        - /url: /6/index.html
+      - text: ">>"
+      - link "下载报告" [ref=f33e28] [cursor=pointer]:
+        - /url: /6/86/index.html
+      - text: ">>"
+      - link "统计报告" [ref=f33e29] [cursor=pointer]:
+        - /url: /6/86/88/index.html
+    - generic [ref=f33e30]:
+      - generic [ref=f33e31]:
+        - heading [level=3] [ref=f33e33] [cursor=pointer]:
+          - link "每日推荐" [ref=f33e34]:
+            - /url: /6/180/index.html
+        - generic [ref=f33e35]:
+          - heading [level=3] [ref=f33e36] [cursor=pointer]:
+            - link "下载报告" [ref=f33e37]:
+              - /url: /6/86/88/index.html
+          - list [ref=f33e38]:
+            - listitem [ref=f33e39]:
+              - link "统计报告" [ref=f33e41] [cursor=pointer]:
+                - /url: /6/86/88/index.html
+            - listitem [ref=f33e42]:
+              - link "青少年报告" [ref=f33e44] [cursor=pointer]:
+                - /url: /6/86/116/index.html
+            - listitem [ref=f33e45]:
+              - link "其他报告" [ref=f33e47] [cursor=pointer]:
+                - /url: /6/86/327/index.html
+        - heading [level=3] [ref=f33e49] [cursor=pointer]:
+          - link "互联网大事记" [ref=f33e50]:
+            - /url: /6/87/index.html
+        - heading [level=3] [ref=f33e52] [cursor=pointer]:
+          - link "基础数据" [ref=f33e53]:
+            - /url: /6/132/index.html
+      - generic [ref=f33e54]:
+        - heading "统计报告" [level=3] [ref=f33e56]
+        - list [ref=f33e58]:
+          - listitem [ref=f33e59]:
+            - link "第57次《中国互联网络发展状况统计报告》" [ref=f33e60] [cursor=pointer]:
+              - /url: /n4/2026/0304/c88-11549.html
+            - text: 2026-02-05
+          - listitem [ref=f33e61]:
+            - link "《数字消费发展报告（2025）》" [ref=f33e62] [cursor=pointer]:
+              - /url: /n4/2025/1226/c88-11445.html
+            - text: 2025-12-15
+          - listitem [ref=f33e63]:
+            - link "《从互联网大数据看中小企业发展（2025）》" [ref=f33e64] [cursor=pointer]:
+              - /url: /n4/2025/1120/c88-11422.html
+            - text: 2025-11-20
+          - listitem [ref=f33e65]:
+            - link "《生成式人工智能应用发展报告（2025）》" [ref=f33e66] [cursor=pointer]:
+              - /url: /n4/2025/1021/c88-11391.html
+            - text: 2025-10-23
+          - listitem [ref=f33e67]:
+            - link "第56次《中国互联网络发展状况统计报告》" [ref=f33e68] [cursor=pointer]:
+              - /url: /n4/2025/0721/c88-11328.html
+            - text: 2025-07-21
+          - listitem [ref=f33e69]:
+            - link "第55次《中国互联网络发展状况统计报告》" [ref=f33e70] [cursor=pointer]:
+              - /url: /n4/2025/0117/c88-11229.html
+            - text: 2025-01-17
+          - listitem [ref=f33e71]:
+            - link "《生成式人工智能应用发展报告（2024）》" [ref=f33e72] [cursor=pointer]:
+              - /url: /n4/2024/1216/c88-11196.html
+            - text: 2024-12-02
+          - listitem [ref=f33e73]:
+            - link "第54次《中国互联网络发展状况统计报告》" [ref=f33e74] [cursor=pointer]:
+              - /url: /n4/2024/0829/c88-11065.html
+            - text: 2024-08-29
+          - listitem [ref=f33e75]:
+            - link "《互联网助力数字消费发展蓝皮书》" [ref=f33e76] [cursor=pointer]:
+              - /url: /n4/2024/0708/c88-11037.html
+            - text: 2024-06-28
+          - listitem [ref=f33e77]:
+            - link "第53次《中国互联网络发展状况统计报告》" [ref=f33e78] [cursor=pointer]:
+              - /url: /n4/2024/0322/c88-10964.html
+            - text: 2024-03-22
+          - listitem [ref=f33e79]:
+            - link "第52次《中国互联网络发展状况统计报告》" [ref=f33e80] [cursor=pointer]:
+              - /url: /n4/2023/0828/c88-10829.html
+            - text: 2023-08-28
+          - listitem [ref=f33e81]:
+            - link "第51次《中国互联网络发展状况统计报告》" [ref=f33e82] [cursor=pointer]:
+              - /url: /n4/2023/0303/c88-10757.html
+            - text: 2023-03-02
+          - listitem [ref=f33e83]:
+            - link "第50次《中国互联网络发展状况统计报告》" [ref=f33e84] [cursor=pointer]:
+              - /url: /n4/2022/0914/c88-10226.html
+            - text: 2022-08-31
+          - listitem [ref=f33e85]:
+            - link "第49次《中国互联网络发展状况统计报告》" [ref=f33e86] [cursor=pointer]:
+              - /url: /n4/2022/0401/c88-1131.html
+            - text: 2022-02-25
+          - listitem [ref=f33e87]:
+            - link "第48次《中国互联网络发展状况统计报告》" [ref=f33e88] [cursor=pointer]:
+              - /url: /n4/2022/0401/c88-1132.html
+            - text: 2021-09-15
+          - listitem [ref=f33e89]:
+            - link "第47次《中国互联网络发展状况统计报告》" [ref=f33e90] [cursor=pointer]:
+              - /url: /n4/2022/0401/c88-1125.html
+            - text: 2021-02-03
+          - listitem [ref=f33e91]:
+            - link "第46次《中国互联网络发展状况统计报告》" [ref=f33e92] [cursor=pointer]:
+              - /url: /n4/2022/0401/c88-1124.html
+            - text: 2020-09-29
+          - listitem [ref=f33e93]:
+            - link "第45次《中国互联网络发展状况统计报告》" [ref=f33e94] [cursor=pointer]:
+              - /url: /n4/2022/0401/c88-1088.html
+            - text: 2020-04-28
+          - listitem [ref=f33e95]:
+            - link "第44次《中国互联网络发展状况统计报告》" [ref=f33e96] [cursor=pointer]:
+              - /url: /n4/2022/0401/c88-1116.html
+            - text: 2019-08-30
+          - listitem [ref=f33e97]:
+            - link "第43次《中国互联网络发展状况统计报告》" [ref=f33e98] [cursor=pointer]:
+              - /url: /n4/2022/0401/c88-838.html
+            - text: 2019-02-28
+        - list [ref=f33e100]:
+          - listitem
+          - listitem [ref=f33e101]:
+            - text: "1"
+            - link "2" [ref=f33e102] [cursor=pointer]:
+              - /url: index2.html
+            - link "3" [ref=f33e103] [cursor=pointer]:
+              - /url: index3.html
+            - link "4" [ref=f33e104] [cursor=pointer]:
+              - /url: index4.html
+          - listitem [ref=f33e105]:
+            - link "下一页" [ref=f33e106] [cursor=pointer]:
+              - /url: index2.html
+  - generic [ref=f33e109]:
+    - paragraph [ref=f33e110]:
+      - link "中华人民共和国工业和信息化部" [ref=f33e112] [cursor=pointer]:
+        - /url: https://www.miit.gov.cn/
+      - link "中华人民共和国科学技术部" [ref=f33e114] [cursor=pointer]:
+        - /url: https://www.most.gov.cn/
+      - link "中华人民共和国国家发展和改革委员会" [ref=f33e116] [cursor=pointer]:
+        - /url: https://www.ndrc.gov.cn/
+      - link "中华人民共和国商务部" [ref=f33e118] [cursor=pointer]:
+        - /url: http://www.mofcom.gov.cn/
+      - link "国家统计局" [ref=f33e120] [cursor=pointer]:
+        - /url: http://www.stats.gov.cn/
+    - paragraph [ref=f33e121]:
+      - generic [ref=f33e122]:
+        - text: ICP备案编号：
+        - link "京ICP备15032509号" [ref=f33e123] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn/
+        - text: 版权所有 中国互联网络信息中心
+      - link "中华人民共和国互联网域名服务许可证 许可证编号D2-20230005批复信息公示链接" [ref=f33e125] [cursor=pointer]:
+        - /url: https://domain.miit.gov.cn/域名注册管理机构/互联网域名/中国互联网络信息中心

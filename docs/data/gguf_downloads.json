@@ -1,0 +1,18 @@
+{
+  "chart_id": "ch-gguf",
+  "title": "GGUF 월 다운로드와 파생 모델 수",
+  "source": "허깅페이스 「State of Open Models, Summer 2026」 리포트(2026-08-14)",
+  "as_of": "2026-08-25",
+  "fact_ids": ["f-F-outlook-009", "f-F-outlook-008"],
+  "gguf_monthly": [
+    { "family": "Qwen", "kind": "cn", "downloads": 39600000, "fact_id": "f-F-outlook-009" },
+    { "family": "Gemma", "kind": "us", "downloads": 20800000, "fact_id": "f-F-outlook-009" },
+    { "family": "Llama", "kind": "us", "downloads": 7500000, "fact_id": "f-F-outlook-009" }
+  ],
+  "derivatives": [
+    { "org": "Qwen", "kind": "cn", "count": 151448, "fact_id": "f-F-outlook-008" },
+    { "org": "Google", "kind": "us", "count": 82506, "fact_id": "f-F-outlook-008" }
+  ],
+  "unit": { "gguf": "월 다운로드(회)", "derivatives": "파생 모델 수(개)" },
+  "caption": "같은 리포트는 Llama 계열 GGUF 저장소 수가 Qwen보다 오히려 조금 많은데도 트래픽은 5분의 1이라고 적었다. 공급이 아니라 수요 쪽 차이라는 뜻이다. 파생 모델 3위는 특정 개발사가 아니라 커뮤니티 계정(Unsloth)이다."
+}

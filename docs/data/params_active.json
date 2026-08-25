@@ -1,0 +1,92 @@
+{
+  "chart_id": "ch-params-active",
+  "title": "총 파라미터와 그중 켜지는 비율",
+  "source": "각 모델의 허깅페이스 저장소·기술보고서·개발사 발표, 2026-08-25 조회",
+  "as_of": "2026-08-25",
+  "fact_ids": ["f-A-open-044", "f-A-open-031", "f-E-tech-029", "f-A-open-011", "f-A-open-054", "f-A-open-070", "f-E-tech-031", "f-E-tech-030"],
+  "axis_label": "총 파라미터(10억 개, 로그 눈금)",
+  "rows": [
+    {
+      "model": "Kimi K3",
+      "entity": "Moonshot AI",
+      "kind": "cn",
+      "total_b": 2800,
+      "active_b": 104,
+      "active_pct": 3.7,
+      "fact_id": "f-A-open-044",
+      "note": "전문가 896개 중 16개를 켠다."
+    },
+    {
+      "model": "Qwen3.8-2.4T-A95B",
+      "entity": "Alibaba Qwen",
+      "kind": "cn",
+      "total_b": 2400,
+      "active_b": 95,
+      "active_pct": 4.0,
+      "fact_id": "f-A-open-031",
+      "note": "오픈웨이트 체크포인트 기준."
+    },
+    {
+      "model": "ERNIE 5.0",
+      "entity": "Baidu ERNIE",
+      "kind": "cn",
+      "total_b": 2400,
+      "active_b": null,
+      "active_pct": 3.0,
+      "active_pct_is_upper_bound": true,
+      "fact_id": "f-E-tech-029",
+      "note": "활성 파라미터는 '추론당 3% 미만'이라는 상한만 발표됐다. 폐쇄형 모델이다."
+    },
+    {
+      "model": "DeepSeek-V4-Pro",
+      "entity": "DeepSeek",
+      "kind": "cn",
+      "total_b": 1600,
+      "active_b": 49,
+      "active_pct": 3.1,
+      "fact_id": "f-A-open-011",
+      "note": "프리뷰 발표 기준."
+    },
+    {
+      "model": "GLM-5",
+      "entity": "Zhipu AI",
+      "kind": "cn",
+      "total_b": 744,
+      "active_b": 40,
+      "active_pct": 5.4,
+      "fact_id": "f-A-open-054",
+      "note": "개발사 발표 744B 기준. 저장소 실측 합계와 기술보고서 표기가 조금씩 다르다."
+    },
+    {
+      "model": "MiniMax-M3",
+      "entity": "MiniMax",
+      "kind": "cn",
+      "total_b": 428,
+      "active_b": 23,
+      "active_pct": 5.4,
+      "fact_id": "f-A-open-070",
+      "note": "약 428B / 약 23B로 표기된 값이다."
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "entity": "Meta",
+      "kind": "us",
+      "total_b": 400,
+      "active_b": 17,
+      "active_pct": 4.3,
+      "fact_id": "f-E-tech-031",
+      "note": "비교 확인용. 전문가 128개."
+    },
+    {
+      "model": "gpt-oss-120b",
+      "entity": "OpenAI",
+      "kind": "us",
+      "total_b": 117,
+      "active_b": 5.1,
+      "active_pct": 4.4,
+      "fact_id": "f-E-tech-030",
+      "note": "비교 확인용. 활성 비율 자체는 중국 고유가 아니라는 반례."
+    }
+  ],
+  "caption": "막대 길이는 총 파라미터(로그 눈금), 막대 끝 숫자는 그중 한 토큰에 켜지는 비율이다. 활성 비율은 중국 모델과 서구 공개 모델이 같은 수준이고, 갈리는 것은 총 규모다. ERNIE 5.0은 상한만 발표돼 확정 수치와 나란히 놓을 수 없다."
+}

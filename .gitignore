@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# 에디터
+.vscode/
+.idea/
+*.swp
+
+# 이미지 생성 중간물 — 원본 PNG 는 크고, 최적화된 WebP 만 사이트에 쓴다
+_workspace/30_visual/raw/
+_workspace/30_visual/.codex-imagegen-logs/
+
+# 로컬 설정
+.claude/settings.local.json

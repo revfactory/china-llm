@@ -1,0 +1,317 @@
+- generic [active] [ref=f40e1]:
+  - link "欢迎进入 粤港澳大湾区首个“国芯训国模”昇腾万卡智算集群上线-新华网,盲人用户使用操作智能引导，请按快捷键Ctrl+Alt+R；阅读详细操作说明请按快捷键Ctrl+Alt+问号键。":
+    - /url: javascript:void(0)
+    - img [ref=f40e2] [cursor=pointer]
+  - generic [ref=f40e3]:
+    - generic [ref=f40e7]:
+      - generic [ref=f40e8] [cursor=pointer]: ENGLISH
+      - generic [ref=f40e9] [cursor=pointer]: 新华报刊
+      - generic [ref=f40e10] [cursor=pointer]: 地方频道
+      - generic [ref=f40e11] [cursor=pointer]: 承建网站
+      - link "网站无障碍" [ref=f40e13] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - link "客户端" [ref=f40e15] [cursor=pointer]:
+        - /url: https://app.xinhuanet.com/
+      - generic [ref=f40e16] [cursor=pointer]: 手机版
+      - link "站内搜索" [ref=f40e18] [cursor=pointer]:
+        - /url: //so.news.cn/
+    - generic [ref=f40e20]:
+      - link [ref=f40e22] [cursor=pointer]:
+        - /url: //www.news.cn/
+      - generic [ref=f40e23]:
+        - generic [ref=f40e24]: 新华通讯社主办
+        - link "公司官网" [ref=f40e25] [cursor=pointer]:
+          - /url: //www.news.cn/company/
+        - generic [ref=f40e26]: 股票代码：603888
+      - generic [ref=f40e27]:
+        - generic [ref=f40e28]:
+          - link "学习进行时" [ref=f40e29] [cursor=pointer]:
+            - /url: //www.news.cn/politics/xxjxs/index.htm
+          - link "高层" [ref=f40e30] [cursor=pointer]:
+            - /url: //www.news.cn/politics/leaders/
+          - link "时政" [ref=f40e31] [cursor=pointer]:
+            - /url: //www.news.cn/politics/
+          - link "人事" [ref=f40e32] [cursor=pointer]:
+            - /url: //www.news.cn/politics/xhrs/index.html
+          - link "国际" [ref=f40e33] [cursor=pointer]:
+            - /url: //www.news.cn/world/
+          - link "财经" [ref=f40e34] [cursor=pointer]:
+            - /url: //www.news.cn/fortune/index.htm
+          - link "网评" [ref=f40e35] [cursor=pointer]:
+            - /url: //www.news.cn/comments/index.html
+          - link "港澳" [ref=f40e36] [cursor=pointer]:
+            - /url: //www.news.cn/gangao/index.html
+          - link "台湾" [ref=f40e37] [cursor=pointer]:
+            - /url: //www.news.cn/tw/index.html
+          - link "思客智库" [ref=f40e38] [cursor=pointer]:
+            - /url: //www.news.cn/sikepro/
+          - link "全球连线" [ref=f40e39] [cursor=pointer]:
+            - /url: //www.news.cn/world/globalink/index.html
+          - link "教育" [ref=f40e40] [cursor=pointer]:
+            - /url: //education.news.cn/index.htm
+          - link "科技" [ref=f40e41] [cursor=pointer]:
+            - /url: //www.news.cn/tech/
+          - link "科创" [ref=f40e42] [cursor=pointer]:
+            - /url: //www.news.cn/sci-tech/index.html
+          - link "量子" [ref=f40e43] [cursor=pointer]:
+            - /url: //www.news.cn/liangzi/index.html
+          - link "体育" [ref=f40e44] [cursor=pointer]:
+            - /url: //www.news.cn/sports
+          - link "文化" [ref=f40e45] [cursor=pointer]:
+            - /url: //www.news.cn/culture/
+          - link "书画" [ref=f40e46] [cursor=pointer]:
+            - /url: //www.news.cn/shuhua/index.html
+          - link "健康" [ref=f40e47] [cursor=pointer]:
+            - /url: //www.news.cn/health/
+          - link "军事" [ref=f40e48] [cursor=pointer]:
+            - /url: //www.news.cn/milpro/
+          - link "访谈" [ref=f40e49] [cursor=pointer]:
+            - /url: //www.news.cn/talking/index.html
+          - link "视频" [ref=f40e50] [cursor=pointer]:
+            - /url: //www.news.cn/video/
+          - link "图片" [ref=f40e51] [cursor=pointer]:
+            - /url: //www.news.cn/photo/index.htm
+          - link "政务" [ref=f40e52] [cursor=pointer]:
+            - /url: //www.news.cn/government/index.html
+          - link "法律" [ref=f40e53] [cursor=pointer]:
+            - /url: //www.news.cn/law/index.html
+          - link "中央文件" [ref=f40e54] [cursor=pointer]:
+            - /url: //www.news.cn/politics/zywj/index.htm
+        - generic [ref=f40e55]:
+          - link "金融" [ref=f40e56] [cursor=pointer]:
+            - /url: //www.news.cn/money/index.html
+          - link "汽车" [ref=f40e57] [cursor=pointer]:
+            - /url: //www.news.cn/auto/index.html
+          - link "食品" [ref=f40e58] [cursor=pointer]:
+            - /url: //www.news.cn/food/index.html
+          - link "人居生活" [ref=f40e59] [cursor=pointer]:
+            - /url: //www.news.cn/house/index.html
+          - link "信息化" [ref=f40e60] [cursor=pointer]:
+            - /url: //www.news.cn/info/index.html
+          - link "数字经济" [ref=f40e61] [cursor=pointer]:
+            - /url: //www.news.cn/digital/index.html
+          - link "学术中国" [ref=f40e62] [cursor=pointer]:
+            - /url: https://xszg-pc.app.xinhuanet.com/home
+          - link "乡村振兴" [ref=f40e63] [cursor=pointer]:
+            - /url: //xczx.news.cn/
+          - link "银龄" [ref=f40e64] [cursor=pointer]:
+            - /url: https://www.news.cn/yinling/index.html
+          - link "溯源中国" [ref=f40e65] [cursor=pointer]:
+            - /url: //www.news.cn/info/xbsyzg/index.html
+          - link "城市" [ref=f40e66] [cursor=pointer]:
+            - /url: //city.news.cn/
+          - link "旅游" [ref=f40e67] [cursor=pointer]:
+            - /url: //www.news.cn/travel/index.html
+          - link "能源" [ref=f40e68] [cursor=pointer]:
+            - /url: //www.news.cn/energy/index.html
+          - link "会展" [ref=f40e69] [cursor=pointer]:
+            - /url: //www.news.cn/expo/index.html
+          - link "彩票" [ref=f40e70] [cursor=pointer]:
+            - /url: //www.news.cn/caipiao/index.html
+          - link "娱乐" [ref=f40e71] [cursor=pointer]:
+            - /url: //www.news.cn/ent/index.html
+          - link "时尚" [ref=f40e72] [cursor=pointer]:
+            - /url: //www.news.cn/fashion/index.html
+          - link "悦读" [ref=f40e73] [cursor=pointer]:
+            - /url: //www.news.cn/book/index.html
+          - link "公益" [ref=f40e74] [cursor=pointer]:
+            - /url: //www.news.cn/gongyi/index.html
+          - link "一带一路" [ref=f40e75] [cursor=pointer]:
+            - /url: //www.news.cn/silkroad/index.html
+          - link "亚太网" [ref=f40e76] [cursor=pointer]:
+            - /url: //www.news.cn/asia/chinese/index.html
+          - link "上市公司" [ref=f40e77] [cursor=pointer]:
+            - /url: //www.news.cn/finance/
+          - link "文化产业" [ref=f40e78] [cursor=pointer]:
+            - /url: //www.news.cn/ci/
+  - generic [ref=f40e80]:
+    - generic [ref=f40e81] [cursor=pointer]
+    - link [ref=f40e82] [cursor=pointer]:
+      - /url: //service.weibo.com/share/share.php?url=http://www.xinhuanet.com/liangzi/20260714/0ff87269b209498d897b943fab15558f/c.html&title=粤港澳大湾区首个“国芯训国模”昇腾万卡智算集群上线
+    - generic [ref=f40e83] [cursor=pointer]
+  - generic [ref=f40e84]:
+    - insertion [ref=f40e86]:
+      - generic [ref=f40e87]:
+        - link [ref=f40e88] [cursor=pointer]:
+          - /url: ""
+        - link [ref=f40e89] [cursor=pointer]:
+          - /url: //a3.xinhuanet.com/c?sid=2166&impid=f4c9f674d8e045938ca1ce679b3f015a&cam=8552&adgid=8552&crid=16933&uid=5786adcdafce4daca6856ddd9b1a333f&d=xinhuanetv2&url=http%3A%2F%2Fwww.xinhuanet.com%2Fliangzi%2F20260714%2F0ff87269b209498d897b943fab15558f%2Fc.html&ref=&i=1029863305&tm=1787662206&sig=a5f7f140143e768208aae27233122d91&click=https://www.njcb.com.cn/
+    - generic:
+      - insertion
+  - generic [ref=f40e91]:
+    - generic [ref=f40e93]:
+      - link "新华网" [ref=f40e94] [cursor=pointer]:
+        - /url: //www.news.cn/
+      - text: ">"
+      - link "量子" [ref=f40e95] [cursor=pointer]:
+        - /url: https://www.news.cn/liangzi/
+      - text: "> 正文"
+    - generic [ref=f40e96]:
+      - generic [ref=f40e97]:
+        - emphasis [ref=f40e99]: "2026"
+        - generic [ref=f40e100]: 07/14
+        - generic [ref=f40e101]: 14:33:47
+      - generic [ref=f40e102]: 来源：科技日报
+      - generic [ref=f40e103]:
+        - heading "粤港澳大湾区首个“国芯训国模”昇腾万卡智算集群上线" [level=1] [ref=f40e104]:
+          - generic [ref=f40e106] [cursor=pointer]
+        - generic [ref=f40e107]:
+          - generic [ref=f40e108]:
+            - text: 字体：
+            - generic [ref=f40e109] [cursor=pointer]: 小
+            - generic [ref=f40e110] [cursor=pointer]: 中
+            - generic [ref=f40e111] [cursor=pointer]: 大
+          - generic [ref=f40e112]:
+            - text: 分享到：
+            - link [ref=f40e113] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - link [ref=f40e114] [cursor=pointer]:
+              - /url: //service.weibo.com/share/share.php?url=http://www.xinhuanet.com/liangzi/20260714/0ff87269b209498d897b943fab15558f/c.html&title=粤港澳大湾区首个“国芯训国模”昇腾万卡智算集群上线
+            - link [ref=f40e115] [cursor=pointer]:
+              - /url: javascript:void(0)
+  - generic [ref=f40e116]:
+    - generic [ref=f40e117]:
+      - generic [ref=f40e118]:
+        - generic [ref=f40e119]:
+          - paragraph [ref=f40e120]: 科技日报讯（记者龙跃梅）粤港澳大湾区首个“国芯训国模”昇腾万卡智算集群日前在广东韶关上线发布。该集群定位为全国产自主可控大模型专属科研算力底座，建成后将补齐广东超大参数大模型训练算力短板，成为支撑该省通用人工智能原始创新、政务智能化升级、产业数字化转型和跨境AI服务的核心基础设施。
+          - paragraph [ref=f40e121]: 据了解，该集群项目全域采用华为昇腾910C全国产加速卡，部署30个超节点、总计11520卡集群，总算力达9000P，规模位居全国国产智算资源池前列，支撑自主基础大模型跻身国内第一梯队。同时，项目作为“粤算计划”核心工程，将破解海外高端算力供给约束，建成华南运营商规模最大的国产万卡训练集群，构建省级算力安全备份，支撑“东数西算”广东节点长效运行。
+          - paragraph [ref=f40e122]: 中国电信集团有限公司总经理刘桂清在致辞中表示，该集群是中国电信面向人工智能核心技术攻关打造的战略性科研基础设施，是支撑高水平科技自立自强的核心算力底座。未来，中国电信将坚持开放合作，共同推动人工智能的技术创新、场景落地与产业升级，助力粤港澳大湾区数字经济的高质量发展。
+          - paragraph [ref=f40e123]: 华为技术有限公司常务董事杨超斌介绍，该集群将有利于突破集群算力瓶颈，夯实国产硬件底座，深化云网算力融合，激活大湾区词元经济，共建开放产业生态，完善自主创新链条。
+          - paragraph [ref=f40e124]: 韶关市委书记陈少荣表示，韶关将始终坚持“企业所需、韶关所能”，以碰到困难问题“不能说不行、要说怎么办”的理念，竭诚为企业、为项目当好“店小二”“服务员”，进一步做大智算规模、降低算力成本、完善产业生态，全力打造华南地区算力中心、算力应用高地。
+          - paragraph [ref=f40e125]: 据了解，韶关举全市之力推进算力底座建设，已建成17万标准机架承载能力，15万标准机架正在赶建，5个万卡集群已投产，上架智算规模达4万P，获批国家“来数加工”试点，推动算力跨境出海。
+        - generic [ref=f40e126]: 【责任编辑:郭晓婷】
+      - generic:
+        - generic:
+          - list
+      - generic:
+        - insertion
+      - generic:
+        - insertion
+      - generic:
+        - insertion
+      - generic [ref=f40e127]:
+        - list:
+          - listitem [ref=f40e128]:
+            - link [ref=f40e130] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20251011/bc198afac7824cb4be32b70375ac6ca2/c.html
+              - img "故宫还可以这么看" [ref=f40e131]
+            - link "故宫还可以这么看" [ref=f40e133] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20251011/bc198afac7824cb4be32b70375ac6ca2/c.html
+          - listitem [ref=f40e134]:
+            - link [ref=f40e136] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250613/479a4a78e6994096ab6515fe8c9dbf6b/c.html
+              - img "微不足道的一切" [ref=f40e137]
+            - link "微不足道的一切" [ref=f40e139] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250613/479a4a78e6994096ab6515fe8c9dbf6b/c.html
+          - listitem [ref=f40e140]:
+            - link [ref=f40e142] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250702/733450a9902f4b07882ec756fa7daed8/c.html
+              - img "中国人的家风" [ref=f40e143]
+            - link "中国人的家风" [ref=f40e145] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250702/733450a9902f4b07882ec756fa7daed8/c.html
+          - listitem [ref=f40e146]:
+            - link [ref=f40e148] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250530/406f6cfe5713488683cc9a884230233a/c.html
+              - img "海上升明月" [ref=f40e149]
+            - link "海上升明月" [ref=f40e151] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250530/406f6cfe5713488683cc9a884230233a/c.html
+          - listitem [ref=f40e152]:
+            - link [ref=f40e154] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250626/32939a5d8de043ce90f10bb654715f00/c.html
+              - img "时间之书" [ref=f40e155]
+            - link "时间之书" [ref=f40e157] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250626/32939a5d8de043ce90f10bb654715f00/c.html
+          - listitem [ref=f40e158]:
+            - link [ref=f40e160] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250423/c9bcbe7711c14fc5abfa80309a59cd3d/c.html
+              - img "要爱具体的人" [ref=f40e161]
+            - link "要爱具体的人" [ref=f40e163] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250423/c9bcbe7711c14fc5abfa80309a59cd3d/c.html
+      - generic:
+        - insertion
+    - generic [ref=f40e164]:
+      - insertion [ref=f40e166]:
+        - generic [ref=f40e167]:
+          - link [ref=f40e168] [cursor=pointer]:
+            - /url: ""
+          - link [ref=f40e169] [cursor=pointer]:
+            - /url: //a3.xinhuanet.com/c?sid=2174&impid=008f6fcfbcf542c78cf52e17012ab216&cam=8743&adgid=8743&crid=16988&uid=c20b39fb096f4592b6e3ebd32ae3ca1a&d=xinhuanetv2&url=http%3A%2F%2Fwww.xinhuanet.com%2Fliangzi%2F20260714%2F0ff87269b209498d897b943fab15558f%2Fc.html&ref=&i=1029863305&tm=1787662206&sig=6c03fb91258e6f020748f7c62ef2f5bb&click=https://education.news.cn/20260729/1694588182aa43208e9e4e28767e8494/c.html
+      - generic [ref=f40e171]:
+        - link "深度观察" [ref=f40e174] [cursor=pointer]:
+          - /url: http://www.news.cn/depthobserve/index.html
+        - generic [ref=f40e175]:
+          - list [ref=f40e177]:
+            - listitem [ref=f40e178]:
+              - link [ref=f40e180] [cursor=pointer]:
+                - /url: http://www.news.cn/depthobserve/xhqmtt.html
+              - generic [ref=f40e183]:
+                - link "新华全媒头条丨" [ref=f40e184] [cursor=pointer]:
+                  - /url: http://www.news.cn/depthobserve/xhqmtt.html
+                - link "台风“巴威”登陆浙江一线直击" [ref=f40e185] [cursor=pointer]:
+                  - /url: https://www.news.cn/politics/20260713/6071007826a94fb0aa7661e9e40d3990/c.html
+          - list [ref=f40e187]:
+            - listitem [ref=f40e188]:
+              - link "新华鲜报丨这份规划，为“十五五”国民健康绘就“路线图”" [ref=f40e189] [cursor=pointer]:
+                - /url: https://www.news.cn/politics/20260713/041723129c004656be4db25d5fbe22b7/c.html
+            - listitem [ref=f40e190]:
+              - link "记者手记丨一本防汛日志，一份接力守护" [ref=f40e191] [cursor=pointer]:
+                - /url: https://www.news.cn/politics/20260714/cd30783ea9a6452ca365c92cac21bccb/c.html
+            - listitem [ref=f40e192]:
+              - link "新华每日电讯丨" [ref=f40e193] [cursor=pointer]:
+                - /url: http://www.xinhuanet.com/mrdx/index.htm
+              - link "一个“外卖诗人”的“低处飞行”" [ref=f40e194] [cursor=pointer]:
+                - /url: https://www.news.cn/politics/20260714/c0b5091acc8b4e1fb9b51788c5e629ba/c.html
+            - listitem [ref=f40e195]:
+              - link "记者手记丨在约旦港口城市亚喀巴“遇见中国”" [ref=f40e196] [cursor=pointer]:
+                - /url: https://www.news.cn/world/20260714/2e2d900031eb4cbb90e1f985f3b1df62/c.html
+            - listitem [ref=f40e197]:
+              - link "列国鉴丨塞舌尔：“旅游天堂”打造“蓝色经济”" [ref=f40e198] [cursor=pointer]:
+                - /url: https://www.news.cn/world/20260714/276416b7bcab4bfa8e7f6374db834872/c.html
+            - listitem [ref=f40e199]:
+              - link "新闻分析丨全球能源供应面临三大短期冲击" [ref=f40e200] [cursor=pointer]:
+                - /url: https://www.news.cn/world/20260713/ab6f0196761144ecb9e1e4b6b794a835/c.html
+          - list [ref=f40e202]:
+            - listitem [ref=f40e203]:
+              - generic [ref=f40e204]:
+                - link:
+                  - /url: https://www.news.cn/depthobserve/xhqmj.html
+                  - img [ref=f40e205] [cursor=pointer]
+              - link "新华全媒+" [ref=f40e207] [cursor=pointer]:
+                - /url: https://www.news.cn/depthobserve/xhqmj.html
+            - listitem [ref=f40e208]:
+              - generic [ref=f40e209]:
+                - link:
+                  - /url: https://www.news.cn/local/20260713/c5afae3059ef4187b3557389beae438f/c.html
+                  - img [ref=f40e210] [cursor=pointer]
+              - link "防灾减灾救灾一线见闻丨路不通，他们就走进去" [ref=f40e212] [cursor=pointer]:
+                - /url: https://www.news.cn/local/20260713/c5afae3059ef4187b3557389beae438f/c.html
+        - generic:
+          - generic:
+            - list
+          - generic:
+            - list
+          - generic:
+            - list
+      - generic:
+        - insertion
+      - generic [ref=f40e213]:
+        - list:
+          - listitem [ref=f40e214]:
+            - link "故宫还可以这么看 故宫还可以这么看" [ref=f40e215] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20251011/bc198afac7824cb4be32b70375ac6ca2/c.html
+              - img "故宫还可以这么看" [ref=f40e217]
+              - generic [ref=f40e218]: 故宫还可以这么看
+          - listitem [ref=f40e219]:
+            - link "微不足道的一切 微不足道的一切" [ref=f40e220] [cursor=pointer]:
+              - /url: https://www.news.cn/book/20250613/479a4a78e6994096ab6515fe8c9dbf6b/c.html
+              - img "微不足道的一切" [ref=f40e222]
+              - generic [ref=f40e223]: 微不足道的一切
+      - generic:
+        - insertion
+      - generic:
+        - insertion
+  - generic [ref=f40e224]:
+    - paragraph [ref=f40e225]: Copyright © 2000 - 2026 XINHUANET.com All Rights Reserved.
+    - paragraph [ref=f40e226]: 制作单位：新华网股份有限公司 版权所有：新华网股份有限公司
+  - generic:
+    - insertion

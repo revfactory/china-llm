@@ -1,0 +1,159 @@
+- generic [active] [ref=f58e1]:
+  - navigation [ref=f58e2]:
+    - link [ref=f58e3] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f58e38]:
+      - generic [ref=f58e39]: 产品服务
+      - generic [ref=f58e40]: 软件生态
+      - generic [ref=f58e41]: 资讯中心
+      - link "关于我们" [ref=f58e43] [cursor=pointer]:
+        - /url: /about/
+      - link "投资者关系" [ref=f58e45] [cursor=pointer]:
+        - /url: https://ir.birentech.com/
+      - link "加入我们" [ref=f58e47] [cursor=pointer]:
+        - /url: /join/
+      - link "社会责任" [ref=f58e49] [cursor=pointer]:
+        - /url: /csr-article/
+  - generic [ref=f58e52]:
+    - navigation [ref=f58e53]:
+      - link [ref=f58e54] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f58e89]:
+        - generic [ref=f58e90]: 产品服务
+        - generic [ref=f58e91]: 软件生态
+        - generic [ref=f58e92]: 资讯中心
+        - link "关于我们" [ref=f58e94] [cursor=pointer]:
+          - /url: /about/
+        - link "投资者关系" [ref=f58e96] [cursor=pointer]:
+          - /url: https://ir.birentech.com/
+        - link "加入我们" [ref=f58e98] [cursor=pointer]:
+          - /url: /join/
+        - link "社会责任" [ref=f58e100] [cursor=pointer]:
+          - /url: /csr-article/
+    - generic [ref=f58e102]:
+      - heading "企业新闻" [level=1]
+      - generic: NEWS CENTER
+    - generic [ref=f58e103]:
+      - heading "企业新闻" [level=2] [ref=f58e104]
+      - paragraph [ref=f58e105]: 及时呈现最新动态与行业相关信息
+    - generic [ref=f58e106]:
+      - generic [ref=f58e107]:
+        - link "聚力开发者云资源！壁仞科技联合中国联通浙江分公司、中兴通讯、优云科技共筑普惠算力底座 2026-08-20 聚力开发者云资源！壁仞科技联合中国联通浙江分公司、中兴通讯、优云科技共筑普惠算力底座" [ref=f58e108] [cursor=pointer]:
+          - /url: /news/vizrxlodk1aaff7yxgv2dzvc/
+          - img "聚力开发者云资源！壁仞科技联合中国联通浙江分公司、中兴通讯、优云科技共筑普惠算力底座" [ref=f58e110]
+          - generic [ref=f58e111]:
+            - generic [ref=f58e112]: 2026-08-20
+            - generic [ref=f58e113]: 聚力开发者云资源！壁仞科技联合中国联通浙江分公司、中兴通讯、优云科技共筑普惠算力底座
+        - link "Day0适配丨壁仞科技完成MiniMax H3大模型推理验证 2026-08-03 Day0适配丨壁仞科技完成MiniMax H3大模型推理验证" [ref=f58e114] [cursor=pointer]:
+          - /url: /news/ru2ys8b19otru83zfqd7rp5q/
+          - img "Day0适配丨壁仞科技完成MiniMax H3大模型推理验证" [ref=f58e116]
+          - generic [ref=f58e117]:
+            - generic [ref=f58e118]: 2026-08-03
+            - generic [ref=f58e119]: Day0适配丨壁仞科技完成MiniMax H3大模型推理验证
+      - generic [ref=f58e120]:
+        - link "壁仞科技智领WAIC 2026：打造算力基础设施新范式，荣获SAIL之星 2026-08-03 壁仞科技智领WAIC 2026：打造算力基础设施新范式，荣获SAIL之星" [ref=f58e121] [cursor=pointer]:
+          - /url: /news/e3s2i45qzb2twf3939kks6gj/
+          - img "壁仞科技智领WAIC 2026：打造算力基础设施新范式，荣获SAIL之星" [ref=f58e123]
+          - generic [ref=f58e124]:
+            - generic [ref=f58e125]: 2026-08-03
+            - generic [ref=f58e126]: 壁仞科技智领WAIC 2026：打造算力基础设施新范式，荣获SAIL之星
+        - link "壁仞科技重磅亮相WAIC 2026：首次推出NPO光互连、分布式解耦架构、最大1024卡超节点方案 2026-08-03 壁仞科技重磅亮相WAIC 2026：首次推出NPO光互连、分布式解耦架构、最大1024卡超节点方案" [ref=f58e127] [cursor=pointer]:
+          - /url: /news/odug5ugc29npl8m6slum8d9k/
+          - img "壁仞科技重磅亮相WAIC 2026：首次推出NPO光互连、分布式解耦架构、最大1024卡超节点方案" [ref=f58e129]
+          - generic [ref=f58e130]:
+            - generic [ref=f58e131]: 2026-08-03
+            - generic [ref=f58e132]: 壁仞科技重磅亮相WAIC 2026：首次推出NPO光互连、分布式解耦架构、最大1024卡超节点方案
+        - link "上海市知识产权局党组书记、局长朱启高一行调研壁仞科技 2026-07-16 上海市知识产权局党组书记、局长朱启高一行调研壁仞科技" [ref=f58e133] [cursor=pointer]:
+          - /url: /news/rm7ylwxrplrh90um59wo80vh/
+          - img "上海市知识产权局党组书记、局长朱启高一行调研壁仞科技" [ref=f58e135]
+          - generic [ref=f58e136]:
+            - generic [ref=f58e137]: 2026-07-16
+            - generic [ref=f58e138]: 上海市知识产权局党组书记、局长朱启高一行调研壁仞科技
+        - link "Day0适配｜壁仞科技高效支持智谱旗舰模型GLM-5.2 2026-06-26 Day0适配｜壁仞科技高效支持智谱旗舰模型GLM-5.2" [ref=f58e139] [cursor=pointer]:
+          - /url: /news/cxrfex7rmzwuuhx1oedkdmsq/
+          - img "Day0适配｜壁仞科技高效支持智谱旗舰模型GLM-5.2" [ref=f58e141]
+          - generic [ref=f58e142]:
+            - generic [ref=f58e143]: 2026-06-26
+            - generic [ref=f58e144]: Day0适配｜壁仞科技高效支持智谱旗舰模型GLM-5.2
+        - link "Day0适配丨壁仞科技率先支持MiniMax M3大模型 2026-06-16 Day0适配丨壁仞科技率先支持MiniMax M3大模型" [ref=f58e145] [cursor=pointer]:
+          - /url: /news/aakqcnelbd9vh8violnkcg1l/
+          - img "Day0适配丨壁仞科技率先支持MiniMax M3大模型" [ref=f58e147]
+          - generic [ref=f58e148]:
+            - generic [ref=f58e149]: 2026-06-16
+            - generic [ref=f58e150]: Day0适配丨壁仞科技率先支持MiniMax M3大模型
+        - link "壁仞科技（06082.HK）将纳入香港交易所科技100指数 2026-06-12 壁仞科技（06082.HK）将纳入香港交易所科技100指数" [ref=f58e151] [cursor=pointer]:
+          - /url: /news/l3mhbicjo9a9s4eohj3l9nko/
+          - img "壁仞科技（06082.HK）将纳入香港交易所科技100指数" [ref=f58e153]
+          - generic [ref=f58e154]:
+            - generic [ref=f58e155]: 2026-06-12
+            - generic [ref=f58e156]: 壁仞科技（06082.HK）将纳入香港交易所科技100指数
+      - button "查看更多" [ref=f58e158] [cursor=pointer]
+    - contentinfo [ref=f58e159]:
+      - generic [ref=f58e160]:
+        - generic [ref=f58e197]:
+          - generic [ref=f58e198]:
+            - heading "产品服务" [level=4] [ref=f58e199]
+            - generic [ref=f58e200]:
+              - link "壁砺™ 166L" [ref=f58e201] [cursor=pointer]:
+                - /url: /product/hardware/166l/
+              - link "壁砺™ 166M" [ref=f58e203] [cursor=pointer]:
+                - /url: /product/hardware/166m/
+              - link "壁砺™ 166C" [ref=f58e205] [cursor=pointer]:
+                - /url: /product/hardware/166c/
+              - link "壁砺™ 106M" [ref=f58e207] [cursor=pointer]:
+                - /url: /product/hardware/106m/
+              - link "壁砺™ 106B" [ref=f58e209] [cursor=pointer]:
+                - /url: /product/hardware/106b/
+          - generic [ref=f58e211]:
+            - heading "软件生态与社区" [level=4] [ref=f58e212]
+            - generic [ref=f58e213]:
+              - link "BIRENSUPA™" [ref=f58e214] [cursor=pointer]:
+                - /url: /product/software/birensupa/
+              - link "开发者社区" [ref=f58e216] [cursor=pointer]:
+                - /url: https://developer.birentech.com/
+          - generic [ref=f58e218]:
+            - heading "资讯中心" [level=4] [ref=f58e219]
+            - generic [ref=f58e220]:
+              - link "企业新闻" [ref=f58e221] [cursor=pointer]:
+                - /url: /news/
+              - link "壁仞科技研究院" [ref=f58e223] [cursor=pointer]:
+                - /url: /paper/
+          - generic [ref=f58e225]:
+            - heading "关于我们" [level=4] [ref=f58e226]
+            - generic [ref=f58e227]:
+              - link "关于壁仞" [ref=f58e228] [cursor=pointer]:
+                - /url: /about/
+              - link "投资者关系" [ref=f58e230] [cursor=pointer]:
+                - /url: https://ir.birentech.com/
+              - link "加入我们" [ref=f58e232] [cursor=pointer]:
+                - /url: /join/
+          - generic [ref=f58e234]:
+            - heading "联系我们" [level=4] [ref=f58e235]
+            - generic [ref=f58e236]:
+              - generic [ref=f58e237]:
+                - generic [ref=f58e240]: 咨询电话：
+                - generic [ref=f58e241]: 021-68773133
+              - generic [ref=f58e242]:
+                - generic [ref=f58e245]: 商务合作：
+                - generic [ref=f58e246]: business@birentech.com
+              - generic [ref=f58e247]:
+                - generic [ref=f58e250]: 加入我们：
+                - generic [ref=f58e251]: recruiting@birentech.com
+        - generic [ref=f58e252]:
+          - button "公众号" [ref=f58e253] [cursor=pointer]
+          - button "招聘" [ref=f58e257] [cursor=pointer]
+          - button "壁仞科技研究院" [ref=f58e261] [cursor=pointer]
+        - generic [ref=f58e266]:
+          - generic [ref=f58e267]:
+            - link "出口管制合规声明" [ref=f58e268] [cursor=pointer]:
+              - /url: /export-control/
+            - link "隐私政策" [ref=f58e270] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - generic [ref=f58e272]:
+            - text: Copyright © 2019-2026 上海壁仞科技股份有限公司. All rights reserved.
+            - link "沪ICP备19047354号-1" [ref=f58e273] [cursor=pointer]:
+              - /url: https://beian.miit.gov.cn/
+            - link "police 沪公网安备 31011202014570号" [ref=f58e274] [cursor=pointer]:
+              - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011202014570
+              - img "police" [ref=f58e275]
+              - generic [ref=f58e276]: 沪公网安备 31011202014570号

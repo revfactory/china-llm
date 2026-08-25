@@ -1,0 +1,864 @@
+{
+ "axis": "C-multimodal",
+ "cards": [
+  {
+   "id": "f-C-multimodal-002",
+   "claim": "Kling 2.6은 최대 1080p 해상도, 48fps, 최대 10초 길이의 영상을 생성한다고 보도된다.",
+   "category": "model",
+   "entity": "Kuaishou / Kling AI",
+   "model": "Kling 2.6",
+   "value": "1080p, 48fps, up to 10s",
+   "unit": "resolution/fps/duration",
+   "sources": [
+    {
+     "url": "https://overchat.ai/ai-hub/kling-2-6",
+     "tier": "C",
+     "published": "2025-12",
+     "quote": "Kling 2.6 supports up to 1080p at 48 FPS with a 10-second maximum clip duration."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "Kuaishou 공식 사양 페이지(klingai.com) 원문 직접 대조 실패. 3자 블로그 기준."
+  },
+  {
+   "id": "f-C-multimodal-003",
+   "claim": "可灵(Kling) AI 3.0은 2026년 2월 7일 출시되었다.",
+   "category": "model",
+   "entity": "Kuaishou / Kling AI",
+   "model": "Kling 3.0",
+   "value": "2026-02-07",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://www.aitoollab.cn/articles/kling-3-0-native-4k-202605/",
+     "tier": "C",
+     "published": "2026-05",
+     "quote": "可灵AI 3.0原生4K视频生成全面解析"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "중국어 3자 블로그 기준. Kuaishou 공식 발표(IR/klingai.com) 원문 미확인."
+  },
+  {
+   "id": "f-C-multimodal-004",
+   "claim": "可灵(Kling) AI는 2026년 4월 23일부터 3840×2160(네이티브 4K) 해상도의 영상 생성 기능을 제공했으며, 해당 매체는 이를 '업계 최초'라고 표현했다.",
+   "category": "model",
+   "entity": "Kuaishou / Kling AI",
+   "model": "Kling 3.0",
+   "value": "native 3840x2160, from 2026-04-23",
+   "unit": "resolution/date",
+   "sources": [
+    {
+     "url": "https://www.aitoollab.cn/articles/kling-3-0-native-4k-202605/",
+     "tier": "C",
+     "published": "2026-05",
+     "quote": "2026年4月23日，可灵AI正式上线了行业首个原生3840×2160分辨率的视频生成功能"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "'업계 최초(行业首个)' 표현은 발행처 자체 주장이며 반례(동시기 타사 4K 네이티브 영상 모델) 여부는 이번 조사에서 검증하지 않음. 검증 단계에서 반드시 재확인 필요."
+  },
+  {
+   "id": "f-C-multimodal-005",
+   "claim": "Kling AI 유료 구독은 2026년 기준 Pro 등급이 월 약 37달러, 최상위 등급이 월 약 130달러 수준으로 보도된다.",
+   "category": "model",
+   "entity": "Kuaishou / Kling AI",
+   "model": "Kling AI",
+   "value": "$37/mo (Pro) ~ $130/mo (top tier)",
+   "unit": "USD/month",
+   "sources": [
+    {
+     "url": "https://www.atlascloud.ai/blog/tips/kling-ai",
+     "tier": "C",
+     "published": "2026",
+     "quote": "Kling 2.6 Pro costs approximately $37/month... climbs to roughly $130 per month at the top tier"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "Kuaishou 공식 가격 페이지 미확인. 3자 블로그 기준."
+  },
+  {
+   "id": "f-C-multimodal-008",
+   "claim": "Hailuo 02 API 가격은 리셀러 기준 768p 표준이 초당 0.045달러, 1080p Pro가 초당 0.08달러로 책정되어 있다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "Hailuo 02",
+   "value": "$0.045/s (768p) ; $0.08/s (1080p)",
+   "unit": "USD/second",
+   "sources": [
+    {
+     "url": "https://felloai.com/minimax-pricing/",
+     "tier": "C",
+     "published": "2026",
+     "quote": "The standard version at 768p costs $0.045 per second... the 1080p Pro version costs $0.08 per second"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "MiniMax 공식 가격 페이지(platform.minimax.io/docs/guides/pricing-video) 직접 대조 필요."
+  },
+  {
+   "id": "f-C-multimodal-012",
+   "claim": "Wan 2.5는 2025년 9월 출시되었으며 네이티브 오디오-비주얼 동시 생성, 1080p 24fps, 최대 10초 길이의 영상 생성을 지원한다.",
+   "category": "model",
+   "entity": "Alibaba / Wan",
+   "model": "Wan 2.5",
+   "value": "2025-09; 1080p, 24fps, up to 10s, synced audio",
+   "unit": "release_date/spec",
+   "sources": [
+    {
+     "url": "https://videoai.me/blog/wan-2-5-review-2026",
+     "tier": "C",
+     "published": "2026",
+     "quote": "Wan 2.5 was released by Alibaba in September 2025 and adds native audio-visual generation (synchronized sound and video in one pass), 1080p output at 24fps, and clips up to 10 seconds long."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "Alibaba 공식 발표 페이지 직접 대조 필요."
+  },
+  {
+   "id": "f-C-multimodal-017",
+   "claim": "ByteDance Seedance 2.0은 2026년 4월 15일 출시되었다.",
+   "category": "model",
+   "entity": "ByteDance / Seed",
+   "model": "Seedance 2.0",
+   "value": "2026-04-15",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Seedance_2.0",
+     "tier": "C",
+     "published": "2026",
+     "quote": "Seedance 2.0 released on April 15, 2026"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "위키백과 출처. ByteDance 공식 seed.bytedance.com 발표 페이지에서 재확인 필요."
+  },
+  {
+   "id": "f-C-multimodal-023",
+   "claim": "Vidu 플랫폼은 크레딧 방식으로 과금되며(크레딧 1개당 약 0.005달러), 3자 집계에 따르면 Vidu Q2 기준 초당 약 0.0375달러로 환산된다.",
+   "category": "model",
+   "entity": "Shengshu Technology / Vidu",
+   "model": "Vidu Q2",
+   "value": "~$0.0375/s (credit-based)",
+   "unit": "USD/second",
+   "sources": [
+    {
+     "url": "https://apiframe.ai/blog/ai-video-api-pricing-2026",
+     "tier": "C",
+     "published": "2026",
+     "quote": "Vidu's cost is approximately $0.0375/second"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "공식 가격 문서(platform.vidu.com/docs/pricing)는 크레딧 표 형태라 초당 환산치는 3자 계산임."
+  },
+  {
+   "id": "f-C-multimodal-031",
+   "claim": "CogView4는 2025년 3월 4일 공개되었다.",
+   "category": "model",
+   "entity": "Zhipu AI / Z.ai",
+   "model": "CogView4-6B",
+   "value": "2025-03-04",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://www.aibase.com/news/15925",
+     "tier": "C",
+     "published": "2025-03",
+     "quote": "On March 4th, Zhipu AI released the first open-source text-to-image model that supports generating Chinese characters - CogView4."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "HuggingFace 논문 인용 메타데이터에는 'Mar 8, 2024'로 표기되어 있어 매체 간 불일치가 있음. GitHub 릴리스 태그로 재확인 필요."
+  },
+  {
+   "id": "f-C-multimodal-038",
+   "claim": "즈푸(Zhipu)는 2025년 1월경 저지연 영상·음성 상호작용이 가능한 멀티모달 모델 GLM-Realtime을 공개했으며, 최대 2분 분량의 영상 통화 맥락 기억과 함수 호출(Function Call)을 지원한다고 중국어 커뮤니티 자료에서 설명한다.",
+   "category": "model",
+   "entity": "Zhipu AI / Z.ai",
+   "model": "GLM-Realtime",
+   "value": "2분 memory; low-latency video/voice interaction; function call",
+   "unit": "capability",
+   "sources": [
+    {
+     "url": "https://zhuanlan.zhihu.com/p/18690717382",
+     "tier": "C",
+     "published": "2025-01",
+     "quote": "智谱发布端到端多模态模型 GLM-Realtime，2 分钟记忆能力"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "즈푸 공식 발표 페이지(bigmodel.cn, z.ai) 원문을 직접 찾지 못해 중국어 커뮤니티/블로그(知乎, CSDN) 자료로만 확인함. 1차 출처 재확인 필요."
+  },
+  {
+   "id": "f-C-multimodal-039",
+   "claim": "MiniMax Speech 2.5는 2025년 8월경 발표된 음성 합성·복제 모델로, 6초 분량의 음성 샘플만으로 목소리를 복제할 수 있다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax Speech 2.5",
+   "value": "2025-08; 6-second voice cloning",
+   "unit": "release_date/capability",
+   "sources": [
+    {
+     "url": "https://www.escapism.ai/p/minimax-speech-2-5-clone-your-voice",
+     "tier": "C",
+     "published": "2025-08",
+     "quote": "Six Seconds to Clone Your Voice"
+    },
+    {
+     "url": "https://minimax-ai.chat/models/minimax-speech-25/",
+     "tier": "C",
+     "published": "2025-08",
+     "quote": "MiniMax Speech 2.5 is a text-to-speech and voice cloning model announced on August 7, 2025."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "MiniMax 공식 발표 페이지(minimax.io/news) 직접 대조 필요."
+  },
+  {
+   "id": "f-C-multimodal-040",
+   "claim": "MiniMax 음성 API는 3자 집계 기준 텍스트-투-스피치가 speech-2.8-turbo 100만 자당 60달러, speech-2.8-hd 100만 자당 100달러이며, 신속 음성 복제는 목소리당 1.5달러, Voice Design은 목소리당 3달러로 책정되어 있다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax Speech / Voice Cloning",
+   "value": "$60/M chars (turbo), $100/M chars (hd); $1.5/voice (rapid clone), $3/voice (design)",
+   "unit": "USD",
+   "sources": [
+    {
+     "url": "https://invideo.io/blog/minimax-ai-voice-models/",
+     "tier": "C",
+     "published": "2026",
+     "quote": "$1.5 per voice for Rapid Voice Cloning and $3 per voice for Voice Design... $60/M characters for speech-2.8-turbo and $100/M characters for speech-2.8-hd"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "MiniMax 공식 가격 페이지(platform.minimax.io) 직접 대조 필요."
+  },
+  {
+   "id": "f-C-multimodal-045",
+   "claim": "GLM-4.6의 토큰당 활성 파라미터는 다수 3자 자료에서 32B로 언급되지만, Zhipu 공식 모델 카드는 정확한 활성 파라미터 수치를 명시하지 않는다.",
+   "category": "model",
+   "entity": "Zhipu AI / Z.ai",
+   "model": "GLM-4.6",
+   "value": "~32B active (unofficial, third-party estimate)",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://apxml.com/models/glm-46",
+     "tier": "C",
+     "published": "2025",
+     "quote": "Zhipu AI has not published the exact active-parameter figure"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "confidence를 low로 유지. 공식 수치 미공개."
+  },
+  {
+   "id": "f-C-multimodal-054",
+   "claim": "ByteDance는 2026년 2월 14일 Doubao Seed 2.0 패밀리를 공개하며 코딩 전문 모델 Seed 2.0-Code를 함께 출시했으며, 3자 리뷰에 따르면 SWE-bench Verified 76.5점, 256K 컨텍스트 윈도우를 지원한다.",
+   "category": "model",
+   "entity": "ByteDance / Seed",
+   "model": "Doubao Seed 2.0-Code",
+   "value": "2026-02-14; SWE-bench Verified 76.5; 256K context",
+   "unit": "release_date/benchmark",
+   "sources": [
+    {
+     "url": "https://ofox.ai/blog/doubao-seed-2-0-api-guide-bytedance-budget-llm-2026/",
+     "tier": "C",
+     "published": "2026",
+     "quote": "Doubao Seed 2.0 Code is a developer-focused model specialized in coding agents, repository understanding, and software engineering. The model hits 76.5 on SWE-Bench Verified and features a 256K context window."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "ByteDance 공식 벤치마크 발표 페이지 미확인. 3자 리뷰 기준 수치이므로 검증 단계에서 1차 출처 필요."
+  },
+  {
+   "id": "f-C-multimodal-055",
+   "claim": "ByteDance가 2026년 6월 23일 공개한 Doubao Seed 2.1 패밀리에는 Pro·Turbo 두 종류만 있고 별도의 Code 변형이 출시되지 않아, Seed 2.0-Code가 계속 전용 코딩 모델로 남아 있다고 보도된다.",
+   "category": "model",
+   "entity": "ByteDance / Seed",
+   "model": "Doubao Seed 2.1",
+   "value": "no Code SKU in Seed 2.1 (2026-06-23); Seed 2.0-Code remains specialist model",
+   "unit": "product_lineup",
+   "sources": [
+    {
+     "url": "https://techjacksolutions.com/ai-tools/bytedance-seed/what-is-bytedance-seed/",
+     "tier": "C",
+     "published": "2026",
+     "quote": "When ByteDance released Seed 2.1 on June 23, 2026, the launch covered two SKUs — Seed 2.1 Pro and Seed 2.1 Turbo — with no Seed 2.1 Code."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "ByteDance 공식 발표 페이지 직접 대조 필요."
+  },
+  {
+   "id": "f-C-multimodal-060",
+   "claim": "MiniMax-M2의 컨텍스트 윈도우는 20만(200K) 토큰이라고 3자 자료에서 보도된다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M2",
+   "value": "200K tokens",
+   "unit": "context_length",
+   "sources": [
+    {
+     "url": "https://llm-stats.com/models/minimax-m2",
+     "tier": "C",
+     "published": "2025-10",
+     "quote": "MiniMax-M2 has a context window of 200k tokens."
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "GitHub README 본문에서 정확한 컨텍스트 길이 수치를 직접 확인하지 못해 3자 집계 사이트로 대체함."
+  },
+  {
+   "id": "f-C-multimodal-061",
+   "claim": "Zhipu GLM의 추론 특화 라인은 'Z1' 표기를 사용하며, 9B와 32B 두 크기로 베이스·추론(Reasoning)·심사숙고(Rumination) 모델이 공개되었고 MIT 라이선스다.",
+   "category": "model",
+   "entity": "Zhipu AI / Z.ai",
+   "model": "GLM-Z1",
+   "value": "9B and 32B sizes; base/reasoning/rumination variants; MIT",
+   "unit": "parameters/license",
+   "sources": [
+    {
+     "url": "https://www.aibase.com/news/17156",
+     "tier": "C",
+     "published": "2025",
+     "quote": "The release includes models in two sizes, 9B and 32B, encompassing base, reasoning, and rumination models... under the MIT license"
+    }
+   ],
+   "confidence": "low",
+   "as_of": "2026-08-25",
+   "note": "GLM-Z1과 후속 GLM 5.x 계열의 추론 라인 명칭이 매체마다 다르게 정리되어 있어 Zhipu 공식 릴리스 노트로 재확인 필요."
+  },
+  {
+   "id": "f-C-multimodal-015",
+   "claim": "HunyuanVideo-1.5는 720p로 생성한 뒤 별도의 몇 단계 증류 초해상도 네트워크로 1080p까지 업스케일하며, 최대 121프레임(24fps 기준 약 5초) 길이의 영상을 생성한다.",
+   "category": "model",
+   "entity": "Tencent / Hunyuan",
+   "model": "HunyuanVideo-1.5",
+   "value": "720p native -> 1080p upscale; 121 frames (~5s @24fps)",
+   "unit": "resolution/frames",
+   "sources": [
+    {
+     "url": "https://huggingface.co/tencent/HunyuanVideo-1.5",
+     "tier": "A",
+     "published": "2025-11",
+     "quote": "121 frames"
+    },
+    {
+     "url": "https://adam.holter.com/tencent-hunyuanvideo-1-5-open-source-video-generation-that-fits-on-a-14gb-gpu/",
+     "tier": "C",
+     "published": "2025-12",
+     "quote": "Built-in cascaded super-resolution — a separate few-step distilled network upscales native output to 1080p"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "121프레임 수치는 모델 카드 표 fetch 결과이며 원문 표와 직접 재대조 권장."
+  },
+  {
+   "id": "f-C-multimodal-037",
+   "claim": "Zhipu GLM-4-Voice는 2024년 공개된 엔드투엔드 음성 모델로, Whisper 인코더에 벡터 양자화를 더한 토크나이저가 1초의 음성을 12.5개의 이산 토큰으로 변환한다.",
+   "category": "model",
+   "entity": "Zhipu AI / Z.ai",
+   "model": "GLM-4-Voice",
+   "value": "12.5 discrete tokens per second of audio",
+   "unit": "tokens/second",
+   "sources": [
+    {
+     "url": "https://arxiv.org/pdf/2412.02612",
+     "tier": "A",
+     "published": "2024-12-03",
+     "quote": ""
+    },
+    {
+     "url": "https://ajay-arunachalam08.medium.com/glm-4-voice-an-end-to-end-speech-based-large-language-model-llm-83b2c9a27fac",
+     "tier": "C",
+     "published": "2024-12",
+     "quote": "each second of audio converted into 12.5 discrete tokens"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "arXiv 논문 게재일(2024-12-03)을 공개 시점 근사치로 사용. 정확한 GitHub 공개일 재확인 권장."
+  },
+  {
+   "id": "f-C-multimodal-047",
+   "claim": "Z.ai GLM Coding Plan은 2026년 8월 기준 Lite 월 18달러, Pro 월 80달러, Max 월 168달러(연간 결제 시 30% 할인) 구조로 운영된다.",
+   "category": "model",
+   "entity": "Zhipu AI / Z.ai",
+   "model": "GLM Coding Plan",
+   "value": "$18/$80/$168 per month (Lite/Pro/Max)",
+   "unit": "USD/month",
+   "sources": [
+    {
+     "url": "https://codingplan.org/en/plans/glm",
+     "tier": "C",
+     "published": "2026-08",
+     "quote": "Lite $18/mo, Pro $80/mo, Max $168/mo (yearly -30%)"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "Z.ai 공식 요금 페이지(z.ai/pricing 또는 docs.bigmodel.cn) 직접 대조 권장. GLM-5 출시 이후 신규 구독 요금이 최소 30% 인상되었다는 보도도 있어 시점별 변동 큼."
+  },
+  {
+   "id": "f-C-multimodal-006",
+   "claim": "MiniMax Hailuo 02 영상 생성 모델은 768p 또는 네이티브 1080p 해상도, 24~30fps로 6초 또는 10초 길이의 영상을 생성한다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "Hailuo 02",
+   "aliases": [
+    "海螺 02"
+   ],
+   "value": "768p/1080p, 24-30fps, 6s or 10s",
+   "unit": "resolution/fps/duration",
+   "sources": [
+    {
+     "url": "https://help.scenario.com/articles/8094765856-minimax-hailuo-video-the-essentials",
+     "tier": "B",
+     "published": "2025",
+     "quote": "professional-grade, 1080P cinematic videos at smooth 24–30 FPS"
+    },
+    {
+     "url": "https://replicate.com/minimax/hailuo-02",
+     "tier": "B",
+     "published": "2025",
+     "quote": "clip lengths of 6 or 10 seconds"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "MiniMax 공식 모델 카드(platform.minimax.io) 원문 직접 대조 필요."
+  },
+  {
+   "id": "f-C-multimodal-007",
+   "claim": "MiniMax는 Hailuo 02에 노이즈 인식 연산 재배치(Noise-aware Compute Redistribution, NCR) 기법을 도입해 이전 모델 대비 학습·추론 효율을 2.5배 높였다고 밝혔다.",
+   "category": "tech",
+   "entity": "MiniMax",
+   "model": "Hailuo 02",
+   "value": "2.5x training/inference efficiency via NCR",
+   "unit": "ratio",
+   "sources": [
+    {
+     "url": "https://dreamina.capcut.com/resource/minimax-video-model",
+     "tier": "B",
+     "published": "2025",
+     "quote": "Noise-aware Compute Redistribution (NCR) framework that redistributes computational resources according to noise levels in the diffusion process, achieving 2.5× training and inference efficiency improvements"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준 수치로 추정됨(원 기술 리포트 직접 대조 필요)."
+  },
+  {
+   "id": "f-C-multimodal-016",
+   "claim": "HunyuanVideo-1.5는 2025년 11월 20~21일경 공개되었다(매체별로 날짜가 1일 차이로 엇갈림).",
+   "category": "model",
+   "entity": "Tencent / Hunyuan",
+   "model": "HunyuanVideo-1.5",
+   "value": "2025-11-20 or 2025-11-21",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://winbuzzer.com/2025/12/01/tencent-releases-hunyuanvideo-1-5-open-source-ai-video-model-for-consumer-gpus-xcxwbn/",
+     "tier": "B",
+     "published": "2025-12-01",
+     "quote": "Tencent HunyuanVideo 1.5 was released on November 21, 2025."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "GitHub 저장소의 최초 커밋/릴리스 태그 날짜로 재확인 필요."
+  },
+  {
+   "id": "f-C-multimodal-018",
+   "claim": "ByteDance Seedance 2.5는 2026년 8월 7일 API가 공개되었으며, 이미지·영상·오디오를 합쳐 최대 50개의 레퍼런스 자산을 활용한 생성을 지원한다.",
+   "category": "model",
+   "entity": "ByteDance / Seed",
+   "model": "Seedance 2.5",
+   "value": "API opened 2026-08-07; up to 50 reference assets",
+   "unit": "release_date/capability",
+   "sources": [
+    {
+     "url": "https://howaiworks.ai/models/seedance",
+     "tier": "B",
+     "published": "2026-08",
+     "quote": "up to 50 image, video, and audio reference assets"
+    },
+    {
+     "url": "https://evolink.ai/seedance-2-5",
+     "tier": "B",
+     "published": "2026-08",
+     "quote": "Seedance 2.5's API opened on August 7, 2026"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "ByteDance 공식 seed.bytedance.com 페이지 fetch가 본문 로딩 실패로 재확인하지 못함."
+  },
+  {
+   "id": "f-C-multimodal-019",
+   "claim": "Seedance 2.5는 4~30초 길이, 480p/720p/1080p 해상도의 텍스트-투-비디오, 이미지-투-비디오, 레퍼런스-투-비디오, 비디오 편집·확장 기능을 지원한다.",
+   "category": "model",
+   "entity": "ByteDance / Seed",
+   "model": "Seedance 2.5",
+   "value": "4-30s; 480p/720p/1080p",
+   "unit": "duration/resolution",
+   "sources": [
+    {
+     "url": "https://evolink.ai/seedance-2-5",
+     "tier": "B",
+     "published": "2026-08",
+     "quote": "generating 4–30 second videos at 480p, 720p, or 1080p"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": ""
+  },
+  {
+   "id": "f-C-multimodal-020",
+   "claim": "Seedance 2.5 API 가격은 오디오 포함 영상 기준 초당 480p 0.1028달러부터 4K 2.08달러까지, 영상 입력 기반 생성은 초당 480p 0.06149달러부터 4K 1.244달러까지 책정되어 있다.",
+   "category": "model",
+   "entity": "ByteDance / Seed",
+   "model": "Seedance 2.5",
+   "value": "$0.1028-$2.08/s (with audio) ; $0.06149-$1.244/s (video input)",
+   "unit": "USD/second",
+   "sources": [
+    {
+     "url": "https://openrouter.ai/bytedance/seedance-2.5",
+     "tier": "B",
+     "published": "2026-08",
+     "quote": "from $0.1028/second at 480p to $2.08/second at 4K for Video (with audio)... from $0.06149/second at 480p to $1.244/second at 4K for Video (with video input)"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "리셀러/플랫폼(OpenRouter) 표시 가격이며 ByteDance 공식 가격표와 대조 필요."
+  },
+  {
+   "id": "f-C-multimodal-024",
+   "claim": "ByteDance Seedream 4.0은 2025년 9월 9일 출시되었으며 최대 출력 해상도가 2K에서 4K로 상향되었다.",
+   "category": "model",
+   "entity": "ByteDance / Seed",
+   "model": "Seedream 4.0",
+   "value": "2025-09-09; max resolution up to 4K",
+   "unit": "release_date/resolution",
+   "sources": [
+    {
+     "url": "https://evolink.ai/blog/seedream-4-0-release-announcement",
+     "tier": "B",
+     "published": "2025-09",
+     "quote": "Seedream 4.0 was released September 9, 2025"
+    },
+    {
+     "url": "https://getimg.ai/blog/guide-to-bytedance-seedream-4-ai-image-model",
+     "tier": "B",
+     "published": "2025-09",
+     "quote": "maximum resolution increased from 2K to 4K ultra-high definition"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "ByteDance 공식 블로그(seed.bytedance.com) 본문 fetch가 로딩 실패로 재확인하지 못함."
+  },
+  {
+   "id": "f-C-multimodal-025",
+   "claim": "Seedream 4.0의 API 가격은 Seedream 3.0과 동일하게 1,000장 생성당 30달러로 책정되었다.",
+   "category": "model",
+   "entity": "ByteDance / Seed",
+   "model": "Seedream 4.0",
+   "value": "US$30 per 1,000 generations",
+   "unit": "USD/1000 images",
+   "sources": [
+    {
+     "url": "https://www.scmp.com/tech/big-tech/article/3325058/bytedance-unveils-new-ai-image-model-rival-google-deepminds-nano-banana",
+     "tier": "B",
+     "published": "2025-09",
+     "quote": "Seedream 4.0 is priced the same as Seedream 3.0 at US$30 per 1,000 generations."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": ""
+  },
+  {
+   "id": "f-C-multimodal-026",
+   "claim": "Alibaba Qwen-Image는 60개 트랜스포머 블록으로 구성된 약 20.4B 파라미터의 MMDiT 이미지 생성기와 8.3B 규모의 Qwen2.5-VL 텍스트 인코더로 구성된다고 3자 분석에서 설명한다.",
+   "category": "tech",
+   "entity": "Alibaba / Qwen",
+   "model": "Qwen-Image",
+   "value": "~20.4B DiT + 8.3B text encoder (Qwen2.5-VL)",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://engineering.drawthings.ai/p/optimizing-qwen-image-for-edge-devices",
+     "tier": "B",
+     "published": "2025",
+     "quote": "a 20.4B DiT Transformer that constructs the image, and an 8.3B Qwen2.5-VL text encoder that processes the prompt"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "Qwen 공식 기술 리포트(arXiv 2508.02324) 원문에서는 세부 파라미터 분해가 명확히 확인되지 않아 3자 분석 기준으로 표기함."
+  },
+  {
+   "id": "f-C-multimodal-030",
+   "claim": "Zhipu(Z.ai) CogView4-6B는 총 6B 파라미터이며 Apache 2.0 라이선스로 공개되었고, 보도에 따르면 오픈소스 이미지 생성 모델 중 최초로 Apache 2.0 라이선스를 채택했다.",
+   "category": "model",
+   "entity": "Zhipu AI / Z.ai",
+   "model": "CogView4-6B",
+   "aliases": [
+    "智谱"
+   ],
+   "value": "6B parameters; Apache 2.0",
+   "unit": "parameters/license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/CogView4-6B",
+     "tier": "A",
+     "published": "2025-03",
+     "quote": "6B params"
+    },
+    {
+     "url": "https://pandaily.com/cogview4-an-open-source-text-to-image-model-has-been-released-by-zhipu-ai",
+     "tier": "B",
+     "published": "2025-03",
+     "quote": "it's the first image generation model to do so"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "'최초' 표현은 매체(Pandaily/aibase) 주장이며 검증 단계에서 반례 여부 확인 필요."
+  },
+  {
+   "id": "f-C-multimodal-049",
+   "claim": "Kimi K2의 Modified MIT 라이선스는 월간 활성 사용자(MAU) 1억 명 또는 월매출 2천만 달러를 초과하는 서비스에만 별도 표기 조건을 요구하는 조항을 둔다고 보도된다.",
+   "category": "model",
+   "entity": "Moonshot AI / Kimi",
+   "model": "Kimi K2",
+   "value": ">100M MAU or >$20M/month revenue triggers extra condition",
+   "unit": "license_condition",
+   "sources": [
+    {
+     "url": "https://www.verdent.ai/guides/what-is-kimi-k2-6",
+     "tier": "B",
+     "published": "2026",
+     "quote": "The sole restriction applies only to deployments serving more than 100M monthly active users or generating more than $20M/month in revenue"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "라이선스 원문(LICENSE 파일) 직접 대조 필요."
+  },
+  {
+   "id": "f-C-multimodal-050",
+   "claim": "Moonshot AI는 2025년 11월 1조 파라미터(활성 32B) 규모의 추론 에이전트 모델 Kimi K2 Thinking을 공개했으며, INT4 네이티브 정밀도로 200~300회의 연속 도구 호출을 사람 개입 없이 수행할 수 있다고 발표했다.",
+   "category": "model",
+   "entity": "Moonshot AI / Kimi",
+   "model": "Kimi K2 Thinking",
+   "value": "1T total / 32B active; native INT4; 200-300 sequential tool calls",
+   "unit": "parameters/capability",
+   "sources": [
+    {
+     "url": "https://artificialanalysis.ai/articles/kimi-k2-thinking-everything-you-need-to-know",
+     "tier": "B",
+     "published": "2025-11",
+     "quote": "K2 Thinking is a one-trillion-parameter Mixture-of-Experts reasoning agent that combines long-horizon planning, multi-tool orchestration, and native INT4 efficiency... coherently execute up to 200–300 sequential tool calls without human intervention."
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "Moonshot AI 공식 기술 리포트/블로그 원문 직접 대조 권장."
+  },
+  {
+   "id": "f-C-multimodal-051",
+   "claim": "Moonshot AI는 Kimi K2 Thinking이 도구 사용을 포함한 Humanity's Last Exam(HLE)에서 44.9%, BrowseComp에서 60.2%를 기록했다고 자체 발표했다.",
+   "category": "model",
+   "entity": "Moonshot AI / Kimi",
+   "model": "Kimi K2 Thinking",
+   "value": "HLE(with tools) 44.9% ; BrowseComp 60.2%",
+   "unit": "benchmark_score",
+   "sources": [
+    {
+     "url": "https://artificialanalysis.ai/articles/kimi-k2-thinking-everything-you-need-to-know",
+     "tier": "B",
+     "published": "2025-11",
+     "quote": "scoring 44.9% on Humanity's Last Exam (HLE) with tools and 60.2% on BrowseComp"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준 벤치마크. 독립 재현 검증 여부 미확인."
+  },
+  {
+   "id": "f-C-multimodal-057",
+   "claim": "Tencent는 Hunyuan-T1 개발의 후위 학습(post-training) 단계에서 컴퓨팅 자원의 96.7%를 강화학습(RL)에 배분했다고 밝혔다.",
+   "category": "model",
+   "entity": "Tencent / Hunyuan",
+   "model": "Hunyuan-T1",
+   "value": "96.7% of post-training compute allocated to RL",
+   "unit": "percent",
+   "sources": [
+    {
+     "url": "https://www.marktechpost.com/2025/03/29/tencent-ai-researchers-introduce-hunyuan-t1-a-mamba-powered-ultra-large-language-model-redefining-deep-reasoning-contextual-efficiency-and-human-centric-reinforcement-learning/",
+     "tier": "B",
+     "published": "2025-03-29",
+     "quote": "allocating 96.7% of their computing resources to reinforcement learning during the post-training phase"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표를 인용한 매체 보도 기준. 원 기술 블로그 직접 대조 권장."
+  },
+  {
+   "id": "f-C-multimodal-063",
+   "claim": "바이두는 ERNIE X1이 DeepSeek-R1과 동등한 성능을 절반 가격에 낸다고 자체 발표했다.",
+   "category": "model",
+   "entity": "Baidu / ERNIE",
+   "model": "ERNIE X1",
+   "value": "performance parity with DeepSeek-R1 at half price (self-claimed)",
+   "unit": "comparison",
+   "sources": [
+    {
+     "url": "https://the-decoder.com/baidu-claims-its-ernie-x1-reasoning-model-matches-deepseek-r1-performance-at-half-the-price/",
+     "tier": "B",
+     "published": "2025-03",
+     "quote": "Baidu claims its Ernie X1 reasoning model matches Deepseek-R1 performance at half the price"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "개발사 발표 기준 비교 주장이며 독립 벤치마크 검증은 아님."
+  },
+  {
+   "id": "f-C-multimodal-001",
+   "claim": "콰이쇼우(Kuaishou)의 可灵(Kling) AI는 2025년 12월 3일경 Kling 2.6 모델을 출시하며 음성과 영상을 한 번에 함께 생성하는 기능을 처음 탑재했다.",
+   "category": "model",
+   "entity": "Kuaishou / Kling AI",
+   "model": "Kling 2.6",
+   "aliases": [
+    "可灵 2.6"
+   ],
+   "value": "release ~2025-12-03; first model with simultaneous audio-visual generation",
+   "unit": "release_date/feature",
+   "sources": [
+    {
+     "url": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-video-26-model-simultaneous-audio-visual",
+     "tier": "A",
+     "published": "2025-12",
+     "quote": "Kling AI Launches Video 2.6 Model with \"Simultaneous Audio-Visual Generation\" Capability, Redefining AI Video Creation Workflow"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "Kuaishou IR 공식 보도자료 제목만 확인, 본문 전체 fetch는 타임아웃으로 실패. technology.org(2025-12-10) 등 2차 보도가 동일 시점을 뒷받침함."
+  },
+  {
+   "id": "f-C-multimodal-029",
+   "claim": "HunyuanImage-3.0은 2025년 9월 28일 GitHub·HuggingFace에 오픈소스로 최초 공개되었다.",
+   "category": "model",
+   "entity": "Tencent / Hunyuan",
+   "model": "HunyuanImage-3.0",
+   "value": "2025-09-28",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+     "tier": "A",
+     "published": "2025-09-28",
+     "quote": "September 28, 2025: Initial open-source release"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "정확한 라이선스 명칭과 상업적 사용 조건(예: MAU 상한 조항 존재 여부)은 LICENSE 파일 원문을 별도 대조해야 함 — 이번 조사에서는 확인하지 못함."
+  },
+  {
+   "id": "f-C-multimodal-009",
+   "claim": "Alibaba Wan2.2-T2V-A14B는 MoE 구조로 전문가당 약 14B, 총 27B 파라미터(활성 14B)이며 Apache 2.0 라이선스로 HuggingFace에 공개되어 있다.",
+   "category": "model",
+   "entity": "Alibaba / Wan",
+   "model": "Wan2.2-T2V-A14B",
+   "aliases": [
+    "通义万相 2.2"
+   ],
+   "value": "27B total / 14B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B",
+     "tier": "A",
+     "published": "2025",
+     "quote": "Each expert model has about 14B parameters, resulting in a total of 27B parameters but only 14B active parameters per step."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "라이선스는 동일 모델 카드에서 Apache 2.0으로 확인."
+  },
+  {
+   "id": "f-C-multimodal-010",
+   "claim": "Wan2.2-T2V-A14B는 480P와 720P 해상도에서 5초 길이의 영상을 생성하도록 지원한다.",
+   "category": "model",
+   "entity": "Alibaba / Wan",
+   "model": "Wan2.2-T2V-A14B",
+   "value": "480P/720P, 5s",
+   "unit": "resolution/duration",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B",
+     "tier": "A",
+     "published": "2025",
+     "quote": "supports generating 5s videos at both 480P and 720P resolutions"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": ""
+  },
+  {
+   "id": "f-C-multimodal-013",
+   "claim": "Tencent HunyuanVideo-1.5는 총 8.3B 파라미터의 통합 텍스트-투-비디오/이미지-투-비디오 모델이다.",
+   "category": "model",
+   "entity": "Tencent / Hunyuan",
+   "model": "HunyuanVideo-1.5",
+   "aliases": [
+    "混元视频 1.5"
+   ],
+   "value": "8.3B",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/tencent/HunyuanVideo-1.5",
+     "tier": "A",
+     "published": "2025-11",
+     "quote": "8.3B parameters"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": ""
+  }
+ ],
+ "theses": [],
+ "tech_features": []
+}

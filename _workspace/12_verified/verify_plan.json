@@ -1,0 +1,42 @@
+{
+  "A-open": {
+    "total_cards": 74,
+    "risky": 68,
+    "to_verify": 40,
+    "unverified": 28,
+    "theses": 0,
+    "tech_features": 0
+  },
+  "B-bigtech": {
+    "total_cards": 70,
+    "risky": 68,
+    "to_verify": 40,
+    "unverified": 28,
+    "theses": 0,
+    "tech_features": 0
+  },
+  "C-multimodal": {
+    "total_cards": 66,
+    "risky": 60,
+    "to_verify": 40,
+    "unverified": 20,
+    "theses": 0,
+    "tech_features": 0
+  },
+  "D-factors": {
+    "total_cards": 86,
+    "risky": 73,
+    "to_verify": 40,
+    "unverified": 33,
+    "theses": 10,
+    "tech_features": 10
+  },
+  "E-tech": {
+    "total_cards": 70,
+    "risky": 57,
+    "to_verify": 40,
+    "unverified": 17,
+    "theses": 8,
+    "tech_features": 19
+  }
+}

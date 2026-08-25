@@ -1,0 +1,201 @@
+{
+  "passed": false,
+  "pass_meaning": "blocker 1건이 남아 있어 이 상태로 배포하면 안 된다. 그 밖에 major 2건, minor 4건.",
+  "inspected_build": {
+    "index_html_mtime": "2026-08-26 07:52:28",
+    "index_html_bytes": 188443,
+    "note_bytes": "07:52 빌드 기준. 07:49 빌드에서 188443바이트였다.",
+    "verified_facts_mtime": "2026-08-26 07:47:46",
+    "note": "검수 도중 site/ 와 _workspace/ 가 계속 갱신됐다(index.html 07:32 → 07:43 → 07:49 → 07:52, verified_facts.json 07:47). 07:17~07:32 빌드에서 잡은 blocker 2건은 07:43 빌드에서 해소된 것을 재확인했고(regression_check 참조), 아래 findings 는 전부 07:52:28 빌드에서 다시 확인해 여전히 남아 있는 것만 남겼다. 07:52:28 이후 변경분은 확인하지 못했다. [추가] 팀리드가 ch-adoption-share 에서 Cloudflare Workers AI 행을 제거한 수정본(adoption_share.json 07:30:37, index.html 07:52:28)을 재확인했다. 그 결과는 lead_change_verification 에 있다."
+  },
+  "findings": [
+    {
+      "id": "qa1-001",
+      "axis": "사실",
+      "severity": "blocker",
+      "where": "site/data/research_meta.json 의 counters·entity_count, 그리고 그 값을 그대로 옮겨 적은 index.html 5곳 — 히어로 마지막 문단, #method 카운터 타일 4장, #method 본문 '결과는 이렇다' 문단",
+      "expected": "검증 규모를 말하는 숫자는 verified_facts.json 의 counts 와 일치해야 한다. 현재 값은 검증 통과 433, 기각 88, 확인 못 함 113, 정정값 확보 84 이고, entity_count 의 정의('entity_kind 기준 cn-lab · cn-bigtech · cn-chip')대로 세면 13+14+6 = 33곳이다",
+      "actual": "페이지는 426 / 86 / 113 / 82 / 32곳을 말한다. verified_facts.json 이 07:47:46 에 433장으로 갱신됐는데 research_meta.json 은 07:44:43 에 쓰인 옛 값을 담고 있어 검증 통과 7장, 기각 2장, 정정값 2장, 기업 1곳이 어긋난다. 구체적으로 — (1) 히어로 '검증 통과 사실 426건으로 따라간다' → 433 (2) #method 타일 '426장 검증 통과' → 433장 (3) 타일 '86장 기각' → 88장 (4) 타일 '82장 정정값 확보' → 84장 (5) 본문 '검증 통과 426장, 기각 86장, ... 카드가 82장이고' → 433/88/84 (6) 본문 '중국 기업은 ... 합쳐 32곳이다' → 33곳. '확인 못 함 113장'만 맞다",
+      "repro": "python3 -c \"import json;s={c['key']:c['value'] for c in json.load(open('site/data/research_meta.json'))['counters']};v=json.load(open('_workspace/12_verified/verified_facts.json'))['counts'];print(s);print(v)\"  →  {'verified':426,'refuted':86,'unverified':113,'salvaged':82} vs {'verified':433,'refuted':88,'unverified':113,'salvaged':84}. 기업 수는 python3 -c \"import json;ec=json.load(open('_workspace/12_verified/verified_facts.json'))['entity_canon'];print(len({x['name'] for x in ec.values() if x['kind'] in ('cn-lab','cn-bigtech','cn-chip')}))\" → 33",
+      "why_blocker": "이 페이지가 내세우는 것이 '검증을 통과한 사실로 읽는다'이고, 조사 노트 섹션 전체가 그 규모를 근거로 신뢰를 요청한다. 그 숫자가 근거 파일과 다르면 페이지의 주장 자체가 자기 근거와 어긋난다. 프로젝트 원칙(모든 수치는 verified_facts.json 으로 추적 가능해야 한다)에 정면으로 걸린다",
+      "fix_hint": "research_meta.json 을 verified_facts.json 의 counts 에서 다시 생성하고 index.html 의 5곳을 함께 고친다. 검증이 또 돌면 같은 일이 반복되므로, 배포 직전에 두 파일의 counts 를 대조하는 확인을 한 번 더 넣는 편이 안전하다",
+      "suggested_owner": "web-builder"
+    },
+    {
+      "id": "qa1-002",
+      "axis": "반응형",
+      "severity": "major",
+      "where": "index.html — 차트 8개의 «수치 보기»(details.viz__data) 표 중 6개. 잘림을 만드는 규칙은 assets/css/main.css 의 .viz { overflow-x: hidden }",
+      "expected": "폭 375px에서도 표의 모든 열을 읽을 수 있어야 한다. 이 표는 차트를 볼 수 없는 사용자를 위한 대체 경로이고, 차트 로딩 실패 시 뜨는 안내문도 «수치 보기»에서 같은 값을 확인하라고 지시한다",
+      "actual": "표를 감싼 가로 스크롤 컨테이너가 없고 조상 figure.viz 가 overflow-x: hidden 이라, 컨테이너 폭(323px)을 넘는 부분이 스크롤 없이 잘린다. 페이지 자체에는 가로 스크롤이 없어 잘린 열에 도달할 방법이 전혀 없다. 예: '2024년 5월 가격 인하' 표(500px)는 뷰포트 360px에서 '인하 후·진입가'(right 450)와 '기준'(right 519) 두 열이 통째로 사라진다 — 가격 전쟁 차트가 말하려는 값이 바로 그 열이다. 잘리는 표 6개와 폭: 출력 단가와 지능지수 397>323, 플랫폼별 중국 모델 비중 395>323, 2024년 5월 가격 인하 500>323, 총 파라미터와 활성 비율 397>323, 국산 칩 4사 매출 372>323, 라이선스 구성 479>323. 768px·1440px 에서는 발생하지 않는다",
+      "repro": "폭 375px 로 열고 #why 의 «수치 보기»를 펼쳐 표 오른쪽 끝을 본다. 콘솔: [...document.querySelectorAll('.viz__data')].map(d=>{d.open=true;const t=d.querySelector('table');return t.scrollWidth+'>'+d.clientWidth})",
+      "fix_hint": "같은 저장소에 이미 해법이 있다. #outlook 의 라이선스 표는 div.table-wrap { overflow-x: auto } 로 감싸 375px 에서 정상 스크롤된다(779>323 인데도 문제없음). 나머지 6개 표에 같은 래퍼를 씌우면 된다",
+      "suggested_owner": "web-builder"
+    },
+    {
+      "id": "qa1-003",
+      "axis": "자산",
+      "severity": "minor",
+      "where": "index.html:12 <meta property=\"og:image\">",
+      "expected": "소셜 미리보기 이미지는 절대 URL 이어야 한다. 사양서도 img-hero-poster 의 용도를 'hero 폴백 및 소셜 미리보기'로 적었다",
+      "actual": "content=\"./assets/img/img-hero-poster.webp\" — 상대 경로다. 슬랙·카카오톡·X 등의 크롤러는 상대 경로를 해석하지 못해 미리보기 이미지가 뜨지 않는다. og:url 도 없다",
+      "repro": "grep -n 'og:image\\|og:url' site/index.html",
+      "fix_hint": "배포 주소 확정 후 https://revfactory.github.io/china-llm/assets/img/img-hero-poster.webp 로 바꾸고 og:url 을 추가한다. 페이지 내부 자산 경로는 GitHub Pages 하위 경로 때문에 상대 경로 그대로 두어야 한다",
+      "suggested_owner": "web-builder"
+    },
+    {
+      "id": "qa1-004",
+      "axis": "접근성",
+      "severity": "minor",
+      "where": "assets/js/slider.js — Swiper a11y 옵션",
+      "expected": "한국어 페이지의 스크린 리더 안내문은 모두 한국어여야 한다",
+      "actual": "prevSlideMessage('이전 슬라이드'), nextSlideMessage('다음 슬라이드'), paginationBulletMessage('{{index}}번 슬라이드로 이동')는 한국어로 바꿨는데 firstSlideMessage 와 lastSlideMessage 는 Swiper 기본값 'This is the first slide' / 'This is the last slide' 그대로다(slider.js 에 두 키가 아예 없어 기본값이 쓰인다). 12장 중 첫 장과 마지막 장에서만 영어가 낭독된다",
+      "repro": "브라우저 콘솔에서 document.querySelector('.swiper').swiper.params.a11y — firstSlideMessage/lastSlideMessage 확인. 또는 grep -c firstSlideMessage site/assets/js/slider.js → 0",
+      "suggested_owner": "web-builder"
+    },
+    {
+      "id": "qa1-005",
+      "axis": "접근성",
+      "severity": "minor",
+      "where": "index.html 전반 — 중국어가 섞인 텍스트 노드 26곳(예: 深度求索, 通义千问, 面壁智能, 备案)",
+      "expected": "본문과 다른 언어를 쓰는 구간에는 lang 속성을 붙여 스크린 리더가 해당 언어 음가로 읽게 한다",
+      "actual": "문서 전체가 lang=\"ko\" 하나뿐이고 lang=\"zh\" 가 붙은 요소는 0개다. 개발사 중문명이 선수 카드·타임라인·라이선스 표에 반복해서 나오는데 모두 한국어 음가로 낭독된다",
+      "repro": "grep -c 'lang=\"zh' site/index.html → 0",
+      "fix_hint": "중문명을 감싸는 span.card__zh 등 기존 클래스에 lang=\"zh-Hans\" 를 붙이면 대부분 해결된다",
+      "suggested_owner": "web-builder"
+    },
+    {
+      "id": "qa1-006",
+      "axis": "반응형",
+      "severity": "major",
+      "where": "ch-adoption-share — 폭 375px 에서 세로축(플랫폼 이름) 눈금 라벨",
+      "expected": "막대마다 어느 플랫폼인지 읽을 수 있어야 한다. 이 차트의 목적 자체가 플랫폼 간 비교이고, aria-label 도 플랫폼 이름으로 최고·최저를 설명한다",
+      "actual": "캔버스 폭 299px 중 세로축에 117px 만 배정돼 라벨 5개 중 3개가 왼쪽에서 잘린다. 말줄임표도 없이 글자 중간에서 끊겨 '가요 상위 20 (최근 30일)'(원래 '허깅페이스 좋아요 상위 20 (최근 30일)', 169px 필요), '긔 30 (text-generation)'(원래 '허깅페이스 다운로드 상위 30 (text-generation)', 210px 필요), 'ass 26년 07월 상위 15'(원래 'OpenCompass 26년 07월 상위 15', 161px 필요)로 보인다. 위 두 막대는 어느 플랫폼인지 알 수 없다. 1440px·768px 에서는 정상",
+      "repro": "폭 375px 로 열고 #position 의 '플랫폼별 목록에서 중국 모델이 차지한 자리' 차트 왼쪽 라벨을 본다. 콘솔: const c=Chart.getChart(document.querySelector('[data-chart-id=ch-adoption-share]')); c.scales.y.width  → 117",
+      "scope": "가로 막대 차트 6개를 전부 재 봤고 이 차트에서만 발생한다. 나머지 5개(ch-price-war, ch-chip-revenue, ch-params-active, ch-license-split, ch-gguf)는 라벨을 두 줄로 나눠 두어 375px 에서도 전부 보인다",
+      "fix_hint": "다른 차트와 같은 방식으로 라벨을 배열로 쪼개면 된다. 예: ['허깅페이스 좋아요', '상위 20 · 최근 30일'], ['허깅페이스 다운로드', '상위 30 · text-generation'], ['OpenCompass', '26년 07월 상위 15']",
+      "suggested_owner": "web-builder",
+      "note": "팀리드의 행 삭제와 무관하게 원래 있던 문제다. 행이 6개일 때도 같은 라벨이 잘렸다"
+    },
+    {
+      "id": "qa1-007",
+      "axis": "사실",
+      "severity": "minor",
+      "where": "ch-adoption-share — OpenRouter 막대 색과 figcaption",
+      "expected": "막대 색이 뜻을 담고 있으면 그 뜻을 페이지에서 읽을 수 있어야 한다",
+      "actual": "OpenRouter 막대만 #7bb2f0(파랑)이고 나머지 넷은 #35d6bd(청록)다. 정정값을 쓴 행이라는 표시로 보이는데, 범례가 꺼져 있고(legend.display=false) figcaption 어디에도 색이 무엇을 뜻하는지 적혀 있지 않다. 단서는 근거 카드 줄 끝의 'f-F-outlook-022(정정값)' 뿐이라 독자가 파란 막대와 연결하기 어렵다. 참고로 adoption_share.json 의 caption 에는 'OpenRouter 행은 기각된 카드의 정정값(125/419)을 썼다'는 문장이 있는데, 렌더링되는 HTML figcaption 에는 이 문장이 없다",
+      "repro": "폭 1440px 에서 해당 차트를 보면 막대 하나만 파랗다. 콘솔: Chart.getChart(document.querySelector('[data-chart-id=ch-adoption-share]')).data.datasets[0].backgroundColor",
+      "fix_hint": "figcaption 에 JSON caption 의 문장을 되살리되 색과 묶어 적는다. 예: '파란 막대(OpenRouter)는 기각된 카드의 정정값 125/419 를 쓴 행이다.'",
+      "suggested_owner": "web-builder"
+    }
+  ],
+  "regression_check": {
+    "note": "오케스트레이터가 이미 알고 있다고 알려 준 4건의 07:52 빌드 기준 상태",
+    "items": [
+      {
+        "item": "data/timeline.json 에 fact_ids 없음",
+        "status": "해소됨 — 41개 fact_ids 확인"
+      },
+      {
+        "item": "data/research_meta.json 에 fact_ids 없음",
+        "status": "실질 해소 — fact_ids: [] 와 함께 fact_ids_note('조사 규모 자체를 세는 값이라 뒷받침할 개별 팩트카드가 없다. 근거는 카드가 아니라 source 가 가리키는 검증 산출물 파일이다')를 넣었고, 페이지에도 '근거는 개별 팩트카드가 아니라 verified_facts.json 의 메타데이터(counts, as_of)다'라고 적었다. 근거 추적은 성립한다. 다만 check_site.py 는 fact_ids_note 를 모르기 때문에 앞으로도 계속 major 로 잡는다 — 스크립트를 고치지 않는 한 이 경고는 무시해도 되는 항목이다. 단, 그 메타데이터를 옮겨 적은 값이 낡았다는 별개의 문제가 qa1-001 이다"
+      },
+      {
+        "item": "index.html h2 다음 h4 로 제목 단계 건너뜀",
+        "status": "해소됨 — 문서 전체 제목 단계 건너뜀 0건, h1 1개"
+      },
+      {
+        "item": "data/adoption_share.json 이 정정값 카드 사용",
+        "status": "정상 — 정정값 125/419(29.8%)를 썼고 캡션에 '기각된 카드의 정정값을 썼다'고 적었다"
+      }
+    ],
+    "fixed_during_inspection": [
+      {
+        "item": "미치환 템플릿 자리표시자 {{VERIFIED_COUNT}} {{VIDEO_POSITION}} {{M2_LICENSE}} {{REFUTED_COUNT}} {{UNVERIFIED_COUNT}} {{SALVAGED_COUNT}} {{ENTITY_COUNT}} 7개(당시 line 79/413/475/1862)가 본문에 그대로 렌더링",
+        "was": "blocker",
+        "status": "07:43 빌드에서 0개 — 렌더링 텍스트로도 재확인"
+      },
+      {
+        "item": "div.pending '원고 집필 중 — 이 자리에 _workspace/21_copy/*.md 본문이 들어간다' 4개(timeline / position 리드 / position 본문 / chips)가 사용자에게 그대로 노출",
+        "was": "blocker",
+        "status": "07:43 빌드에서 0개 — 원고 9개의 60자 이상 문단 119개 중 118개가 페이지에 존재, 용어집 48항목 전부 등장"
+      },
+      {
+        "item": "'공개 가중치 저장소'(index.html:300, 403) — 용어집이 정한 '오픈웨이트'와 어순이 뒤집힌 표기 2회",
+        "was": "minor",
+        "status": "07:52 빌드에서 0개"
+      }
+    ]
+  },
+  "checked": [
+    "정적 검사 스크립트 재실행 — passed, blocker 0",
+    "사양 대조: site_spec.json 섹션 9개 전부 구현, id·제목 문자열 완전 일치, 순서 일치, 내비 8항목 일치",
+    "사양 대조: 차트 8개(ch-price-perf/adoption-share/gguf/open-counts/price-war/params-active/chip-revenue/license-split) 전부 canvas 존재. 사양이 '차트 아님'으로 지정한 3개(ch-stat-tiles/ch-tech-savings/ch-meta-counters)는 타일로 구현 — 사양대로",
+    "사양 대조: SVG 다이어그램 3개(dg-moe 도형25·라벨10, dg-sparse-attn 도형288·라벨7, dg-chip-timeline 도형13·라벨21) 전부 렌더링되고 라벨 판독 가능",
+    "자산 삼자 대조: manifest.json 10슬롯 ↔ HTML src ↔ 실제 파일 — 경로·바이트·가로세로 전부 일치, alt 문자열도 manifest 와 글자 단위 일치. img 9개 + hero 배경 1개, status:failed 슬롯 없음",
+    "img-multimodal.webp(12KB)를 직접 열어 확인 — 선화라서 용량이 작을 뿐 alt 설명(필름 스트립·음파·빈 사진 프레임)과 일치. 손상 아님",
+    "이미지 로딩 실패 0건(naturalWidth==0 없음), alt 누락 0건, 9장 전부 loading=lazy + width/height 명시",
+    "팩트 대조: HTML의 fact_ids 148개 전부 verified_facts.json(433장) 또는 salvageable.json(84장)에서 해소. 미해소 0건. 갱신된 팩트 파일로도 재확인",
+    "팩트 대조: data/*.json 13개의 fact_ids 전부 해소",
+    "정정값 사용 확인: f-A-open-025 는 정정값 2025-04-29 사용(원 주장 04-28 아님, 타임라인에 '정정값' 태그 표시), f-F-outlook-022 는 정정값 125/419(29.8%) 사용(원 주장 126/30.1% 아님)",
+    "팩트 대조: 본문 산문의 모든 수치를 팩트 코퍼스와 대조 — 근거 없는 수치 0건. 매칭되지 않은 10개는 전부 B 단위를 억 단위로 옮긴 표기이며 각각 카드 확인(744B→7,440억 f-A-open-054, 671B→6,710억 f-A-open-001, 428B→4,280억 f-E-tech-021, 295B→2,950억 f-G3-022, 241B→2,410억 f-B-bigtech-047, 175B→1,750억 f-H1-016, 117B→1,170억 f-E-tech-030, 104B→1,040억 f-E-tech-017, 37B→370억 f-A-open-001, 400B→4,000억 f-E-tech-031)",
+    "함정 확인 — 스탯 타일 조건 병기: 5개 타일 전부 tile__meta 에 출처 기관·기준 시점·한계를 적었다. 2.7% 에 '어느 벤치마크 묶음에서 나온 값인지는 보고서에서 확인하지 못했다', 3.3% 에 '미국과 중국의 비교가 아니라 폐쇄형과 오픈웨이트의 비교다', 약 8개월에 '점수 차와 시간 차는 서로 다른 자다. 2.7%와 같은 표에 올릴 수 없다' 명시",
+    "함정 확인 — ch-chip-revenue 집계 기간 병기: figcaption·aria-label·데이터 표 세 곳 모두에 '비런과 하이광정보는 2025년 연간, 무어스레드와 캄브리콘은 2026년 상반기' 명시, '매출액끼리 직접 비교하지 않는다' 경고 포함",
+    "함정 확인 — 자체 발표와 제3자 측정 구분: '자체 발표' 10회, 선수 카드 리드에 '자체 발표는 개발사가 낸 수치라는 뜻' 정의, 조사 노트에 '자체 발표인지 제3자 평가인지를 문장마다 구분해 적었다'. ch-price-perf 는 지능지수·가격 모두 제3자 출처(Artificial Analysis / OpenRouter)로 계열을 통일하고 '지능지수 카드가 없는 모델은 산점도에 넣지 않았다'고 밝힘",
+    "함정 확인 — 순위·근소차: 1위 주장에 전부 조회 시점과 지표명 병기(예: '2026년 8월 25일 조회 기준 Artificial Analysis 지능지수 1위는 Claude Opus 5(max) 63점'). 조사 노트에 '그 리더보드는 점수 차 1점 이내를 동순위로 처리한다'는 검증 사례 수록. '유일한 사례' 주장은 '이번 조사에서 확인한 ... 가운데', '이 표에서'로 범위 한정",
+    "차트 데이터 실측: 8개 모두 Chart.js 인스턴스 생성, 데이터셋 길이 전부 1 이상 — 데이터가 비어 캔버스만 남은 것 0개",
+    "콘솔: 오류 0건, 경고 0건 (Playwright console + pageerror 리스너로 전체 스크롤 구간 수집)",
+    "네트워크: HTTP 4xx/5xx 0건, 리소스 35개 전부 200",
+    "첫 화면 자산: three.module.js(1.27MB)는 hero3d.js 에서 동적 import 로 분리돼 3D가 실제로 켜질 때만 내려온다. 모션 최소화 상태에서는 아예 요청되지 않음을 확인. 초기 렌더 차단 vendor 는 gsap 72KB + ScrollTrigger 43KB + swiper 152KB + chart.js 205KB + lenis 13KB",
+    "3D 히어로: WebGL 경로로 초기화(data-mode=webgl), 캔버스 생성 확인. 모듈 단위 격리(safely 래퍼)로 하나가 죽어도 나머지가 사는 구조 확인",
+    "반응형 375px: 페이지 가로 스크롤 없음, 차트 8개 전부 299px 폭으로 정상 렌더, SVG 3개 정상, 본문 글자 잘림 0건, .chapter__sticky 전부 static 으로 해제, 상단 내비는 overflow-x:auto 로 가로 스크롤 가능, Swiper 슬라이드 306px 정상",
+    "반응형 768px: 가로 스크롤 없음, 넘침 0건, 차트 666px 정상, 라이선스 표는 .table-wrap 안에서 정상 가로 스크롤",
+    "반응형 1440px: 가로 스크롤 없음, 넘침 0건, 차트 8개 drawn, sticky 정상 동작",
+    "모션 최소화(prefers-reduced-motion: reduce): 3D가 정지 이미지로 전환(data-mode=reduced-motion, img-hero-poster.webp 삽입), Lenis 미생성(window.__lenis undefined), .step 82개 전부 opacity 1 — 가려진 내용 0건, 차트 8개 전부 렌더, 카운터 최종값 도달, Swiper·SVG 정상",
+    "키보드: Tab 순서 건너뛰기 링크 → 브랜드 → 내비 8개 → 데이터 링크 → 필터 버튼, 14단계 전부 화면 안. :focus-visible { outline: 2px solid var(--accent) } 정의됨",
+    "Swiper: 12슬라이드, keyboard.enabled=true, ArrowRight 로 activeIndex 0→1 이동 확인, 이전/다음 버튼과 페이지네이션 불릿 tabindex=0 및 한국어 aria-label",
+    "앵커 이동: 내비 4곳(#position/#tech/#chips/#method) 클릭 후 h2 상단이 179~180px 로 착지 — 하단 53px 인 sticky 상단바에 가려지지 않음",
+    "캔버스 대체 설명: 차트 8개 모두 role=img + 수치가 담긴 한국어 aria-label, 히어로 캔버스는 aria-hidden=true",
+    "제목 단계: h1 1개, 건너뛴 단계 0건",
+    "용어 일관성: MoE 9 / 전문가 혼합 5(첫 등장 풀이 형태), 희소 어텐션 5(단일 표기), 허깅페이스 15(단일 표기), 컨텍스트 14(단일 표기)",
+    "용어집: _glossary.json 48항목 전부 페이지 본문에 등장",
+    "원고 반영률: 원고 9개의 60자 이상 문단 119개 중 118개가 페이지에 존재",
+    "head/meta: description·og:type·og:title·og:description·twitter:card 존재, html lang=ko, viewport 정상, .nojekyll 존재, 절대 경로 사용 0건, favicon 인라인 SVG"
+  ],
+  "not_checked": [
+    "실제 공개 주소 https://revfactory.github.io/china-llm/ 에서의 로딩 — 아직 배포 전이라 확인 불가. 하위 경로(/china-llm/)에서 상대 경로가 실제로 풀리는지는 배포 후 재검수가 필요하다",
+    "색 대비 수치(WCAG AA 4.5:1) 실측 — 눈으로만 봤고 대비비를 계산하지 않았다. 특히 .tile__meta·.viz__source 같은 작은 회색 글자(--c-tick #8d97a8 계열)가 기준을 넘는지 미확인",
+    "실기기 확인 — 데스크톱 Chromium/Chrome 에서만 봤다. iOS Safari·Android Chrome 의 터치 스크롤, Lenis 관성, 100vh 처리, WebP 지원은 미확인",
+    "저사양 기기·WebGL 미지원 폴백 경로 — hero3d.js 의 lowPowered()/webglAvailable() 분기는 코드만 읽었고 실제로 트리거해 정지 이미지가 뜨는지 확인하지 못했다(모션 최소화 폴백만 실제로 확인했다)",
+    "스크린 리더 실제 낭독 — VoiceOver/NVDA 로 들어 보지 않았다. aria-label·role·tabindex 존재 여부만 DOM 으로 확인했다. qa1-004·qa1-005 도 DOM 근거로만 올린 것이다",
+    "긴 세션에서의 3D 프레임률과 메모리 — 스크롤 왕복을 짧게만 돌렸다. 장시간 렌더링 시 프레임 저하나 누수, 3D가 화면 밖에서 실제로 멈추는지는 측정하지 않았다",
+    "팩트카드 433장의 원 출처 URL 재검증 — 카드 ID 가 목록에 있는지, 본문 수치가 카드에 있는지만 대조했다. URL 을 다시 열어 인용문을 대조하는 일은 fact-verifier 몫이다",
+    "licenses_table.json 의 fact_ids 15개는 존재만 확인했고, 표에 적힌 라이선스 조건 문구가 실제 약관 본문과 맞는지는 대조하지 않았다",
+    "site_spec.json 의 ch-meta-counters 사양값(검증 328 / 기각 71 / 미검증 113 / 정정 52)이 현재 값과 다르다. 사양서가 검증 라운드 이전에 쓰인 것으로 판단해 사이트 쪽 발견으로 올리지 않았다. 사양서를 갱신할지는 판단하지 않았다",
+    "07:52:28 이후의 site/ 변경분 — 검수 중 index.html 이 네 번(07:32, 07:43, 07:49, 07:52), verified_facts.json 이 한 번(07:47) 갱신됐다. ch-adoption-share 수정본은 07:52:28 기준으로 재확인했으나 그 이후 손댄 부분이 있으면 재검수가 필요하다"
+  ],
+  "lead_change_verification": {
+    "change": "ch-adoption-share 에서 Cloudflare Workers AI 행(13/82) 제거 — 근거 카드 f-F-outlook-018 의 구성이 틀려 총계만 우연히 맞았다는 이유",
+    "verdict": "의도대로 반영됐다. 요청한 3가지 전부 통과. 다만 이 차트에서 별개의 문제 2건을 새로 찾았다(qa1-006, qa1-007).",
+    "checks": [
+      {
+        "asked": "차트가 5행으로 정상 렌더링되는가 (막대 하나가 사라지며 레이아웃이 깨지지 않았는지)",
+        "result": "통과 — 1440px·375px 양쪽에서 막대 5개 렌더, 값 [85, 46.7, 60, 55, 29.8] 이 JSON 과 일치. 콘솔 오류·경고 0건. 캔버스는 viz__canvas--tall 고정 400px 이고 barThickness 가 18px 고정이라 행이 줄어도 막대 두께는 그대로다. 슬롯 간격만 55px→66px 로 넓어져 다른 가로 막대 차트보다 여백이 크지만(막대/슬롯 비 0.27, ch-gguf 는 0.41), 빈 자리가 남거나 레이아웃이 깨진 곳은 없다. 375px 에서도 캔버스 299x388 로 넘침 없음"
+      },
+      {
+        "asked": "aria-label 문구가 실제 차트와 맞는가",
+        "result": "통과 — '다섯 개 플랫폼'은 실제 막대 수 5와 일치. '허깅페이스 좋아요 상위 20개 중 17개로 가장 높고'는 85.0% 로 실제 최대값이 맞고, 'OpenRouter 카탈로그 419개 중 125개로 가장 낮다'는 29.8% 로 실제 최소값이 맞다. 비율 산술도 전부 맞다(17/20=85.0, 14/30=46.7, 9/15=60.0, 11/20=55.0, 125/419=29.8)"
+      },
+      {
+        "asked": "표와 차트의 행 수가 일치하는가",
+        "result": "통과 — HTML 표 tbody 5행, JSON rows 5개, 차트 막대 5개. 플랫폼 이름 문자열도 5개 모두 글자 단위로 일치"
+      }
+    ],
+    "extra_checks": [
+      "f-F-outlook-018 이 fact_ids 에서 제거된 것 확인(fact_ids 5개). site/ 안에서 이 id 가 남은 곳은 adoption_share.json 의 excluded 블록 한 곳뿐 — 제외 기록이므로 정상이다",
+      "침묵 삭제 방지 확인 — JSON 의 excluded 배열과 렌더링된 figcaption 양쪽에 'Cloudflare Workers AI 카탈로그(13/82)는 집계 구성을 확인하지 못해 제외했다 — 센 13개에 중국 랩이 만들지 않은 모델이 섞이고 Qwen 계열 하나가 빠져 총계만 우연히 맞았다'가 독자에게 보이는 자리에 적혀 있다. 무엇을 왜 뺐는지 페이지에서 읽을 수 있다",
+      "figcaption 의 근거 카드 목록에서도 f-F-outlook-018 이 빠지고 5장만 남은 것 확인",
+      "정적 검사 재실행 — passed, 이 변경으로 새로 생긴 지적 없음"
+    ]
+  }
+}

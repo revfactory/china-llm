@@ -1,0 +1,557 @@
+- generic [active] [ref=f34e1]:
+  - link "欢迎进入 百度一下，你就知道，盲人用户进入读屏幕模式请按快捷键Ctrl加Alt加R；阅读详细操作说明请按快捷键Ctrl加Alt加问号键。":
+    - /url: javascript:void(0)
+  - generic [ref=f34e2]:
+    - generic [ref=f34e4]:
+      - generic [ref=f34e5]:
+        - generic:
+          - link [ref=f34e6] [cursor=pointer]:
+            - /url: /
+            - img "到百度首页" [ref=f34e7]
+          - generic [ref=f34e10]:
+            - textbox [ref=f34e12]: 摩尔线程 2026年上半年 营业收入 半年报 同比增长
+            - generic [ref=f34e14]:
+              - generic [ref=f34e15]:
+                - generic [ref=f34e16] [cursor=pointer]
+                - generic [ref=f34e21] [cursor=pointer]
+                - generic [ref=f34e30]:
+                  - generic [ref=f34e31] [cursor=pointer]
+                  - generic [ref=f34e36] [cursor=pointer]
+              - button "百度一下" [ref=f34e43] [cursor=pointer]
+      - generic [ref=f34e45]:
+        - link "百度首页" [ref=f34e46] [cursor=pointer]:
+          - /url: /
+        - link "设置" [ref=f34e47] [cursor=pointer]:
+          - /url: javascript:;
+        - link "登录" [ref=f34e48] [cursor=pointer]:
+          - /url: https://passport.baidu.com/v2/?login&tpl=mn&u=http%3A%2F%2Fwww.baidu.com%2F
+    - generic [ref=f34e51]:
+      - link [ref=f34e52] [cursor=pointer]:
+        - /url: https://chat.baidu.com/search?word=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B+2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5+%E5%8D%8A%E5%B9%B4%E6%8A%A5+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&pd=csaitab&setype=csaitab&extParamsJson=%7B%22enter_type%22%3A%22search_a_tab%22%2C%22sa%22%3A%22vs_tab%22%2C%22apagelid%22%3A%229238393959850750784%22%2C%22ori_lid%22%3A%229238393959850750784%22%7D
+      - generic [ref=f34e54]: 网页
+      - link "图片" [ref=f34e55] [cursor=pointer]:
+        - /url: http://image.baidu.com/i?tn=baiduimage&ps=1&ct=201326592&lm=-1&cl=2&nc=1&ie=utf-8&lid=80355e5c0004b340&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B+2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5+%E5%8D%8A%E5%B9%B4%E6%8A%A5+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF
+      - link "资讯" [ref=f34e56] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?rtt=1&bsst=1&cl=2&tn=news&ie=utf-8&word=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B+2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5+%E5%8D%8A%E5%B9%B4%E6%8A%A5+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF
+      - link "视频" [ref=f34e57] [cursor=pointer]:
+        - /url: /sf/vsearch?pd=video&tn=vsearch&lid=80355e5c0004b340&ie=utf-8&wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B+2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5+%E5%8D%8A%E5%B9%B4%E6%8A%A5+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_spt=7&rsv_bp=1&f=8&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B+2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5+%E5%8D%8A%E5%B9%B4%E6%8A%A5+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g
+      - link "笔记" [ref=f34e58] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?pd=note&rpf=pc&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B+2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5+%E5%8D%8A%E5%B9%B4%E6%8A%A5+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF
+      - link "地图" [ref=f34e59] [cursor=pointer]:
+        - /url: https://map.baidu.com/?newmap=1&ie=utf-8&from=pstab&s=s%26wd%3D%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B+2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5+%E5%8D%8A%E5%B9%B4%E6%8A%A5+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF
+      - link "贴吧" [ref=f34e60] [cursor=pointer]:
+        - /url: http://tieba.baidu.com/f?fr=wwwt&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&kw=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B+2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5+%E5%8D%8A%E5%B9%B4%E6%8A%A5+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF
+      - link "文库" [ref=f34e61] [cursor=pointer]:
+        - /url: http://wenku.baidu.com/search?lm=0&od=0&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B+2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5+%E5%8D%8A%E5%B9%B4%E6%8A%A5+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF
+      - link "更多" [ref=f34e62] [cursor=pointer]:
+        - /url: http://www.baidu.com/more/
+      - generic [ref=f34e63] [cursor=pointer]: 搜索工具
+    - generic [ref=f34e64]:
+      - generic [ref=f34e65]:
+        - table [ref=f34e67]:
+          - rowgroup [ref=f34e68]:
+            - row [ref=f34e69]:
+              - cell "相关搜索  摩尔线程价格  全年营业收入怎么算  摩尔线程公司收入  收入同比增长原因  摩尔线程最大受益上市公司  摩尔线程怎么样    换一换 热搜榜 民生榜 财经榜  为民造福是最大政绩 1 官方：征集火箭军部队违规采购问题 热 2 自动驾驶违法 车企担责 新 3 中国成功发射一箭七星 4 钟睒睒捐出9.27亿市值公司股份 5 50国发表反俄声明 美国未参与 新 6 榴莲价格彻底“崩了” 7 宇树研发费用或比牧原养猪经费还低 8 8.86秒！人形机器人百米再破纪录 新 9 赵丽颖突发身体不适 取消直播活动 10 赵心童vs琼斯 新 11 武汉轮椅老人上高架蓄意碰瓷不实 12 第一个1000公里地铁城市要来了 热 13 梭子蟹上市第一批“受害者”出现 热 14 8个月身体年轻近15岁 他做了什么 15 丢掉的塑料瓶被做成饼干了" [ref=f34e70]:
+                - generic [ref=f34e71]:
+                  - generic [ref=f34e77]:
+                    - generic [ref=f34e78]: 相关搜索
+                    - generic [ref=f34e80]:
+                      - link " 摩尔线程价格" [ref=f34e83] [cursor=pointer]:
+                        - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E4%BB%B7%E6%A0%BC&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=4569hH8zVOenrvnaFjaWHg8%2BmzEJMxBid7Pm%2BEGTTSa26sYQGIGGiLLqt4o&rfqid=80355e5c0004b340&rsv_dl=0_prs_28616_1&rq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsf=101636703
+                        - generic [ref=f34e84]:
+                          - generic [ref=f34e85]: 
+                          - generic [ref=f34e86]: 摩尔线程价格
+                      - link " 全年营业收入怎么算" [ref=f34e89] [cursor=pointer]:
+                        - /url: /s?wd=%E5%85%A8%E5%B9%B4%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%E6%80%8E%E4%B9%88%E7%AE%97&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=4569hH8zVOenrvnaFjaWHg8%2BmzEJMxBid7Pm%2BEGTTSa26sYQGIGGiLLqt4o&rfqid=80355e5c0004b340&rsv_dl=0_prs_28616_2&rq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsf=101631202
+                        - generic [ref=f34e90]:
+                          - generic [ref=f34e91]: 
+                          - generic [ref=f34e92]: 全年营业收入怎么算
+                      - link " 摩尔线程公司收入" [ref=f34e95] [cursor=pointer]:
+                        - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E5%85%AC%E5%8F%B8%E6%94%B6%E5%85%A5&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=4569hH8zVOenrvnaFjaWHg8%2BmzEJMxBid7Pm%2BEGTTSa26sYQGIGGiLLqt4o&rfqid=80355e5c0004b340&rsv_dl=0_prs_28616_3&rq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsf=101636703
+                        - generic [ref=f34e96]:
+                          - generic [ref=f34e97]: 
+                          - generic [ref=f34e98]: 摩尔线程公司收入
+                      - link " 收入同比增长原因" [ref=f34e101] [cursor=pointer]:
+                        - /url: /s?wd=%E6%94%B6%E5%85%A5%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF%E5%8E%9F%E5%9B%A0&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=4569hH8zVOenrvnaFjaWHg8%2BmzEJMxBid7Pm%2BEGTTSa26sYQGIGGiLLqt4o&rfqid=80355e5c0004b340&rsv_dl=0_prs_28616_4&rq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsf=101631202
+                        - generic [ref=f34e102]:
+                          - generic [ref=f34e103]: 
+                          - generic [ref=f34e104]: 收入同比增长原因
+                      - link " 摩尔线程最大受益上市公司" [ref=f34e107] [cursor=pointer]:
+                        - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E6%9C%80%E5%A4%A7%E5%8F%97%E7%9B%8A%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=4569hH8zVOenrvnaFjaWHg8%2BmzEJMxBid7Pm%2BEGTTSa26sYQGIGGiLLqt4o&rfqid=80355e5c0004b340&rsv_dl=0_prs_28616_5&rq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsf=101636703
+                        - generic [ref=f34e108]:
+                          - generic [ref=f34e109]: 
+                          - generic [ref=f34e110]: 摩尔线程最大受益上市公司
+                      - link " 摩尔线程怎么样" [ref=f34e113] [cursor=pointer]:
+                        - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E6%80%8E%E4%B9%88%E6%A0%B7&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=4569hH8zVOenrvnaFjaWHg8%2BmzEJMxBid7Pm%2BEGTTSa26sYQGIGGiLLqt4o&rfqid=80355e5c0004b340&rsv_dl=0_prs_28616_6&rq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsf=101636703
+                        - generic [ref=f34e114]:
+                          - generic [ref=f34e115]: 
+                          - generic [ref=f34e116]: 摩尔线程怎么样
+                  - generic [ref=f34e120]:
+                    - generic "百度热搜" [ref=f34e121]:
+                      - link " " [ref=f34e122] [cursor=pointer]:
+                        - /url: https://top.baidu.com/board?platform=pc&sa=pcindex_a_right
+                        - generic [ref=f34e123]: 
+                        - generic [ref=f34e124]: 
+                      - link " 换一换" [ref=f34e126] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                        - generic [ref=f34e127]: 
+                        - text: 换一换
+                    - generic [ref=f34e128]:
+                      - generic [ref=f34e129] [cursor=pointer]: 热搜榜
+                      - generic [ref=f34e130] [cursor=pointer]: 民生榜
+                      - generic [ref=f34e131] [cursor=pointer]: 财经榜
+                    - generic [ref=f34e133]:
+                      - generic [ref=f34e135]:
+                        - generic [ref=f34e136]: 
+                        - link "为民造福是最大政绩" [ref=f34e138] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%BA%E6%B0%91%E9%80%A0%E7%A6%8F%E6%98%AF%E6%9C%80%E5%A4%A7%E6%94%BF%E7%BB%A9&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_1&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f34e140]:
+                        - generic [ref=f34e141]: "1"
+                        - link "官方：征集火箭军部队违规采购问题" [ref=f34e142] [cursor=pointer]:
+                          - /url: /s?wd=%E5%AE%98%E6%96%B9%EF%BC%9A%E5%BE%81%E9%9B%86%E7%81%AB%E7%AE%AD%E5%86%9B%E9%83%A8%E9%98%9F%E8%BF%9D%E8%A7%84%E9%87%87%E8%B4%AD%E9%97%AE%E9%A2%98&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_2&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f34e143]: 热
+                      - generic [ref=f34e145]:
+                        - generic [ref=f34e146]: "2"
+                        - link "自动驾驶违法 车企担责" [ref=f34e147] [cursor=pointer]:
+                          - /url: /s?wd=%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E8%BF%9D%E6%B3%95%20%E8%BD%A6%E4%BC%81%E6%8B%85%E8%B4%A3&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_3&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f34e148]: 新
+                      - generic [ref=f34e150]:
+                        - generic [ref=f34e151]: "3"
+                        - link "中国成功发射一箭七星" [ref=f34e152] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%AD%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E4%B8%83%E6%98%9F&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_4&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f34e154]:
+                        - generic [ref=f34e155]: "4"
+                        - link "钟睒睒捐出9.27亿市值公司股份" [ref=f34e156] [cursor=pointer]:
+                          - /url: /s?wd=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90%E5%87%BA9.27%E4%BA%BF%E5%B8%82%E5%80%BC%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_5&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f34e158]:
+                        - generic [ref=f34e159]: "5"
+                        - link "50国发表反俄声明 美国未参与" [ref=f34e160] [cursor=pointer]:
+                          - /url: /s?wd=50%E5%9B%BD%E5%8F%91%E8%A1%A8%E5%8F%8D%E4%BF%84%E5%A3%B0%E6%98%8E%20%E7%BE%8E%E5%9B%BD%E6%9C%AA%E5%8F%82%E4%B8%8E&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_6&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f34e161]: 新
+                      - generic [ref=f34e163]:
+                        - generic [ref=f34e164]: "6"
+                        - link "榴莲价格彻底“崩了”" [ref=f34e165] [cursor=pointer]:
+                          - /url: /s?wd=%E6%A6%B4%E8%8E%B2%E4%BB%B7%E6%A0%BC%E5%BD%BB%E5%BA%95%E2%80%9C%E5%B4%A9%E4%BA%86%E2%80%9D&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_7&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f34e167]:
+                        - generic [ref=f34e168]: "7"
+                        - link "宇树研发费用或比牧原养猪经费还低" [ref=f34e169] [cursor=pointer]:
+                          - /url: /s?wd=%E5%AE%87%E6%A0%91%E7%A0%94%E5%8F%91%E8%B4%B9%E7%94%A8%E6%88%96%E6%AF%94%E7%89%A7%E5%8E%9F%E5%85%BB%E7%8C%AA%E7%BB%8F%E8%B4%B9%E8%BF%98%E4%BD%8E&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_8&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f34e171]:
+                        - generic [ref=f34e172]: "8"
+                        - link "8.86秒！人形机器人百米再破纪录" [ref=f34e173] [cursor=pointer]:
+                          - /url: /s?wd=8.86%E7%A7%92%EF%BC%81%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E7%B1%B3%E5%86%8D%E7%A0%B4%E7%BA%AA%E5%BD%95&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_9&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f34e174]: 新
+                      - generic [ref=f34e176]:
+                        - generic [ref=f34e177]: "9"
+                        - link "赵丽颖突发身体不适 取消直播活动" [ref=f34e178] [cursor=pointer]:
+                          - /url: /s?wd=%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%20%E5%8F%96%E6%B6%88%E7%9B%B4%E6%92%AD%E6%B4%BB%E5%8A%A8&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_10&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f34e180]:
+                        - generic [ref=f34e181]: "10"
+                        - link "赵心童vs琼斯" [ref=f34e182] [cursor=pointer]:
+                          - /url: /s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A5vs%E7%90%BC%E6%96%AF&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=2ed8phS%2Fd6spQo3tMCIXcsAQmMURWtc6c%2BYW9mtOLfebECczEgTXke3gVbM&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_11&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f34e183]: 新
+                      - generic [ref=f34e185]:
+                        - generic [ref=f34e186]: "11"
+                        - link "武汉轮椅老人上高架蓄意碰瓷不实" [ref=f34e187] [cursor=pointer]:
+                          - /url: /s?wd=%E6%AD%A6%E6%B1%89%E8%BD%AE%E6%A4%85%E8%80%81%E4%BA%BA%E4%B8%8A%E9%AB%98%E6%9E%B6%E8%93%84%E6%84%8F%E7%A2%B0%E7%93%B7%E4%B8%8D%E5%AE%9E&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=ef24r8276t5%2BBv9dpxtWhAkDpzTuHwNyFbEu46bNBjm6%2BmUPEn83KvGEB00&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_12&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f34e189]:
+                        - generic [ref=f34e190]: "12"
+                        - link "第一个1000公里地铁城市要来了" [ref=f34e191] [cursor=pointer]:
+                          - /url: /s?wd=%E7%AC%AC%E4%B8%80%E4%B8%AA1000%E5%85%AC%E9%87%8C%E5%9C%B0%E9%93%81%E5%9F%8E%E5%B8%82%E8%A6%81%E6%9D%A5%E4%BA%86&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=ef24r8276t5%2BBv9dpxtWhAkDpzTuHwNyFbEu46bNBjm6%2BmUPEn83KvGEB00&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_13&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f34e192]: 热
+                      - generic [ref=f34e194]:
+                        - generic [ref=f34e195]: "13"
+                        - link "梭子蟹上市第一批“受害者”出现" [ref=f34e196] [cursor=pointer]:
+                          - /url: /s?wd=%E6%A2%AD%E5%AD%90%E8%9F%B9%E4%B8%8A%E5%B8%82%E7%AC%AC%E4%B8%80%E6%89%B9%E2%80%9C%E5%8F%97%E5%AE%B3%E8%80%85%E2%80%9D%E5%87%BA%E7%8E%B0&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=ef24r8276t5%2BBv9dpxtWhAkDpzTuHwNyFbEu46bNBjm6%2BmUPEn83KvGEB00&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_14&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f34e197]: 热
+                      - generic [ref=f34e199]:
+                        - generic [ref=f34e200]: "14"
+                        - link "8个月身体年轻近15岁 他做了什么" [ref=f34e201] [cursor=pointer]:
+                          - /url: /s?wd=8%E4%B8%AA%E6%9C%88%E8%BA%AB%E4%BD%93%E5%B9%B4%E8%BD%BB%E8%BF%9115%E5%B2%81%20%E4%BB%96%E5%81%9A%E4%BA%86%E4%BB%80%E4%B9%88&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=ef24r8276t5%2BBv9dpxtWhAkDpzTuHwNyFbEu46bNBjm6%2BmUPEn83KvGEB00&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_1_15_15&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f34e203]:
+                        - generic [ref=f34e204]: "15"
+                        - link "丢掉的塑料瓶被做成饼干了" [ref=f34e205] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%A2%E6%8E%89%E7%9A%84%E5%A1%91%E6%96%99%E7%93%B6%E8%A2%AB%E5%81%9A%E6%88%90%E9%A5%BC%E5%B9%B2%E4%BA%86&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=ef24r8276t5%2BBv9dpxtWhAkDpzTuHwNyFbEu46bNBjm6%2BmUPEn83KvGEB00&rqid=80355e5c0004b340&rsf=dc06a97ffb57a938e5b68a542af1bed8_16_30_16&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+        - generic [ref=f34e206]:
+          - generic [ref=f34e213]:
+            - paragraph [ref=f34e218]:
+              - generic [ref=f34e219]: 正在搜索
+              - generic [ref=f34e220]: 摩尔线程 2026年上半年 营业收入 半年报 同比增长
+            - generic [ref=f34e229]:  
+          - generic [ref=f34e231]:
+            - generic [ref=f34e232]: 大家还在搜
+            - generic [ref=f34e233]:
+              - link "摩尔线程价格" [ref=f34e234] [cursor=pointer]:
+                - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E4%BB%B7%E6%A0%BC&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=7ecccu5HGCGJxHcsdp2EyYfjr2M22RRowQBQFb0FZmvVu5eoJC%2B%2FrrRqn2s&rsf=101636703&rsv_dl=0_prs_28608_1
+              - link "全年营业收入怎么算" [ref=f34e237] [cursor=pointer]:
+                - /url: /s?wd=%E5%85%A8%E5%B9%B4%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%E6%80%8E%E4%B9%88%E7%AE%97&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=7ecccu5HGCGJxHcsdp2EyYfjr2M22RRowQBQFb0FZmvVu5eoJC%2B%2FrrRqn2s&rsf=101631202&rsv_dl=0_prs_28608_2
+              - link "摩尔线程公司收入" [ref=f34e240] [cursor=pointer]:
+                - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E5%85%AC%E5%8F%B8%E6%94%B6%E5%85%A5&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=7ecccu5HGCGJxHcsdp2EyYfjr2M22RRowQBQFb0FZmvVu5eoJC%2B%2FrrRqn2s&rsf=101636703&rsv_dl=0_prs_28608_3
+              - link "收入同比增长原因" [ref=f34e243] [cursor=pointer]:
+                - /url: /s?wd=%E6%94%B6%E5%85%A5%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF%E5%8E%9F%E5%9B%A0&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=7ecccu5HGCGJxHcsdp2EyYfjr2M22RRowQBQFb0FZmvVu5eoJC%2B%2FrrRqn2s&rsf=101631202&rsv_dl=0_prs_28608_4
+              - link "摩尔线程最大受益上市公司" [ref=f34e246] [cursor=pointer]:
+                - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E6%9C%80%E5%A4%A7%E5%8F%97%E7%9B%8A%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=7ecccu5HGCGJxHcsdp2EyYfjr2M22RRowQBQFb0FZmvVu5eoJC%2B%2FrrRqn2s&rsf=101636703&rsv_dl=0_prs_28608_5
+              - link "摩尔线程怎么样" [ref=f34e249] [cursor=pointer]:
+                - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E6%80%8E%E4%B9%88%E6%A0%B7&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=7ecccu5HGCGJxHcsdp2EyYfjr2M22RRowQBQFb0FZmvVu5eoJC%2B%2FrrRqn2s&rsf=101636703&rsv_dl=0_prs_28608_6
+              - link "摩尔线程靠谱吗" [ref=f34e252] [cursor=pointer]:
+                - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E9%9D%A0%E8%B0%B1%E5%90%97&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=7ecccu5HGCGJxHcsdp2EyYfjr2M22RRowQBQFb0FZmvVu5eoJC%2B%2FrrRqn2s&rsf=101636703&rsv_dl=0_prs_28608_7
+              - link "营业收入同比下降的原因" [ref=f34e255] [cursor=pointer]:
+                - /url: /s?wd=%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%E5%90%8C%E6%AF%94%E4%B8%8B%E9%99%8D%E7%9A%84%E5%8E%9F%E5%9B%A0&usm=2&ie=utf-8&rsv_pq=80355e5c0004b340&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&rsv_t=7ecccu5HGCGJxHcsdp2EyYfjr2M22RRowQBQFb0FZmvVu5eoJC%2B%2FrrRqn2s&rsf=101631202&rsv_dl=0_prs_28608_8
+          - generic [ref=f34e262]:
+            - heading [level=3] [ref=f34e263]:
+              - link [ref=f34e264] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=8KfjkG5x3xalafWQHZbheH7xHqU65lpyGHbf-phX2YWpPuCbApko1k8rvynDFb9ve2_gS7b3E3CMKUly0iUYUaLpYGf6dfGBMNofz6_ImoCrP8lLKeYkEj_WueA7Ca2Nx6or2t8hXo5gWQ59jA4Kuv8AY_rT9BUgrZzaxTjih--sGZIfcDpPHv2zMbAGDD8AfFzYHRdFMmCuj7Yr30DgXFQ0eNXcxC-p43ZVJvEuujuqA_uz_Figfv-Nmy-mL-FJALkiCaCDQxmQUlK1SHaUbvVTutvGmvwJbBmxlWxtDv4gDYDkMOBloQmy2WQ1DyOgBiQDQ4nb4gnr7VyV6Q49Fa
+                - generic [ref=f34e265]:
+                  - emphasis [ref=f34e266]: 摩尔线程 2026年上半年 营业收入 半年报 同比增长
+                  - text: 的最新相关信息
+            - generic [ref=f34e267]:
+              - generic [ref=f34e269]:
+                - heading [level=3] [ref=f34e270]:
+                  - link [ref=f34e273] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLI1ecNEeCuTrGtrGWWTE9d5jhoccIDEijhq-ER7pwKtAS
+                    - emphasis [ref=f34e274]: 摩尔线程2026年上半年
+                    - text: 营收17.36亿元 超2025年全年
+                - paragraph [ref=f34e275]:
+                  - text: 谈及2026年上半年营业收入较上年同期大幅
+                  - emphasis [ref=f34e276]: 增长
+                  - text: 的原因，摩尔线程表示，报告期内得益于人工智能产业的蓬勃发展及市场对全功能GPU的强劲需求，叠加公司夸娥智算集群商业化加速，产品性能获得客户高度认可，并实现稳定供货，公司市场竞争优势进一步扩大，推动收入快速增长。同时，摩尔线程保持高强度研发投入，2026年上半年研发
+                - link "头像  央广网 8月9日" [ref=f34e279] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLI1ecNEeCuTrGtrGWWTE9d5jhoccIDEijhq-ER7pwKtAS
+                  - generic [ref=f34e282]:
+                    - generic [ref=f34e283]:
+                      - generic [ref=f34e284]:
+                        - img "头像" [ref=f34e286]
+                        - generic [ref=f34e287]: 
+                      - generic [ref=f34e289]: 央广网
+                    - generic [ref=f34e290]: 8月9日
+              - generic [ref=f34e292]:
+                - heading [level=3] [ref=f34e293]:
+                  - link [ref=f34e296] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLI0bI52RzygtWm0fDph6oOacXRgQozVtjvMpwObY0qQ2q
+                    - emphasis [ref=f34e297]: 摩尔线程上半年
+                    - text: 营收
+                    - emphasis [ref=f34e298]: 同比增长
+                    - text: 超147% 筹划发行H股
+                - paragraph [ref=f34e299]:
+                  - text: 本报记者 李乔宇 8月9日晚间，摩尔线程智能科技（北京）股份有限公司（以下简称“摩尔线程”）披露
+                  - emphasis [ref=f34e300]: 2026年
+                  - text: 半年度报告。公告显示，今年上半年，公司实现
+                  - emphasis [ref=f34e301]: 营业收入
+                  - text: 17.36亿元，同比增长147.42%，已超2025年全年营收；归属于上市公司股东的净亏损1156.31万元，去年同期亏损2.71亿元；归属于...
+                - link "头像  证券日报 8月10日" [ref=f34e304] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLI0bI52RzygtWm0fDph6oOacXRgQozVtjvMpwObY0qQ2q
+                  - generic [ref=f34e307]:
+                    - generic [ref=f34e308]:
+                      - generic [ref=f34e309]:
+                        - img "头像" [ref=f34e311]
+                        - generic [ref=f34e312]: 
+                      - generic [ref=f34e314]: 证券日报
+                    - generic [ref=f34e315]: 8月10日
+              - generic [ref=f34e316]:
+                - link [ref=f34e318] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLIf-0t30oOr930ZP-acT4gmsK7qnCJaJb182GOFMcSU9q
+                - generic [ref=f34e322]:
+                  - heading [level=3] [ref=f34e323]:
+                    - link [ref=f34e326] [cursor=pointer]:
+                      - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLIf-0t30oOr930ZP-acT4gmsK7qnCJaJb182GOFMcSU9q
+                      - emphasis [ref=f34e327]: 摩尔线程
+                      - text: ":"
+                      - emphasis [ref=f34e328]: 2026上半年
+                      - text: 营收17.36亿元,已超2025全年
+                  - paragraph [ref=f34e329]:
+                    - text: 摩尔线程：2026上半年营收17.36亿元，已超2025全年 8月9日，国产GPU龙头摩尔线程（证券代码：688795）发布《2026年半年度报告》。根据报告，2026年上半年，摩尔线程实现营收17.36亿元，同比大幅增长147.42%，已超2025年全年营收；毛利总额达9.89亿元，
+                    - emphasis [ref=f34e330]: 同比增长
+                    - text: 103.78%；盈利能力显著改善，归母净利润、归母扣非净...
+                  - link "头像  界面新闻 8月9日" [ref=f34e333] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLIf-0t30oOr930ZP-acT4gmsK7qnCJaJb182GOFMcSU9q
+                    - generic [ref=f34e336]:
+                      - generic [ref=f34e337]:
+                        - generic [ref=f34e338]:
+                          - img "头像" [ref=f34e340]
+                          - generic [ref=f34e341]: 
+                        - generic [ref=f34e343]: 界面新闻
+                      - generic [ref=f34e344]: 8月9日
+            - link "查看更多 " [ref=f34e346] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=8KfjkG5x3xalafWQHZbheH7xHqU65lpyGHbf-phX2YWpPuCbApko1k8rvynDFb9ve2_gS7b3E3CMKUly0iUYUaLpYGf6dfGBMNofz6_ImoCrP8lLKeYkEj_WueA7Ca2Nx6or2t8hXo5gWQ59jA4Kuv8AY_rT9BUgrZzaxTjih--sGZIfcDpPHv2zMbAGDD8AfFzYHRdFMmCuj7Yr30DgXFQ0eNXcxC-p43ZVJvEuujuqA_uz_Figfv-Nmy-mL-FJALkiCaCDQxmQUlK1SHaUbvVTutvGmvwJbBmxlWxtDv4gDYDkMOBloQmy2WQ1DyOgBiQDQ4nb4gnr7VyV6Q49Fa
+              - generic [ref=f34e347]:
+                - generic [ref=f34e348]: 查看更多
+                - generic [ref=f34e349]: 
+          - generic [ref=f34e353]:
+            - generic [ref=f34e355]:
+              - heading [level=3] [ref=f34e356]:
+                - link [ref=f34e357] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLI0nkY5YQc05kO7DmKQnSz2w9QubnE22cPMHWgFpaHtx_
+                  - generic [ref=f34e359]:
+                    - text: 同增147.42%!
+                    - emphasis [ref=f34e360]: 摩尔线程2026上半年
+                    - text: 营收17.36亿元:已超2025年全年
+              - link [ref=f34e361] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLI0nkY5YQc05kO7DmKQnSz2w9QubnE22cPMHWgFpaHtx_
+            - generic [ref=f34e362]:
+              - link [ref=f34e364] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLI0nkY5YQc05kO7DmKQnSz2w9QubnE22cPMHWgFpaHtx_
+              - generic [ref=f34e369]:
+                - generic [ref=f34e375] [cursor=pointer]:
+                  - text: 2026年8月9日
+                  - generic [ref=f34e376]:
+                    - text: 谈及
+                    - emphasis [ref=f34e377]: 2026年上半年营业收入
+                    - text: 较上年同期大幅增长的原因，
+                    - emphasis [ref=f34e378]: 摩尔线程
+                    - text: 表示，这一增长主要得益于市场对全功能GPU的强劲需求，叠加公司夸娥智算集群加速落地，并实现稳定供货，市场竞争优势和商业化能力进一步提升。同时，摩尔线程保持高强度研发投入，2026年上半年研发投入7.69亿元，
+                    - emphasis [ref=f34e379]: 同比增长
+                    - text: 38.16%。2022年以来公司累计研发投入近...
+                - link "头像  新浪财经" [ref=f34e384] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLI0nkY5YQc05kO7DmKQnSz2w9QubnE22cPMHWgFpaHtx_
+                  - generic [ref=f34e385]:
+                    - img "头像" [ref=f34e387]
+                    - generic [ref=f34e388]: 
+                  - generic [ref=f34e390]: 新浪财经
+                  - generic [ref=f34e391]: 
+          - generic [ref=f34e396]:
+            - generic [ref=f34e398]:
+              - heading [level=3] [ref=f34e399]:
+                - link [ref=f34e400] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=aKNwUNe_FWLVANaBPEuu5y-GS0YwGEw4S-Lp5foGxRuZSOatwvQnPW6MPa7m6drDLbX8fqhbmnGoWflQwqYbOxWhz0JB8arhGkdY97eyVge
+                  - generic [ref=f34e402]:
+                    - text: 从
+                    - emphasis [ref=f34e403]: 摩尔线程半年报
+                    - text: 管窥国产GPU产业进阶之路_央广网
+              - link [ref=f34e404] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=aKNwUNe_FWLVANaBPEuu5y-GS0YwGEw4S-Lp5foGxRuZSOatwvQnPW6MPa7m6drDLbX8fqhbmnGoWflQwqYbOxWhz0JB8arhGkdY97eyVge
+            - generic [ref=f34e409] [cursor=pointer]:
+              - text: 2026年8月12日
+              - generic [ref=f34e410]:
+                - text: 管窥财报数据,不仅是摩尔线程营收数字的增长,更折射出国产GPU产业完成技术验证之后,向产业落地、场景复制、生态共建纵深推进的时代进程。 业绩“质变”:商业化拐点信号显现 从财报核心指标来看,
+                - emphasis [ref=f34e411]: 2026年上半年摩尔线程
+                - text: 实现
+                - emphasis [ref=f34e412]: 营业收入
+                - text: 17.36亿元,
+                - emphasis [ref=f34e413]: 同比增长
+                - text: 147.42%,营收规模已经超过2025年全年水平;实现毛利9.89亿元,同比增长103.78%,...
+            - link "央广网" [ref=f34e418] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=aKNwUNe_FWLVANaBPEuu5y-GS0YwGEw4S-Lp5foGxRuZSOatwvQnPW6MPa7m6drDLbX8fqhbmnGoWflQwqYbOxWhz0JB8arhGkdY97eyVge
+              - generic [ref=f34e420]: 
+          - generic [ref=f34e425]:
+            - generic [ref=f34e427]:
+              - heading [level=3] [ref=f34e428]:
+                - link [ref=f34e429] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=d6x5scJrU4JISDFWAh1NtzunTs8pautEKehbvnKBD9bck6oSZLL091ETkKo5ECrCczwFEZ-5euxR4W3tS18iL_
+                  - generic [ref=f34e431]:
+                    - emphasis [ref=f34e432]: 摩尔线程
+                    - text: 披露
+                    - emphasis [ref=f34e433]: 2026年半年报
+                    - text: :营收超17亿元,但仍在亏损
+              - link [ref=f34e434] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=d6x5scJrU4JISDFWAh1NtzunTs8pautEKehbvnKBD9bck6oSZLL091ETkKo5ECrCczwFEZ-5euxR4W3tS18iL_
+            - generic [ref=f34e439] [cursor=pointer]:
+              - text: 2026年8月9日
+              - generic [ref=f34e440]:
+                - text: 中新经纬8月9日电 (谢婧雯)9日,被称为“国产GPU第一股”的
+                - emphasis [ref=f34e441]: 摩尔线程
+                - text: 发布了上市后的首份
+                - emphasis [ref=f34e442]: 半年报
+                - text: 。
+                - emphasis [ref=f34e443]: 2026年上半年
+                - text: ",该公司实现"
+                - emphasis [ref=f34e444]: 营业收入
+                - text: 17.36亿元,
+                - emphasis [ref=f34e445]: 同比增长
+                - text: 147.42%,已超2025年15.06亿元的全年营收;基本每股收益为-0.02元。 亏损收窄但仍未转正 据财报,2026年上半年,摩尔线程毛利总额达到9.89亿元,较上年同期增长103.78%...
+            - link "中新经纬" [ref=f34e450] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=d6x5scJrU4JISDFWAh1NtzunTs8pautEKehbvnKBD9bck6oSZLL091ETkKo5ECrCczwFEZ-5euxR4W3tS18iL_
+              - generic [ref=f34e452]: 
+          - generic [ref=f34e457]:
+            - generic [ref=f34e459]:
+              - heading [level=3] [ref=f34e460]:
+                - link [ref=f34e461] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=8KfjkG5x3xalafWQHZbheH7xHqU65lpyGHbf-phX2YX4l8p4s7wKCS1jmXk0d146FB-KvxhvFuLUrZPtGvGgcaN3gFR6nXCicgS-KbfTF4C
+                  - generic [ref=f34e463]:
+                    - emphasis [ref=f34e464]: 摩尔线程上半年
+                    - text: 营收
+                    - emphasis [ref=f34e465]: 同比增长
+                    - text: 147%
+              - link [ref=f34e466] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=8KfjkG5x3xalafWQHZbheH7xHqU65lpyGHbf-phX2YX4l8p4s7wKCS1jmXk0d146FB-KvxhvFuLUrZPtGvGgcaN3gFR6nXCicgS-KbfTF4C
+            - generic [ref=f34e472] [cursor=pointer]:
+              - text: 国产GPU企业
+              - emphasis [ref=f34e473]: 摩尔线程
+              - text: 8月9日晚披露
+              - emphasis [ref=f34e474]: 2026年半年报
+              - text: 。财报显示:公司
+              - emphasis [ref=f34e475]: 上半年营业收入
+              - text: 为17.36亿元,
+              - emphasis [ref=f34e476]: 同比增长
+              - text: 147.42%,已超过2025年全年营收;归属于上市公司股东的净利润亏损1156.31万元,较上年同期相比,收窄比例达95.73%;毛利总额达9.89亿元,同比增长103.78%,整体毛利率水平达到 56.95%。
+            - link "中国名牌网" [ref=f34e481] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=8KfjkG5x3xalafWQHZbheH7xHqU65lpyGHbf-phX2YX4l8p4s7wKCS1jmXk0d146FB-KvxhvFuLUrZPtGvGgcaN3gFR6nXCicgS-KbfTF4C
+              - generic [ref=f34e483]: 
+          - generic [ref=f34e488]:
+            - generic [ref=f34e490]:
+              - heading [level=3] [ref=f34e491]:
+                - link [ref=f34e492] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzFDYaNCZlXPhsTP-jGy5Miki2RUdRIrGaBND4p2-CSDJqCMg3B2IZdOlVRsETCtAte
+                  - generic [ref=f34e494]:
+                    - emphasis [ref=f34e495]: 摩尔线程
+                    - text: 营收持续高增
+                    - emphasis [ref=f34e496]: 2026年上半年
+                    - text: 预计为上年同期2.35至2.49倍
+              - link [ref=f34e497] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzFDYaNCZlXPhsTP-jGy5Miki2RUdRIrGaBND4p2-CSDJqCMg3B2IZdOlVRsETCtAte
+            - generic [ref=f34e502] [cursor=pointer]:
+              - text: 2026年7月16日
+              - generic [ref=f34e503]:
+                - emphasis [ref=f34e504]: 摩尔线程
+                - text: 营收持续高增
+                - emphasis [ref=f34e505]: 2026年上半年
+                - text: 预计为上年同期2.35至2.49倍 央广网北京7月16日消息（记者 齐智颖）摩尔线程（688795.SH）发布2026年半年度业绩预告，该公司预计上半年实现
+                - emphasis [ref=f34e506]: 营业收入
+                - text: 16.5亿元至17.5亿元，是上年同期的235.12%至249.37%，与上年同期相比将增加9.48亿元至10.48亿元，
+                - emphasis [ref=f34e507]: 同比增长
+                - text: 135.12%至149...
+            - link "头像  央广网" [ref=f34e512] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzFDYaNCZlXPhsTP-jGy5Miki2RUdRIrGaBND4p2-CSDJqCMg3B2IZdOlVRsETCtAte
+              - generic [ref=f34e513]:
+                - img "头像" [ref=f34e515]
+                - generic [ref=f34e516]: 
+              - generic [ref=f34e518]: 央广网
+              - generic [ref=f34e519]: 
+          - generic [ref=f34e524]:
+            - generic [ref=f34e526]:
+              - heading [level=3] [ref=f34e527]:
+                - link [ref=f34e528] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLIeyQVP1L6wOAWA-C5RevBDHxpARfgcqar2mKVoP_FdD3
+                  - generic [ref=f34e530]:
+                    - emphasis [ref=f34e531]: 摩尔线程上半年
+                    - text: 营收
+                    - emphasis [ref=f34e532]: 增长
+                    - text: 超147%,已超2025年全年
+              - link [ref=f34e533] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLIeyQVP1L6wOAWA-C5RevBDHxpARfgcqar2mKVoP_FdD3
+            - generic [ref=f34e534]:
+              - link [ref=f34e536] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLIeyQVP1L6wOAWA-C5RevBDHxpARfgcqar2mKVoP_FdD3
+              - generic [ref=f34e541]:
+                - generic [ref=f34e547] [cursor=pointer]:
+                  - text: 2026年8月9日
+                  - generic [ref=f34e548]:
+                    - text: 8月9日，
+                    - emphasis [ref=f34e549]: 摩尔线程
+                    - text: (688795.SH)发布2026年半年度报告。报告显示：
+                    - emphasis [ref=f34e550]: 2026年上半年
+                    - text: ，摩尔线程实现
+                    - emphasis [ref=f34e551]: 营业收入
+                    - text: 17.36亿元，
+                    - emphasis [ref=f34e552]: 同比增长
+                    - text: 147.42%，已超2025年全年营收；归属于上市公司股东净亏损收窄95.73%至1156.31万元，上年同期净利润亏损2.71亿元；扣非亏损亦收窄52.37%；毛利总额达9.89亿元，毛利率提升至56.95%；研发...
+                - link "头像  智慧生活报" [ref=f34e557] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=r3GLLQ67wLP5IcemKk__ZS4Hm4AVimz9Xmq-QnJYBzC009eej3KZBEbmJmUhQVLIeyQVP1L6wOAWA-C5RevBDHxpARfgcqar2mKVoP_FdD3
+                  - generic [ref=f34e558]:
+                    - img "头像" [ref=f34e560]
+                    - generic [ref=f34e561]: 
+                  - generic [ref=f34e563]: 智慧生活报
+                  - generic [ref=f34e564]: 
+          - generic [ref=f34e569]:
+            - generic [ref=f34e571]:
+              - heading [level=3] [ref=f34e572]:
+                - link [ref=f34e573] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=8KfjkG5x3xalafWQHZbheJaQxQ-eIfP4XDS1meryvPDFzSUo8XEOrC1qUpkrJ0ydy3D14fb8jcctqTROjUCxCpvxmoN8Q_TkTYu7qykrebC
+                  - generic [ref=f34e575]:
+                    - emphasis [ref=f34e576]: 摩尔线程上半年营业收入
+                    - text: 预计
+                    - emphasis [ref=f34e577]: 同比增长
+                    - text: 135.12%至149.37% _ 东方财富网
+              - link [ref=f34e578] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=8KfjkG5x3xalafWQHZbheJaQxQ-eIfP4XDS1meryvPDFzSUo8XEOrC1qUpkrJ0ydy3D14fb8jcctqTROjUCxCpvxmoN8Q_TkTYu7qykrebC
+            - generic [ref=f34e579]:
+              - link [ref=f34e581] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=8KfjkG5x3xalafWQHZbheJaQxQ-eIfP4XDS1meryvPDFzSUo8XEOrC1qUpkrJ0ydy3D14fb8jcctqTROjUCxCpvxmoN8Q_TkTYu7qykrebC
+              - generic [ref=f34e586]:
+                - generic [ref=f34e592] [cursor=pointer]:
+                  - text: 2026年7月16日
+                  - generic [ref=f34e593]:
+                    - text: 新京报贝壳财经讯(记者阎侠)7月16日晚间,
+                    - emphasis [ref=f34e594]: 摩尔线程
+                    - text: 发布2026年半年度业绩预告。
+                    - emphasis [ref=f34e595]: 2026年上半年
+                    - text: ",摩尔线程预计实现"
+                    - emphasis [ref=f34e596]: 营业收入
+                    - text: 16.5亿元至17.5亿元,
+                    - emphasis [ref=f34e597]: 同比增长
+                    - text: 135.12%至149.37%。
+                - link "东方财富网" [ref=f34e602] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=8KfjkG5x3xalafWQHZbheJaQxQ-eIfP4XDS1meryvPDFzSUo8XEOrC1qUpkrJ0ydy3D14fb8jcctqTROjUCxCpvxmoN8Q_TkTYu7qykrebC
+                  - generic [ref=f34e604]: 
+        - generic [ref=f34e608]:
+          - generic [ref=f34e609]: 相关搜索
+          - table [ref=f34e610]:
+            - rowgroup [ref=f34e611]:
+              - row [ref=f34e612]:
+                - cell [ref=f34e613]:
+                  - link "摩尔线程公司收入" [ref=f34e614] [cursor=pointer]:
+                    - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E5%85%AC%E5%8F%B8%E6%94%B6%E5%85%A5&tn=baidu&rsf=101636703&rsp=0&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_1
+                - cell [ref=f34e617]:
+                  - link "全年营业收入怎么算" [ref=f34e618] [cursor=pointer]:
+                    - /url: /s?wd=%E5%85%A8%E5%B9%B4%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%E6%80%8E%E4%B9%88%E7%AE%97&tn=baidu&rsf=101631202&rsp=1&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_2
+              - row [ref=f34e621]:
+                - cell [ref=f34e622]:
+                  - link "营业收入同比下降的原因" [ref=f34e623] [cursor=pointer]:
+                    - /url: /s?wd=%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%E5%90%8C%E6%AF%94%E4%B8%8B%E9%99%8D%E7%9A%84%E5%8E%9F%E5%9B%A0&tn=baidu&rsf=101631202&rsp=2&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_3
+                - cell [ref=f34e626]:
+                  - link "摩尔线程上市价格" [ref=f34e627] [cursor=pointer]:
+                    - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E4%B8%8A%E5%B8%82%E4%BB%B7%E6%A0%BC&tn=baidu&rsf=101636703&rsp=3&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_4
+              - row [ref=f34e630]:
+                - cell [ref=f34e631]:
+                  - link "营业收入同比分析" [ref=f34e632] [cursor=pointer]:
+                    - /url: /s?wd=%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%E5%90%8C%E6%AF%94%E5%88%86%E6%9E%90&tn=baidu&rsf=101631202&rsp=4&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_5
+                - cell [ref=f34e635]:
+                  - link "收入同比增长原因" [ref=f34e636] [cursor=pointer]:
+                    - /url: /s?wd=%E6%94%B6%E5%85%A5%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF%E5%8E%9F%E5%9B%A0&tn=baidu&rsf=101631202&rsp=5&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_6
+              - row [ref=f34e639]:
+                - cell [ref=f34e640]:
+                  - link "摩尔线程最大受益上市公司" [ref=f34e641] [cursor=pointer]:
+                    - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E6%9C%80%E5%A4%A7%E5%8F%97%E7%9B%8A%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8&tn=baidu&rsf=101636703&rsp=6&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_7
+                - cell [ref=f34e644]:
+                  - link "利润总额同比增长怎么算" [ref=f34e645] [cursor=pointer]:
+                    - /url: /s?wd=%E5%88%A9%E6%B6%A6%E6%80%BB%E9%A2%9D%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF%E6%80%8E%E4%B9%88%E7%AE%97&tn=baidu&rsf=101631202&rsp=7&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_8
+              - row [ref=f34e648]:
+                - cell [ref=f34e649]:
+                  - link "摩尔线程靠谱吗" [ref=f34e650] [cursor=pointer]:
+                    - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E9%9D%A0%E8%B0%B1%E5%90%97&tn=baidu&rsf=101636703&rsp=8&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_9
+                - cell [ref=f34e653]:
+                  - link "摩尔线程被列入实体清单" [ref=f34e654] [cursor=pointer]:
+                    - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E8%A2%AB%E5%88%97%E5%85%A5%E5%AE%9E%E4%BD%93%E6%B8%85%E5%8D%95&tn=baidu&rsf=101636703&rsp=9&f=1&rs_src=0&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&rsv_dl=brs_28338_10
+      - generic [ref=f34e659]:
+        - link:
+          - /url: ""
+        - strong [ref=f34e660]:
+          - generic [ref=f34e661]: "1"
+        - link "2" [ref=f34e662] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=10&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=
+        - link "3" [ref=f34e664] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=20&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=
+        - link "4" [ref=f34e666] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=30&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=
+        - link "5" [ref=f34e668] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=40&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=
+        - link "6" [ref=f34e670] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=50&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=
+        - link "7" [ref=f34e672] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=60&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=
+        - link "8" [ref=f34e674] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=70&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=
+        - link "9" [ref=f34e676] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=80&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=
+        - link "10" [ref=f34e678] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=90&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=
+        - link [ref=f34e680] [cursor=pointer]:
+          - /url: /s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&pn=10&oq=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%202026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%20%E5%8D%8A%E5%B9%B4%E6%8A%A5%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF&ie=utf-8&usm=2&rsv_pq=80355e5c0004b340&rsv_t=0e8bX9Ay4i09MRr%2FTeD%2FSOQt3f%2FzLM9jn8V24NOSVkslRqELnyMEohEdb4g&topic_pn=&rsv_page=1
+      - generic [ref=f34e685]:
+        - link "帮助" [ref=f34e686] [cursor=pointer]:
+          - /url: https://help.baidu.com/question?prod_id=1
+        - link "举报" [ref=f34e687] [cursor=pointer]:
+          - /url: https://help.baidu.com/jubao?source=search
+        - link "用户反馈" [ref=f34e688] [cursor=pointer]:
+          - /url: javascript:;
+        - link "企业推广" [ref=f34e689] [cursor=pointer]:
+          - /url: https://e.baidu.com/lp/search/?refer=1298

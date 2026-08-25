@@ -1,0 +1,65 @@
+{
+  "chart_id": "ch-stat-tiles",
+  "title": "성적표를 요약하는 다섯 숫자",
+  "source": "Stanford HAI AI Index 2026, CAISI 평가를 인용한 CSIS(2026-07-02), Artificial Analysis(2026-08-25 조회)",
+  "as_of": "2026-08-25",
+  "fact_ids": ["f-D-factors-083", "f-D-factors-084", "f-D-factors-085", "f-D-factors-082", "f-F-outlook-014"],
+  "tiles": [
+    {
+      "label": "최상위 미국 모델과 최상위 중국 모델의 성능 차이",
+      "value": 2.7,
+      "unit": "%",
+      "prefix": "",
+      "decimals": 1,
+      "source_org": "Stanford HAI AI Index 2026",
+      "as_of": "2026-03",
+      "note": "어느 벤치마크 묶음에서 나온 값인지는 보고서에서 확인하지 못했다.",
+      "fact_id": "f-D-factors-083"
+    },
+    {
+      "label": "지능지수 1위(63)와 중국 최고(60)의 격차",
+      "value": 3,
+      "unit": "점",
+      "prefix": "",
+      "decimals": 0,
+      "source_org": "Artificial Analysis",
+      "as_of": "2026-08-25 조회",
+      "note": "여러 벤치마크를 합친 합성 지표다.",
+      "fact_id": "f-F-outlook-014"
+    },
+    {
+      "label": "DeepSeek V4 Pro가 선두 미국 모델보다 뒤처진 정도",
+      "value": 8,
+      "unit": "개월",
+      "prefix": "약 ",
+      "decimals": 0,
+      "source_org": "CAISI 평가를 CSIS가 인용",
+      "as_of": "2026-07-02",
+      "note": "점수 차와 시간 차는 서로 다른 자다. 2.7%와 같은 표에 올릴 수 없다.",
+      "fact_id": "f-D-factors-085"
+    },
+    {
+      "label": "폐쇄형 최상위와 오픈웨이트 최상위의 격차 (2024-08 0.5%에서 확대)",
+      "value": 3.3,
+      "unit": "%",
+      "prefix": "",
+      "decimals": 1,
+      "source_org": "Stanford HAI AI Index 2026",
+      "as_of": "2026",
+      "note": "미국과 중국의 비교가 아니라 폐쇄형과 오픈웨이트의 비교다.",
+      "fact_id": "f-D-factors-084"
+    },
+    {
+      "label": "미국 민간 AI 투자가 중국의 몇 배인가",
+      "value": 23,
+      "unit": "배",
+      "prefix": "",
+      "decimals": 0,
+      "source_org": "Stanford HAI AI Index 2026",
+      "as_of": "2026",
+      "note": "절대 금액은 2차 보도에서만 확인돼 카드에 넣지 않았다.",
+      "fact_id": "f-D-factors-082"
+    }
+  ],
+  "caption": "다섯 숫자는 서로 다른 기관이 서로 다른 잣대로 잰 값이다. 타일마다 출처 기관과 기준 시점을 함께 적었다."
+}

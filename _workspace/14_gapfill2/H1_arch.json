@@ -1,0 +1,564 @@
+{
+  "axis": "H1-arch",
+  "as_of": "2026-08-25",
+  "scope_note": "중국 랩이 만든 핵심 아키텍처 기법 7종(MLA / auxiliary-loss-free load balancing / MTP / DSA / FP8 혼합정밀 / 하이브리드 선형 어텐션 / MoGE)을 1차 문헌(arXiv abs·HTML, 개발사 공식 공지) 기준으로 확인한 보강 카드. 기법마다 (a)해결하려는 문제 (b)동작 (c)채택 모델 (d)수치 효과 (e)비중국 랩의 선행·병행 사례를 대조해 is_china_specific 을 판정했다. 기존 _workspace/12_verified/verified_facts.json 의 328장과 중복되는 사실(예: MLA 정의, MTP depth=1, DSA top-k 2048, FP8 '최초 검증' 주장)은 다시 만들지 않고, 그 카드들이 비워 둔 정량치·원저작·비교 대상만 채웠다.",
+  "cards": [
+    {
+      "id": "f-H1-001",
+      "claim": "DeepSeek-V2 는 DeepSeek 67B 대비 KV 캐시를 93.3% 줄이고 최대 생성 처리량을 5.76배로 높였다고 논문 초록에 밝혔다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V2",
+      "value": "KV cache -93.3%, max generation throughput x5.76, training cost -42.5%",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2405.04434",
+          "tier": "A",
+          "published": "2024-05-07",
+          "quote": "Compared with DeepSeek 67B, DeepSeek-V2 achieves significantly stronger performance, and meanwhile saves 42.5% of training costs, reduces the KV cache by 93.3%, and boosts the maximum generation throughput to 5.76 times."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "비교 기준선은 DeepSeek 67B(밀집 모델)이지 다른 MoE 모델이 아니다. 세 수치(학습비 42.5%, KV 93.3%, 처리량 5.76배)는 MLA 단독 효과가 아니라 MLA + DeepSeekMoE 조합의 합산 효과이며 개발사 자체 발표다. 이 카드를 'MLA 하나로 캐시가 93% 줄었다'로 읽으면 과장이다."
+    },
+    {
+      "id": "f-H1-002",
+      "claim": "DeepSeek-V2 논문은 MLA 의 KV 캐시가 GQA 2.25 그룹 수준에 불과하면서도 MHA 보다 강한 성능을 낼 수 있다고 밝힌다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V2",
+      "value": "KV cache ≈ GQA with 2.25 groups",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2405.04434v5",
+          "tier": "A",
+          "published": "2024-05-07",
+          "quote": "MLA requires only a small amount of KV cache, equal to GQA with only 2.25 groups, but can achieve stronger performance than MHA."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "MLA 의 핵심 주장이 '캐시를 줄이는 대신 성능을 깎는다'가 아니라 '캐시를 줄이면서 성능은 오히려 낫다'라는 점을 보여주는 문장. GQA·MQA 는 캐시를 줄일수록 성능이 떨어지는 트레이드오프가 있었다는 것이 비교의 전제다. 인용은 arXiv HTML v5 판 2.1절 기준이며 판번호가 바뀌면 문장 위치가 달라질 수 있다.",
+      "explain_hint": "GQA 그룹 수를 '창구 개수'로, MLA 를 '창구를 늘리지 않고 서류를 압축해 보관하는 방식'으로 옮길 수 있는 재료."
+    },
+    {
+      "id": "f-H1-003",
+      "claim": "DeepSeek-V2 논문은 저랭크 키·값 결합 압축을 적용한 MLA 가 MHA 보다 성능이 좋으면서 KV 캐시는 훨씬 적게 든다고 기술한다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V2",
+      "value": "MLA > MHA in performance, << MHA in KV cache",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2405.04434v5",
+          "tier": "A",
+          "published": "2024-05-07",
+          "quote": "Equipped with low-rank key-value joint compression, MLA achieves better performance than MHA, but requires a significantly smaller amount of KV cache."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "f-H1-002 와 같은 논문의 다른 문장이다. 두 카드를 나눈 이유는 하나가 인용 대조에서 걸려도 다른 하나가 살아남게 하려는 것. 이 문장에는 정량치가 없으므로 수치를 붙여 인용하면 안 된다."
+    },
+    {
+      "id": "f-H1-004",
+      "claim": "Ant Group 의 Ling-2.6·Ring-2.6 기술 리포트는 Lightning Attention 과 MLA 를 결합한 하이브리드 선형 어텐션을 도입했다고 밝힌다",
+      "category": "tech",
+      "entity": "Ant Group",
+      "model": "Ling-2.6 / Ring-2.6",
+      "value": "hybrid linear attention = Lightning Attention + MLA",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.15079",
+          "tier": "A",
+          "published": "2026-06-13",
+          "quote": "At the architectural level, we introduce a hybrid linear attention design that integrates Lightning Attention with MLA, improving the efficiency of long-context training and decoding."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "DeepSeek 이 만든 MLA 와 MiniMax 계열이 키운 Lightning Attention 이 제3의 중국 랩(앤트) 모델 안에서 합쳐진 사례다. '중국 랩끼리 부품을 돌려 쓴다'는 주장의 1차 근거로 쓸 수 있다. 효율 개선의 정량치는 이 초록에 없다."
+    },
+    {
+      "id": "f-H1-005",
+      "claim": "보조 손실 없는 부하 분산(Loss-Free Balancing)은 2024년 8월 28일 arXiv 논문 2408.15664 에서 Lean Wang 외 4인이 처음 제안했다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "Loss-Free Balancing",
+      "value": "arXiv 2408.15664, 2024-08-28, Lean Wang, Huazuo Gao, Chenggang Zhao, Xu Sun, Damai Dai",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2408.15664",
+          "tier": "A",
+          "published": "2024-08-28",
+          "quote": "In order to control load balance while not producing undesired gradients during training, we propose Loss-Free Balancing, featured by an auxiliary-loss-free load balancing strategy."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "DeepSeek-V3 기술 리포트(2412.19437)가 'we pioneer an auxiliary-loss-free load balancing strategy (Wang et al., 2024a)' 로 인용하는 바로 그 선행 논문이다. 즉 기법의 원저작은 V3 리포트가 아니라 이 논문이며, 저자 Huazuo Gao·Chenggang Zhao·Damai Dai 는 DeepSeek 소속으로 알려져 있다(abs 페이지에는 소속 표기 없음). 기존 카드 f-E-tech-003 의 'pioneers' 표현을 이 카드로 보정할 것."
+    },
+    {
+      "id": "f-H1-006",
+      "claim": "Loss-Free Balancing 은 top-K 라우팅 결정 전에 전문가별 바이어스를 라우팅 점수에 더하고 그 바이어스를 최근 부하에 따라 동적으로 갱신하는 방식이다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "Loss-Free Balancing",
+      "value": "expert-wise bias applied before top-K routing, updated by recent load",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2408.15664",
+          "tier": "A",
+          "published": "2024-08-28",
+          "quote": "To be specific, before the top-K routing decision, Loss-Free Balancing will first apply an expert-wise bias to the routing scores of each expert."
+        },
+        {
+          "url": "https://arxiv.org/abs/2408.15664",
+          "tier": "A",
+          "published": "2024-08-28",
+          "quote": "By dynamically updating the bias of each expert according to its recent load, Loss-Free Balancing can consistently maintain a balanced distribution of expert load."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "바이어스는 '어느 전문가를 고를지'에만 영향을 주고 손실 함수에는 들어가지 않는다. 그래서 부하 균형을 잡는 신호가 그래디언트를 오염시키지 않는다는 것이 논문의 논리다. 기존 카드 f-E-tech-003 에 빠져 있던 동작 설명을 채운 카드.",
+      "explain_hint": "'벌점을 매겨 줄을 세우는' 방식(보조 손실)과 '줄이 긴 창구의 안내 표시를 살짝 낮춰 두는' 방식(바이어스)의 차이로 옮길 수 있다."
+    },
+    {
+      "id": "f-H1-007",
+      "claim": "Loss-Free Balancing 원논문의 검증 범위는 최대 3B 파라미터 MoE 모델과 최대 200B 토큰 학습이다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "Loss-Free Balancing",
+      "value": "up to 3B parameters, up to 200B tokens",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2408.15664",
+          "tier": "A",
+          "published": "2024-08-28",
+          "quote": "We validate the performance of Loss-Free Balancing on MoE models with up to 3B parameters trained on up to 200B tokens."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "원논문 자체의 실험 규모는 작다. 671B/14.8T 토큰 규모에서의 검증은 넉 달 뒤 DeepSeek-V3 기술 리포트가 맡았다. '작은 규모에서 제안 → 자사 대형 모델에서 실증'이라는 순서가 이 기법의 실제 경로다. 반대 해석 여지: 원논문 규모만 보면 '3B 실험 결과를 671B 에 그대로 외삽했다'는 비판도 가능하다."
+    },
+    {
+      "id": "f-H1-008",
+      "claim": "2026년 8월 18일 arXiv 에 올라온 MoE-ViE 논문은 비전 인코더 MoE 에 보조 손실 없는(auxiliary-loss-free) 부하 균형 변형을 제안했다",
+      "category": "tech",
+      "entity": "Meta",
+      "model": "MoE-ViE",
+      "value": "auxiliary-loss-free balancing variant (vision encoder MoE)",
+      "is_china_specific": "no",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2608.17402",
+          "tier": "A",
+          "published": "2026-08-18",
+          "quote": "We further propose an auxiliary-loss-free balancing variant for better expert utilization, and design a specialized MoE kernel to mitigate inference latency overhead."
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "저자 명단(Seungwhan Moon, Babak Damavandi, Anuj Kumar 등)으로 보아 Meta 계열로 추정되나 arXiv abs 페이지에 소속 표기가 없어 소속은 확정하지 못했다. 그래서 claim 은 '논문이 제안했다'까지만 쓰고 '메타가 채택했다'로 쓰지 않았다. 확실한 것은 하나다 — 보조 손실 없는 부하 분산이 DeepSeek 밖의 연구로도 번졌다는 것. 확산 정도를 과장하지 말 것(LLM 이 아니라 비전 인코더 사례다). confidence 를 medium 으로 둔 이유가 소속 미확인이다."
+    },
+    {
+      "id": "f-H1-009",
+      "claim": "멀티 토큰 예측(MTP)은 2024년 4월 30일 arXiv 논문 2404.19737 에서 Gloeckle 외 4인이 공유 트렁크 위에 n개의 독립 출력 헤드를 두는 방식으로 제안했다",
+      "category": "tech",
+      "entity": "Meta",
+      "model": "Multi-token prediction",
+      "value": "arXiv 2404.19737, 2024-04-30, n independent output heads on a shared trunk",
+      "is_china_specific": "no",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2404.19737",
+          "tier": "A",
+          "published": "2024-04-30",
+          "quote": "More specifically, at each position in the training corpus, we ask the model to predict the following n tokens using n independent output heads, operating on top of a shared model trunk."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "MTP 의 원저작은 중국 랩이 아니다. 저자 Fabian Gloeckle, Badr Youbi Idrissi, Baptiste Rozière, David Lopez-Paz, Gabriel Synnaeve 는 Meta AI 소속으로 알려져 있으나 abs 페이지에 소속 표기는 없다. DeepSeek-V3 의 MTP 는 '독립 헤드 병렬 예측'이 아니라 '순차 모듈로 인과 사슬을 유지'하는 변형이므로 구현이 같지 않다는 점을 본문에서 흐리지 말 것. 이 카드는 '중국 모델만의 기법'이라는 서술을 막는 반례 카드다."
+    },
+    {
+      "id": "f-H1-010",
+      "claim": "MTP 원논문은 4토큰 예측으로 학습한 모델이 큰 배치에서도 추론이 최대 3배 빨라진다고 보고했다",
+      "category": "tech",
+      "entity": "Meta",
+      "model": "Multi-token prediction",
+      "value": "up to 3x faster inference (4-token prediction)",
+      "is_china_specific": "no",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2404.19737",
+          "tier": "A",
+          "published": "2024-04-30",
+          "quote": "As an additional benefit, models trained with 4-token prediction are up to 3 times faster at inference, even with large batch sizes."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "'최대 3배'는 자기추측 디코딩(self-speculative decoding)을 붙였을 때의 상한이며 논문 저자 발표다. DeepSeek-V3 의 MTP 는 깊이 1(f-E-tech-004)이라 조건이 다르므로 이 3배를 V3 에 옮겨 쓰면 안 된다."
+    },
+    {
+      "id": "f-H1-011",
+      "claim": "DeepSeek-V3.2 논문은 DSA 를 롱컨텍스트에서 모델 성능을 유지하면서 연산 복잡도를 크게 줄이는 어텐션 기법으로 소개한다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3.2",
+      "value": "DSA: reduces computational complexity, preserves long-context performance",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2512.02556",
+          "tier": "A",
+          "published": "2025-12-02",
+          "quote": "(1) DeepSeek Sparse Attention (DSA): We introduce DSA, an efficient attention mechanism that substantially reduces computational complexity while preserving model performance in long-context scenarios."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "논문 제목은 'DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models', 저자는 DeepSeek-AI 외 263인. 정량 조건(쿼리당 top-k 2048, O(L²)→O(Lk))은 기존 카드 f-E-tech-006 에 있으므로 중복 생성하지 않았다. 이 문장은 개발사 자체 서술이며 3자 측정이 아니다."
+    },
+    {
+      "id": "f-H1-012",
+      "claim": "DeepSeek 은 2025년 9월 29일 중국어 공식 공지에서 DSA 가 세밀 입자(细粒度) 희소 어텐션을 처음으로 구현했다고 밝혔다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3.2-Exp",
+      "value": "细粒度稀疏注意力机制 (fine-grained sparse attention)",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/news/news250929",
+          "tier": "A",
+          "published": "2025-09-29",
+          "quote": "DeepSeek Sparse Attention（DSA）首次实现了细粒度稀疏注意力机制，在几乎不影响模型输出效果的前提下，实现了长文本训练和推理效率的大幅提升。"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "한국어 옮김: 'DSA 는 세밀 입자 희소 어텐션 기제를 처음으로 구현했고, 모델 출력 품질에 거의 영향을 주지 않으면서 긴 텍스트의 학습·추론 효율을 크게 끌어올렸다.' 중문 1차 공지 기준이며 '首次(처음)'는 개발사 자체 표현이다. 블록 단위 희소 어텐션(Moonshot MoBA, 2025-02)과 학습형 희소 어텐션(DeepSeek NSA, 2025-02)이 앞서 있으므로 '세계 최초의 희소 어텐션'으로 격상해 쓰면 반례에 걸린다 — '세밀 입자 방식의 첫 구현'이라는 개발사 주장까지만 옮길 것."
+    },
+    {
+      "id": "f-H1-013",
+      "claim": "DeepSeek 은 DeepSeek-V3.2-Exp 공개와 함께 개발자의 API 호출 비용이 50% 이상 낮아진다고 발표했다",
+      "category": "factor",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3.2-Exp",
+      "value": "API cost -50% or more",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/news/news250929",
+          "tier": "A",
+          "published": "2025-09-29",
+          "quote": "在新的价格政策下，开发者调用 DeepSeek API 的成本将降低 50% 以上。"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "한국어 옮김: '새 가격 정책에서 개발자가 DeepSeek API 를 호출하는 비용은 50% 이상 낮아진다.' 아키텍처 변경(DSA)이 곧바로 가격표에 반영된 사례라 기술 갈래와 가격 경쟁 갈래를 잇는 고리로 쓸 수 있다. 다만 '50% 이상'은 인하율이지 절대 단가가 아니고, 2025-09-29 시점 정책이므로 현재 가격표와 다를 수 있다."
+    },
+    {
+      "id": "f-H1-014",
+      "claim": "DeepSeek-V3 의 FP8 세밀 양자화는 활성값을 1x128 타일 단위로, 가중치를 128x128 블록 단위로 묶어 스케일링한다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "value": "activations: 1x128 tile-wise, weights: 128x128 block-wise",
+      "is_china_specific": "partly",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2412.19437v1",
+          "tier": "A",
+          "published": "2024-12-27",
+          "quote": "As illustrated in Figure 7 (a), (1) for activations, we group and scale elements on a 1x128 tile basis (i.e., per token per 128 channels); and (2) for weights, we group and scale elements on a 128x128 block basis (i.e., per 128 input channels per 128 output channels)."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "기존 카드 f-E-tech-033·f-D-factors-043 이 'FP8 학습을 했다'까지만 담고 있어 비워 둔 구체 기법을 채운 카드. 텐서 전체에 하나의 스케일을 쓰지 않고 작은 묶음마다 스케일을 따로 두는 것이 이상치(outlier) 대응의 핵심이다. is_china_specific 을 partly 로 둔 이유: FP8 포맷과 텐서 단위 스케일링은 NVIDIA 계열 선행 연구(f-H1-016)가 있고, 여기서 중국 랩 고유인 부분은 '타일·블록 단위로 잘게 쪼갠 스케일링 설계'와 그 초대규모 적용이다.",
+      "explain_hint": "'사진 전체 밝기를 한 번에 맞추기'(텐서 전체 스케일) 대 '사진을 격자로 나눠 칸마다 밝기를 맞추기'(타일·블록 스케일)로 옮길 수 있다."
+    },
+    {
+      "id": "f-H1-015",
+      "claim": "DeepSeek-V3 는 FP8 학습 모델의 상대 손실 오차가 BF16 기준선 대비 일관되게 0.25% 미만이었다고 보고했다",
+      "category": "tech",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "value": "relative loss error < 0.25% vs BF16",
+      "is_china_specific": "partly",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2412.19437v1",
+          "tier": "A",
+          "published": "2024-12-27",
+          "quote": "Notably, compared with the BF16 baseline, the relative loss error of our FP8-training model remains consistently below 0.25%, a level well within the acceptable range of training randomness."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "'FP8 로 정밀도를 절반으로 낮췄는데 학습 품질은 유지됐다'는 주장을 뒷받침하는 유일한 정량치다. 다만 (a) 개발사 자체 측정이고 (b) 비교 대상은 같은 팀의 BF16 실행이며 (c) 손실 오차이지 벤치마크 점수 차이가 아니다. 세 조건을 빼고 인용하면 안 된다. 앤트 Ling-1T 는 BF16 대비 손실 편차 0.1% 이하·학습 15% 이상 가속을 별도로 보고했다(기존 카드 f-E-tech-038)."
+    },
+    {
+      "id": "f-H1-016",
+      "claim": "FP8 의 E4M3·E5M2 두 인코딩은 2022년 9월 12일 arXiv 논문 2209.05433 에서 제안되었고 최대 175B 파라미터 언어 모델 학습 실험을 포함한다",
+      "category": "tech",
+      "entity": "NVIDIA",
+      "model": "FP8 (E4M3 / E5M2)",
+      "value": "arXiv 2209.05433, 2022-09-12, up to 175B parameter LMs",
+      "is_china_specific": "no",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2209.05433",
+          "tier": "A",
+          "published": "2022-09-12",
+          "quote": "In this paper we propose an 8-bit floating point (FP8) binary interchange format consisting of two encodings - E4M3 (4-bit exponent and 3-bit mantissa) and E5M2 (5-bit exponent and 2-bit mantissa)."
+        },
+        {
+          "url": "https://arxiv.org/abs/2209.05433",
+          "tier": "A",
+          "published": "2022-09-12",
+          "quote": "Our training experiments include large, up to 175B parameter, language models."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "저자 Paulius Micikevicius, Dusan Stosic, Neil Burgess, Marius Cornea 등 15인으로 NVIDIA·Arm·Intel 공동 제안으로 알려져 있으나 abs 페이지에 소속 표기가 없어 소속은 확정하지 못했다. 이 카드의 쓸모: 기존 카드 f-E-tech-033·f-D-factors-043 의 '처음으로 검증했다'는 DeepSeek 자체 주장에 대한 반례 재료다. FP8 포맷도 175B 규모 학습 실험도 2022년에 이미 공개되어 있었으므로, DeepSeek 주장은 '671B·14.8T 토큰 규모의 실제 프론티어 모델 학습에서의 검증'으로 좁혀야 성립한다. 서구 대형 모델의 FP8 사전학습 사례는 Llama 4 Behemoth(기존 카드 f-E-tech-037)가 따로 있다."
+    },
+    {
+      "id": "f-H1-017",
+      "claim": "MiniMax-01 은 선형 어텐션 트랜스노머 블록 7개마다 소프트맥스 어텐션 블록 1개를 배치해 총 80개 층을 구성한다",
+      "category": "tech",
+      "entity": "MiniMax",
+      "model": "MiniMax-Text-01",
+      "value": "7 linear blocks : 1 softmax block, 80 layers total",
+      "is_china_specific": "partly",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2501.08313v1",
+          "tier": "A",
+          "published": "2025-01-14",
+          "quote": "Specifically, a transformber block with softmax attention is positioned after every 7 transnormer blocks ([Qin et al., 2022a](#bib.bib75)) of linear attention, leading to a total of 80 layers."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "원문의 'transformber' 는 논문 HTML 판의 오타이며 인용문을 고치지 않고 그대로 옮겼다. 링크 마크업 '([Qin et al., 2022a](#bib.bib75))' 은 HTML 변환 과정에서 붙은 형태이고 원문은 '(Qin et al., 2022a)' 이다. 비율 7:1 은 MiniMax-01 의 선택값이지 하이브리드 선형 어텐션의 표준값이 아니다 — Qwen3.5 는 3:1(기존 카드 f-E-tech-014), Kimi K3 는 KDA 69층 : Gated MLA 24층(f-E-tech-017)으로 서로 다르다."
+    },
+    {
+      "id": "f-H1-018",
+      "claim": "Transformer 층과 Mamba 층을 교차 배치한 하이브리드 모델 Jamba 는 2024년 3월 28일 arXiv 에 공개되었다",
+      "category": "tech",
+      "entity": "AI21 Labs",
+      "model": "Jamba",
+      "value": "arXiv 2403.19887, 2024-03-28",
+      "is_china_specific": "no",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2403.19887",
+          "tier": "A",
+          "published": "2024-03-28",
+          "quote": "Specifically, Jamba interleaves blocks of Transformer and Mamba layers, enjoying the benefits of both model families."
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "'하이브리드 어텐션은 중국 랩 고유'라는 서술을 막는 반례 카드다. Jamba 는 MiniMax-01(2025-01-14)보다 약 10개월 앞선다. 개발사가 AI21 Labs(이스라엘)라는 것은 널리 알려진 사실이나 abs 페이지에서 소속 표기를 확인하지 못해 confidence 를 medium 으로 두었다. 미국 쪽 사례로는 NVIDIA Nemotron-H(기존 카드 f-E-tech-032, 2025-04)가 따로 있다. 다만 Jamba·Nemotron-H 는 선형 성분이 Mamba 계열이고 중국 랩은 Lightning Attention·Gated DeltaNet·KDA 계열이라 구성 요소가 같지는 않다."
+    },
+    {
+      "id": "f-H1-019",
+      "claim": "제3자 연구는 하이브리드 선형 어텐션에서 선형 대 완전 어텐션 비율을 3:1~6:1 로 둘 것을 권고했다",
+      "category": "tech",
+      "entity": "third-party research",
+      "model": "hybrid linear attention (general)",
+      "value": "recommended linear-to-full ratio 3:1 ~ 6:1",
+      "is_china_specific": "no",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2507.06457",
+          "tier": "A",
+          "published": "2025-07-08",
+          "quote": "We recommend architectures such as HGRN-2 or GatedDeltaNet with a linear-to-full ratio between 3:1 and 6:1 to achieve Transformer-level recall efficiently."
+        },
+        {
+          "url": "https://arxiv.org/abs/2507.06457",
+          "tier": "A",
+          "published": "2025-07-08",
+          "quote": "While language modeling remains stable across linear-to-full attention ratios, recall significantly improves with increased full attention layers, particularly below a 3:1 ratio."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "논문 제목 'A Systematic Analysis of Hybrid Linear Attention', 저자 Dustin Wang 외 12인. 340M(20B 토큰)·1.3B(100B 토큰) 규모 72개 모델을 직접 학습해 비교한 개발사 무관 실험이라 3자 근거로 쓸 수 있다. 다만 규모가 작아 수십·수백 B 모델로의 외삽은 보장되지 않는다. 흥미로운 대조: Qwen3.5 의 3:1(f-E-tech-014)은 권고 구간의 경계에 있고 MiniMax-01 의 7:1(f-H1-017)은 권고 구간 밖이다. '중국 랩이 임의로 정한 비율'이 아니라 '연구 구간 안팎에서 각자 다르게 고른 값'으로 서술해야 정확하다."
+    },
+    {
+      "id": "f-H1-020",
+      "claim": "화웨이가 제안한 MoGE 는 전문가를 그룹으로 묶고 토큰이 각 그룹 안에서 같은 수의 전문가를 활성화하도록 제약해 장치 간 연산 부하를 맞춘다",
+      "category": "tech",
+      "entity": "Huawei",
+      "model": "MoGE (Mixture of Grouped Experts)",
+      "value": "equal number of activated experts per predefined expert group",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2505.21411",
+          "tier": "A",
+          "published": "2025-05-27",
+          "quote": "Therefore, we introduce Mixture of Grouped Experts (MoGE), which groups the experts during selection and balances the expert workload better than MoE in nature."
+        },
+        {
+          "url": "https://arxiv.org/abs/2505.21411",
+          "tier": "A",
+          "published": "2025-05-27",
+          "quote": "It constrains tokens to activate an equal number of experts within each predefined expert group."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "DeepSeek 의 보조 손실 없는 부하 분산이 '학습 중 바이어스를 조정해 사후적으로 균형을 맞추는' 접근이라면, MoGE 는 '구조 자체가 불균형을 못 만들게 막는' 접근이다. 같은 문제(전문가 부하 쏠림)에 중국 랩 두 곳이 서로 다른 해법을 낸 대비 사례로 쓸 수 있다. 다만 그룹 안에서 균등 활성화를 강제하면 라우팅 자유도가 줄어드는 대가가 있고, 그 손실을 정량화한 수치는 이 초록에 없다.",
+      "explain_hint": "'가장 붐비는 창구를 눈치껏 피하게 유도'(바이어스) 대 '창구를 구역으로 나누고 구역마다 같은 인원만 받게 규칙으로 못 박기'(MoGE)로 옮길 수 있다."
+    },
+    {
+      "id": "f-H1-021",
+      "claim": "Pangu Pro MoE 는 총 72B·토큰당 활성 16B 파라미터의 MoGE 기반 희소 모델로 Ascend NPU 위에 구축되었다",
+      "category": "tech",
+      "entity": "Huawei",
+      "model": "Pangu Pro MoE",
+      "value": "72B total / 16B active, built on Ascend NPUs",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2505.21411",
+          "tier": "A",
+          "published": "2025-05-27",
+          "quote": "Further, we build Pangu Pro MoE on Ascend NPUs, a sparse model based on MoGE with 72 billion total parameters, 16 billion of which are activated for each token."
+        },
+        {
+          "url": "https://arxiv.org/abs/2505.21411",
+          "tier": "A",
+          "published": "2025-05-27",
+          "quote": "The inference performance of Pangu Pro MoE achieves 1148 tokens/s per card and can be further improved to 1528 tokens/s per card by speculative acceleration, outperforming comparable 32B and 72B Dense models."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "1148 tokens/s per card, 추측 가속 시 1528 tokens/s per card 는 모두 개발사 자체 측정이며 Ascend 300I Duo 기준으로 서술된 값이다. 배치 크기·시퀀스 길이·양자화 설정은 초록에 없어 3자 재현 조건이 특정되지 않는다. 비교 대상 '32B·72B 밀집 모델'의 이름도 초록에는 없다. 벤치마크 비교(GLM-Z1-32B, Qwen3-32B 대비 우위)도 같은 초록에 있으나 개발사 발표이므로 중립 수치로 쓰면 안 된다."
+    },
+    {
+      "id": "f-H1-022",
+      "claim": "Pangu Pro MoE 의 구성은 Ascend 300I Duo 와 800I A2 에 맞춰 시스템 시뮬레이션으로 최적화되었다",
+      "category": "tech",
+      "entity": "Huawei",
+      "model": "Pangu Pro MoE",
+      "value": "config optimized for Ascend 300I Duo and 800I A2",
+      "is_china_specific": "yes",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2505.21411",
+          "tier": "A",
+          "published": "2025-05-27",
+          "quote": "The configuration of Pangu Pro MoE is optimized for Ascend 300I Duo and 800I A2 through extensive system simulation studies."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "이 카드가 이번 보강에서 가장 축이 다르다. 다른 기법들이 '연산량·메모리를 줄인다'는 알고리즘 목표를 좇는 반면, MoGE 는 특정 국산 가속기의 병렬 배치 구조에 맞추려고 아키텍처를 바꾼 사례다. 수출 통제로 NVIDIA 칩 접근이 제한된 조건과 아키텍처 선택이 이어지는 지점이라 '발전 요인' 갈래와 '기술 차별성' 갈래를 잇는 고리로 쓸 수 있다. 다만 인과(통제 → MoGE)를 단정하는 문장은 이 근거로 쓸 수 없다. 초록은 '아센드에 맞춰 최적화했다'까지만 말한다."
+    }
+  ],
+  "tech_features": [
+    {
+      "name": "MLA (Multi-head Latent Attention)",
+      "what_it_does": "키·값을 저랭크 잠재 벡터로 결합 압축해 추론 시 KV 캐시 용량을 줄인다",
+      "why_it_matters": "롱컨텍스트 서빙 비용의 병목은 연산이 아니라 KV 캐시 메모리다. DeepSeek 은 이 캐시 축소를 디스크 캐싱과 토큰 단가 인하로까지 연결했다(f-D-factors-020)",
+      "who_uses_it": "DeepSeek-V2 이후 전 세대, Moonshot Kimi K2·Kimi Linear, Ant Ling-2.6/Ring-2.6",
+      "is_china_specific": "yes",
+      "source_urls": ["https://arxiv.org/abs/2405.04434", "https://arxiv.org/html/2405.04434v5", "https://arxiv.org/abs/2606.15079", "https://arxiv.org/abs/2510.26692"],
+      "evidence_cards": ["f-H1-001", "f-H1-002", "f-H1-003", "f-H1-004"],
+      "china_specific_basis": "제안·채택 사례가 모두 중국 랩이다. 다만 '서구 랩이 쓰지 않는다'는 부정 명제는 이번 라운드에서 확인하지 못했으므로 '확인된 채택 사례가 중국 랩에 몰려 있다'까지만 쓸 것"
+    },
+    {
+      "name": "보조 손실 없는 부하 분산 (auxiliary-loss-free load balancing)",
+      "what_it_does": "top-K 라우팅 직전에 전문가별 바이어스를 더하고 최근 부하에 따라 갱신해, 손실 함수를 건드리지 않고 전문가 사용량을 고르게 만든다",
+      "why_it_matters": "기존 보조 손실 방식은 균형을 잡는 대가로 간섭 그래디언트를 만들어 성능을 깎았다. 이 기법은 그 대가 없이 균형을 잡아 MoE 성능 상한을 올린다고 주장한다",
+      "who_uses_it": "원제안 논문(Wang et al. 2408.15664), DeepSeek-V3 이후 세대, 비전 인코더 MoE-ViE(2608.17402)",
+      "is_china_specific": "partly",
+      "source_urls": ["https://arxiv.org/abs/2408.15664", "https://arxiv.org/abs/2608.17402"],
+      "evidence_cards": ["f-H1-005", "f-H1-006", "f-H1-007", "f-H1-008"],
+      "china_specific_basis": "원저작은 중국 랩(DeepSeek 계열 저자)이지만 2026년에는 다른 연구로도 번졌다. 기존 카드 f-E-tech-003 의 'pioneers' 는 DeepSeek-V3 리포트가 자기 선행 논문을 가리키며 쓴 표현이므로 'V3 가 처음 만들었다'로 읽으면 틀린다"
+    },
+    {
+      "name": "MTP (Multi-Token Prediction)",
+      "what_it_does": "다음 토큰 하나만이 아니라 여러 미래 토큰을 함께 예측하도록 학습하고, 그 모듈을 추론 시 추측 디코딩 초안기로 재활용한다",
+      "why_it_matters": "같은 데이터에서 학습 신호를 더 뽑아 표본 효율을 올리고, 추론 단계에서는 토큰을 여러 개씩 확정해 디코딩 속도를 높인다",
+      "who_uses_it": "원제안(Gloeckle et al. 2404.19737), DeepSeek-V3(깊이 1), GLM-5.2 설정(MTP 층 1개), Qwen3.5(다단계 MTP)",
+      "is_china_specific": "no",
+      "source_urls": ["https://arxiv.org/abs/2404.19737", "https://arxiv.org/html/2412.19437v1"],
+      "evidence_cards": ["f-H1-009", "f-H1-010"],
+      "china_specific_basis": "원저작이 중국 밖이다. 중국 랩의 차별점은 기법 자체가 아니라 프론티어급 대형 모델의 표준 구성요소로 굳혀 놓은 점이다. 본문에서 'DeepSeek 이 만든 기법'으로 쓰면 반례에 바로 걸린다"
+    },
+    {
+      "name": "DSA (DeepSeek Sparse Attention)",
+      "what_it_does": "경량 인덱서로 각 쿼리마다 상위 k개(V3.2 기준 2048개) 키·값만 골라 어텐션을 계산해 복잡도를 O(L²)에서 O(Lk)로 낮춘다",
+      "why_it_matters": "긴 입력에서 어텐션 비용이 제곱으로 커지는 문제를 완화하고, 그 절감분이 API 가격 인하로 곧장 이어졌다",
+      "who_uses_it": "DeepSeek-V3.2-Exp 및 V3.2. 같은 계열의 다른 구현으로 Moonshot MoBA, DeepSeek NSA, MiniMax Sparse Attention, GLM-5.2 IndexShare 가 있다",
+      "is_china_specific": "yes",
+      "source_urls": ["https://arxiv.org/abs/2512.02556", "https://api-docs.deepseek.com/zh-cn/news/news250929"],
+      "evidence_cards": ["f-H1-011", "f-H1-012", "f-H1-013"],
+      "china_specific_basis": "DSA 라는 구현 자체는 DeepSeek 고유다. 다만 '희소 어텐션'이라는 범주는 오래된 연구 주제이고 서구 모델의 채택 여부는 이번 라운드에서 확인하지 못했다. 중국 랩의 차별점은 기법 유무가 아니라 여러 랩이 반년 사이 각자 다른 희소 어텐션을 상용 모델에 실제로 투입했다는 밀도다"
+    },
+    {
+      "name": "FP8 혼합정밀 학습",
+      "what_it_does": "가중치·활성값·그래디언트 일부를 8비트 부동소수점으로 다뤄 메모리와 통신량을 줄이되, 활성값은 1x128 타일, 가중치는 128x128 블록 단위로 스케일을 따로 잡고 누적 정밀도를 FP32 로 승격해 오차를 억제한다",
+      "why_it_matters": "제한된 칩으로 더 큰 모델을 돌려야 하는 조건에서 학습 처리량을 직접 끌어올린다. BF16 대비 상대 손실 오차 0.25% 미만이라는 수치가 '품질을 크게 잃지 않는다'는 근거로 쓰인다",
+      "who_uses_it": "DeepSeek-V3 이후, Ant Ling-1T, Meta Llama 4 Behemoth 사전학습",
+      "is_china_specific": "partly",
+      "source_urls": ["https://arxiv.org/html/2412.19437v1", "https://arxiv.org/abs/2209.05433"],
+      "evidence_cards": ["f-H1-014", "f-H1-015", "f-H1-016"],
+      "china_specific_basis": "FP8 포맷(E4M3/E5M2)과 175B 규모 학습 실험은 2022년 NVIDIA 계열 논문이 먼저다. 중국 랩 고유는 세밀 타일·블록 스케일링 설계와 671B 프론티어 모델 전 구간 적용이다. '중국이 FP8 학습을 발명했다'는 서술은 틀리고, '초대규모 공개 모델에서 실증하고 레시피를 공개했다'는 서술은 근거가 있다"
+    },
+    {
+      "name": "하이브리드 선형 어텐션",
+      "what_it_does": "대부분의 층을 시퀀스 길이에 선형인 어텐션(Lightning Attention, Gated DeltaNet, KDA 등)으로 두고 일정 간격마다 완전 어텐션 층을 끼워 회상 성능을 보전한다",
+      "why_it_matters": "선형 어텐션만 쓰면 긴 문맥에서 정확한 회상이 무너지고 완전 어텐션만 쓰면 비용이 제곱으로 는다. 비율이 이 둘 사이의 조절 손잡이다",
+      "who_uses_it": "MiniMax-01(7:1), Qwen3.5(3:1)·Qwen3.8(3:1), Kimi Linear·Kimi K3, Ant Ling-2.5/2.6 계열. 중국 밖에서는 AI21 Jamba, NVIDIA Nemotron-H",
+      "is_china_specific": "no",
+      "source_urls": ["https://arxiv.org/html/2501.08313v1", "https://arxiv.org/abs/2403.19887", "https://arxiv.org/abs/2507.06457", "https://arxiv.org/abs/2510.26692"],
+      "evidence_cards": ["f-H1-017", "f-H1-018", "f-H1-019"],
+      "china_specific_basis": "Jamba(2024-03-28)가 MiniMax-01(2025-01-14)보다 앞선다. 다만 선형 성분의 계보가 다르다 — 서구는 Mamba(SSM) 계열, 중국 랩은 Lightning Attention·DeltaNet 계열이다. 차별점은 '누가 먼저냐'가 아니라 채택 규모다: 중국 랩은 이 구조를 수백 B~1T 급 주력 모델에 올렸다"
+    },
+    {
+      "name": "MoGE (Mixture of Grouped Experts)",
+      "what_it_does": "전문가를 미리 정한 그룹으로 나누고 토큰이 각 그룹에서 같은 수의 전문가를 고르도록 강제해, 여러 장치에 전문가를 나눠 올렸을 때 장치별 연산량이 구조적으로 같아지게 만든다",
+      "why_it_matters": "부하 균형을 학습으로 유도하는 대신 아키텍처 제약으로 보장한다. 장치 간 대기 시간이 줄어 특히 추론 처리량이 올라간다",
+      "who_uses_it": "Huawei Pangu Pro MoE(72B/16B)",
+      "is_china_specific": "yes",
+      "source_urls": ["https://arxiv.org/abs/2505.21411"],
+      "evidence_cards": ["f-H1-020", "f-H1-021", "f-H1-022"],
+      "china_specific_basis": "제안·채택이 모두 화웨이이고, 설계 목표가 Ascend 300I Duo·800I A2 라는 특정 국산 NPU 에 맞춰져 있다. 확인된 외부 채택 사례는 없으나 '아무도 안 쓴다'는 부정 명제는 검증하지 않았다"
+    }
+  ],
+  "coverage_gaps": [
+    "DeepSeek-V3 기술 리포트 5.4.3절의 MTP 정량 효과(두 번째 토큰 예측 수용률 85~90%, TPS 1.8배)를 확보하지 못했다. arXiv HTML(v1·v2) 페이지가 변환 과정에서 잘려 해당 절이 응답에 들어오지 않았다. PDF 직접 파싱이나 다른 미러가 필요하다. 확보 전까지 '수용률 85~90%'·'1.8배'를 본문에 쓰면 안 된다.",
+    "WebSearch 예산(200회)이 이 세션에서 이미 소진되어 검색 기반 탐색을 못 했다. 중문 질의는 검색 대신 중국어 1차 페이지 직접 조회(api-docs.deepseek.com/zh-cn/news/news250929)로 대체했다. 화웨이 MoGE·판구, MiniMax, Qwen 의 중국어 공식 발표문은 확보하지 못했다.",
+    "MLA 를 채택한 비중국 모델이 있는지 확인하지 못했다. 확인된 채택 사례(DeepSeek, Moonshot, Ant)는 모두 중국 랩이지만, 이는 '중국 밖에서 아무도 안 쓴다'의 증명이 아니다. is_china_specific='yes' 는 이 한계 위에서의 판정이다.",
+    "DSA 계열 희소 어텐션을 서구 프론티어 모델(GPT·Gemini·Claude 계열)이 쓰는지 여부는 이들이 아키텍처를 공개하지 않아 원리적으로 확인 불가다. '중국 랩만 희소 어텐션을 쓴다'는 서술은 근거를 댈 수 없다.",
+    "Qwen3-Next 의 하이브리드 구조를 날짜가 표기된 1차 출처(공식 블로그/기술 리포트)로 잡지 못했다. 대신 기존 검증 카드 f-E-tech-014(Qwen3.5 3:1)·f-A-open-032(Qwen3.8 3:1)를 근거로 삼았다. Qwen3-Next 자체를 지목하는 문장은 피할 것.",
+    "MoE-ViE(2608.17402)와 MTP 원논문(2404.19737), FP8 포맷 논문(2209.05433), Jamba(2403.19887)의 저자 소속이 arXiv abs 페이지에 표기되지 않아 각각 Meta·Meta·NVIDIA 계열·AI21 이라는 소속을 1차 확인하지 못했다. 카드 claim 은 소속을 단정하지 않는 문장으로 썼고, '서구 랩이 채택했다'는 서술을 쓰려면 소속 근거를 따로 확보해야 한다.",
+    "MoGE 의 대가(그룹 내 균등 활성화 제약이 라우팅 자유도와 모델 품질에 주는 손실)를 정량화한 수치를 찾지 못했다. 논문 본문 어블레이션 확인이 필요하다.",
+    "Ant Ling-2.6/Ring-2.6 의 하이브리드 선형 어텐션이 가져온 정량 효과(캐시 절감률, 처리량 배수)를 초록에서 찾지 못했다. 본문 확인이 필요하다.",
+    "Pangu Pro MoE 의 1148/1528 tokens/s per card 는 배치 크기·시퀀스 길이·정밀도 조건이 초록에 없어 재현 조건이 특정되지 않는다. 비교 대상 '32B·72B 밀집 모델'의 실명도 초록에 없다."
+  ]
+}

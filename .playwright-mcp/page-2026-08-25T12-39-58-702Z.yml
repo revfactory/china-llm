@@ -1,0 +1,131 @@
+- generic [ref=f23e4]:
+  - banner [ref=f23e5]:
+    - generic [ref=f23e8]:
+      - link [ref=f23e9] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f23e13]:
+        - link "首页" [ref=f23e15] [cursor=pointer]:
+          - /url: /home
+        - link "模型库" [ref=f23e18] [cursor=pointer]:
+          - /url: /models
+        - link "数据集" [ref=f23e21] [cursor=pointer]:
+          - /url: /datasets
+        - link "创空间" [ref=f23e24] [cursor=pointer]:
+          - /url: /studios
+        - link "开发者实践" [ref=f23e27] [cursor=pointer]:
+          - /url: /spotlight
+        - generic [ref=f23e29]: 社区
+        - link "Skills" [ref=f23e36] [cursor=pointer]:
+          - /url: /skills
+        - link "MCP 广场" [ref=f23e40] [cursor=pointer]:
+          - /url: /mcp
+        - link "AIGC 专区" [ref=f23e45] [cursor=pointer]:
+          - /url: /aigc
+      - generic [ref=f23e49]:
+        - link [ref=f23e51] [cursor=pointer]:
+          - /url: https://github.com/modelscope
+        - generic [ref=f23e55] [cursor=pointer]
+        - button "search" [ref=f23e57] [cursor=pointer]
+      - button "Magic Cube" [ref=f23e61] [cursor=pointer]:
+        - img "Magic Cube" [ref=f23e62]
+      - button "loading 登录 / 注册" [ref=f23e66]:
+        - img "loading" [ref=f23e68]
+        - generic [ref=f23e71]: 登录 / 注册
+  - main [ref=f23e72]:
+    - generic [ref=f23e75]:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - link "探索模型宇宙 漫游无尽可能 进入宇宙 enter icon planet character dot":
+                - /url: https://modelscope.cn/active/model-galaxy
+                - generic: 探索模型宇宙 漫游无尽可能
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: 进入宇宙
+                        - img "enter icon"
+                - img "planet"
+                - generic:
+                  - img "character"
+                - img "dot"
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: 任务
+                    - generic: 框架
+                    - generic: 其他
+                    - generic: 组织
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img "search"
+                            - textbox "快速搜索"
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - generic:
+                                              - textbox "输入关键词 搜索您想要的模型"
+                    - generic:
+                      - generic:
+                        - generic: 支持体验
+                        - generic: 支持训练
+                        - generic: 支持评测
+                        - generic: 支持部署
+                  - generic:
+                    - generic:
+                      - generic:
+                        - combobox
+                      - generic "综合排序"
+    - generic [ref=f23e83]:
+      - generic [ref=f23e88]:
+        - generic [ref=f23e89]:
+          - link "用户协议" [ref=f23e90] [cursor=pointer]:
+            - /url: /protocol/用户协议
+          - link "隐私政策" [ref=f23e91] [cursor=pointer]:
+            - /url: /protocol/隐私政策
+          - link "人工智能伦理倡议书" [ref=f23e92] [cursor=pointer]:
+            - /url: /protocol/人工智能伦理倡议书
+          - link "开源行为准则" [ref=f23e93] [cursor=pointer]:
+            - /url: /protocol/开源行为准则
+          - link "关于我们" [ref=f23e94] [cursor=pointer]:
+            - /url: /protocol/关于我们
+          - link "联系我们" [ref=f23e95] [cursor=pointer]:
+            - /url: /protocol/联系我们
+        - generic [ref=f23e96]:
+          - generic [ref=f23e98] [cursor=pointer]
+          - link [ref=f23e103] [cursor=pointer]:
+            - /url: https://space.bilibili.com/1069874770
+          - link [ref=f23e108] [cursor=pointer]:
+            - /url: https://www.xiaohongshu.com/user/profile/6383f0d6000000001f01a09b
+          - link [ref=f23e113] [cursor=pointer]:
+            - /url: https://www.douyin.com/user/MS4wLjABAAAAhMxg_XU_ZZcQROsfjhJkrMoRiW8BxuTlt-usqzBLLp5Xc_-hCNI2N-1lz-mv0VE4
+          - link [ref=f23e118] [cursor=pointer]:
+            - /url: https://www.zhihu.com/people/modelscope
+          - link [ref=f23e123] [cursor=pointer]:
+            - /url: https://github.com/modelscope
+      - generic [ref=f23e128]:
+        - link [ref=f23e129] [cursor=pointer]:
+          - /url: https://zzlz.gsxt.gov.cn/businessCheck/verifKey.do?showType=p&serial=91310104MADMFRK385-SAIC_SHOW_10000091310104MADMFRK3851722938115672&signData=MEQCICKMR2FAUY9d8jT2MbA4tU6HEPIIV0kPEr9UXdH7ZfVjAiBfL2m8hpilRs+pDu7y1lvTRoj/d6ym+r0YDGcm7A3Jrg==
+        - link "浙公网安备33010002000365" [ref=f23e131] [cursor=pointer]:
+          - /url: https://beian.mps.gov.cn/#/query/webSearch?code=33010002000365
+        - link "沪ICP备2024081488号-1" [ref=f23e134] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn/

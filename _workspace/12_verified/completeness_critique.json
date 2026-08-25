@@ -1,0 +1,41 @@
+{
+ "missing": [
+  "F-outlook 축 전체가 검증 파이프라인 밖에 있다. 11_analysis/F-outlook_analysis.json 의 카드 67장·논지 6개가 12_verified/all_cards_pending.json(366장 = A+B+C+D+E 만)에도, verify_plan.json(5개 축만)에도 들어 있지 않다. 즉 '미검증 126건'이 아니라 실제로는 F 73건이 통째로 큐에 오른 적조차 없다. → F 카드를 all_cards_pending 에 병합하고 verify_plan 에 F 항목을 추가할 것.",
+  "F-outlook 논지 6개(T-F1~T-F6)에는 evidence/card_ids 필드 자체가 없다. D-factors·E-tech 논지는 sources 배열을 갖고 있는데 F 만 title/statement/mechanism/counterpoint/confidence 뿐이다. 근거 카드와 연결되지 않은 해석이 그대로 원고 결론으로 흘러갈 수 있다. → 각 논지에 근거 카드 id 목록을 붙이거나, 붙지 않는 논지는 폐기할 것.",
+  "기각 62건의 기록이 어디에도 없다. 스킬 규격(cn-llm-research/SKILL.md 84행)이 요구하는 _workspace/12_verified/refuted.json 도, all_cards_pending.json 의 status 가 가리키는 verified_facts.json 도 파일이 존재하지 않는다. 다음 라운드에서 기각 카드가 그대로 되살아난다. → 기각 사유와 함께 refuted.json, 통과분은 verified_facts.json 으로 저장할 것.",
+  "검증 건수 산술이 맞지 않는다. to_verify_*.json 5개에 실제로 담긴 항목은 카드 200 + 논지 18 + tech_feature 22 = 240건인데 보고된 검증 결과는 218+62 = 280건이다. 40건이 어디서 왔는지 대조되지 않는다. → 검증 결과에 항목 id 를 남겨 큐와 1:1 대조할 것.",
+  "미검증 카드는 126장이 아니라 166장이다. verify_plan.json 의 unverified 값(28/28/20/33/17=126)은 'risky' 로 분류된 326장만 모수로 잡은 값이고, risky 가 아니라 큐에 오르지도 않은 40장이 빠져 있다. all_cards_pending 의 366 id 와 to_verify 5종의 200 id 를 diff 하면 166장이 나온다. → risky 판정 기준을 기록하고, 비-risky 40장이 왜 안전한지 근거를 남길 것.",
+  "E-tech tech_features 19개 중 7개가 검증 큐에서 빠졌다(to_verify_E-tech.json 은 12개만 포함). 빠진 것은 '자동 프리픽스 캐시와 캐시 적중 과금', '시간대별 단가 할인', '프리필·디코딩 분리와 KV 캐시 중심 스케줄링', '학습 통신 은닉(DualPipe/DeepEP/ScMoE)', '대규모 에이전트 환경 합성', '소형 라인업과 공식 양자화 배포', '학습·서빙 인프라 코드 공개' — 전부 '중국 모델은 왜 싼가' 서사의 뼈대다. 각 항목의 is_china_specific 판정도 함께 미검증이다.",
+  "라이선스를 주장하는 카드 20장의 인용문에 라이선스 문구가 하나도 없다(f-A-open-024, 028, 052, 063, 065, 067 / f-B-bigtech-036, 037, 060, 061 / f-C-multimodal-009, 027, 030, 036, 042, 046, 049, 059, 065 / f-D-factors-008). quote 는 파라미터 수만 옮겨 놓고 claim 은 Apache 2.0·MIT 를 단정한다. → LICENSE 파일 원문을 열어 quote 를 교체할 것.",
+  "MiniMax-M2 라이선스가 축끼리 어긋난 채 남아 있다. f-C-multimodal-059 는 GitHub README 근거로 'MIT', f-A-open-067 은 HuggingFace 근거로 'modified-mit' 이라고 적었고 둘 다 tier A 다. F-outlook 의 T-F2(플래그십은 매출 문턱)·T-F3(한국 배제)가 이 구분 위에 서 있는데 어느 쪽이 맞는지 정해지지 않았다. → MiniMax-M2 저장소의 LICENSE 원문으로 확정할 것.",
+  "독립 리더보드 수치가 전부 F-outlook 에만 있고 전부 tier B·confidence medium·미검증이다 — LMArena 순위(f-F-outlook-011, 012), Artificial Analysis 지능지수(013, 014, 015), 스탠퍼드 AI Index '미국이 2.7% 앞선다'(016). A-open 축은 coverage_gaps 에서 '벤치마크 위치 항목이 전반적으로 비어 있다'고 스스로 적었다. 웹페이지에서 가장 먼저 인용될 숫자가 가장 약한 근거를 달고 있다.",
+  "중국 내 평가 지표가 0건이다. OpenCompass·SuperCLUE 는 F-outlook coverage_gaps 에 '확보 실패'로만 남았고 C-Eval·CMMLU 는 전 축에서 한 번도 검색되지 않았다(문자열 등장 0회). 중국 모델을 서구 리더보드로만 줄 세운 상태다. → CompassRank·SuperCLUE 는 SPA·이미지 PDF 라 실패했으므로 GitHub 저장소의 결과 JSON/CSV 나 월간 보고서 텍스트판 경로를 다시 찾을 것.",
+  "ModelScope(魔搭) 유통 데이터가 0건이다. 문자열로는 두 카드의 claim 안에 '배포된다' 수준으로만 나오고, 다운로드·모델 수 카드가 하나도 없다. F-outlook 의 채택 지표는 HuggingFace 다운로드와 OpenRouter 카탈로그, 즉 서구 플랫폼뿐이라 '중국 모델이 얼마나 쓰이는가'의 국내 절반이 비어 있다. T-F6('다운로드는 확산 지표') 논지도 이 공백 위에 있다.",
+  "BAAI(北京智源) 카드가 0장이다. 시드 목록(개발사-시드.md 2절)에 있는 개발사인데 B-bigtech coverage_gaps 에 '신규 모델 근거를 못 찾았다'고만 적혀 있다. Aquila 이후 라인업이 실제로 끊겼는지, 아니면 FlagOpen·BGE 쪽으로 옮겨 갔는지 확인 안 됐다.",
+  "멀티모달 축에 주요 계열이 통째로 빠졌다 — Qwen-VL/Qwen3-VL(카드 0장, A-open coverage_gaps 에 언급만), CogVideoX·CogAgent(0장, C-multimodal 이 '검색 대상 목록에 없어 조사 안 함'이라고 명시), DeepSeek-VL/Janus(0장), Kimi-VL(0장), GLM-4.5V(0장), Hunyuan3D(0장, 시드에 3D 명시). 이미지·영상은 생성 모델만 보고 '이해(VLM)' 쪽이 비어 있다.",
+  "임베딩·리랭커 모델이 0장이다(BGE, Qwen3-Embedding, GTE 문자열 등장 0회). 해외 실사용 채택으로 치면 중국산 임베딩 모델이 가장 널리 쓰이는 축인데 F-outlook 의 '해외 채택 사례가 벤더 계층에서 멈췄다'는 공백이 여기서 메워질 수 있다.",
+  "국산 칩 서사가 Huawei Ascend 와 Cambricon 두 곳으로만 이뤄져 있다. 시드 4절의 Biren(壁仞)·Moore Threads(摩尔线程)·Hygon(海光)은 카드가 0장이고, f-D-factors 의 who_uses_it 필드 안 문자열(MetaX·Enflame·Kunlunxin 포함)로만 존재한다. D-factors 스스로 '국산 칩으로 프론티어급을 학습한 검증 사례를 못 찾았다'고 적었으므로, 학습이 아니라 배포 쪽 근거라도 칩 벤더별로 카드가 필요하다.",
+  "A-open 축은 중문 질의를 한 번도 쓰지 않았다. searched_queries 27개 전부 영문이다(B-bigtech 는 39개 중 27개 중문, C-multimodal 은 39개 중 5개). 스킬이 '한 갈래만 쓰면 중문으로만 발표된 릴리스를 놓친다'고 명시한 3갈래 규칙 위반이고, 하필 DeepSeek·Qwen·Kimi·GLM·MiniMax 축이다. 추가로 D-factors·E-tech·F-outlook 은 searched_queries 필드 자체가 없어 무엇을 검색했는지 감사할 수 없다.",
+  "published 없는 출처를 쓴 카드가 127장이다(f-A-open 57장 — 74장 중 77%, f-B-bigtech 27장, f-F-outlook 43장). 스킬 개발사-시드.md 말미가 '날짜가 없는 페이지는 근거로 쓰지 않는다'고 못 박은 규칙이다. 같은 이름 모델이 몇 주 단위로 갱신되는 분야라 시점 없는 근거는 몇 달 뒤 틀린 문장이 된다.",
+  "quote 가 빈 출처를 쓴 카드가 44장이다(f-A-open 26, f-C-multimodal 10, f-F-outlook 8). 검증 기준이 'quote 가 원문과 다르면 기각'인데 대조할 quote 자체가 없어 이 44장은 구조적으로 검증 불가다.",
+  "위키백과가 유일 근거인 카드 7장 중 규제 서사의 핵심 두 장이 섞여 있다 — 미국 FY2026 NDAA 의 DeepSeek 배제(f-F-outlook-045, congress.gov 403), 호주 내무부 PSPF 지침(f-F-outlook-046, 원문 접속 실패). 나머지는 f-B-bigtech-024(PanGu 5.5 출시일), 043(01.AI 사전학습 중단), 055, 057, f-C-multimodal-017(Seedance 2.0 출시일). 전부 검증 큐에 들어가지도 않았거나 대체 출처가 없다.",
+  "한국 관련 결론이 근거 없이 남아 있다. 라이선스 지역 배제 사실 자체(f-F-outlook-033 MiniMax H3, 034 Tencent Hunyuan)는 LICENSE 원문 A급인데, 그 위에 얹힌 T-F3 '한국 기업에 실무적 제약으로 작동한다'는 법적 효과 해석에 근거가 없다. F-outlook 스스로 '한국 AI 기본법 시행일·조문을 1차 출처로 확인 못 했다'고 적었고, '이 라이선스가 한국에 적용되지 않는다'가 사용 금지인지 라이선스 부재인지도 정리되지 않았다. 한국어 독자용 페이지의 최대 리스크 문장이다."
+ ],
+ "next_queries": [
+  "site:huggingface.co MiniMaxAI/MiniMax-M2 raw main LICENSE",
+  "OpenCompass CompassRank results json site:github.com open-compass",
+  "SuperCLUE 2026 排行榜 月度 site:github.com CLUEbenchmark",
+  "modelscope.cn 魔搭 模型下载量 排行 2026",
+  "BAAI 智源 FlagOpen 2026 发布 基础模型",
+  "Qwen3-VL huggingface model card parameters license",
+  "CogVideoX CogAgent 智谱 开源 model card",
+  "BGE Qwen3-Embedding downloads huggingface 2026",
+  "壁仞 摩尔线程 海光 大模型 训练 推理 2026",
+  "深度求索 官方公告 价格 人民币 每百万tokens 2026",
+  "韩国 인공지능 기본법 시행일 2026 조문",
+  "congress.gov FY2026 NDAA DeepSeek High-Flyer section text",
+  "protectivesecurity.gov.au PSPF direction DeepSeek 2025",
+  "腾讯混元 2026 模型 发布 架构 技术报告",
+  "科大讯飞 星火 V4 2026 参数 价格 用户规模"
+ ]
+}

@@ -1,0 +1,628 @@
+- generic [active] [ref=f59e1]:
+  - link "欢迎进入 百度一下，你就知道，盲人用户进入读屏幕模式请按快捷键Ctrl加Alt加R；阅读详细操作说明请按快捷键Ctrl加Alt加问号键。":
+    - /url: javascript:void(0)
+  - generic [ref=f59e2]:
+    - generic [ref=f59e4]:
+      - generic [ref=f59e5]:
+        - generic:
+          - link [ref=f59e6] [cursor=pointer]:
+            - /url: /
+            - img "到百度首页" [ref=f59e7]
+          - generic [ref=f59e10]:
+            - textbox [ref=f59e12]: 海光信息 688041 2025年年报 营业收入143.77亿元 同比增长56.92%
+            - generic [ref=f59e14]:
+              - generic [ref=f59e15]:
+                - generic [ref=f59e16] [cursor=pointer]
+                - generic [ref=f59e21] [cursor=pointer]
+                - generic [ref=f59e30]:
+                  - generic [ref=f59e31] [cursor=pointer]
+                  - generic [ref=f59e36] [cursor=pointer]
+              - button "百度一下" [ref=f59e43] [cursor=pointer]
+      - generic [ref=f59e45]:
+        - link "百度首页" [ref=f59e46] [cursor=pointer]:
+          - /url: /
+        - link "设置" [ref=f59e47] [cursor=pointer]:
+          - /url: javascript:;
+        - link "登录" [ref=f59e48] [cursor=pointer]:
+          - /url: https://passport.baidu.com/v2/?login&tpl=mn&u=http%3A%2F%2Fwww.baidu.com%2F
+    - generic [ref=f59e51]:
+      - link [ref=f59e52] [cursor=pointer]:
+        - /url: https://chat.baidu.com/search?word=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF+688041+2025%E5%B9%B4%E5%B9%B4%E6%8A%A5+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&pd=csaitab&setype=csaitab&extParamsJson=%7B%22enter_type%22%3A%22search_a_tab%22%2C%22sa%22%3A%22vs_tab%22%2C%22apagelid%22%3A%2210921363923987118579%22%2C%22ori_lid%22%3A%2210921363923987118579%22%7D
+      - generic [ref=f59e54]: 网页
+      - link "图片" [ref=f59e55] [cursor=pointer]:
+        - /url: http://image.baidu.com/i?tn=baiduimage&ps=1&ct=201326592&lm=-1&cl=2&nc=1&ie=utf-8&lid=97907aa00004b9f3&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF+688041+2025%E5%B9%B4%E5%B9%B4%E6%8A%A5+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25
+      - link "资讯" [ref=f59e56] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?rtt=1&bsst=1&cl=2&tn=news&ie=utf-8&word=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF+688041+2025%E5%B9%B4%E5%B9%B4%E6%8A%A5+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25
+      - link "视频" [ref=f59e57] [cursor=pointer]:
+        - /url: /sf/vsearch?pd=video&tn=vsearch&lid=97907aa00004b9f3&ie=utf-8&wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF+688041+2025%E5%B9%B4%E5%B9%B4%E6%8A%A5+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_spt=7&rsv_bp=1&f=8&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF+688041+2025%E5%B9%B4%E5%B9%B4%E6%8A%A5+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY
+      - link "笔记" [ref=f59e58] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?pd=note&rpf=pc&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF+688041+2025%E5%B9%B4%E5%B9%B4%E6%8A%A5+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25
+      - link "地图" [ref=f59e59] [cursor=pointer]:
+        - /url: https://map.baidu.com/?newmap=1&ie=utf-8&from=pstab&s=s%26wd%3D%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF+688041+2025%E5%B9%B4%E5%B9%B4%E6%8A%A5+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25
+      - link "贴吧" [ref=f59e60] [cursor=pointer]:
+        - /url: http://tieba.baidu.com/f?fr=wwwt&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&kw=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF+688041+2025%E5%B9%B4%E5%B9%B4%E6%8A%A5+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25
+      - link "文库" [ref=f59e61] [cursor=pointer]:
+        - /url: http://wenku.baidu.com/search?lm=0&od=0&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF+688041+2025%E5%B9%B4%E5%B9%B4%E6%8A%A5+%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83+%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25
+      - link "更多" [ref=f59e62] [cursor=pointer]:
+        - /url: http://www.baidu.com/more/
+      - generic [ref=f59e63] [cursor=pointer]: 搜索工具
+    - generic [ref=f59e64]:
+      - generic [ref=f59e65]:
+        - table [ref=f59e67]:
+          - rowgroup [ref=f59e68]:
+            - row [ref=f59e69]:
+              - cell "相关搜索  海光信息未来1000元一股  海光信息和寒武纪潜力比较  海光信息业绩预告  海光信息净利润  海光信息历年送配  海光信息10月8日收盘价    换一换 热搜榜 民生榜 财经榜  为民造福是最大政绩 1 官方：征集火箭军部队违规采购问题 热 2 自动驾驶违法 车企担责 新 3 中国成功发射一箭七星 4 钟睒睒捐出9.27亿市值公司股份 5 50国发表反俄声明 美国未参与 新 6 榴莲价格彻底“崩了” 7 宇树研发费用或比牧原养猪经费还低 8 8.86秒！人形机器人百米再破纪录 新 9 赵丽颖突发身体不适 取消直播活动 10 赵心童vs琼斯 新 11 武汉轮椅老人上高架蓄意碰瓷不实 12 第一个1000公里地铁城市要来了 热 13 梭子蟹上市第一批“受害者”出现 热 14 8个月身体年轻近15岁 他做了什么 15 30多国宣布：准备向乌克兰派兵 新" [ref=f59e70]:
+                - generic [ref=f59e71]:
+                  - generic [ref=f59e77]:
+                    - generic [ref=f59e78]: 相关搜索
+                    - generic [ref=f59e80]:
+                      - link " 海光信息未来1000元一股" [ref=f59e83] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E6%9C%AA%E6%9D%A51000%E5%85%83%E4%B8%80%E8%82%A1&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=e4dcpvfMvbYlhi3CCi4p1ptkkNQVR2CeaE9HfEzIrgjgz4KmOqgObXiR1lA&rfqid=97907aa00004b9f3&rsv_dl=0_prs_28616_1&rq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsf=101636703
+                        - generic [ref=f59e84]:
+                          - generic [ref=f59e85]: 
+                          - generic [ref=f59e86]: 海光信息未来1000元一股
+                      - link " 海光信息和寒武纪潜力比较" [ref=f59e89] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%92%8C%E5%AF%92%E6%AD%A6%E7%BA%AA%E6%BD%9C%E5%8A%9B%E6%AF%94%E8%BE%83&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=e4dcpvfMvbYlhi3CCi4p1ptkkNQVR2CeaE9HfEzIrgjgz4KmOqgObXiR1lA&rfqid=97907aa00004b9f3&rsv_dl=0_prs_28616_2&rq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsf=101636703
+                        - generic [ref=f59e90]:
+                          - generic [ref=f59e91]: 
+                          - generic [ref=f59e92]: 海光信息和寒武纪潜力比较
+                      - link " 海光信息业绩预告" [ref=f59e95] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rfqid=97907aa00004b9f3&rsv_dl=0_prs_28616_3&rq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsf=101636703
+                        - generic [ref=f59e96]:
+                          - generic [ref=f59e97]: 
+                          - generic [ref=f59e98]: 海光信息业绩预告
+                      - link " 海光信息净利润" [ref=f59e101] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%87%80%E5%88%A9%E6%B6%A6&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rfqid=97907aa00004b9f3&rsv_dl=0_prs_28616_4&rq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsf=101636703
+                        - generic [ref=f59e102]:
+                          - generic [ref=f59e103]: 
+                          - generic [ref=f59e104]: 海光信息净利润
+                      - link " 海光信息历年送配" [ref=f59e107] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%8E%86%E5%B9%B4%E9%80%81%E9%85%8D&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rfqid=97907aa00004b9f3&rsv_dl=0_prs_28616_5&rq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsf=101636703
+                        - generic [ref=f59e108]:
+                          - generic [ref=f59e109]: 
+                          - generic [ref=f59e110]: 海光信息历年送配
+                      - link " 海光信息10月8日收盘价" [ref=f59e113] [cursor=pointer]:
+                        - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF10%E6%9C%888%E6%97%A5%E6%94%B6%E7%9B%98%E4%BB%B7&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rfqid=97907aa00004b9f3&rsv_dl=0_prs_28616_6&rq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsf=101636703
+                        - generic [ref=f59e114]:
+                          - generic [ref=f59e115]: 
+                          - generic [ref=f59e116]: 海光信息10月8日收盘价
+                  - generic [ref=f59e120]:
+                    - generic "百度热搜" [ref=f59e121]:
+                      - link " " [ref=f59e122] [cursor=pointer]:
+                        - /url: https://top.baidu.com/board?platform=pc&sa=pcindex_a_right
+                        - generic [ref=f59e123]: 
+                        - generic [ref=f59e124]: 
+                      - link " 换一换" [ref=f59e126] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                        - generic [ref=f59e127]: 
+                        - text: 换一换
+                    - generic [ref=f59e128]:
+                      - generic [ref=f59e129] [cursor=pointer]: 热搜榜
+                      - generic [ref=f59e130] [cursor=pointer]: 民生榜
+                      - generic [ref=f59e131] [cursor=pointer]: 财经榜
+                    - generic [ref=f59e133]:
+                      - generic [ref=f59e135]:
+                        - generic [ref=f59e136]: 
+                        - link "为民造福是最大政绩" [ref=f59e138] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%BA%E6%B0%91%E9%80%A0%E7%A6%8F%E6%98%AF%E6%9C%80%E5%A4%A7%E6%94%BF%E7%BB%A9&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=e4dcpvfMvbYlhi3CCi4p1ptkkNQVR2CeaE9HfEzIrgjgz4KmOqgObXiR1lA&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_1&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f59e140]:
+                        - generic [ref=f59e141]: "1"
+                        - link "官方：征集火箭军部队违规采购问题" [ref=f59e142] [cursor=pointer]:
+                          - /url: /s?wd=%E5%AE%98%E6%96%B9%EF%BC%9A%E5%BE%81%E9%9B%86%E7%81%AB%E7%AE%AD%E5%86%9B%E9%83%A8%E9%98%9F%E8%BF%9D%E8%A7%84%E9%87%87%E8%B4%AD%E9%97%AE%E9%A2%98&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_2&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f59e143]: 热
+                      - generic [ref=f59e145]:
+                        - generic [ref=f59e146]: "2"
+                        - link "自动驾驶违法 车企担责" [ref=f59e147] [cursor=pointer]:
+                          - /url: /s?wd=%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E8%BF%9D%E6%B3%95%20%E8%BD%A6%E4%BC%81%E6%8B%85%E8%B4%A3&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_3&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f59e148]: 新
+                      - generic [ref=f59e150]:
+                        - generic [ref=f59e151]: "3"
+                        - link "中国成功发射一箭七星" [ref=f59e152] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%AD%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E4%B8%83%E6%98%9F&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_4&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f59e154]:
+                        - generic [ref=f59e155]: "4"
+                        - link "钟睒睒捐出9.27亿市值公司股份" [ref=f59e156] [cursor=pointer]:
+                          - /url: /s?wd=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90%E5%87%BA9.27%E4%BA%BF%E5%B8%82%E5%80%BC%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_5&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f59e158]:
+                        - generic [ref=f59e159]: "5"
+                        - link "50国发表反俄声明 美国未参与" [ref=f59e160] [cursor=pointer]:
+                          - /url: /s?wd=50%E5%9B%BD%E5%8F%91%E8%A1%A8%E5%8F%8D%E4%BF%84%E5%A3%B0%E6%98%8E%20%E7%BE%8E%E5%9B%BD%E6%9C%AA%E5%8F%82%E4%B8%8E&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_6&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f59e161]: 新
+                      - generic [ref=f59e163]:
+                        - generic [ref=f59e164]: "6"
+                        - link "榴莲价格彻底“崩了”" [ref=f59e165] [cursor=pointer]:
+                          - /url: /s?wd=%E6%A6%B4%E8%8E%B2%E4%BB%B7%E6%A0%BC%E5%BD%BB%E5%BA%95%E2%80%9C%E5%B4%A9%E4%BA%86%E2%80%9D&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_7&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f59e167]:
+                        - generic [ref=f59e168]: "7"
+                        - link "宇树研发费用或比牧原养猪经费还低" [ref=f59e169] [cursor=pointer]:
+                          - /url: /s?wd=%E5%AE%87%E6%A0%91%E7%A0%94%E5%8F%91%E8%B4%B9%E7%94%A8%E6%88%96%E6%AF%94%E7%89%A7%E5%8E%9F%E5%85%BB%E7%8C%AA%E7%BB%8F%E8%B4%B9%E8%BF%98%E4%BD%8E&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_8&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f59e171]:
+                        - generic [ref=f59e172]: "8"
+                        - link "8.86秒！人形机器人百米再破纪录" [ref=f59e173] [cursor=pointer]:
+                          - /url: /s?wd=8.86%E7%A7%92%EF%BC%81%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%99%BE%E7%B1%B3%E5%86%8D%E7%A0%B4%E7%BA%AA%E5%BD%95&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_9&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f59e174]: 新
+                      - generic [ref=f59e176]:
+                        - generic [ref=f59e177]: "9"
+                        - link "赵丽颖突发身体不适 取消直播活动" [ref=f59e178] [cursor=pointer]:
+                          - /url: /s?wd=%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%AA%81%E5%8F%91%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%20%E5%8F%96%E6%B6%88%E7%9B%B4%E6%92%AD%E6%B4%BB%E5%8A%A8&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_10&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f59e180]:
+                        - generic [ref=f59e181]: "10"
+                        - link "赵心童vs琼斯" [ref=f59e182] [cursor=pointer]:
+                          - /url: /s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A5vs%E7%90%BC%E6%96%AF&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_11&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f59e183]: 新
+                      - generic [ref=f59e185]:
+                        - generic [ref=f59e186]: "11"
+                        - link "武汉轮椅老人上高架蓄意碰瓷不实" [ref=f59e187] [cursor=pointer]:
+                          - /url: /s?wd=%E6%AD%A6%E6%B1%89%E8%BD%AE%E6%A4%85%E8%80%81%E4%BA%BA%E4%B8%8A%E9%AB%98%E6%9E%B6%E8%93%84%E6%84%8F%E7%A2%B0%E7%93%B7%E4%B8%8D%E5%AE%9E&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_12&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f59e189]:
+                        - generic [ref=f59e190]: "12"
+                        - link "第一个1000公里地铁城市要来了" [ref=f59e191] [cursor=pointer]:
+                          - /url: /s?wd=%E7%AC%AC%E4%B8%80%E4%B8%AA1000%E5%85%AC%E9%87%8C%E5%9C%B0%E9%93%81%E5%9F%8E%E5%B8%82%E8%A6%81%E6%9D%A5%E4%BA%86&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_13&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f59e192]: 热
+                      - generic [ref=f59e194]:
+                        - generic [ref=f59e195]: "13"
+                        - link "梭子蟹上市第一批“受害者”出现" [ref=f59e196] [cursor=pointer]:
+                          - /url: /s?wd=%E6%A2%AD%E5%AD%90%E8%9F%B9%E4%B8%8A%E5%B8%82%E7%AC%AC%E4%B8%80%E6%89%B9%E2%80%9C%E5%8F%97%E5%AE%B3%E8%80%85%E2%80%9D%E5%87%BA%E7%8E%B0&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_14&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f59e197]: 热
+                      - generic [ref=f59e199]:
+                        - generic [ref=f59e200]: "14"
+                        - link "8个月身体年轻近15岁 他做了什么" [ref=f59e201] [cursor=pointer]:
+                          - /url: /s?wd=8%E4%B8%AA%E6%9C%88%E8%BA%AB%E4%BD%93%E5%B9%B4%E8%BD%BB%E8%BF%9115%E5%B2%81%20%E4%BB%96%E5%81%9A%E4%BA%86%E4%BB%80%E4%B9%88&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_1_15_15&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=f59e203]:
+                        - generic [ref=f59e204]: "15"
+                        - link "30多国宣布：准备向乌克兰派兵" [ref=f59e205] [cursor=pointer]:
+                          - /url: /s?wd=30%E5%A4%9A%E5%9B%BD%E5%AE%A3%E5%B8%83%EF%BC%9A%E5%87%86%E5%A4%87%E5%90%91%E4%B9%8C%E5%85%8B%E5%85%B0%E6%B4%BE%E5%85%B5&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=10225AZk0xuIqyLnECyoPMEIS4YZ1E97OuEZmS57CPFzk8QfW6M%2BZPc2r%2Bo&rqid=97907aa00004b9f3&rsf=d4dbb6af71a5b281c8ace557fdbad354_16_30_16&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=f59e206]: 新
+        - generic [ref=f59e207]:
+          - generic [ref=f59e214]:
+            - paragraph [ref=f59e219]:
+              - generic [ref=f59e220]: 正在搜索
+              - generic [ref=f59e221]: 海光信息 688041 2025年年报 营业收入143.77亿元 同比增长56.92%
+            - generic [ref=f59e230]:  
+          - generic [ref=f59e232]:
+            - generic [ref=f59e233]: 大家还在搜
+            - generic [ref=f59e234]:
+              - link "海光信息未来1000元一股" [ref=f59e235] [cursor=pointer]:
+                - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E6%9C%AA%E6%9D%A51000%E5%85%83%E4%B8%80%E8%82%A1&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=74ediEQm%2Fc%2BKyg3VupqVeYs5kTt7zNsXqf0Em2NHXfikp6ezp5vOV3gXdAw&rsf=101636703&rsv_dl=0_prs_28608_1
+              - link "海光信息和寒武纪潜力比较" [ref=f59e238] [cursor=pointer]:
+                - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%92%8C%E5%AF%92%E6%AD%A6%E7%BA%AA%E6%BD%9C%E5%8A%9B%E6%AF%94%E8%BE%83&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=74ediEQm%2Fc%2BKyg3VupqVeYs5kTt7zNsXqf0Em2NHXfikp6ezp5vOV3gXdAw&rsf=101636703&rsv_dl=0_prs_28608_2
+              - link "海光信息业绩预告" [ref=f59e241] [cursor=pointer]:
+                - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=74ediEQm%2Fc%2BKyg3VupqVeYs5kTt7zNsXqf0Em2NHXfikp6ezp5vOV3gXdAw&rsf=101636703&rsv_dl=0_prs_28608_3
+              - link "海光信息净利润" [ref=f59e244] [cursor=pointer]:
+                - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%87%80%E5%88%A9%E6%B6%A6&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=74ediEQm%2Fc%2BKyg3VupqVeYs5kTt7zNsXqf0Em2NHXfikp6ezp5vOV3gXdAw&rsf=101636703&rsv_dl=0_prs_28608_4
+              - link "海光信息历年送配" [ref=f59e247] [cursor=pointer]:
+                - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%8E%86%E5%B9%B4%E9%80%81%E9%85%8D&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=74ediEQm%2Fc%2BKyg3VupqVeYs5kTt7zNsXqf0Em2NHXfikp6ezp5vOV3gXdAw&rsf=101636703&rsv_dl=0_prs_28608_5
+              - link "海光信息10月8日收盘价" [ref=f59e250] [cursor=pointer]:
+                - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF10%E6%9C%888%E6%97%A5%E6%94%B6%E7%9B%98%E4%BB%B7&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=74ediEQm%2Fc%2BKyg3VupqVeYs5kTt7zNsXqf0Em2NHXfikp6ezp5vOV3gXdAw&rsf=101636703&rsv_dl=0_prs_28608_6
+              - link "海光信息成交额达100亿元" [ref=f59e253] [cursor=pointer]:
+                - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E6%88%90%E4%BA%A4%E9%A2%9D%E8%BE%BE100%E4%BA%BF%E5%85%83&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=74ediEQm%2Fc%2BKyg3VupqVeYs5kTt7zNsXqf0Em2NHXfikp6ezp5vOV3gXdAw&rsf=101636703&rsv_dl=0_prs_28608_7
+              - link "寒武纪与海光信息的对比" [ref=f59e256] [cursor=pointer]:
+                - /url: /s?wd=%E5%AF%92%E6%AD%A6%E7%BA%AA%E4%B8%8E%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E7%9A%84%E5%AF%B9%E6%AF%94&usm=4&ie=utf-8&rsv_pq=97907aa00004b9f3&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&rsv_t=74ediEQm%2Fc%2BKyg3VupqVeYs5kTt7zNsXqf0Em2NHXfikp6ezp5vOV3gXdAw&rsf=101636703&rsv_dl=0_prs_28608_8
+          - generic [ref=f59e262]:
+            - generic [ref=f59e264]:
+              - heading [level=3] [ref=f59e265]:
+                - link [ref=f59e266] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sZiUoQIKKNPwNKMSNbHTVMW3g0VCC2c4MP8a59TMkRQy
+                  - generic [ref=f59e268]:
+                    - emphasis [ref=f59e269]: 海光信息
+                    - text: (
+                    - emphasis [ref=f59e270]: "688041"
+                    - text: .SH)发布
+                    - emphasis [ref=f59e271]: "2025"
+                    - text: 年度业绩,归母净利润25.45
+                    - emphasis [ref=f59e272]: 亿元
+                    - text: ","
+                    - emphasis [ref=f59e273]: 同比
+                    - text: ...
+              - link [ref=f59e274] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sZiUoQIKKNPwNKMSNbHTVMW3g0VCC2c4MP8a59TMkRQy
+            - generic [ref=f59e279] [cursor=pointer]:
+              - text: 2026年4月7日
+              - generic [ref=f59e280]:
+                - emphasis [ref=f59e281]: 海光信息
+                - text: (
+                - emphasis [ref=f59e282]: "688041"
+                - text: .SH)发布2025年度业绩，归母净利润25.45亿元，同比增长31.79% 智通财经APP讯，海光信息(688041.SH)发布2025年年度报告，报告期内，公司实现营业收入143.77亿元，同比增长56.92%。实现归属于上市公司股东的净利润25.45亿元，同比增长31.79%。实现归属于上市公司股东的扣除非
+            - link "头像  和讯网" [ref=f59e287] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sZiUoQIKKNPwNKMSNbHTVMW3g0VCC2c4MP8a59TMkRQy
+              - generic [ref=f59e288]:
+                - img "头像" [ref=f59e290]
+                - generic [ref=f59e291]: 
+              - generic [ref=f59e293]: 和讯网
+              - generic [ref=f59e294]: 
+          - generic [ref=f59e297]:
+            - heading [level=3] [ref=f59e298]:
+              - link [ref=f59e299] [cursor=pointer]:
+                - /url: /sf/vsearch?pd=video&wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&tn=vsearch&lid=97907aa00004b9f3&ie=utf-8&rsv_pq=97907aa00004b9f3&rsv_spt=5&rsv_bp=1&f=8&atn=index
+                - emphasis [ref=f59e300]: 海光信息 688041 2025年年报 营业收入143.77亿元 同比增长56.92%
+                - text: "- 视频大全 - 高清在线观看"
+            - generic [ref=f59e303]:
+              - generic [ref=f59e305]:
+                - link " 00:28" [ref=f59e306] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=MbfZJKsObR9wyA4q9raWMjRxinVpDqojCCH6uBoeEanlawqHyM0i9YtgaU4gv2IfkyXpSz5jn8aiKPQHiR0J0DLYS4TSFbO-PwUtGNLYXAu
+                  - generic [ref=f59e307]:
+                    - generic [ref=f59e308]: 
+                    - generic [ref=f59e310]: 00:28
+                - link [ref=f59e317] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=MbfZJKsObR9wyA4q9raWMjRxinVpDqojCCH6uBoeEanlawqHyM0i9YtgaU4gv2IfkyXpSz5jn8aiKPQHiR0J0DLYS4TSFbO-PwUtGNLYXAu
+                  - generic [ref=f59e318]:
+                    - emphasis [ref=f59e319]: 海光信息
+                    - text: ":"
+                    - emphasis [ref=f59e320]: 2025年
+                    - text: 归母净利润25.45
+                    - emphasis [ref=f59e321]: 亿元
+                    - text: ",拟10派1..."
+                - generic [ref=f59e322]:
+                  - generic [ref=f59e323]: 好看视频
+                  - generic [ref=f59e329]: 4-7
+              - generic [ref=f59e331]:
+                - link " 06:28" [ref=f59e332] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=MbfZJKsObR9wyA4q9raWMjRxinVpDqojCCH6uBoeEanlawqHyM0i9YtgaU4gv2If40k1J_ohOZwY0xLVjIfDwbbHumAKt2Rrez2GB8LsWsG
+                  - generic [ref=f59e333]:
+                    - generic [ref=f59e334]: 
+                    - generic [ref=f59e336]: 06:28
+                - link [ref=f59e343] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=MbfZJKsObR9wyA4q9raWMjRxinVpDqojCCH6uBoeEanlawqHyM0i9YtgaU4gv2If40k1J_ohOZwY0xLVjIfDwbbHumAKt2Rrez2GB8LsWsG
+                  - generic [ref=f59e344]:
+                    - text: 业绩暴增
+                    - emphasis [ref=f59e345]: 56%
+                    - text: "!员工持股平台反手套现27亿,"
+                    - emphasis [ref=f59e346]: 海光
+                    - text: ...
+                - generic [ref=f59e347]:
+                  - generic [ref=f59e348]: 好看视频
+                  - generic [ref=f59e354]: 4-20
+              - generic [ref=f59e356]:
+                - link " 12:04" [ref=f59e357] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=KWOLuuP_NsCvTEsi8eqwuuZjcEGH37_Urxy0feA-PLrXtV5bHpMhRy1mxHKyG-6gFqnH1geOWm5zS19soxhgp_
+                  - generic [ref=f59e358]:
+                    - generic [ref=f59e359]: 
+                    - generic [ref=f59e361]: 12:04
+                - link [ref=f59e368] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=KWOLuuP_NsCvTEsi8eqwuuZjcEGH37_Urxy0feA-PLrXtV5bHpMhRy1mxHKyG-6gFqnH1geOWm5zS19soxhgp_
+                  - generic [ref=f59e369]: 美国制裁 竟成就了它??
+                - generic [ref=f59e370]:
+                  - generic [ref=f59e371]: 哔哩哔哩
+                  - generic [ref=f59e377]: 6-8
+              - generic [ref=f59e379]:
+                - link " 00:50" [ref=f59e380] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=MbfZJKsObR9wyA4q9raWMjRxinVpDqojCCH6uBoeEanlawqHyM0i9YtgaU4gv2If2ch25i62Ekoz7IHFUwQLhjCH597S5G2iZqI653XzxAi
+                  - generic [ref=f59e381]:
+                    - generic [ref=f59e382]: 
+                    - generic [ref=f59e384]: 00:50
+                - link [ref=f59e391] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=MbfZJKsObR9wyA4q9raWMjRxinVpDqojCCH6uBoeEanlawqHyM0i9YtgaU4gv2If2ch25i62Ekoz7IHFUwQLhjCH597S5G2iZqI653XzxAi
+                  - generic [ref=f59e392]:
+                    - emphasis [ref=f59e393]: 海光信息
+                    - text: "业绩快报:"
+                    - emphasis [ref=f59e394]: 2025年
+                    - text: 归母净利润25.42
+                    - emphasis [ref=f59e395]: 亿元
+                    - text: ...
+                - generic [ref=f59e396]:
+                  - generic [ref=f59e397]: 好看视频
+                  - generic [ref=f59e403]: 2-25
+            - link "查看更多视频 >" [ref=f59e404] [cursor=pointer]:
+              - /url: /sf/vsearch?pd=video&wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&tn=vsearch&lid=97907aa00004b9f3&ie=utf-8&rsv_pq=97907aa00004b9f3&rsv_spt=5&rsv_bp=1&f=8&atn=index
+          - generic [ref=f59e409]:
+            - heading [level=3] [ref=f59e410]:
+              - link [ref=f59e411] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=KWOLuuP_NsCvTEsi8eqwu6cgmKlhGZO67pnbcKjT4KNlBdWCvnQQC8rWhvW7sbLlKiQnV5LeTrTGf2T5dIuydkTdMtZCwMCyaW3xDtA9terGBM6Qe7pOPvqQrAJ8DskHwfjbtGhDgQZb--o4rCFLw-99lIFwvNlWfuq1ZGg72mu0cFKp0ZonjgJ8kjLxT1MRkTqUzGwmK0Wj7dbU3ouvmxLjBVCHyLGiUwcz2Fnoqi2OqoqTxArqtCWn_YCpp0ee_nTzz8YDgJ9RrQtdRboTsMGaEtKhxNpQUuRA_DWGqpV20UHnz5ZUeKjYHdlD4eTnZNIw44eqxF1YzVEn4_qjiq
+                - generic [ref=f59e412]:
+                  - emphasis [ref=f59e413]: 海光信息 688041 2025年年报 营业收入143.77亿元 同比增长56.92%
+                  - text: 的最新相关信息
+            - generic [ref=f59e414]:
+              - generic [ref=f59e415]:
+                - link [ref=f59e417] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqXxV7sP4695b8uUUBC5yhB-YXR_60Wnn3lHSQdlh0q8yL9_MsNTj0dBaXphJbqs4cC
+                - generic [ref=f59e421]:
+                  - heading [level=3] [ref=f59e422]:
+                    - link [ref=f59e425] [cursor=pointer]:
+                      - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqXxV7sP4695b8uUUBC5yhB-YXR_60Wnn3lHSQdlh0q8yL9_MsNTj0dBaXphJbqs4cC
+                      - text: ...折溢价体系——真正决定估值差异的核心变量(
+                      - emphasis [ref=f59e426]: 海光信息
+                      - text: VS豪威集团)
+                  - paragraph [ref=f59e427]: 海光信息是国内少数同时具备高端CPU（中央处理器）和DCU（深度计算处理器）研发能力的企业，充分受益于国产替代和AI算力爆发的双重驱动。3.1 核心财务数据 海光信息年度报告显示：⚠️ 核心发现：海光信息2025年实现营业收入143.77亿元，同比增长56.92%，首次突破百亿大关；归母净利润25.45亿元，同
+                  - link "头像 老吴VCPE 昨天09:31" [ref=f59e430] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqXxV7sP4695b8uUUBC5yhB-YXR_60Wnn3lHSQdlh0q8yL9_MsNTj0dBaXphJbqs4cC
+                    - generic [ref=f59e433]:
+                      - generic [ref=f59e434]:
+                        - img "头像" [ref=f59e437]
+                        - generic [ref=f59e438]: 老吴VCPE
+                      - generic [ref=f59e439]: 昨天09:31
+              - generic [ref=f59e441]:
+                - heading [level=3] [ref=f59e442]:
+                  - link [ref=f59e445] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqXxV7sP4695b8uUUBC5yhB-T_gKc_zFhtjEd8n_oBDwvmi78TdOCB5u286zRSgTbOS
+                    - emphasis [ref=f59e446]: 海光信息
+                    - text: 高
+                    - emphasis [ref=f59e447]: 增长
+                    - text: 神话下的现金流拷问!
+                - paragraph [ref=f59e448]:
+                  - text: 存货是海光信息资产质量恶化的核心载体。存货余额2021—2023年稳定在10.74—11.24亿元区间，2024年突然激增405.09%至54.25亿元，
+                  - emphasis [ref=f59e449]: 2025年
+                  - text: 增至64.06亿元，2026H1进一步攀升至75.18亿元，占总资产比例达20.86%。存货周转天数同步从2023年的161天暴增至2024年的352天、2025年的351天，2026H1虽因
+                  - emphasis [ref=f59e450]: 收入
+                  - text: 放量回落至307天...
+                - link "头像  新浪财经 昨天09:24" [ref=f59e453] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqXxV7sP4695b8uUUBC5yhB-T_gKc_zFhtjEd8n_oBDwvmi78TdOCB5u286zRSgTbOS
+                  - generic [ref=f59e456]:
+                    - generic [ref=f59e457]:
+                      - generic [ref=f59e458]:
+                        - img "头像" [ref=f59e460]
+                        - generic [ref=f59e461]: 
+                      - generic [ref=f59e463]: 新浪财经
+                    - generic [ref=f59e464]: 昨天09:24
+              - generic [ref=f59e465]:
+                - link [ref=f59e467] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqXxV7sP4695b8uUUBC5yhB-MEWzq4-mYyBt1tvyNAe028OlE9cb_pT8DJrXu-iGgcy
+                - generic [ref=f59e471]:
+                  - heading [level=3] [ref=f59e472]:
+                    - link [ref=f59e475] [cursor=pointer]:
+                      - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqXxV7sP4695b8uUUBC5yhB-MEWzq4-mYyBt1tvyNAe028OlE9cb_pT8DJrXu-iGgcy
+                      - text: 跳槽内参|
+                      - emphasis [ref=f59e476]: 海光信息
+                      - text: :国产CPU一哥,八成岗位20K起步还发20薪?
+                  - paragraph [ref=f59e477]:
+                    - text: 海光信息2014年成立（中科院计算所体系），2022年科创板上市（
+                    - emphasis [ref=f59e478]: "688041"
+                    - text: ），国产高端处理器双料玩家：海光CPU走x86架构授权路线，主打服务器和工作站；深算DCU是GPGPU，做AI训练和推理。公司无控股股东、无实控人，成都国资是重要股东。业绩稳扎稳打：
+                    - emphasis [ref=f59e479]: 2025年
+                    - text: 营收
+                    - emphasis [ref=f59e480]: 143.77亿元
+                    - text: 、归母净利25.45亿元；2026年一季度营收40.34...
+                  - link "头像 跳槽内参 昨天08:00" [ref=f59e483] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqXxV7sP4695b8uUUBC5yhB-MEWzq4-mYyBt1tvyNAe028OlE9cb_pT8DJrXu-iGgcy
+                    - generic [ref=f59e486]:
+                      - generic [ref=f59e487]:
+                        - img "头像" [ref=f59e490]
+                        - generic [ref=f59e491]: 跳槽内参
+                      - generic [ref=f59e492]: 昨天08:00
+            - link "查看更多 " [ref=f59e494] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=KWOLuuP_NsCvTEsi8eqwu6cgmKlhGZO67pnbcKjT4KNlBdWCvnQQC8rWhvW7sbLlKiQnV5LeTrTGf2T5dIuydkTdMtZCwMCyaW3xDtA9terGBM6Qe7pOPvqQrAJ8DskHwfjbtGhDgQZb--o4rCFLw-99lIFwvNlWfuq1ZGg72mu0cFKp0ZonjgJ8kjLxT1MRkTqUzGwmK0Wj7dbU3ouvmxLjBVCHyLGiUwcz2Fnoqi2OqoqTxArqtCWn_YCpp0ee_nTzz8YDgJ9RrQtdRboTsMGaEtKhxNpQUuRA_DWGqpV20UHnz5ZUeKjYHdlD4eTnZNIw44eqxF1YzVEn4_qjiq
+              - generic [ref=f59e495]:
+                - generic [ref=f59e496]: 查看更多
+                - generic [ref=f59e497]: 
+          - generic [ref=f59e501]:
+            - generic [ref=f59e503]:
+              - heading [level=3] [ref=f59e504]:
+                - link [ref=f59e505] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sguCl6SeU67nEl8iiQLuz1OnI_sxkozMaTOo2Nb17Xim
+                  - generic [ref=f59e507]:
+                    - emphasis [ref=f59e508]: 海光信息2025年报
+                    - text: 解读:营收增
+                    - emphasis [ref=f59e509]: 56.92%
+                    - text: 至
+                    - emphasis [ref=f59e510]: 143.77亿元
+                    - text: 销售费用暴增...
+              - link [ref=f59e511] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sguCl6SeU67nEl8iiQLuz1OnI_sxkozMaTOo2Nb17Xim
+            - generic [ref=f59e516] [cursor=pointer]:
+              - text: 2026年4月7日
+              - generic [ref=f59e517]:
+                - text: 公司研发投入合计45.69亿元，
+                - emphasis [ref=f59e518]: 同比增长
+                - text: 32.58%，其中费用化研发投入41.45亿元，资本化研发投入4.23亿元。在研项目包括新一代
+                - emphasis [ref=f59e519]: 海光
+                - text: 通用处理器芯片设计、下一代海光通用处理器芯片设计、海光协处理器新技术研究等，累计投入82.08亿元，项目均处于开发阶段，旨在打造国内领先的高端处理器产品，为公司持续发展奠定技术基础。...
+            - link "头像  新浪财经" [ref=f59e524] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sguCl6SeU67nEl8iiQLuz1OnI_sxkozMaTOo2Nb17Xim
+              - generic [ref=f59e525]:
+                - img "头像" [ref=f59e527]
+                - generic [ref=f59e528]: 
+              - generic [ref=f59e530]: 新浪财经
+              - generic [ref=f59e531]: 
+          - generic [ref=f59e536]:
+            - generic [ref=f59e538]:
+              - heading [level=3] [ref=f59e539]:
+                - link [ref=f59e540] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=CIVOTDGLd00yb2ZaLqB5bbiUtXrzMEZNFxa7VxY8yN8ERfeKu4jFhDmWjM85TXJLf-rLCRQbXAbrUDufCdAawK
+                  - generic [ref=f59e542]:
+                    - text: 受益于AI算力爆发与数字基建升级
+                    - emphasis [ref=f59e543]: 海光信息
+                    - text: 去年营收、净利润实现双...
+              - link [ref=f59e544] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=CIVOTDGLd00yb2ZaLqB5bbiUtXrzMEZNFxa7VxY8yN8ERfeKu4jFhDmWjM85TXJLf-rLCRQbXAbrUDufCdAawK
+            - generic [ref=f59e549] [cursor=pointer]:
+              - text: 2026年4月8日
+              - generic [ref=f59e550]:
+                - text: 近日,
+                - emphasis [ref=f59e551]: 海光信息
+                - text: (
+                - emphasis [ref=f59e552]: "688041"
+                - text: )(688041)披露了
+                - emphasis [ref=f59e553]: 2025年年报
+                - text: 。报告期内,公司实现
+                - emphasis [ref=f59e554]: 营业收入143.77亿元
+                - text: ","
+                - emphasis [ref=f59e555]: 同比增长56.92%
+                - text: ",首次突破百亿元大关;归母净利润为25.45亿元,同比增长31.79%。公司还披露了2026年一季度业绩,报告期内,公司实现营业收入40.34亿元,同比增长68.06%;归母净利润为6.87亿元,同比增长35.82%;扣非净利润为5.97亿元,同比..."
+            - link "同花顺" [ref=f59e560] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=CIVOTDGLd00yb2ZaLqB5bbiUtXrzMEZNFxa7VxY8yN8ERfeKu4jFhDmWjM85TXJLf-rLCRQbXAbrUDufCdAawK
+              - generic [ref=f59e562]: 
+          - generic [ref=f59e567]:
+            - generic [ref=f59e569]:
+              - heading [level=3] [ref=f59e570]:
+                - link [ref=f59e571] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=yhsnutRuxDJi4Rvrit3nt_17QjaTH5_Zd1b4lML2rCS07VJPUlezSjMtkFg8t2SxpVh2i-_kKVPW7yez4SOk6Q8uvujJnEB_hf8zL2Td-ku
+                  - generic [ref=f59e573]:
+                    - emphasis [ref=f59e574]: 海光信息
+                    - text: ":"
+                    - emphasis [ref=f59e575]: 2025年
+                    - text: 归母净利润达25.45
+                    - emphasis [ref=f59e576]: 亿元
+                    - text: ","
+                    - emphasis [ref=f59e577]: 同比
+                    - text: 上升31.79% _ 东方财富网
+              - link [ref=f59e578] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=yhsnutRuxDJi4Rvrit3nt_17QjaTH5_Zd1b4lML2rCS07VJPUlezSjMtkFg8t2SxpVh2i-_kKVPW7yez4SOk6Q8uvujJnEB_hf8zL2Td-ku
+            - generic [ref=f59e579]:
+              - link [ref=f59e581] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=yhsnutRuxDJi4Rvrit3nt_17QjaTH5_Zd1b4lML2rCS07VJPUlezSjMtkFg8t2SxpVh2i-_kKVPW7yez4SOk6Q8uvujJnEB_hf8zL2Td-ku
+              - generic [ref=f59e586]:
+                - generic [ref=f59e592] [cursor=pointer]:
+                  - text: 2026年4月7日
+                  - generic [ref=f59e593]:
+                    - text: 4月7日,
+                    - emphasis [ref=f59e594]: 海光信息
+                    - text: (
+                    - emphasis [ref=f59e595]: "688041"
+                    - text: )公布
+                    - emphasis [ref=f59e596]: 2025年年报
+                    - text: ",公司"
+                    - emphasis [ref=f59e597]: 营业收入
+                    - text: 为
+                    - emphasis [ref=f59e598]: 143.77亿元
+                    - text: ","
+                    - emphasis [ref=f59e599]: 同比
+                    - text: 上升
+                    - emphasis [ref=f59e600]: 56.92%
+                    - text: ;归母净...
+                - link "东方财富网" [ref=f59e605] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=yhsnutRuxDJi4Rvrit3nt_17QjaTH5_Zd1b4lML2rCS07VJPUlezSjMtkFg8t2SxpVh2i-_kKVPW7yez4SOk6Q8uvujJnEB_hf8zL2Td-ku
+                  - generic [ref=f59e607]: 
+          - generic [ref=f59e612]:
+            - generic [ref=f59e614]:
+              - heading [level=3] [ref=f59e615]:
+                - link [ref=f59e616] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=yhsnutRuxDJi4Rvrit3nt_17QjaTH5_Zd1b4lML2rCS07VJPUlezSjMtkFg8t2SxpVh2i-_kKVPW7yez4SOk6S2h_mc0scBIX27rQVYdG6y
+                  - generic [ref=f59e618]:
+                    - emphasis [ref=f59e619]: 海光信息
+                    - text: ":"
+                    - emphasis [ref=f59e620]: 2025年
+                    - text: 净利润25.45
+                    - emphasis [ref=f59e621]: 亿元
+                    - text: ","
+                    - emphasis [ref=f59e622]: 同比增长
+                    - text: 31.79% _ 东方财富网
+              - link [ref=f59e623] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=yhsnutRuxDJi4Rvrit3nt_17QjaTH5_Zd1b4lML2rCS07VJPUlezSjMtkFg8t2SxpVh2i-_kKVPW7yez4SOk6S2h_mc0scBIX27rQVYdG6y
+            - generic [ref=f59e624]:
+              - link [ref=f59e626] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=yhsnutRuxDJi4Rvrit3nt_17QjaTH5_Zd1b4lML2rCS07VJPUlezSjMtkFg8t2SxpVh2i-_kKVPW7yez4SOk6S2h_mc0scBIX27rQVYdG6y
+              - generic [ref=f59e631]:
+                - generic [ref=f59e637] [cursor=pointer]:
+                  - text: 2026年4月7日
+                  - generic [ref=f59e638]:
+                    - text: 南财智讯4月7日电,
+                    - emphasis [ref=f59e639]: 海光信息
+                    - text: 公告,公司
+                    - emphasis [ref=f59e640]: 2025年
+                    - text: 实现
+                    - emphasis [ref=f59e641]: 营业收入143.77亿元
+                    - text: ","
+                    - emphasis [ref=f59e642]: 同比增长56.92%
+                    - text: ;归属于上...
+                - link "东方财富网" [ref=f59e647] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=yhsnutRuxDJi4Rvrit3nt_17QjaTH5_Zd1b4lML2rCS07VJPUlezSjMtkFg8t2SxpVh2i-_kKVPW7yez4SOk6S2h_mc0scBIX27rQVYdG6y
+                  - generic [ref=f59e649]: 
+          - generic [ref=f59e654]:
+            - generic [ref=f59e656]:
+              - heading [level=3] [ref=f59e657]:
+                - link [ref=f59e658] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sNvJpI2S15irFfsw0tUOYzVISvWv5-vNBZ_Y4uMIwOfC
+                  - generic [ref=f59e660]:
+                    - emphasis [ref=f59e661]: 海光信息
+                    - text: 上年营收
+                    - emphasis [ref=f59e662]: 143.77亿
+                    - text: ",净利润25.45亿,现金流"
+                    - emphasis [ref=f59e663]: 同比
+                    - text: 翻番
+              - link [ref=f59e664] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sNvJpI2S15irFfsw0tUOYzVISvWv5-vNBZ_Y4uMIwOfC
+            - generic [ref=f59e665]:
+              - link [ref=f59e667] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sNvJpI2S15irFfsw0tUOYzVISvWv5-vNBZ_Y4uMIwOfC
+              - generic [ref=f59e672]:
+                - generic [ref=f59e678] [cursor=pointer]:
+                  - text: 2026年4月8日
+                  - generic [ref=f59e679]:
+                    - text: 4月7日晚间，
+                    - emphasis [ref=f59e680]: 海光信息
+                    - text: 发布
+                    - emphasis [ref=f59e681]: 2025年年度报告
+                    - text: 和2026年一季度报告。数据显示，2025年海光信息总体营收实现
+                    - emphasis [ref=f59e682]: 143.77亿元
+                    - text: ，
+                    - emphasis [ref=f59e683]: 同比增长56.92%
+                    - text: ；归母净利润25.45亿元，同比增长31.79%；经营活动产生的现金流净额为20.97亿元，较上年同期的9.77亿元同比增长114.61%。分季度来看，2025年一至四季度，海光信息营收总体呈现出持续...
+                - link "头像  亿欧网" [ref=f59e688] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=BbFUGXRQ4pi1vzXbRX_DV6tPD0FJKxZf1pd_OMTFqqYEuGbkHA9AZj3xElSYo81sNvJpI2S15irFfsw0tUOYzVISvWv5-vNBZ_Y4uMIwOfC
+                  - generic [ref=f59e689]:
+                    - img "头像" [ref=f59e691]
+                    - generic [ref=f59e692]: 
+                  - generic [ref=f59e694]: 亿欧网
+                  - generic [ref=f59e695]: 
+        - generic [ref=f59e699]:
+          - generic [ref=f59e700]: 相关搜索
+          - table [ref=f59e701]:
+            - rowgroup [ref=f59e702]:
+              - row [ref=f59e703]:
+                - cell [ref=f59e704]:
+                  - link "海光信息未来1000元一股" [ref=f59e705] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E6%9C%AA%E6%9D%A51000%E5%85%83%E4%B8%80%E8%82%A1&tn=baidu&rsf=101636703&rsp=0&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_1
+                - cell [ref=f59e708]:
+                  - link "海光信息和寒武纪潜力比较" [ref=f59e709] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%92%8C%E5%AF%92%E6%AD%A6%E7%BA%AA%E6%BD%9C%E5%8A%9B%E6%AF%94%E8%BE%83&tn=baidu&rsf=101636703&rsp=1&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_2
+              - row [ref=f59e712]:
+                - cell [ref=f59e713]:
+                  - link "海光信息业绩预告" [ref=f59e714] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E4%B8%9A%E7%BB%A9%E9%A2%84%E5%91%8A&tn=baidu&rsf=101636703&rsp=2&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_3
+                - cell [ref=f59e717]:
+                  - link "海光信息净利润" [ref=f59e718] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%87%80%E5%88%A9%E6%B6%A6&tn=baidu&rsf=101636703&rsp=3&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_4
+              - row [ref=f59e721]:
+                - cell [ref=f59e722]:
+                  - link "寒武纪与海光信息的对比" [ref=f59e723] [cursor=pointer]:
+                    - /url: /s?wd=%E5%AF%92%E6%AD%A6%E7%BA%AA%E4%B8%8E%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E7%9A%84%E5%AF%B9%E6%AF%94&tn=baidu&rsf=101636703&rsp=4&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_5
+                - cell [ref=f59e726]:
+                  - link "海光信息成交额达100亿元" [ref=f59e727] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E6%88%90%E4%BA%A4%E9%A2%9D%E8%BE%BE100%E4%BA%BF%E5%85%83&tn=baidu&rsf=101636703&rsp=5&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_6
+              - row [ref=f59e730]:
+                - cell [ref=f59e731]:
+                  - link "海光信息历年送配" [ref=f59e732] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%8E%86%E5%B9%B4%E9%80%81%E9%85%8D&tn=baidu&rsf=101636703&rsp=6&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_7
+                - cell [ref=f59e735]:
+                  - link "海光信息应收账款增速高" [ref=f59e736] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E5%BA%94%E6%94%B6%E8%B4%A6%E6%AC%BE%E5%A2%9E%E9%80%9F%E9%AB%98&tn=baidu&rsf=101636703&rsp=7&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_8
+              - row [ref=f59e739]:
+                - cell [ref=f59e740]:
+                  - link "海光信息10月8日收盘价" [ref=f59e741] [cursor=pointer]:
+                    - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF10%E6%9C%888%E6%97%A5%E6%94%B6%E7%9B%98%E4%BB%B7&tn=baidu&rsf=101636703&rsp=8&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_9
+                - cell [ref=f59e744]:
+                  - link "谁为海光信息代工的" [ref=f59e745] [cursor=pointer]:
+                    - /url: /s?wd=%E8%B0%81%E4%B8%BA%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E4%BB%A3%E5%B7%A5%E7%9A%84&tn=baidu&rsf=101636703&rsp=9&f=1&rs_src=0&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&rsv_dl=brs_28338_10
+      - generic [ref=f59e750]:
+        - link:
+          - /url: ""
+        - strong [ref=f59e751]:
+          - generic [ref=f59e752]: "1"
+        - link "2" [ref=f59e753] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=10&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=
+        - link "3" [ref=f59e755] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=20&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=
+        - link "4" [ref=f59e757] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=30&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=
+        - link "5" [ref=f59e759] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=40&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=
+        - link "6" [ref=f59e761] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=50&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=
+        - link "7" [ref=f59e763] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=60&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=
+        - link "8" [ref=f59e765] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=70&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=
+        - link "9" [ref=f59e767] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=80&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=
+        - link "10" [ref=f59e769] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=90&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=
+        - link [ref=f59e771] [cursor=pointer]:
+          - /url: /s?wd=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&pn=10&oq=%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%20688041%202025%E5%B9%B4%E5%B9%B4%E6%8A%A5%20%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5143.77%E4%BA%BF%E5%85%83%20%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF56.92%25&ie=utf-8&usm=4&rsv_pq=97907aa00004b9f3&rsv_t=5651qv5dgYBYAMgNsIuGxreFyOrwiJ3XLJb%2FfbgKiPhGn6IMfQ0cTfJJKoY&topic_pn=&rsv_page=1
+      - generic [ref=f59e776]:
+        - link "帮助" [ref=f59e777] [cursor=pointer]:
+          - /url: https://help.baidu.com/question?prod_id=1
+        - link "举报" [ref=f59e778] [cursor=pointer]:
+          - /url: https://help.baidu.com/jubao?source=search
+        - link "用户反馈" [ref=f59e779] [cursor=pointer]:
+          - /url: javascript:;
+        - link "企业推广" [ref=f59e780] [cursor=pointer]:
+          - /url: https://e.baidu.com/lp/search/?refer=1298

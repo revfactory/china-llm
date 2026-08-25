@@ -1,0 +1,508 @@
+{
+  "chart_id": "tl-4years",
+  "title": "4년의 흐름 — 통제, 가격 전쟁, 그리고 공개",
+  "source": "각 개발사 공식 저장소·기술보고서·공식 발표, 미국 BIS 관보 규칙과 NVIDIA SEC 공시. 2026-08-25 조회",
+  "as_of": "2026-08-25",
+  "note": "본문은 _workspace/21_copy/timeline.md 가 원본이다. 이 파일은 그 이벤트의 근거 카드 기록이다.",
+  "fact_ids": [
+    "f-D-factors-036",
+    "f-H4-002",
+    "f-H4-003",
+    "f-H4-004",
+    "f-H4-005",
+    "f-H4-006",
+    "f-H4-007",
+    "f-H4-008",
+    "f-H4-009",
+    "f-H4-011",
+    "f-H4-014",
+    "f-H2-001",
+    "f-H2-002",
+    "f-H2-003",
+    "f-H2-006",
+    "f-H2-007",
+    "f-H2-008",
+    "f-H2-009",
+    "f-H2-010",
+    "f-H2-011",
+    "f-H2-012",
+    "f-H2-013",
+    "f-H2-014",
+    "f-H2-015",
+    "f-H2-016",
+    "f-H2-017",
+    "f-H2-018",
+    "f-H2-019",
+    "f-H2-020",
+    "f-H2-022",
+    "f-F-outlook-037",
+    "f-F-outlook-040",
+    "f-D-factors-001",
+    "f-A-open-004",
+    "f-A-open-010",
+    "f-A-open-017",
+    "f-A-open-018",
+    "f-A-open-019",
+    "f-A-open-029",
+    "f-A-open-030",
+    "f-A-open-035",
+    "f-A-open-041",
+    "f-A-open-048",
+    "f-A-open-053",
+    "f-A-open-057",
+    "f-A-open-060",
+    "f-A-open-066",
+    "f-A-open-069",
+    "f-A-open-073",
+    "f-B-bigtech-002",
+    "f-B-bigtech-010",
+    "f-B-bigtech-015",
+    "f-B-bigtech-016",
+    "f-B-bigtech-027",
+    "f-B-bigtech-036",
+    "f-B-bigtech-054",
+    "f-C-multimodal-001",
+    "f-C-multimodal-027",
+    "f-C-multimodal-029",
+    "f-C-multimodal-054",
+    "f-F-outlook-061",
+    "f-G2-014"
+  ],
+  "salvageable": [
+    {
+      "id": "f-A-open-025",
+      "used_for": "Qwen3 공개일 — 원 claim 의 2025-04-28 이 아니라 corrected_value 의 2025-04-29(공식 블로그 게시일)를 썼다"
+    },
+    {
+      "id": "f-H2-004",
+      "used_for": "Baichuan-13B — 원 claim 의 '2023-07-10' 은 기준이 무너진 중간값이라 쓰지 않고, corrected_value 의 두 기준(HF 가중치 배포 7/9, GitHub 커밋 7/11, 둘 다 베이징)을 병기했다"
+    },
+    {
+      "id": "f-H2-005",
+      "used_for": "Yi-6B·Yi-34B — 원 claim 의 인용문이 원문과 달라 기각됐으나 날짜 2023-11-02 와 모델 크기는 corrected_value 로 확인된 값을 썼다"
+    }
+  ],
+  "eras": [
+    {
+      "label": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "event_count": 12
+    },
+    {
+      "label": "2막 · 2024 상반기 — 보름 만에 가격이 무너졌다",
+      "event_count": 4
+    },
+    {
+      "label": "3막 · 2024년 말~2025년 초 — 전환점",
+      "event_count": 4
+    },
+    {
+      "label": "4막 · 2025 — 간격이 짧아진다",
+      "event_count": 11
+    },
+    {
+      "label": "5막 · 2026 — 조사 기준일 직전까지",
+      "event_count": 10
+    }
+  ],
+  "events": [
+    {
+      "date_label": "2022-10-07",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "미국 수출 통제 시행. ECCN 3A090.a는 상호연결 대역폭 초당 600기가바이트와 연산 성능, 두 기준을 함께 넘는 칩을 대상으로 삼았다. 조항에 따라 시행일이 나뉘었다.",
+      "emphasis": true,
+      "fact_ids": [
+        "f-D-factors-036",
+        "f-H4-002",
+        "f-H4-001"
+      ]
+    },
+    {
+      "date_label": "2023-03-14",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "Zhipu AI(Z.ai, 智谱) ChatGLM-6B 가중치 공개. 저장소 최초 커밋은 3/13(UTC)이다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-001"
+      ]
+    },
+    {
+      "date_label": "2023-06-15",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "Baichuan AI(百川智能) Baichuan-7B 공개(저장소 최초 커밋)",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-003"
+      ]
+    },
+    {
+      "date_label": "2023-06-25",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "ChatGLM2-6B 발표. 1세대에서 석 달 만이다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-008"
+      ]
+    },
+    {
+      "date_label": "2023-07-06",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "Shanghai AI Laboratory(上海人工智能实验室) InternLM-7B 공개(저장소 최초 커밋)",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-006"
+      ]
+    },
+    {
+      "date_label": "2023-07-09 또는 07-11",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "Baichuan-13B. 가중치 배포는 7/9, 저장소 커밋은 7/11로 기준에 따라 이틀 갈린다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-004"
+      ]
+    },
+    {
+      "date_label": "2023-07-10 → 07-13 → 08-15",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "「생성형 인공지능 서비스 관리 잠정 방법」 서명, 공포·공개, 시행. 7개 부처 공동 규정이다.",
+      "emphasis": true,
+      "fact_ids": [
+        "f-F-outlook-037",
+        "f-H2-011",
+        "f-H2-012"
+      ]
+    },
+    {
+      "date_label": "2023-08-03",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "Alibaba Qwen(通义千问) Qwen-7B 공개",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-002"
+      ]
+    },
+    {
+      "date_label": "2023-09-06 · 09-20",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "Baichuan 2(7B·13B), InternLM-20B 공개",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-009",
+        "f-H2-010"
+      ]
+    },
+    {
+      "date_label": "2023-10-17 → 10-23 → 11-17",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "미국 개정 규칙. A800·H800이 허가 대상에 들어갔고, NVIDIA는 10/23 즉시 발효를 통보받았다고 공시했다. 규칙 자체의 시행일은 11/17이다. 대역폭 단독 기준 대신 성능 밀도 기준이 들어갔다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H4-003",
+        "f-H4-004",
+        "f-H4-005",
+        "f-H4-006"
+      ]
+    },
+    {
+      "date_label": "2023-11-02",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "01.AI(零一万物) Yi-6B·Yi-34B 공개",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-005"
+      ]
+    },
+    {
+      "date_label": "2023-11-29",
+      "era": "1막 · 2022~2023 — 규제 두 겹 아래에서 시작했다",
+      "text": "DeepSeek(深度求索) DeepSeek LLM 7B·67B 공개. DeepSeek의 첫 대규모 오픈 모델이다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-007"
+      ]
+    },
+    {
+      "date_label": "2024-05-06",
+      "era": "2막 · 2024 상반기 — 보름 만에 가격이 무너졌다",
+      "text": "DeepSeek-V2 공개. 100만 토큰당 입력 1위안·출력 2위안을 매겼다.",
+      "emphasis": true,
+      "fact_ids": [
+        "f-H2-013",
+        "f-H2-014",
+        "f-D-factors-031"
+      ]
+    },
+    {
+      "date_label": "2024-05-11",
+      "era": "2막 · 2024 상반기 — 보름 만에 가격이 무너졌다",
+      "text": "Zhipu AI GLM-3-Turbo, 100만 토큰당 5위안에서 1위안으로",
+      "emphasis": false,
+      "fact_ids": [
+        "f-D-factors-032",
+        "f-H2-015"
+      ]
+    },
+    {
+      "date_label": "2024-05-15",
+      "era": "2막 · 2024 상반기 — 보름 만에 가격이 무너졌다",
+      "text": "ByteDance Seed(字节跳动) Doubao(두바오), 100만 토큰당 0.8위안",
+      "emphasis": false,
+      "fact_ids": [
+        "f-D-factors-033",
+        "f-H2-016"
+      ]
+    },
+    {
+      "date_label": "2024-05-21",
+      "era": "2막 · 2024 상반기 — 보름 만에 가격이 무너졌다",
+      "text": "Alibaba Qwen Qwen-Long, 20위안에서 0.5위안으로(-97%). 같은 날 Baidu ERNIE(百度文心)가 경량 모델 Ernie Speed·Ernie Lite를 무료로 돌렸다.",
+      "emphasis": true,
+      "fact_ids": [
+        "f-D-factors-034",
+        "f-H2-017",
+        "f-H2-018"
+      ]
+    },
+    {
+      "date_label": "2024-12-02",
+      "era": "3막 · 2024년 말~2025년 초 — 전환점",
+      "text": "미국, 칩 옆에 붙는 고속 메모리인 HBM(고대역폭 메모리)을 통제 품목에 추가",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H4-007"
+      ]
+    },
+    {
+      "date_label": "2024-12-27",
+      "era": "3막 · 2024년 말~2025년 초 — 전환점",
+      "text": "DeepSeek-V3 기술보고서 게시. H800 2,048장 클러스터에서 학습했다고 적었다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-A-open-004",
+        "f-H4-014"
+      ]
+    },
+    {
+      "date_label": "2025-01-20",
+      "era": "3막 · 2024년 말~2025년 초 — 전환점",
+      "text": "DeepSeek-R1 공개. 가중치를 MIT 라이선스로 풀었다.",
+      "emphasis": true,
+      "fact_ids": [
+        "f-D-factors-001",
+        "f-H2-022"
+      ]
+    },
+    {
+      "date_label": "2025-01-26 · 01-29",
+      "era": "3막 · 2024년 말~2025년 초 — 전환점",
+      "text": "DeepSeek Janus-Pro 저장소 생성, 논문 게시",
+      "emphasis": false,
+      "fact_ids": [
+        "f-G2-014"
+      ]
+    },
+    {
+      "date_label": "2025-01 → 05",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "미국 AI 확산 규칙 공표, 5월 폐기 발표(NVIDIA 공시 기준). 중국 직접 통제가 아니라 제3국 경유를 겨눈 규칙이다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H4-008"
+      ]
+    },
+    {
+      "date_label": "2025-04-09",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "미국, H20과 같은 대역폭에 도달하는 회로까지 허가 대상으로 넓혔다.",
+      "emphasis": true,
+      "fact_ids": [
+        "f-H4-009",
+        "f-D-factors-049"
+      ]
+    },
+    {
+      "date_label": "2025-04-29",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "Alibaba Qwen Qwen3 공개(공식 블로그 게시일. 가중치 파일은 전날 올라와 있었다)",
+      "emphasis": false,
+      "fact_ids": [
+        "f-A-open-025",
+        "f-H2-019"
+      ]
+    },
+    {
+      "date_label": "2025-06-16",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "MiniMax(稀宇科技) MiniMax-M1 보고서 게시(저장소 생성은 6/13)",
+      "emphasis": false,
+      "fact_ids": [
+        "f-A-open-066"
+      ]
+    },
+    {
+      "date_label": "2025-07-11",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "Moonshot AI(月之暗面) Kimi K2 공개 / 2025-07 StepFun(阶跃星辰) Step 3 공개",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H2-020",
+        "f-B-bigtech-036"
+      ]
+    },
+    {
+      "date_label": "2025-08-04",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "Qwen-Image 공개 / 08-08 GLM-4.5 보고서 게시",
+      "emphasis": false,
+      "fact_ids": [
+        "f-C-multimodal-027",
+        "f-A-open-053"
+      ]
+    },
+    {
+      "date_label": "2025-09-01",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "AI 생성물 표식 의무 시행(공포 2025-03-07)",
+      "emphasis": false,
+      "fact_ids": [
+        "f-F-outlook-040"
+      ]
+    },
+    {
+      "date_label": "2025-09-28",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "Tencent Hunyuan(腾讯混元) HunyuanImage-3.0 공개",
+      "emphasis": false,
+      "fact_ids": [
+        "f-C-multimodal-029"
+      ]
+    },
+    {
+      "date_label": "2025-09-29",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "DeepSeek-V3.2-Exp 발표. 긴 입력의 계산량을 줄이는 새 방식(DSA)을 처음 내놓았다고 밝혔다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-A-open-010"
+      ]
+    },
+    {
+      "date_label": "2025-10-27",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "MiniMax-M2 공개(저장소 생성은 10/22)",
+      "emphasis": false,
+      "fact_ids": [
+        "f-A-open-069"
+      ]
+    },
+    {
+      "date_label": "2025-12-03경",
+      "era": "4막 · 2025 — 간격이 짧아진다",
+      "text": "Kuaishou Kling(快手可灵) Kling 2.6 / 2025-12 China Telecom(中国电信) TeleChat3",
+      "emphasis": false,
+      "fact_ids": [
+        "f-C-multimodal-001",
+        "f-B-bigtech-054"
+      ]
+    },
+    {
+      "date_label": "2026-01-22",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "Baidu ERNIE 5.0 출시 / 01-27 Kimi K2.5 발표(저장소 변경 기록은 1/29)",
+      "emphasis": false,
+      "fact_ids": [
+        "f-B-bigtech-015",
+        "f-A-open-041"
+      ]
+    },
+    {
+      "date_label": "2026-02-11",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "GLM-5 발표 / 02-14 ByteDance Seed 2.0 패밀리 / 02-16 Qwen3.5-397B-A17B, Ant Group(蚂蚁集团) Ling-2.5-1T",
+      "emphasis": false,
+      "fact_ids": [
+        "f-A-open-057",
+        "f-B-bigtech-027",
+        "f-A-open-029"
+      ]
+    },
+    {
+      "date_label": "2026-02",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "미국, 특정 중국 고객에게 H200 소량 출하를 허가. NVIDIA는 공시 시점까지 관련 매출이 없다고 적었다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-H4-011"
+      ]
+    },
+    {
+      "date_label": "2026-04-16 · 04-22",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "Qwen3.6-35B-A3B, Qwen3.6-27B 공개",
+      "emphasis": false,
+      "fact_ids": [
+        "f-A-open-030"
+      ]
+    },
+    {
+      "date_label": "2026-04-24",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "DeepSeek-V4 프리뷰 발표, 가중치 공개",
+      "emphasis": true,
+      "fact_ids": [
+        "f-A-open-017"
+      ]
+    },
+    {
+      "date_label": "2026-05-09",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "ERNIE 5.1 출시 / 06-01 MiniMax-M3 발표 / 06-16 GLM-5.2 공개(저장소 생성일. 공식 블로그는 6/17)",
+      "emphasis": false,
+      "fact_ids": [
+        "f-B-bigtech-016",
+        "f-A-open-073",
+        "f-A-open-060"
+      ]
+    },
+    {
+      "date_label": "2026-06-23",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "ByteDance Seed Doubao 2.1 Pro 출시 / 07-06 Tencent Hunyuan Hy3 정식 출시(프리뷰 4/23)",
+      "emphasis": false,
+      "fact_ids": [
+        "f-B-bigtech-002",
+        "f-B-bigtech-010"
+      ]
+    },
+    {
+      "date_label": "2026-07-16 → 07-27",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "Kimi K3 발표, 이어 2.8조 파라미터 전체 가중치 공개",
+      "emphasis": true,
+      "fact_ids": [
+        "f-A-open-048"
+      ]
+    },
+    {
+      "date_label": "2026-07-31 · 08-13",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "DeepSeek-V4-Flash, V4-Pro 정식 공개",
+      "emphasis": false,
+      "fact_ids": [
+        "f-A-open-018",
+        "f-A-open-019"
+      ]
+    },
+    {
+      "date_label": "2026-08-03",
+      "era": "5막 · 2026 — 조사 기준일 직전까지",
+      "text": "Qwen3.8-Max 출시 / 08-14 GLM-5.3 발표. 조회 시점에 오픈웨이트 저장소는 확인되지 않았다.",
+      "emphasis": false,
+      "fact_ids": [
+        "f-A-open-035",
+        "f-F-outlook-061"
+      ]
+    }
+  ],
+  "caption": "미국이 칩을 막고 중국이 서비스를 등록시킨 자리에서 오픈 모델 1세대가 나왔고, 2024년 5월 가격이 무너진 뒤 릴리스 간격이 계속 짧아졌다."
+}

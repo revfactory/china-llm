@@ -1,0 +1,18 @@
+[  219338ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/swiper/swiper-bundle.min.css:0
+[  219338ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/lenis/lenis.css:0
+[  219338ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/gsap/gsap.min.js:0
+[  219338ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/gsap/ScrollTrigger.min.js:0
+[  219338ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/swiper/swiper-bundle.min.js:0
+[  219338ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/chartjs/chart.umd.js:0
+[  219338ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/lenis/lenis.min.js:0
+[  219357ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/three/three.module.js:0
+[  302639ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/swiper/swiper-bundle.min.css:0
+[  302639ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/lenis/lenis.css:0
+[  302640ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/gsap/gsap.min.js:0
+[  302640ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/gsap/ScrollTrigger.min.js:0
+[  302640ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/swiper/swiper-bundle.min.js:0
+[  302640ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/chartjs/chart.umd.js:0
+[  302640ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/lenis/lenis.min.js:0
+[  302662ms] [WARNING] [vendor] 다음 라이브러리를 불러오지 못했습니다: GSAP, Chart.js, Swiper, Lenis. 해당 기능만 꺼집니다. @ http://127.0.0.1:8000/assets/js/main.js:66
+[  302669ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:8000/vendor/three/three.module.js:0
+[  302669ms] [WARNING] [hero3d] three.js 를 불러오지 못해 정지 이미지로 대체합니다. TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:8000/vendor/three/three.module.js @ http://127.0.0.1:8000/assets/js/hero3d.js:61

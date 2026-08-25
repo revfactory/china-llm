@@ -1,0 +1,1102 @@
+{
+ "axis": "U1",
+ "cards": [
+  {
+   "id": "f-A-open-060",
+   "claim": "GLM-5.2 는 2026년 6월 16~17일 공개되었다(공식 블로그 게시 6/17, 언론 보도 6/16)",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-5.2",
+   "value": "2026-06-16/17",
+   "unit": "date",
+   "sources": [
+    {
+     "url": "https://huggingface.co/blog/zai-org/glm-52-blog",
+     "tier": "A",
+     "published": "2026-06-17",
+     "quote": "GLM-5.2: Built for Long-Horizon Tasks"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-073",
+   "claim": "MiniMax 는 2026년 6월 1일 블로그를 통해 M3 공개를 발표했으며, 컨텍스트 길이는 100만(1M) 토큰이다",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M3",
+   "value": "2026-06-01; 1M context",
+   "unit": "date / tokens",
+   "sources": [
+    {
+     "url": "https://www.minimax.io/blog/minimax-m3",
+     "tier": "A",
+     "published": "2026-06-01",
+     "quote": "1M tokens"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "블로그 발표 시점에는 '기술보고서와 가중치를 10일 내 공개' 예고였고, 실제 가중치는 HF 조직 페이지 기준 이후(늦어도 7/23) 반영됨 — 발표일과 가중치 공개일이 다른 사례",
+   "axis": "A-open",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-009",
+   "claim": "Tencent Hunyuan Hy3는 총 295B 파라미터, 활성 21B 파라미터의 MoE 모델이며 최대 256K 컨텍스트를 지원하고 Apache License 2.0으로 공개되었다",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "Hunyuan Hy3",
+   "aliases": [
+    "混元Hy3",
+    "tencent/Hy3"
+   ],
+   "value": "295B total / 21B active, 256K context, Apache-2.0",
+   "unit": "parameters_context_license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/tencent/Hy3",
+     "tier": "A",
+     "published": "2026-07-06",
+     "quote": "Total Parameters: 295B; Activated Parameters: 21B; Context Length: 256K; Hy3 is released under the Apache License 2.0"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "별도의 3.8B Multi-Token Prediction 레이어가 있다는 3차 요약도 있으나 모델카드 원문에서 재확인은 못함",
+   "axis": "B-bigtech",
+   "entity_raw": "Tencent",
+   "entity_zh": "腾讯混元",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-010",
+   "claim": "Tencent Hunyuan Hy3는 2026년 7월 6일 정식 출시되었으며, 프리뷰 버전은 같은 해 4월 23일 먼저 공개되었다",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "Hunyuan Hy3",
+   "aliases": [],
+   "value": "preview 2026-04-23 / official 2026-07-06",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://www.tencent.com/en-us/articles/2202386.html",
+     "tier": "A",
+     "published": "2026-07-06",
+     "quote": "Tencent Hunyuan Officially Releases Hy3, Advancing Agent Capabilities and Deeper Product Integration"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "Tencent 공식 뉴스룸 게재 글",
+   "axis": "B-bigtech",
+   "entity_raw": "Tencent",
+   "entity_zh": "腾讯混元",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-016",
+   "claim": "Baidu의 폐쇄형 플래그십 모델 ERNIE 5.1은 2026년 5월 9일 출시되었다",
+   "category": "model",
+   "entity": "Baidu ERNIE",
+   "model": "ERNIE 5.1",
+   "aliases": [
+    "文心5.1"
+   ],
+   "value": "2026-05-09",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/",
+     "tier": "A",
+     "published": "2026-05-09",
+     "quote": "ERNIE 5.1 Officially Released! Topping Multiple Leaderboards"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "ERNIE 공식 블로그. 폐쇄형(가중치 비공개) 모델로 확인됨",
+   "axis": "B-bigtech",
+   "entity_raw": "Baidu",
+   "entity_zh": "百度文心",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-036",
+   "claim": "StepFun Step 3는 총 321B, 활성 38B 파라미터의 MoE 모델로 2025년 7월 오픈소스 공개되었으며 Apache 2.0 라이선스를 사용한다",
+   "category": "model",
+   "entity": "StepFun",
+   "model": "Step 3",
+   "aliases": [
+    "阶跃星辰Step 3"
+   ],
+   "value": "321B total / 38B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/stepfun-ai/step3",
+     "tier": "A",
+     "published": "2025-07",
+     "quote": "Step 3 is a cutting-edge multimodal reasoning model built on a Mixture-of-Experts architecture with 321B total parameters and 38B active"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "라이선스는 검색 결과 기준 Apache 2.0으로 확인. 5B 규모 Vision Encoder를 포함한다는 설명도 있음",
+   "axis": "B-bigtech",
+   "entity_raw": "StepFun",
+   "entity_zh": "阶跃星辰",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-037",
+   "claim": "StepFun Step-3.5-Flash는 2026년 2월 출시된 총 196B, 활성 11B 파라미터의 MoE 모델이며 Apache 2.0 라이선스를 사용한다",
+   "category": "model",
+   "entity": "StepFun",
+   "model": "Step-3.5-Flash",
+   "aliases": [],
+   "value": "196B total / 11B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/stepfun-ai/Step-3.5-Flash",
+     "tier": "A",
+     "published": "2026-02",
+     "quote": "Step-3.5-Flash was released in February 2026 as a mixture-of-experts model with 196 billion parameters and 11 billion active parameters"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "B-bigtech",
+   "entity_raw": "StepFun",
+   "entity_zh": "阶跃星辰",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-038",
+   "claim": "StepFun Step-3.7-Flash는 196B 파라미터 언어 백본과 1.8B 파라미터 비전 인코더로 구성된 총 198B 규모의 희소 MoE 비전-언어 모델로, 토큰당 약 11B 파라미터를 활성화하고 256K 컨텍스트, Apache 2.0 라이선스를 지원하며 2026년 5월 29일 공개되었다",
+   "category": "model",
+   "entity": "StepFun",
+   "model": "Step-3.7-Flash",
+   "aliases": [],
+   "value": "198B total (196B LM + 1.8B vision) / ~11B active, 256K context",
+   "unit": "parameters_context_license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/stepfun-ai/Step-3.7-Flash",
+     "tier": "A",
+     "published": "2026-05-29",
+     "quote": "198B-parameter sparse Mixture-of-Experts (MoE) vision-language model... activates approximately 11B parameters per token... 1.8B-parameter vision encoder... 256k context window... Apache 2.0 License"
+    },
+    {
+     "url": "https://www.marktechpost.com/2026/05/29/stepfun-releases-step-3-7-flash-a-198b-moe-vision-language-model-for-coding-agents-and-search-workflows/",
+     "tier": "B",
+     "published": "2026-05-29",
+     "quote": "StepFun Releases Step 3.7 Flash: A 198B MoE Vision-Language Model for Coding Agents and Search Workflows"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "HuggingFace 모델카드 직접 대조로 확인한 수치",
+   "axis": "B-bigtech",
+   "entity_raw": "StepFun",
+   "entity_zh": "阶跃星辰",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-047",
+   "claim": "InternVL3.5-241B-A28B는 총 241B, 활성 28B 파라미터 모델로 오픈소스 멀티모달 대형언어모델(MLLM) 중 SOTA 성능을 달성했다고 발표되었다",
+   "category": "model",
+   "entity": "Shanghai AI Laboratory",
+   "model": "InternVL3.5-241B-A28B",
+   "aliases": [],
+   "value": "241B total / 28B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2508.18265v1",
+     "tier": "A",
+     "published": "2025-08",
+     "quote": "InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency... the largest model, InternVL3.5-241B-A28B, attains state-of-the-art results among open-source MLLMs"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "SOTA 주장은 논문 자체 비교 기준이며 GPT-5 등 폐쇄형 모델과의 격차를 좁혔다는 설명이 함께 제시됨",
+   "axis": "B-bigtech",
+   "entity_raw": "Shanghai AI Laboratory",
+   "entity_zh": "上海人工智能实验室",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-054",
+   "claim": "TeleChat3 시리즈는 2025년 12월 105B 규모 MoE 모델(TeleChat3-105B-A4.7B-Thinking, 활성 약 4.7B)과 36B 규모 밀집 모델(TeleChat3-36B-Thinking)로 공개되었으며, 어휘 크기 131,072와 32K~128K 컨텍스트를 지원한다",
+   "category": "model",
+   "entity": "China Telecom",
+   "model": "TeleChat3",
+   "aliases": [
+    "Tele-AI/TeleChat3"
+   ],
+   "value": "105B-A4.7B / 36B, vocab 131072, 32K-128K context",
+   "unit": "parameters_context",
+   "sources": [
+    {
+     "url": "https://arxiv.org/html/2512.24157",
+     "tier": "A",
+     "published": "2025-12",
+     "quote": "Training Report of TeleChat3-MoE... vocabulary size of 131,072 and support context lengths up to 32K–128K tokens via optimized positional embeddings"
+    },
+    {
+     "url": "https://www.xugj520.cn/en/archives/telechat3-open-source-ai-model-china.html",
+     "tier": "B",
+     "published": "",
+     "quote": "the lineup includes the 105B MoE model (TeleChat3-105B-A4.7B-Thinking, ~4.7B active parameters) and the 36B dense model (TeleChat3-36B-Thinking)"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "'Thinking' 메커니즘으로 추론 과정을 추적 가능하게 했다는 설명이 함께 제시됨",
+   "axis": "B-bigtech",
+   "entity_raw": "China Telecom",
+   "entity_zh": "中国电信",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-060",
+   "claim": "Xiaomi MiMo-V2.5-Pro는 총 1.02T, 활성 42B 파라미터의 MoE 모델로 최대 100만 토큰 컨텍스트를 지원하며 MIT 라이선스로 공개된다",
+   "category": "model",
+   "entity": "Xiaomi",
+   "model": "MiMo-V2.5-Pro",
+   "aliases": [],
+   "value": "1.02T total / 42B active, 1M context, MIT",
+   "unit": "parameters_context_license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro",
+     "tier": "A",
+     "published": "2026",
+     "quote": "1.02T total parameters; 42B active parameters; up to 1M tokens context length"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "고급 코딩·소프트웨어 엔지니어링·1000회 이상 연속 도구 호출을 견디는 장기 에이전트 작업을 목표로 한다고 소개됨",
+   "axis": "B-bigtech",
+   "entity_raw": "Xiaomi",
+   "entity_zh": "小米",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-063",
+   "claim": "Meituan은 2026년 6월 30일 총 1.6T, 활성 약 48B 파라미터의 MoE 모델 LongCat-2.0을 MIT 라이선스로 오픈소스 공개했다",
+   "category": "model",
+   "entity": "Meituan",
+   "model": "LongCat-2.0",
+   "aliases": [],
+   "value": "1.6T total / ~48B active, MIT license",
+   "unit": "parameters_license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/meituan-longcat/LongCat-2.0",
+     "tier": "A",
+     "published": "2026-06-30",
+     "quote": "1.6 trillion total parameters; ~48 billion activated per token; MIT License"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "컨텍스트 길이는 모델카드에 명시적 수치가 없으나 1M 컨텍스트 데이터로 학습되었다는 설명이 있음(아래 카드 참고)",
+   "axis": "B-bigtech",
+   "entity_raw": "Meituan",
+   "entity_zh": "美团",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-067",
+   "claim": "Xiaohongshu(小红书)의 rednote-hilab이 공개한 dots.llm1은 총 142B, 활성 14B 파라미터의 MoE 모델로 32K 컨텍스트를 지원하며 MIT 라이선스로 공개된다",
+   "category": "model",
+   "entity": "Xiaohongshu",
+   "model": "dots.llm1",
+   "aliases": [
+    "dots-llm1",
+    "rednote-hilab"
+   ],
+   "value": "142B total / 14B active, 32K context, MIT",
+   "unit": "parameters_context_license",
+   "sources": [
+    {
+     "url": "https://github.com/studio-dots-ai/dots.llm1",
+     "tier": "A",
+     "published": "2025-06",
+     "quote": "dots.llm1 is a 142 billion parameter open-source Mixture-of-Experts (MoE) language model with 14 billion active parameters and a 32K context window... fully open-source with an MIT license"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "Xiaohongshu(RedNote)의 첫 오픈소스 대형모델로 소개됨",
+   "axis": "B-bigtech",
+   "entity_raw": "Xiaohongshu",
+   "entity_zh": "小红书",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-B-bigtech-068",
+   "claim": "dots.llm1은 11.2조 개의 고품질 비합성(non-synthetic) 토큰으로 사전학습되었으며, 매 1조 토큰마다 중간 체크포인트를 공개했다",
+   "category": "model",
+   "entity": "Xiaohongshu",
+   "model": "dots.llm1",
+   "aliases": [],
+   "value": "11.2T non-synthetic tokens",
+   "unit": "training_data",
+   "sources": [
+    {
+     "url": "https://www.aibase.com/news/18725",
+     "tier": "B",
+     "published": "2025-06",
+     "quote": "Xiaohongshu Releases First Open-Source Large Model dots.llm1: 11.2 Trillion Synthetic Data Boosts Chinese Performance"
+    },
+    {
+     "url": "https://www.computerworld.com/article/4004272/rednote-joins-chinas-open-source-ai-wave-with-the-launch-of-dots-llm1.html",
+     "tier": "B",
+     "published": "2025-06",
+     "quote": "pretrained on 11.2 trillion high-quality, non-synthetic tokens"
+    }
+   ],
+   "confidence": "medium",
+   "as_of": "2026-08-25",
+   "note": "두 매체의 제목·본문이 '합성 데이터' 여부에서 서로 다르게 표현하고 있어(제목은 synthetic, 본문은 non-synthetic) 원문(GitHub) 표현인 'non-synthetic'을 우선함",
+   "axis": "B-bigtech",
+   "entity_raw": "Xiaohongshu",
+   "entity_zh": "小红书",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-014",
+   "claim": "HunyuanVideo-1.5는 Tencent Hunyuan Community License로 배포되며, 전월 기준 월간 활성 사용자(MAU) 1억 명을 초과하는 서비스는 별도로 Tencent의 승인을 받아야 한다.",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "HunyuanVideo-1.5",
+   "value": "Tencent Hunyuan Community License; >100M MAU requires separate license",
+   "unit": "license",
+   "sources": [
+    {
+     "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE",
+     "tier": "A",
+     "published": "2025-11",
+     "quote": "If the monthly active users of all products or services made available by a licensee is greater than 100 million monthly active users in the preceding calendar month, you must request a license from Tencent, which Tencent may grant in its sole discretion."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "완전한 Apache/MIT류 오픈소스가 아니라 상업적 이용에 규모 제한 조항이 있는 커뮤니티 라이선스임.",
+   "axis": "C-multimodal",
+   "entity_raw": "Tencent / Hunyuan",
+   "entity_zh": "腾讯混元",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-021",
+   "claim": "생수과기(Shengshu Technology)는 2025년 9월 25일 차세대 이미지-투-비디오 모델 Vidu Q2를 공식 출시했다.",
+   "category": "model",
+   "entity": "Shengshu (Vidu)",
+   "model": "Vidu Q2",
+   "aliases": [
+    "生数科技"
+   ],
+   "value": "2025-09-25",
+   "unit": "release_date",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/starring-ai-vidu-q2-brings-performances-to-life-302570537.html",
+     "tier": "A",
+     "published": "2025-09-25",
+     "quote": "Shengshu Technology officially launched its next-generation image-to-video large model, Vidu Q2"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "PRNewswire를 통한 개발사 공식 보도자료.",
+   "axis": "C-multimodal",
+   "entity_raw": "Shengshu Technology / Vidu",
+   "entity_zh": "生数科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-022",
+   "claim": "Vidu는 2025년 10월 21일 '레퍼런스-투-비디오(Reference-to-Video)' 기능을 확장 출시했으며, 최대 7장의 레퍼런스 이미지로 얼굴·동작·장면·소품을 지정해 영상을 만들 수 있다.",
+   "category": "model",
+   "entity": "Shengshu (Vidu)",
+   "model": "Vidu Q2",
+   "value": "2025-10-21; up to 7 reference images",
+   "unit": "release_date/capability",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/vidu-launches-q2-reference-to-video-pioneering-a-new-era-of-high-consistency-and-creative-control-302590002.html",
+     "tier": "A",
+     "published": "2025-10-21",
+     "quote": "creators to produce expressive and consistent videos using up to seven reference images to define faces, gestures, scenes or props"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "Shengshu Technology / Vidu",
+   "entity_zh": "生数科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-027",
+   "claim": "Qwen-Image는 2025년 8월 4일 가중치가 공개되었으며 Apache 2.0 라이선스로 HuggingFace·ModelScope에 배포된다.",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen-Image",
+   "value": "2025-08-04; Apache 2.0",
+   "unit": "release_date/license",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Qwen/Qwen-Image",
+     "tier": "A",
+     "published": "2025-08-04",
+     "quote": ""
+    },
+    {
+     "url": "https://arxiv.org/abs/2508.02324",
+     "tier": "A",
+     "published": "2025-08-04",
+     "quote": "achieves significant advances in complex text rendering and precise image editing"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "라이선스는 HF 모델 카드 페이지 표기 기준.",
+   "axis": "C-multimodal",
+   "entity_raw": "Alibaba / Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-028",
+   "claim": "Tencent HunyuanImage-3.0은 64개 전문가를 가진 MoE 구조로 총 80B 파라미터 중 토큰당 13B가 활성화된다.",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "HunyuanImage-3.0",
+   "value": "80B total / 13B active, 64 experts",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+     "tier": "A",
+     "published": "2025-09-28",
+     "quote": "64 experts and a total of 80 billion parameters, with 13 billion activated per token"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "Tencent / Hunyuan",
+   "entity_zh": "腾讯混元",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-032",
+   "claim": "StepFun Step-Audio 2 mini, Step-Audio 2 mini Base, Step-Audio 2 mini Think는 각각 2025년 8월 29일(mini·Base)과 9월 15일(Think)에 공개되었으며 모두 Apache 2.0 라이선스다.",
+   "category": "model",
+   "entity": "StepFun",
+   "model": "Step-Audio 2 mini",
+   "aliases": [
+    "阶跃星辰"
+   ],
+   "value": "2025-08-29 (mini/Base), 2025-09-15 (Think); Apache 2.0",
+   "unit": "release_date/license",
+   "sources": [
+    {
+     "url": "https://github.com/stepfun-ai/Step-Audio2",
+     "tier": "A",
+     "published": "2025-09",
+     "quote": "Step-Audio 2 mini, Step-Audio 2 mini Base and Step-Audio 2 mini Think are released under Apache 2.0 license."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "StepFun",
+   "entity_zh": "阶跃星辰",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-036",
+   "claim": "Qwen3-Omni는 119개 언어로 텍스트 상호작용, 19개 언어로 음성 이해, 10개 언어로 음성 생성을 지원하며 체크포인트는 Apache 2.0 라이선스로 공개된다.",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3-Omni",
+   "value": "119 text langs / 19 speech understanding / 10 speech generation; Apache 2.0",
+   "unit": "languages/license",
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2509.17765",
+     "tier": "A",
+     "published": "2025-09-22",
+     "quote": "supports text interaction in 119 languages, speech understanding in 19 languages, and speech generation in 10 languages"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "Alibaba / Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-044",
+   "claim": "GLM-4.6은 총 357B 파라미터의 MoE 모델이며, 컨텍스트 길이가 이전 128K에서 200K 토큰으로 확장되었다.",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-4.6",
+   "value": "357B total parameters; 200K context (from 128K)",
+   "unit": "parameters/context",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/GLM-4.6",
+     "tier": "A",
+     "published": "2025-09-30",
+     "quote": "The context window has been expanded from 128K to 200K tokens, enabling the model to handle more complex agentic tasks."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-048",
+   "claim": "Kimi K2는 총 1조(1T) 파라미터 중 320억(32B)이 활성화되는 MoE 모델이며, 컨텍스트 길이는 128K 토큰이고 Modified MIT License로 공개된다.",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2",
+   "aliases": [
+    "月之暗面"
+   ],
+   "value": "1T total / 32B active; 128K context; Modified MIT",
+   "unit": "parameters/context/license",
+   "sources": [
+    {
+     "url": "https://github.com/MoonshotAI/Kimi-K2",
+     "tier": "A",
+     "published": "2025-07",
+     "quote": "Kimi K2 is a state-of-the-art mixture-of-experts (MoE) language model with 32 billion activated parameters and 1 trillion total parameters."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "Moonshot AI / Kimi",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-056",
+   "claim": "Tencent Hunyuan-T1의 기반인 Hunyuan-TurboS는 트랜스포머·Mamba2·FFN을 결합한 하이브리드 구조(128개 레이어: Mamba 57, Attention 7, FFN 64)이며, 총 560B 파라미터 중 56B가 활성화된다.",
+   "category": "model",
+   "entity": "Tencent Hunyuan",
+   "model": "Hunyuan-T1 (Hunyuan-TurboS)",
+   "value": "560B total / 56B active; 128 layers (57 Mamba, 7 Attention, 64 FFN)",
+   "unit": "parameters/architecture",
+   "sources": [
+    {
+     "url": "https://arxiv.org/pdf/2505.15431",
+     "tier": "A",
+     "published": "2025-05",
+     "quote": "128 layers (57 Mamba, 7 Attention, and 64 FFN), the model scales to 56B activated parameters and 560B total parameters"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "Hunyuan-T1은 TurboS 기반의 추론(reasoning) 특화 버전으로 소개됨.",
+   "axis": "C-multimodal",
+   "entity_raw": "Tencent / Hunyuan",
+   "entity_zh": "腾讯混元",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-058",
+   "claim": "MiniMax-M1은 MiniMax-Text-01 기반의 하이브리드 어텐션(Lightning Attention) 추론 모델로 총 456B 파라미터 중 45.9B가 토큰당 활성화되며, 네이티브 컨텍스트 길이 100만 토큰을 지원한다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M1",
+   "value": "456B total / 45.9B active; 1M native context",
+   "unit": "parameters/context",
+   "sources": [
+    {
+     "url": "https://arxiv.org/pdf/2506.13585",
+     "tier": "A",
+     "published": "2025-06-16",
+     "quote": "developed based on MiniMax-Text-01, which contains a total of 456 billion parameters with 45.9 billion parameters activated per token... natively supports a context length of 1 million tokens"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-059",
+   "claim": "MiniMax-M2는 총 230B 파라미터 중 100억(10B)이 활성화되는 MoE 모델로, MIT 라이선스로 가중치가 공개된다.",
+   "category": "model",
+   "entity": "MiniMax",
+   "model": "MiniMax-M2",
+   "value": "230B total / 10B active; MIT license",
+   "unit": "parameters/license",
+   "sources": [
+    {
+     "url": "https://github.com/MiniMax-AI/MiniMax-M2",
+     "tier": "A",
+     "published": "2025-10",
+     "quote": "a compact, fast, and cost-effective MoE model (230 billion total parameters with 10 billion active parameters)"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "일부 매체는 'Modified MIT'로 표기하나 GitHub README는 'MIT'로만 표기 — 표기 차이는 note로 남김.",
+   "axis": "C-multimodal",
+   "entity_raw": "MiniMax",
+   "entity_zh": "稀宇科技",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-062",
+   "claim": "바이두 ERNIE X1은 2025년 3월 16일 공개된 심층 추론 모델이며, API 가격은 입력 100만 토큰당 0.28달러, 출력 100만 토큰당 1.10달러로 책정되었다.",
+   "category": "model",
+   "entity": "Baidu ERNIE",
+   "model": "ERNIE X1",
+   "aliases": [
+    "文心"
+   ],
+   "value": "2025-03-16; $0.28/M input, $1.10/M output",
+   "unit": "release_date/price",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/baidu-unveils-ernie-4-5-and-reasoning-model-ernie-x1--makes-ernie-bot-free-ahead-of-schedule-302402490.html",
+     "tier": "A",
+     "published": "2025-03-16",
+     "quote": "ERNIE X1's input and output prices are $0.28 and $1.10 per million tokens, respectively."
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "PRNewswire를 통한 Baidu 공식 발표.",
+   "axis": "C-multimodal",
+   "entity_raw": "Baidu / ERNIE",
+   "entity_zh": "百度文心",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-C-multimodal-064",
+   "claim": "MiniCPM-V 4.5는 Qwen3-8B(언어)와 SigLIP2-400M(비전)을 결합한 총 8B 파라미터 모델이다.",
+   "category": "model",
+   "entity": "ModelBest (MiniCPM)",
+   "model": "MiniCPM-V 4.5",
+   "value": "8B total (Qwen3-8B + SigLIP2-400M)",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/openbmb/MiniCPM-V-4_5",
+     "tier": "A",
+     "published": "2025-08",
+     "quote": "a total of 8B parameters"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "C-multimodal",
+   "entity_raw": "OpenBMB / 面壁智能",
+   "entity_zh": "面壁智能",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-033",
+   "claim": "Qwen3.8-2.4T-A95B 오픈웨이트 체크포인트의 컨텍스트 길이는 기본 262,144 토큰이며 최대 1,010,000 토큰까지 확장된다",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3.8-2.4T-A95B",
+   "value": "262,144 native / up to 1,010,000",
+   "unit": "tokens",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+     "tier": "A",
+     "quote": "262,144 natively and extensible up to 1,010,000 tokens"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "API 전용 폐쇄형 Qwen3.8-Max 는 기본 100만(1M) 토큰 컨텍스트를 제공해 오픈웨이트판보다 넓음 (f-A-open-035 참고)",
+   "axis": "A-open",
+   "entity_raw": "Alibaba Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-034",
+   "claim": "Qwen3.8-2.4T-A95B 의 HF 모델카드 라이선스 태그는 Apache 2.0 이 아니라 \"qwen3.8-max\" 라는 커스텀 라이선스로 표기되어 있다",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3.8-2.4T-A95B",
+   "value": "license tag: qwen3.8-max",
+   "sources": [
+    {
+     "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+     "tier": "A",
+     "quote": "License: qwen3.8-max"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "Qwen3/Qwen3-Coder 계열(Apache 2.0)과 달리 최상위 모델에 커스텀 라이선스가 적용된 사례. 커뮤니티 분석(llm-stats.com, B/C급)에 따르면 월간 활성이용자 약 1억 또는 월매출 약 2000만 달러를 넘는 서비스, 연매출 약 5000만 달러 이상의 MaaS 사업자에 별도 조건이 붙는다고 하나 라이선스 전문 직접 대조는 못함",
+   "axis": "A-open",
+   "entity_raw": "Alibaba Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-035",
+   "claim": "폐쇄형 API 전용 모델인 Qwen3.8-Max 는 2026년 8월 3일 정식 출시되었으며, 알리바바 클라우드 공식 문서 기준 100만 토큰당 입력 $1.65~$2.00 / 출력 $4.951~$6.00(지역별 상이), 최대 컨텍스트 100만 토큰, 최대 출력 131,072 토큰이다",
+   "category": "model",
+   "entity": "Alibaba Qwen",
+   "model": "Qwen3.8-Max",
+   "value": "$1.65-2.00 in / $4.951-6.00 out per 1M tokens; 1M context; released 2026-08-03",
+   "unit": "USD per 1M tokens",
+   "sources": [
+    {
+     "url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max",
+     "tier": "A",
+     "quote": "A 2.4-trillion-parameter MoE flagship with a major leap in coding and office productivity"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "Qwen3.8-Max 는 API 전용 폐쇄형 서비스이고 Qwen3.8-2.4T-A95B 가 그 오픈웨이트 대응판이라는 설명이 있으나(HF 저장소 토론 등 C급), 두 모델의 정확한 관계(동일 베이스 여부)는 공식 문서로 명시적 확인 못함",
+   "axis": "A-open",
+   "entity_raw": "Alibaba Qwen",
+   "entity_zh": "通义千问",
+   "entity_kind": "cn-bigtech",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-036",
+   "claim": "Kimi K2-Instruct 는 총 1T, 활성 32B 파라미터의 MoE 모델이다",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2-Instruct",
+   "aliases": [
+    "月之暗面 Kimi K2"
+   ],
+   "value": "1T total / 32B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct",
+     "tier": "A",
+     "quote": "1T total parameters, 32B activated parameters"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "Moonshot AI",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-039",
+   "claim": "Kimi K2.5 는 총 1T, 활성 32B 파라미터를 유지하며 K2 계열 최초로 비전 입력을 더한 멀티모달 모델이다",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2.5",
+   "value": "1T total / 32B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+     "tier": "A",
+     "quote": "1T\" total, \"32B\" activated"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "Moonshot AI",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-040",
+   "claim": "Kimi K2.5 의 컨텍스트 길이는 256K 토큰이다",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2.5",
+   "value": "256K",
+   "unit": "tokens",
+   "sources": [
+    {
+     "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+     "tier": "A",
+     "quote": "256K"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "K2/K2-Instruct(128K) 대비 두 배로 확장됨",
+   "axis": "A-open",
+   "entity_raw": "Moonshot AI",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-043",
+   "claim": "Kimi K2.7-Code 는 K2.6 을 기반으로 하며 총 1T, 활성 32B 파라미터, 컨텍스트 256K 로 K2.5·K2.6 과 동일한 규모를 유지한다",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K2.7-Code",
+   "value": "1T total / 32B active; 256K context",
+   "unit": "parameters / tokens",
+   "sources": [
+    {
+     "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
+     "tier": "A",
+     "quote": "built upon Kimi K2.6"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "Moonshot AI",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-044",
+   "claim": "Kimi K3 는 총 2.8T, 활성 104B 파라미터의 MoE 모델로(전문가 896개 중 16개 활성화), Moonshot 이 지금까지 공개한 가장 큰 모델이다",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K3",
+   "value": "2.8T total / 104B active",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/moonshotai/Kimi-K3",
+     "tier": "A",
+     "quote": "2.8T-parameter model"
+    },
+    {
+     "url": "https://github.com/MoonshotAI/Kimi-K3",
+     "tier": "A",
+     "quote": "104B"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "Moonshot AI",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-045",
+   "claim": "Kimi K3 의 컨텍스트 길이는 1,048,576 토큰(약 100만)이다",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K3",
+   "value": "1,048,576",
+   "unit": "tokens",
+   "sources": [
+    {
+     "url": "https://github.com/MoonshotAI/Kimi-K3",
+     "tier": "A",
+     "quote": "1048576"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "Moonshot AI",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-047",
+   "claim": "Kimi K3 는 \"Kimi K3 License\" 라는 자체 라이선스를 쓰며, 12개월 누적 매출 2000만 달러를 넘는 MaaS 사업자는 별도 상업 계약이 필요하고, 월간 활성 이용자 1억 명 또는 월 매출 2000만 달러를 넘는 제품·서비스는 UI에 \"Kimi K3\"를 표시해야 한다",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K3",
+   "value": "Kimi K3 License (custom)",
+   "sources": [
+    {
+     "url": "https://github.com/MoonshotAI/Kimi-K3/blob/main/LICENSE",
+     "tier": "A",
+     "quote": "aggregate revenue of the Licensee and its affiliates exceeds 20 million US dollars ... more than 100 million monthly active users, or more than 20 million US dollars ... in monthly revenue"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "내부 사용이나 Moonshot 공식 제품·인증 추론 파트너 경유 이용은 해당 조항에서 면제됨(라이선스 4항)",
+   "axis": "A-open",
+   "entity_raw": "Moonshot AI",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-049",
+   "claim": "Kimi K3 API 가격은 100만 토큰당 입력 $3.00(캐시 미적중)/$0.30(캐시 적중), 출력 $15.00 이다",
+   "category": "model",
+   "entity": "Moonshot AI",
+   "model": "Kimi K3",
+   "value": "$3.00 in (cache miss) / $0.30 in (cache hit) / $15.00 out",
+   "unit": "USD per 1M tokens",
+   "sources": [
+    {
+     "url": "https://platform.kimi.ai/docs/pricing/chat-k3.md",
+     "tier": "A",
+     "quote": "Input Price (Cache Miss): $3.00 per million tokens; Input Price (Cache Hit): $0.30 per million tokens; Output Price: $15.00 per million tokens"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "컨텍스트 윈도우 1,048,576 토큰(공식 가격 페이지 명시)",
+   "axis": "A-open",
+   "entity_raw": "Moonshot AI",
+   "entity_zh": "月之暗面",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  },
+  {
+   "id": "f-A-open-050",
+   "claim": "GLM-4.5 는 총 355B, 활성 32B 파라미터이며, 경량판 GLM-4.5-Air 는 총 106B, 활성 12B 파라미터다",
+   "category": "model",
+   "entity": "Zhipu AI (Z.ai)",
+   "model": "GLM-4.5",
+   "aliases": [
+    "智谱 GLM-4.5"
+   ],
+   "value": "GLM-4.5: 355B/32B; GLM-4.5-Air: 106B/12B",
+   "unit": "parameters",
+   "sources": [
+    {
+     "url": "https://huggingface.co/zai-org/GLM-4.5",
+     "tier": "A",
+     "quote": "355 billion total parameters with 32 billion active parameters"
+    }
+   ],
+   "confidence": "high",
+   "as_of": "2026-08-25",
+   "note": "",
+   "axis": "A-open",
+   "entity_raw": "Zhipu AI / Z.ai",
+   "entity_zh": "智谱",
+   "entity_kind": "cn-lab",
+   "verify_status": "unverified",
+   "verify_note": "축별 검증 상한(40건)으로 이번 라운드에서 검증하지 못함"
+  }
+ ]
+}

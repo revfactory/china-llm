@@ -1,0 +1,740 @@
+{
+  "axis": "G2-multimodal-gapfill",
+  "as_of": "2026-08-25",
+  "cards": [
+    {
+      "id": "f-G2-001",
+      "claim": "Qwen3-VL 시리즈는 2025년 10월 4일 30B-A3B, 10월 15일 4B/8B, 10월 21일 2B/32B 순으로 공개되었고, 11월 27일 기술 리포트(논문)가 공개되었다.",
+      "category": "model",
+      "entity": "Alibaba / Qwen",
+      "model": "Qwen3-VL",
+      "value": "2025-10-04 ~ 2025-11-27 순차 공개",
+      "unit": "release_timeline",
+      "sources": [
+        {
+          "url": "https://github.com/QwenLM/Qwen3-VL",
+          "tier": "A",
+          "published": "2025-11-27",
+          "quote": "2025.11.27: Qwen3-VL 논문 공개 / 2025.10.21: Qwen3-VL-2B, 32B 출시 / 2025.10.15: Qwen3-VL-4B, 8B 출시 / 2025.10.4: Qwen3-VL-30B-A3B 출시"
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "원문은 영문이며, 인용은 WebFetch로 추출한 News 섹션 항목을 날짜순으로 정리한 것. 각 항목의 정확한 영문 원문은 GitHub README의 News 섹션에서 직접 대조 필요 — WebFetch 요약을 거쳤으므로 confidence를 medium으로 둠."
+    },
+    {
+      "id": "f-G2-002",
+      "claim": "Qwen3-VL-235B-A22B는 밀집(dense) 2B/4B/8B/32B와 MoE 30B-A3B/235B-A22B로 구성된 Qwen3-VL 모델 패밀리 중 최상위 MoE 모델이며, 명칭 자체가 총 235B 파라미터 중 22B가 활성화됨을 나타낸다(Qwen MoE 命名 관례 'A+활성파라미터').",
+      "category": "model",
+      "entity": "Alibaba / Qwen",
+      "model": "Qwen3-VL-235B-A22B",
+      "value": "235B total / A22B(활성 22B, 모델명 표기)",
+      "unit": "parameters",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2511.21631",
+          "tier": "A",
+          "published": "2025-11-27",
+          "quote": "The model family includes both dense (2B/4B/8B/32B) and mixture-of-experts (30B-A3B/235B-A22B) variants"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct",
+          "tier": "A",
+          "published": "2025-11-26",
+          "quote": "236B params"
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "arXiv 초록은 활성 파라미터 수치를 문장으로 명시하지 않고 'A22B'라는 모델명 표기로만 나타낸다(Qwen3 시리즈의 표준 MoE 명명 관례). HF 페이지의 safetensors 메타데이터 합산 총 파라미터는 235,670,022,896(약 235.7B)로 카드명(235B)과 HF 배지 표기(236B, 반올림)가 근소하게 다르다 — 둘 다 명시하고 반올림 차이로 기록."
+    },
+    {
+      "id": "f-G2-003",
+      "claim": "Qwen3-VL은 네이티브 256K 토큰 컨텍스트를 지원하며, 확장 시 최대 1M 토큰까지 처리 가능하다.",
+      "category": "model",
+      "entity": "Alibaba / Qwen",
+      "model": "Qwen3-VL-235B-A22B-Instruct",
+      "value": "native 256K / expandable 1M",
+      "unit": "context_length",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct",
+          "tier": "A",
+          "published": "2025-11-26",
+          "quote": "Native 256K context, expandable to 1M; handles books and hours-long video with full recall and second-level indexing."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-G2-004",
+      "claim": "Qwen3-VL 시리즈는 Apache-2.0 라이선스로 공개된다.",
+      "category": "model",
+      "entity": "Alibaba / Qwen",
+      "model": "Qwen3-VL",
+      "value": "Apache-2.0",
+      "unit": "license",
+      "sources": [
+        {
+          "url": "https://github.com/QwenLM/Qwen3-VL",
+          "tier": "A",
+          "published": "2025-11-27",
+          "quote": "Apache-2.0 license"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct",
+          "tier": "A",
+          "published": "2025-11-26",
+          "quote": "License: apache-2.0"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-G2-005",
+      "claim": "Qwen3-VL-235B-A22B-Instruct는 HuggingFace 기준 월간 다운로드 1,139,346회를 기록했다(조회 시점).",
+      "category": "adoption",
+      "entity": "Alibaba / Qwen",
+      "model": "Qwen3-VL-235B-A22B-Instruct",
+      "value": "1139346",
+      "unit": "downloads_per_month",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "Downloads last month: 1,139,346"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "다운로드 수는 조회 시점(2026-08-25) 스냅샷이며 매일 변동한다. HuggingFace API(models/Qwen/Qwen3-VL-235B-A22B-Instruct) 응답의 downloads 필드 값과 일치 확인함."
+    },
+    {
+      "id": "f-G2-006",
+      "claim": "Zhipu(THUDM/zai-org) CogVideoX-5b는 약 6B 파라미터 규모의 텍스트-투-비디오 모델로, 720x480 해상도에서 8fps로 최대 6초 길이의 영상을 생성한다.",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai (zai-org, 舊 THUDM)",
+      "model": "CogVideoX-5b",
+      "value": "6B params / 720x480 / 6s / 8fps",
+      "unit": "spec",
+      "sources": [
+        {
+          "url": "https://huggingface.co/zai-org/CogVideoX-5b",
+          "tier": "A",
+          "published": "2024-08-17",
+          "quote": "6B params"
+        },
+        {
+          "url": "https://huggingface.co/zai-org/CogVideoX-5b",
+          "tier": "A",
+          "published": "2024-08-17",
+          "quote": "720 x 480"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace safetensors 메타데이터 합산 파라미터는 5,570,283,072(약 5.57B)로 카드 배지 표기 '6B'는 반올림값. 저장소가 원래 THUDM 조직이었으나 현재 zai-org로 이전되어 있음(URL이 zai-org로 리다이렉트)."
+    },
+    {
+      "id": "f-G2-007",
+      "claim": "CogVideoX-5b는 자체 'CogVideoX LICENSE'로 배포되며, HuggingFace 페이지 생성일(공개일) 기준 2024년 8월 17일이다.",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "CogVideoX-5b",
+      "value": "CogVideoX LICENSE / 2024-08-17",
+      "unit": "license_and_date",
+      "sources": [
+        {
+          "url": "https://huggingface.co/zai-org/CogVideoX-5b",
+          "tier": "A",
+          "published": "2024-08-17",
+          "quote": "This model is released under the CogVideoX LICENSE"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "공개일은 HuggingFace API의 createdAt 필드(2024-08-17T11:42:28Z) 기준. 관련 논문(arXiv 2408.06072)도 2024년 8월 발표."
+    },
+    {
+      "id": "f-G2-008",
+      "claim": "CogVideoX LICENSE는 상업적 이용 시 사전 등록을 요구하며, 월간 서비스 방문자 수가 100만 명을 넘으면 별도의 상업 라이선스를 추가로 취득해야 한다고 명시한다.",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "CogVideoX",
+      "value": "무료 한도 월 100만 방문",
+      "unit": "license_commercial_terms",
+      "sources": [
+        {
+          "url": "https://huggingface.co/zai-org/CogVideoX-5b/blob/main/LICENSE",
+          "tier": "A",
+          "published": "2024-08-17",
+          "quote": "Users who wish to use the models for commercial purposes must register and obtain a basic commercial license; the number of service users (visits) for your commercial activities must not exceed 1 million visits per month; if the number of service users (visits) for your commercial activities exceeds 1 million visits per month, you need to contact our business team to obtain more commercial licenses"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "인용문은 LICENSE 파일 내 두 개 조항을 이어붙인 것 — 원문에서는 별도 문장으로 존재. 학술 연구 목적 사용은 'freely use'로 별도 허용됨."
+    },
+    {
+      "id": "f-G2-009",
+      "claim": "CogVideoX1.5-5B는 전작 대비 해상도가 1360x768로, 프레임 수가 최대 81프레임(16fps, 5~10초)으로 확장되었으며 HuggingFace 공개일은 2024년 11월 2일이다.",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "CogVideoX1.5-5B",
+      "value": "1360x768 / 81frames(16N+1) / 16fps",
+      "unit": "spec",
+      "sources": [
+        {
+          "url": "https://huggingface.co/zai-org/CogVideoX1.5-5B",
+          "tier": "A",
+          "published": "2024-11-02",
+          "quote": "Should be 16N + 1 where N <= 10 (default 81)"
+        },
+        {
+          "url": "https://huggingface.co/zai-org/CogVideoX1.5-5B",
+          "tier": "A",
+          "published": "2024-11-02",
+          "quote": "This model is released under the CogVideoX LICENSE"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "공개일은 HuggingFace API createdAt(2024-11-02T13:19:24Z) 기준. 라이선스는 CogVideoX-5b와 동일한 CogVideoX LICENSE."
+    },
+    {
+      "id": "f-G2-010",
+      "claim": "CogAgent-9B-20241220은 이중언어 오픈소스 VLM인 GLM-4V-9B를 기반으로 하며, HuggingFace safetensors 메타데이터 기준 총 파라미터는 약 13.9B(모델명의 '9B'는 기반 LLM 크기)이고 공개일은 2024년 12월 20일이다.",
+      "category": "model",
+      "entity": "Zhipu AI / Z.ai",
+      "model": "CogAgent-9B-20241220",
+      "value": "13.9B total(safetensors) / base: GLM-4V-9B",
+      "unit": "parameters_and_base",
+      "sources": [
+        {
+          "url": "https://huggingface.co/zai-org/CogAgent-9B-20241220",
+          "tier": "A",
+          "published": "2024-12-20",
+          "quote": "The `CogAgent-9B-20241220` model is based on [GLM-4V-9B](https://huggingface.co/THUDM/glm-4v-9b), a bilingual open-source VLM base model."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace API(models/zai-org/cogagent-9b-20241220?full=true)의 safetensors.parameters.BF16 값은 13,906,320,928(약 13.9B) — 비전 인코더 포함 총합으로 추정되며, 모델명의 '9B'는 언어모델 백본(GLM-4V-9B) 크기를 가리키는 것으로 보임. 라이선스는 페이지에 'Please follow the Model License for using the model weights'로만 안내되고 HF 태그는 license:other(커스텀)."
+    },
+    {
+      "id": "f-G2-011",
+      "claim": "DeepSeek-OCR은 '시각적 광학 압축(Contexts Optical Compression)'을 표방하는 약 3B 파라미터 모델로, MIT 라이선스로 공개되었으며 arXiv 논문 공개일은 2025년 10월 21일, HuggingFace 페이지 생성일은 2025년 10월 17일이다.",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-OCR",
+      "value": "3B params / MIT",
+      "unit": "spec_and_license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR",
+          "tier": "A",
+          "published": "2025-10-17",
+          "quote": "3B params"
+        },
+        {
+          "url": "https://arxiv.org/abs/2510.18234",
+          "tier": "A",
+          "published": "2025-10-21",
+          "quote": "DeepSeek-OCR: Contexts Optical Compression"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace 태그는 license:mit로 확인됨(API 조회). createdAt은 2025-10-17T06:22:05Z."
+    },
+    {
+      "id": "f-G2-012",
+      "claim": "DeepSeek-OCR은 HuggingFace 기준 월간 다운로드 2,395,340회로, 공개된 지 1년이 채 안 된 시점에서도 매우 높은 채택 규모를 보인다.",
+      "category": "adoption",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-OCR",
+      "value": "2395340",
+      "unit": "downloads_per_month",
+      "sources": [
+        {
+          "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-OCR",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "\"downloads\": 2395340"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace 공식 API(models/deepseek-ai/DeepSeek-OCR) 응답 JSON의 downloads 필드를 직접 조회한 값. 조회 시점(2026-08-25) 스냅샷."
+    },
+    {
+      "id": "f-G2-013",
+      "claim": "Janus-Pro는 시각 인코딩을 이해(understanding)와 생성(generation) 경로로 분리해 결합한 통합 멀티모달 LLM(unified understanding and generation MLLM)이며, 코드 저장소는 MIT 라이선스, 모델 가중치 사용은 별도의 DeepSeek Model License를 따른다.",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "Janus-Pro-7B",
+      "value": "unified MLLM / code:MIT, weights:DeepSeek Model License",
+      "unit": "spec_and_license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/Janus-Pro-7B",
+          "tier": "A",
+          "published": "2025-01-26",
+          "quote": "Janus-Pro is a unified understanding and generation MLLM, which decouples visual encoding for multimodal understanding and generation."
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/Janus-Pro-7B",
+          "tier": "A",
+          "published": "2025-01-26",
+          "quote": "This code repository is licensed under the MIT License. The use of Janus-Pro models is subject to DeepSeek Model License."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-G2-014",
+      "claim": "Janus-Pro는 arXiv 논문 공개일 2025년 1월 29일, HuggingFace 페이지 생성일 2025년 1월 26일로, DeepSeek-R1(2025년 1월 20일 공개) 직후에 이어진 릴리스다.",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "Janus-Pro-7B",
+      "value": "2025-01-26(HF) / 2025-01-29(arXiv)",
+      "unit": "release_date",
+      "sources": [
+        {
+          "url": "https://huggingface.co/api/models/deepseek-ai/Janus-Pro-7B",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "\"createdAt\": \"2025-01-26T12:05:50.000Z\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "DeepSeek-R1과의 시점 비교(1월 20일)는 이번 라운드 조사 범위 밖의 기존 카드 참고이므로 별도 확인 없이 배경 서술로만 남김 — 필요 시 A-open 축 카드와 교차검증 요망."
+    },
+    {
+      "id": "f-G2-015",
+      "claim": "DeepSeek-VL2는 MoE 구조의 비전-언어 모델 시리즈로 Tiny(총 3.4B/활성 1.0B), Small(총 16B/활성 2.8B), 표준(총 27B/활성 4.5B) 세 크기로 공개되며, HuggingFace safetensors 기준 표준 모델의 총 파라미터는 약 27.48B이다. 코드는 MIT, 모델은 DeepSeek Model License이며 상업적 사용을 지원한다.",
+      "category": "model",
+      "entity": "DeepSeek",
+      "model": "DeepSeek-VL2",
+      "value": "27B total(표준) / Tiny 1.0B, Small 2.8B, 표준 4.5B 활성",
+      "unit": "parameters",
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/deepseek-vl2",
+          "tier": "A",
+          "published": "2024-12-13",
+          "quote": "an advanced series of large Mixture-of-Experts (MoE) Vision-Language Models"
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/deepseek-vl2",
+          "tier": "A",
+          "published": "2024-12-13",
+          "quote": "This code repository is licensed under MIT License"
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/deepseek-vl2",
+          "tier": "A",
+          "published": "2024-12-13",
+          "quote": "DeepSeek-VL2 series supports commercial use"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace API(deepseek-ai/deepseek-vl2?full=true)의 safetensors.total은 27,480,134,248(약 27.48B). 공개일은 createdAt(2024-12-13T09:06:44Z) 기준."
+    },
+    {
+      "id": "f-G2-016",
+      "claim": "BGE-M3(BAAI General Embedding, M3-Embedding)는 밀집 검색(dense retrieval)·다중벡터 검색(multi-vector retrieval)·희소 검색(sparse retrieval) 세 기능을 동시에 지원하고 100개 이상의 언어를 지원하며 최대 8,192 토큰까지의 입력을 처리한다.",
+      "category": "model",
+      "entity": "BAAI (北京智源)",
+      "model": "BGE-M3",
+      "value": "100+langs / 8192 tokens / dense+multivector+sparse",
+      "unit": "spec",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2402.03216",
+          "tier": "A",
+          "published": "2024-02",
+          "quote": "semantic retrieval of more than 100 working languages"
+        },
+        {
+          "url": "https://arxiv.org/abs/2402.03216",
+          "tier": "A",
+          "published": "2024-02",
+          "quote": "dense retrieval, multi-vector retrieval, and sparse retrieval"
+        },
+        {
+          "url": "https://huggingface.co/BAAI/bge-m3",
+          "tier": "A",
+          "published": "2024-02",
+          "quote": "It is able to process inputs of different granularities, spanning from short sentences to long documents of up to 8192 tokens."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": ""
+    },
+    {
+      "id": "f-G2-017",
+      "claim": "BGE-M3는 MIT 라이선스로 공개되며, HuggingFace 기준 월간 다운로드 36,435,148회를 기록했다.",
+      "category": "adoption",
+      "entity": "BAAI (北京智源)",
+      "model": "BGE-M3",
+      "value": "36435148",
+      "unit": "downloads_per_month",
+      "sources": [
+        {
+          "url": "https://huggingface.co/BAAI/bge-m3",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "Downloads last month: 36,435,148"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "라이선스는 FlagEmbedding 저장소 README의 'FlagEmbedding is licensed under the MIT License' 문구를 근거로 함(별도 카드 f-G2-025 참조). 다운로드 수는 조회 시점 스냅샷."
+    },
+    {
+      "id": "f-G2-018",
+      "claim": "BAAI의 소형 영어 임베딩 모델 bge-small-en-v1.5는 2023년 9월 12일 공개된 MIT 라이선스 모델로, HuggingFace 기준 월간 다운로드 71,326,902회를 기록해 이번 조사에서 확인된 중국산 오픈 모델 중 최대 다운로드 규모를 보인다.",
+      "category": "adoption",
+      "entity": "BAAI (北京智源)",
+      "model": "bge-small-en-v1.5",
+      "value": "71326902",
+      "unit": "downloads_per_month",
+      "sources": [
+        {
+          "url": "https://huggingface.co/api/models/BAAI/bge-small-en-v1.5",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "\"downloads\": 71326902, \"license:mit\""
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace 공식 API(models/BAAI/bge-small-en-v1.5) 응답 JSON에서 직접 확인. createdAt은 2023-09-12T05:20:55Z. '이번 조사에서 확인된 중국산 오픈 모델 중 최대'라는 비교 판단은 이번 gap-fill 라운드에서 조회한 모델 목록 내 비교이며 전체 생태계 전수조사는 아님 — 과장 표현 주의."
+    },
+    {
+      "id": "f-G2-019",
+      "claim": "BGE-reranker-v2-m3는 0.6B 파라미터 규모의 다국어 리랭커로 Apache-2.0 라이선스로 공개되며, HuggingFace 기준 월간 다운로드 18,539,719회를 기록했다.",
+      "category": "model",
+      "entity": "BAAI (北京智源)",
+      "model": "BGE-reranker-v2-m3",
+      "value": "0.6B params / Apache-2.0 / 18539719 downloads",
+      "unit": "spec_and_adoption",
+      "sources": [
+        {
+          "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "0.6B params"
+        },
+        {
+          "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "Downloads last month: 18,539,719"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "리랭커는 질문과 문서를 함께 입력받아 임베딩이 아닌 유사도 점수를 직접 출력한다: 'Different from embedding model, reranker uses question and document as input and directly output similarity instead of embedding.'"
+    },
+    {
+      "id": "f-G2-020",
+      "claim": "Qwen3-Embedding-8B는 8B 파라미터, 최대 4096차원(32~4096 사용자 지정 가능) 임베딩, 최대 32K 토큰 컨텍스트를 지원하며 Apache-2.0 라이선스로 공개된다.",
+      "category": "model",
+      "entity": "Alibaba / Qwen",
+      "model": "Qwen3-Embedding-8B",
+      "value": "8B / dim up to 4096 / 32K context / Apache-2.0",
+      "unit": "spec",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+          "tier": "A",
+          "published": "2025-06",
+          "quote": "Number of Paramaters: 8B"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+          "tier": "A",
+          "published": "2025-06",
+          "quote": "Embedding Dimension: Up to 4096, supports user-defined output dimensions ranging from 32 to 4096"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+          "tier": "A",
+          "published": "2025-06",
+          "quote": "Context Length: 32k"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace safetensors 메타데이터 합산 총 파라미터는 7,567,295,488(약 7.57B)로 카드 표기 8B와 근소한 반올림 차이. 원문 오탈자 'Paramaters'는 모델 카드 원문 그대로 옮김."
+    },
+    {
+      "id": "f-G2-021",
+      "claim": "Qwen3-Embedding 8B 크기 모델은 2025년 6월 5일 기준 MTEB 다국어(multilingual) 리더보드에서 70.58점으로 1위를 기록했다고 모델 카드가 자체 발표한다.",
+      "category": "model",
+      "entity": "Alibaba / Qwen",
+      "model": "Qwen3-Embedding-8B",
+      "value": "70.58 (MTEB multilingual, 2025-06-05 기준)",
+      "unit": "benchmark",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+          "tier": "A",
+          "published": "2025-06",
+          "quote": "The 8B size embedding model ranks **No.1** in the MTEB multilingual leaderboard (as of June 5, 2025, score **70.58**)"
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "개발사(Qwen팀) 자체 발표 수치 — note: 개발사 발표 기준. MTEB 리더보드는 순위가 계속 갱신되므로 2025-06-05 시점 스냅샷임을 명시. 독립 리더보드에서 as_of 2026-08-25 기준 재확인 필요."
+    },
+    {
+      "id": "f-G2-022",
+      "claim": "Alibaba GTE 계열의 gte-Qwen2-7B-instruct는 7B 파라미터, 3584차원 임베딩, 최대 32K 토큰 입력을 지원하는 Apache-2.0 모델로, HuggingFace 기준 월간 다운로드 121,115회를 기록했다.",
+      "category": "model",
+      "entity": "Alibaba (Alibaba-NLP / Tongyi Lab)",
+      "model": "gte-Qwen2-7B-instruct",
+      "value": "7B / dim 3584 / 32k context / Apache-2.0 / 121115 downloads",
+      "unit": "spec_and_adoption",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct",
+          "tier": "A",
+          "published": "2024",
+          "quote": "gte-Qwen2-7B-instruct is the latest model in the gte (General Text Embedding) model family that ranks No.1 in both English and Chinese evaluations"
+        },
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct",
+          "tier": "A",
+          "published": "2024",
+          "quote": "Embedding Dimension: 3584"
+        },
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "Downloads last month: 121,115"
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "'ranks No.1' 문구는 개발사 자체 발표 기준 — note 처리. 모델 카드에 정확한 최초 공개월 표기가 확인되지 않아 published를 연도 단위로만 기록."
+    },
+    {
+      "id": "f-G2-023",
+      "claim": "Alibaba GTE 계열의 다국어 소형 모델 gte-multilingual-base는 305M 파라미터로 70개 이상의 언어와 최대 8,192 토큰 입력을 지원하며 Apache-2.0 라이선스로 공개되고, HuggingFace 기준 월간 다운로드 1,314,034회를 기록했다.",
+      "category": "model",
+      "entity": "Alibaba (Alibaba-NLP)",
+      "model": "gte-multilingual-base",
+      "value": "305M / 70+ langs / 8192 tokens / Apache-2.0",
+      "unit": "spec_and_adoption",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/gte-multilingual-base",
+          "tier": "A",
+          "published": "2024-07-20",
+          "quote": "Model Size: 305M"
+        },
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/gte-multilingual-base",
+          "tier": "A",
+          "published": "2024-07-20",
+          "quote": "Supports over 70 languages"
+        },
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/gte-multilingual-base",
+          "tier": "A",
+          "published": "2024-07-20",
+          "quote": "Downloads last month: 1,314,034"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "공개일은 HuggingFace API createdAt(2024-07-20T08:37:29Z 근사치) 기준."
+    },
+    {
+      "id": "f-G2-024",
+      "claim": "Qwen3-Reranker-8B는 8B 파라미터, 100개 이상 언어를 지원하는 Apache-2.0 리랭커 모델이며, CMTEB-R 77.45점·MMTEB-R 72.94점의 평가 결과를 모델 카드가 자체 게시한다.",
+      "category": "model",
+      "entity": "Alibaba / Qwen",
+      "model": "Qwen3-Reranker-8B",
+      "value": "8B / 100+ langs / Apache-2.0",
+      "unit": "spec_and_benchmark",
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B",
+          "tier": "A",
+          "published": "2025-06",
+          "quote": "Model Type: Text Reranking / Supported Languages: 100+ Languages"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B",
+          "tier": "A",
+          "published": "2025-06",
+          "quote": "Number of Paramaters: 8B"
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "CMTEB-R/MMTEB-R 점수는 개발사 자체 평가표 기준(note: 개발사 발표 기준). 공개일은 HuggingFace API createdAt(2025-05-29)을 근거로 2025-06으로 기록."
+    },
+    {
+      "id": "f-G2-025",
+      "claim": "BGE(BAAI General Embedding) 프로젝트는 검색증강 LLM(retrieval-augmented LLMs)에 초점을 둔 BAAI 산하 FlagOpen 오픈소스 이니셔티브의 하나이며, FlagEmbedding 저장소는 MIT 라이선스로 배포된다.",
+      "category": "factor",
+      "entity": "BAAI (北京智源) / FlagOpen",
+      "model": "BGE / FlagEmbedding",
+      "value": "MIT license",
+      "unit": "org_and_license",
+      "sources": [
+        {
+          "url": "https://github.com/FlagOpen/FlagEmbedding",
+          "tier": "A",
+          "published": "2025-03-06",
+          "quote": "BGE (BAAI General Embedding) focuses on retrieval-augmented LLMs, consisting of the following projects currently"
+        },
+        {
+          "url": "https://github.com/FlagOpen/FlagEmbedding",
+          "tier": "A",
+          "published": "2025-03-06",
+          "quote": "FlagEmbedding is licensed under the [MIT License]"
+        },
+        {
+          "url": "https://github.com/FlagOpen",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "FlagOpen, an open-source initiative by the Beijing Academy of Artificial Intelligence (BAAI), aims to foster an open-source ecosystem for AI technologies."
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "published 날짜는 README 내 확인 가능한 최신 News 항목(3/6/2025 BGE-VL 소개) 기준. FlagOpen 조직 설명 문구는 조직 소개 페이지에서 발췌, 날짜 표기가 없어 조회일(as_of)로 published를 대체 기록."
+    },
+    {
+      "id": "f-G2-026",
+      "claim": "BAAI는 2026년 7월 23일 딥리서치 에이전트 모델 AREX(AREX-Base)를 공개했다. Qwen3.5-122B-A10B를 기반으로 한 MoE 구조로 총 122B 파라미터 중 10B가 활성화되며, 컨텍스트 길이 262,144 토큰, Apache-2.0 라이선스로 배포된다.",
+      "category": "model",
+      "entity": "BAAI (北京智源)",
+      "model": "AREX-Base",
+      "value": "122B total / 10B active / 262144 context / Apache-2.0",
+      "unit": "parameters",
+      "sources": [
+        {
+          "url": "https://huggingface.co/BAAI/AREX-Base",
+          "tier": "A",
+          "published": "2026-07-23",
+          "quote": "It is built on Qwen3.5-122B-A10B and uses a Mixture-of-Experts architecture with 122B total parameters and 10B activated parameters."
+        },
+        {
+          "url": "https://huggingface.co/BAAI/AREX-Base",
+          "tier": "A",
+          "published": "2026-07-23",
+          "quote": "Context length: 262,144 tokens"
+        },
+        {
+          "url": "https://huggingface.co/BAAI/AREX-Base",
+          "tier": "A",
+          "published": "2026-07-23",
+          "quote": "AREX-Base is released under the Apache License 2.0"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "공개일은 HuggingFace API createdAt(2026-07-23T17:19:38Z) 기준. HF safetensors 합산 총 파라미터는 122,562,817,776(약 122.56B)로 카드 수치(122B)와 일치. AREX는 'AREX is a family of deep research agents developed by the Beijing Academy of Artificial Intelligence (BAAI)'로 소개되며, 장기 검색·근거 수집·계획 수정이 필요한 과업을 겨냥한다. 동일 패밀리의 경량판 AREX-Turbo(4B, Qwen3.5-4B 기반)도 같은 날 공개됨."
+    },
+    {
+      "id": "f-G2-027",
+      "claim": "BAAI의 AquilaMed-RL은 Aquila 계열을 기반으로 지속사전학습·SFT·RL을 거쳐 만든 의료 특화 8B 모델로, 자체 'BAAI Aquila Model Licence Agreement'로 배포된다. 관련 arXiv 논문은 2024년 6월 18일 공개, HuggingFace 페이지 생성일은 2024년 6월 12일이다.",
+      "category": "model",
+      "entity": "BAAI (北京智源)",
+      "model": "AquilaMed-RL",
+      "value": "8B / BAAI Aquila Model Licence Agreement",
+      "unit": "spec_and_license",
+      "sources": [
+        {
+          "url": "https://huggingface.co/BAAI/AquilaMed-RL",
+          "tier": "A",
+          "published": "2024-06-12",
+          "quote": "Building upon the Aquila model, we continued pre-training, SFT (Supervised Fine-Tuning), and RL (Reinforcement Learning)"
+        },
+        {
+          "url": "https://huggingface.co/BAAI/AquilaMed-RL",
+          "tier": "A",
+          "published": "2024-06-12",
+          "quote": "Aquila series open-source model is licensed under BAAI Aquila Model Licence Agreement"
+        }
+      ],
+      "confidence": "high",
+      "as_of": "2026-08-25",
+      "note": "HuggingFace API createdAt은 2024-06-12T03:03:11Z, lastModified는 2026-08-18로 최근 갱신되었으나 모델 자체의 최초 공개는 2024년 중반임 — '최신 모델'로 오인하지 않도록 주의. arXiv 2406.12182는 관련 연구 논문으로 추정되나 이 모델 카드가 직접 인용하는 논문인지는 재확인 필요."
+    },
+    {
+      "id": "f-G2-028",
+      "claim": "2026년 8월 25일 기준 BAAI의 HuggingFace 조직 페이지 최근 업데이트 모델 목록에는 신규 대형 Aquila 세대 파운데이션 모델이 보이지 않고, 대신 딥리서치 에이전트(AREX-Base/Turbo), 의료 특화 파생 모델(AquilaMed-RL), 데이터 품질 분류기(IndustryCorpus2_DataRater/Classifier, CCI3-HQ-Classifier) 등이 상위에 노출된다.",
+      "category": "factor",
+      "entity": "BAAI (北京智源)",
+      "model": "BAAI 조직 라인업",
+      "value": "AREX·데이터 분류기 중심",
+      "unit": "org_lineup_snapshot",
+      "sources": [
+        {
+          "url": "https://huggingface.co/BAAI",
+          "tier": "A",
+          "published": "2026-08-25",
+          "quote": "BAAI/AREX-Turbo ... Text Generation • 5B • Updated 14 days ago; BAAI/AREX-Base ... Text Generation • 123B • Updated 14 days ago; BAAI/AquilaMed-RL ... Text Generation • 8B • Updated 7 days ago; BAAI/CCI3-HQ-Classifier ... 0.6B • Updated 7 days ago; BAAI/IndustryCorpus2_Classifier ... 0.6B • Updated 6 days ago; BAAI/IndustryCorpus2_DataRater ... 0.6B • Updated 6 days ago"
+        }
+      ],
+      "confidence": "medium",
+      "as_of": "2026-08-25",
+      "note": "이는 조직 페이지 '최근 업데이트' 정렬 기준 스냅샷 관찰이며, BAAI 전체 산하 프로젝트(FlagEmbedding/BGE, FlagData, RoboBrain 등 GitHub 조직 다수)를 전수조사한 결과는 아니다. B-bigtech 축의 기존 coverage_gap('Aquila/Aquila2 세대 이후 신규 대형 파운데이션 모델을 정식 출시했다는 근거를 찾지 못함')과 정합적이며, BAAI의 활동 축이 대형 자체 파운데이션 모델 경쟁보다 에이전트(AREX)·임베딩(BGE, 별도 FlagOpen 조직)·데이터 품질 도구·로보틱스(FlagOpen/RoboBrain 등)로 분산되어 있음을 시사한다."
+    }
+  ],
+  "coverage_gaps": [
+    "Zhipu CogView 계열: CogView4-6B는 이전 라운드(C-multimodal_scout.json f-C-multimodal-030/031)에서 이미 카드화되어 이번 라운드에서는 중복 조사하지 않음. CogView1/2/3의 정확한 파라미터·라이선스 변천사는 미확인.",
+    "Qwen-VL 최초 세대(2023년 Qwen-VL, Qwen-VL-Chat)의 정확한 사양·라이선스는 이번 라운드에서 확인하지 못함 — Qwen2.5-VL/Qwen3-VL 최신 세대 위주로 조사함.",
+    "Qwen2.5-VL-72B-Instruct의 라이선스가 'License: qwen'(커스텀, Apache 아님)으로 표기되는 것을 HuggingFace 페이지에서 확인했으나, 이 커스텀 'Qwen 라이선스'의 정확한 조항(상업적 사용 제한 여부 등) 원문은 이번 라운드에서 대조하지 못해 카드화하지 않음 — 다음 라운드 보완 필요.",
+    "CogAgent의 최초 버전(CogAgent-18B, 2023)의 독립적인 모델 카드·라이선스는 이번 라운드에서 별도 확인하지 못했다 — CogAgent-9B-20241220 모델 카드 내 배경 설명으로만 존재를 확인함.",
+    "DeepSeek의 OCR/Janus 계열 API 가격(관리형 서비스로 제공되는지 여부 포함)은 확인하지 못함 — 두 모델 모두 가중치 공개형이며 별도 API 가격 페이지를 찾지 못함.",
+    "BGE·GTE·Qwen3-Embedding 세 계열의 독립 MTEB 리더보드(huggingface.co/spaces/mteb/leaderboard) 실시간 순위는 페이지가 JS 렌더링 기반이라 이번 라운드의 WebFetch로는 직접 조회하지 못했다 — 각 모델 카드에 실린 개발사 자체 발표 수치만 기록했고 confidence를 medium으로 낮춤.",
+    "BAAI의 FlagOpen 산하 GitHub 조직(FlagOpen/RoboBrain2.5 등)은 로보틱스·에이전트 계열로 확인되었으나, 이들이 'LLM'으로 분류될 수 있는지 애매하여 이번 라운드에서는 정식 팩트카드로 만들지 않고 f-G2-028의 note에만 언급함.",
+    "BAAI AquilaMed-RL의 HuggingFace lastModified(2026-08-18)가 최근이지만 실제 모델 콘텐츠(가중치)가 이때 갱신된 것인지, 메타데이터만 갱신된 것인지는 커밋 히스토리를 직접 대조하지 못해 확정하지 못함.",
+    "이번 라운드는 WebSearch 도구의 세션 예산이 소진된 상태에서 진행되어(200/200 소진), 전량 WebFetch(URL 직접 접근) 및 HuggingFace 공식 API 호출로만 조사했다. 따라서 미리 알고 있는 URL 패턴(huggingface.co/{org}/{model})에 없는, 검색으로만 발견 가능했을 신규 모델(특히 2026년 상반기 이후 소규모 발표)을 놓쳤을 가능성이 있다."
+  ],
+  "searched_queries": [
+    "(WebSearch 예산 소진으로 검색 대신 WebFetch/HuggingFace API 직접 접근으로 대체)",
+    "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "https://github.com/QwenLM/Qwen3-VL",
+    "https://arxiv.org/abs/2511.21631 (Qwen3-VL technical report)",
+    "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct",
+    "https://huggingface.co/THUDM/CogVideoX-5b -> https://huggingface.co/zai-org/CogVideoX-5b",
+    "https://huggingface.co/zai-org/CogVideoX1.5-5B",
+    "https://huggingface.co/zai-org/CogAgent-9B-20241220 (구 THUDM/cogagent-9b-20241220)",
+    "https://huggingface.co/deepseek-ai/DeepSeek-OCR",
+    "https://arxiv.org/abs/2510.18234",
+    "https://huggingface.co/deepseek-ai/Janus-Pro-7B, Janus-Pro-1B",
+    "https://huggingface.co/deepseek-ai/deepseek-vl2",
+    "https://huggingface.co/BAAI/bge-m3",
+    "https://arxiv.org/abs/2402.03216 (M3-Embedding)",
+    "https://huggingface.co/BAAI/bge-small-en-v1.5, bge-large-en-v1.5, bge-large-zh-v1.5",
+    "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+    "https://huggingface.co/Qwen/Qwen3-Embedding-8B, Qwen3-Embedding-0.6B",
+    "https://huggingface.co/Qwen/Qwen3-Reranker-8B",
+    "https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct, gte-multilingual-base",
+    "https://huggingface.co/BAAI (조직 페이지)",
+    "https://github.com/FlagOpen, https://github.com/FlagOpen/FlagEmbedding",
+    "https://huggingface.co/BAAI/AREX-Base, AREX-Turbo, AquilaMed-RL",
+    "https://huggingface.co/api/models/{model_id}?full=true (safetensors/createdAt/downloads/tags 직접 조회, 다수 모델에 반복 사용)"
+  ]
+}
