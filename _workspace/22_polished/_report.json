@@ -1,0 +1,63 @@
+{
+ "as_of": "2026-08-26",
+ "cause": "사실 밀도 과다·문장 리듬 없음(번역투 아님)",
+ "sections": [
+  {
+   "id": "hero",
+   "status": "polished",
+   "chars_before": 767,
+   "chars_after": 792
+  },
+  {
+   "id": "timeline",
+   "status": "polished",
+   "chars_before": 6004,
+   "chars_after": 6358
+  },
+  {
+   "id": "players",
+   "status": "polished",
+   "chars_before": 6450,
+   "chars_after": 6910
+  },
+  {
+   "id": "position",
+   "status": "polished",
+   "chars_before": 6971,
+   "chars_after": 7425
+  },
+  {
+   "id": "why",
+   "status": "polished",
+   "chars_before": 6278,
+   "chars_after": 6484
+  },
+  {
+   "id": "tech",
+   "status": "polished",
+   "chars_before": 7413,
+   "chars_after": 7649
+  },
+  {
+   "id": "chips",
+   "status": "polished",
+   "chars_before": 6465,
+   "chars_after": 6902
+  },
+  {
+   "id": "outlook",
+   "status": "polished",
+   "chars_before": 5042,
+   "chars_after": 5273
+  },
+  {
+   "id": "method",
+   "status": "polished",
+   "chars_before": 3014,
+   "chars_after": 3228
+  }
+ ],
+ "passed": 9,
+ "rejected": 0,
+ "note": "tech 는 단서 꼬리 다양화를 한 번 더 시도했으나 뜻이 약해져 1차 결과로 되돌렸다."
+}

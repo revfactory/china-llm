@@ -1,6 +1,6 @@
 ---
 name: china-llm-site
-description: "중국 LLM 조사부터 한국어 설명 웹페이지 제작·GitHub Pages 배포까지 전체 과정을 조율하는 오케스트레이터. 중국 LLM 조사해줘, 중국 AI 모델 정리, DeepSeek·Qwen·Kimi·GLM 조사, 중국 LLM 발전 요인 분석, 기술 차별성 정리, 조사 결과로 웹페이지 만들기, 인터랙티브 사이트 제작, github pages 에 올리기 요청 시 반드시 이 스킬을 사용할 것. 후속 작업에도 사용한다 — 다시 실행, 재실행, 업데이트, 최신 모델 추가, 내용 보완, 섹션 수정, 이미지 교체, 원고만 다시, 조사만 다시, 사이트 디자인 개선, 배포 갱신, 이전 결과 기반 개선 요청이 여기 해당한다."
+description: "중국 LLM 조사부터 한국어 설명 웹페이지 제작·GitHub Pages 배포까지 전체 과정을 조율하는 오케스트레이터. 중국 LLM 조사해줘, 중국 AI 모델 정리, DeepSeek·Qwen·Kimi·GLM 조사, 중국 LLM 발전 요인 분석, 기술 차별성 정리, 조사 결과로 웹페이지 만들기, 인터랙티브 사이트 제작, github pages 에 올리기 요청 시 반드시 이 스킬을 사용할 것. 후속 작업에도 사용한다 — 다시 실행, 재실행, 업데이트, 최신 모델 추가, 내용 보완, 섹션 수정, 이미지 교체, 원고만 다시, 조사만 다시, 사이트 디자인 개선, 배포 갱신, 이전 결과 기반 개선 요청이 여기 해당한다. 한글이 어색하다·안 읽힌다·딱딱하다·자연스럽게 다시 써 달라는 지적도 여기서 처리한다."
 ---
 
 # 중국 LLM 조사·웹페이지 오케스트레이터
@@ -34,6 +34,7 @@ Phase 2가 `Workflow` 도구를 쓴다. 사용자가 이 스킬을 트리거한 
 | `visual-director` | opus | 이미지 기획·생성 | `visual-assets`, `codex-image` |
 | `web-builder` | opus | 사이트 구현 | `interactive-web` |
 | `qa-inspector` | opus | 검수 | `site-qa` |
+| `korean-polisher` | sonnet | 원고 문장 호흡 다듬기 | `korean-polish`, `codex-cli` |
 | `deploy-operator` | sonnet | 배포 | `gh-pages-deploy` |
 
 ## 작업 공간
@@ -46,6 +47,7 @@ _workspace/
 ├── 12_verified/verified_facts.json, refuted.json
 ├── 20_design/site_spec.json, site_spec.md
 ├── 21_copy/{section_id}.md
+├── 22_polished/{section_id}.md, _report.json
 ├── 30_visual/art_direction.md, prompts.json, manifest.json, raw/
 ├── 40_qa/qa_report_{n}.json
 └── 50_deploy/deploy_log.md
@@ -72,6 +74,7 @@ site/                          # 최종 산출물. 이것만 배포된다
 |------|----------------|
 | "최신 모델 추가해줘" | 2(해당 축만 resume) → 3 → 4 원고 → 5 → 6 |
 | "이 문단 더 쉽게" | 4 원고(해당 섹션만) → 5 → 6 |
+| "한글이 어색하다·안 읽힌다" | **4.5 윤문** → 5 → 6 |
 | "이미지 다시" | 4 이미지(해당 슬롯만) → 5 → 6 |
 | "디자인 바꿔줘" | 5 → 6 |
 | "다시 배포" | 7 |
@@ -226,6 +229,33 @@ Agent(subagent_type: "korean-writer",
 원고 집필자를 둘로 나눌 때는 **용어집을 공유시킨다.** 각자 다른 이름으로 같은 개념을 부르면 사이트 전체에서 용어가 갈린다. 첫 번째 집필자의 `glossary`를 두 번째 집필자 프롬프트에 넣는다.
 
 `needs_fact`가 돌아오면 Phase 2를 해당 카드만 부분 재실행한다. 채워 넣지 않는다.
+
+## Phase 4.5 — 윤문 (선택, 서브에이전트)
+
+사용자가 "한글이 어색하다", "안 읽힌다", "딱딱하다"고 지적할 때만 돈다. 초기 실행에서는 건너뛴다.
+
+**먼저 원인을 가른다.** "어색하다"는 원인이 여러 가지고 처방이 다르다.
+
+```bash
+python3 .claude/skills/korean-polish/scripts/diagnose.py _workspace/21_copy
+```
+
+| 진단 | 처방 |
+|------|------|
+| 번역투 패턴이 많다 | `korean-writer` 에게 `korean` 스킬로 재작성 지시 |
+| 용어가 자리마다 다르다 | `korean-writer` 에게 용어집 재적용 지시 |
+| 밀도 과다·리듬 없음·단서 패턴화 | `korean-polisher` 호출 (아래) |
+
+```
+Agent(subagent_type: "korean-polisher", run_in_background: false,
+      prompt: "_workspace/21_copy/*.md 의 문장 호흡을 다듬어라. korean-polish 스킬을 먼저 읽어라.
+               사실·조건·구조는 그대로 두고 호흡만 고친다. 대조 스크립트를 반드시 돌리고
+               blocker 가 나온 섹션은 반려하라. 결과는 _workspace/22_polished/ 에.")
+```
+
+**통과한 섹션만 반영한다.** `_report.json` 의 `status` 가 `polished` 인 것만 `_workspace/21_copy/` 로 옮기고, 반려된 섹션은 원본을 유지한다. 반려 건수를 최종 보고에 적는다 — 몇 개가 반려됐는지가 이 작업의 신뢰도다.
+
+반영 후에는 **Phase 5(구현)를 다시 돌려야 한다.** 원고가 바뀌었으므로 HTML 의 해당 문단을 교체해야 한다.
 
 ## Phase 5 — 구현 (서브에이전트)
 
