@@ -69,6 +69,32 @@ bash ../interactive-web/scripts/serve.sh site 8000
 **매니페스트 ↔ HTML ↔ 파일**
 `manifest.json`의 슬롯마다 HTML의 `src`와 실제 파일을 셋 다 확인한다. `status: "failed"`인 슬롯의 자리가 무너지지 않았는지도 본다.
 
+**원고 ↔ 구현 문단 대조**
+원고의 문단이 실제로 HTML 에 옮겨졌는지 하나씩 확인한다. 사양 대조는 "섹션이 다 있는가"를 보고 사실 대조는 "수치가 근거에 있는가"를 보는데, **그 사이에 이 검사가 있다.** 섹션도 있고 수치도 맞는데 문단 하나가 통째로 빠질 수 있다.
+
+```bash
+python3 - <<'EOF'
+import pathlib, re, json
+h = pathlib.Path("site/index.html").read_text(encoding="utf-8")
+plain = re.sub(r"\s+"," ", re.sub(r"<[^>]+>"," ",
+        re.sub(r"<script.*?</script>|<style.*?</style>"," ",h,flags=re.S)))
+spec = json.loads(pathlib.Path("_workspace/20_design/site_spec.json").read_text(encoding="utf-8"))
+def norm(md):   # 마크다운 강조·링크를 벗겨야 대조가 된다
+    s = re.sub(r"\*\*(.+?)\*\*", r"\1", md)
+    s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)
+    return re.sub(r"\s+"," ", s).strip()
+for s in sorted(spec["sections"], key=lambda x: x.get("order",99)):
+    body = pathlib.Path(f"_workspace/21_copy/{s['id']}.md").read_text(encoding="utf-8").split("\n---\n",1)[-1]
+    paras = [norm(x) for x in body.split("\n\n")
+             if len(x.strip())>60 and not x.strip().startswith(("#","-","|"))]
+    miss = [x for x in paras if x[:40] not in plain]
+    print(f"  {'OK ' if not miss else '빠짐'} {s['id']:<10} {len(paras)}개")
+    for m in miss: print(f"       {m[:70]}…")
+EOF
+```
+
+**미매칭이 나오면 실제로 빠진 것인지 먼저 확인하라.** `<strong>` 같은 인라인 태그를 벗기면 공백이 생겨 오탐이 난다. 고유한 문구로 `grep` 해서 실재를 확인한 뒤 판정한다. 반대로 **같은 문단이 두 번 들어간 경우**도 이 검사로 잡힌다 — 여럿이 동시에 고치면 생긴다.
+
 **용어 일관성**
 같은 대상을 문서 전체에서 한 이름으로 부르는지 확인한다.
 
@@ -84,6 +110,7 @@ grep -o 'MoE\|전문가 혼합\|혼합 전문가' site/index.html | sort | uniq 
 |----|----------|
 | 사실 | 본문의 모든 수치·날짜가 팩트카드에 있는가 / 조건이 함께 적혔는가 / 개발사 발표 수치에 그 표시가 있는가 / 조사 기준일이 페이지에 있는가 |
 | 사양 | 모든 섹션이 구현되었는가 / 순서와 제목이 맞는가 / 시각 요소 종류가 사양대로인가 |
+| 원고 반영 | 원고의 모든 문단이 HTML 에 있는가 / 같은 문단이 두 번 들어가지 않았는가 |
 | 자산 | 이미지·데이터·vendor 파일이 실제로 있는가 / 경로가 상대 경로인가 / alt 가 있는가 |
 | 동작 | 콘솔 오류 0건 / 3D·스크롤·슬라이드·차트가 실제로 도는가 / 스크립트 하나가 죽어도 나머지가 사는가 |
 | 반응형 | 375·768·1440px 에서 넘침·겹침·잘림 없음 / sticky 가 모바일에서 풀리는가 |

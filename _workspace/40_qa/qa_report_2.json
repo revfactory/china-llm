@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "pass_meaning": "공개 주소 기준 blocker 0건. 배포를 되돌릴 사유는 없다. major 1건, minor 1건이 남아 있고 둘 다 같은 차트(ch-adoption-share)에 있다.",
+  "round": 2,
+  "target": "https://revfactory.github.io/china-llm/ (공개 주소, 1차는 로컬 127.0.0.1:8765)",
+  "inspected_at": "2026-08-26 07:58 KST",
+  "verified_facts_mtime": "2026-08-26 07:55:04",
+  "deploy_specific_checks": [
+    {
+      "item": "하위 경로에서 import map 해석",
+      "result": "통과 — three.js 가 https://revfactory.github.io/china-llm/vendor/three/three.module.js 로 정확히 풀렸다. 콘솔 오류 0건, documentElement.dataset.vendorMissing 은 null 이라 vendor 5종 전부 올라왔다"
+    },
+    {
+      "item": "하위 경로에서 fetch('./data/*.json')",
+      "result": "통과 — 8개 전부 https://revfactory.github.io/china-llm/data/*.json 으로 요청됐고 200. 차트 8개 전부 Chart.js 인스턴스 생성, .viz__error 0건"
+    },
+    {
+      "item": "이미지",
+      "result": "통과 — img 9장 전부 로딩(naturalWidth>0), 깨진 것 0건. hero 배경까지 10슬롯 전부 표시"
+    },
+    {
+      "item": "3D 히어로",
+      "result": "통과 — data-mode=webgl, CANVAS 생성"
+    },
+    {
+      "item": "HTTP 상태",
+      "result": "통과 — 문서 200, 리소스 36건 중 4xx/5xx 0건"
+    },
+    {
+      "item": "og 메타",
+      "result": "통과 — og:image, og:url 모두 https://revfactory.github.io/china-llm/... 절대 URL"
+    },
+    {
+      "item": "콘솔",
+      "result": "통과 — 1440px·768px·375px, 일반/모션최소화 전 조합에서 오류 0건 경고 0건"
+    }
+  ],
+  "regression_of_round1": [
+    {
+      "id": "qa1-001",
+      "was": "blocker",
+      "axis": "사실",
+      "status": "해소 확인",
+      "evidence": "페이지가 검증 통과 433 · 기각 88 · 확인 못 함 113 · 정정값 확보 84 · 중국 기업 33곳을 말한다. 07:55:04 판 verified_facts.json 의 counts(433/88/113/84)와 entity_canon 계산값(cn-lab 13 + cn-bigtech 14 + cn-chip 6 = 33)에 정확히 일치한다. 옛 값 426·86장·82장·32곳은 페이지에서 전부 사라졌다. 카운터 타일도 433장/88장/113장/84장"
+    },
+    {
+      "id": "qa1-002",
+      "was": "major",
+      "axis": "반응형",
+      "status": "해소 확인",
+      "evidence": "대체 표 8개가 전부 DIV.viz__data-scroll(overflow-x: auto) 안에 들어갔다. 375px 에서 상자(323px)를 넘는 6개 — 출력 단가와 지능지수 428, 플랫폼별 중국 모델 비중 607, 2024년 5월 가격 인하 768, 총 파라미터와 활성 비율 486, 국산 칩 4사 매출 477, 라이선스 구성 567 — 모두 scrollLeft 이동이 실제로 되는 것을 확인했다(canScroll=true). 나머지 2개는 상자에 들어가 스크롤이 필요 없다. 페이지 자체 가로 스크롤은 여전히 없다"
+    },
+    {
+      "id": "qa1-003",
+      "was": "minor",
+      "axis": "자산",
+      "status": "해소 확인",
+      "evidence": "og:image=https://revfactory.github.io/china-llm/assets/img/img-hero-poster.webp, og:url=https://revfactory.github.io/china-llm/"
+    },
+    {
+      "id": "qa1-004",
+      "was": "minor",
+      "axis": "접근성",
+      "status": "해소 확인",
+      "evidence": "firstSlideMessage='첫 슬라이드입니다', lastSlideMessage='마지막 슬라이드입니다'. a11y 문구 6개를 훑어 영어로 남은 것 0건"
+    },
+    {
+      "id": "qa1-005",
+      "was": "minor",
+      "axis": "접근성",
+      "status": "해소 확인",
+      "evidence": "lang 이 zh 로 시작하는 요소 42개"
+    },
+    {
+      "id": "qa1-006",
+      "was": "major",
+      "axis": "반응형",
+      "status": "미해소 — 공개 주소에서 그대로 재현",
+      "evidence": "ch-adoption-share 세로축 폭이 여전히 117px 이고 라벨 3개가 잘린다: '허깅페이스 좋아요 상위 20 (최근 30일)' 169px, '허깅페이스 다운로드 상위 30 (text-generation)' 210px, 'OpenCompass 26년 07월 상위 15' 161px. 화면에는 '가요 상위 20 (최근 30일)', '긔 30 (text-generation)', 'ass 26년 07월 상위 15' 로 보인다"
+    },
+    {
+      "id": "qa1-007",
+      "was": "minor",
+      "axis": "사실",
+      "status": "미해소 — 공개 주소에서 그대로 재현",
+      "evidence": "막대 색이 여전히 #35d6bd 와 #7bb2f0 두 가지이고, figcaption 에 색 설명도 '125/419' 도 없다"
+    }
+  ],
+  "open_findings": [
+    {
+      "id": "qa1-006",
+      "axis": "반응형",
+      "severity": "major",
+      "where": "ch-adoption-share — 폭 375px 에서 세로축(플랫폼 이름) 눈금 라벨",
+      "expected": "막대마다 어느 플랫폼인지 읽을 수 있어야 한다. 이 차트의 목적 자체가 플랫폼 간 비교이고, aria-label 도 플랫폼 이름으로 최고·최저를 설명한다",
+      "actual": "캔버스 폭 299px 중 세로축에 117px 만 배정돼 라벨 5개 중 3개가 왼쪽에서 잘린다. 말줄임표도 없이 글자 중간에서 끊겨 '가요 상위 20 (최근 30일)'(원래 '허깅페이스 좋아요 상위 20 (최근 30일)', 169px 필요), '긔 30 (text-generation)'(원래 '허깅페이스 다운로드 상위 30 (text-generation)', 210px 필요), 'ass 26년 07월 상위 15'(원래 'OpenCompass 26년 07월 상위 15', 161px 필요)로 보인다. 위 두 막대는 어느 플랫폼인지 알 수 없다. 1440px·768px 에서는 정상",
+      "repro": "폭 375px 로 열고 #position 의 '플랫폼별 목록에서 중국 모델이 차지한 자리' 차트 왼쪽 라벨을 본다. 콘솔: const c=Chart.getChart(document.querySelector('[data-chart-id=ch-adoption-share]')); c.scales.y.width  → 117",
+      "scope": "가로 막대 차트 6개를 전부 재 봤고 이 차트에서만 발생한다. 나머지 5개(ch-price-war, ch-chip-revenue, ch-params-active, ch-license-split, ch-gguf)는 라벨을 두 줄로 나눠 두어 375px 에서도 전부 보인다",
+      "fix_hint": "다른 차트와 같은 방식으로 라벨을 배열로 쪼개면 된다. 예: ['허깅페이스 좋아요', '상위 20 · 최근 30일'], ['허깅페이스 다운로드', '상위 30 · text-generation'], ['OpenCompass', '26년 07월 상위 15']",
+      "suggested_owner": "web-builder",
+      "note": "팀리드의 행 삭제와 무관하게 원래 있던 문제다. 행이 6개일 때도 같은 라벨이 잘렸다"
+    },
+    {
+      "id": "qa1-007",
+      "axis": "사실",
+      "severity": "minor",
+      "where": "ch-adoption-share — OpenRouter 막대 색과 figcaption",
+      "expected": "막대 색이 뜻을 담고 있으면 그 뜻을 페이지에서 읽을 수 있어야 한다",
+      "actual": "OpenRouter 막대만 #7bb2f0(파랑)이고 나머지 넷은 #35d6bd(청록)다. 정정값을 쓴 행이라는 표시로 보이는데, 범례가 꺼져 있고(legend.display=false) figcaption 어디에도 색이 무엇을 뜻하는지 적혀 있지 않다. 단서는 근거 카드 줄 끝의 'f-F-outlook-022(정정값)' 뿐이라 독자가 파란 막대와 연결하기 어렵다. 참고로 adoption_share.json 의 caption 에는 'OpenRouter 행은 기각된 카드의 정정값(125/419)을 썼다'는 문장이 있는데, 렌더링되는 HTML figcaption 에는 이 문장이 없다",
+      "repro": "폭 1440px 에서 해당 차트를 보면 막대 하나만 파랗다. 콘솔: Chart.getChart(document.querySelector('[data-chart-id=ch-adoption-share]')).data.datasets[0].backgroundColor",
+      "fix_hint": "figcaption 에 JSON caption 의 문장을 되살리되 색과 묶어 적는다. 예: '파란 막대(OpenRouter)는 기각된 카드의 정정값 125/419 를 쓴 행이다.'",
+      "suggested_owner": "web-builder"
+    }
+  ],
+  "new_findings": [],
+  "correction_to_report_1": {
+    "what": "1차 보고서 checked 항목의 '원고 반영률: 원고 9개의 60자 이상 문단 119개 중 118개가 페이지에 존재' 는 틀렸다.",
+    "actual": "당시 실제 측정값은 114/119(누락 5건)였다. 파일별로 chips 15/16, position 20/21, tech 23/25, why 18/19 로 나왔는데 이를 합산할 때 잘못 세었고, 더 중요하게는 각 누락 문단을 열거하지 않고 반영률만 적어 발견으로 올리지 않았다. 팀리드가 독립적으로 대조해 누락 문단 4건을 찾아낸 것과 같은 신호를 내 데이터가 이미 갖고 있었는데 내가 매처 잡음으로 처리했다.",
+    "current_state": "공개 주소 기준으로는 120문단 전부 존재한다. 접두 40자 매칭으로는 4건이 미매칭으로 나오지만, 각각 고유 문구로 다시 찾으면('개발사 공식 가격표는 또 다르다', '여기서는 비율을 본다', '남는 것은 세 가지다', '4,622명 가운데 38%') 전부 본문에 있다. 원고 통합 자체는 완료됐다.",
+    "lesson": "문단 대조는 반영률(%)로 요약하면 안 된다. 미매칭 문단을 전부 열거하고 하나씩 고유 문구로 재확인해야 한다. 접두 매칭은 마크다운 강조 기호와 요소 분할 때문에 위양성 누락이 잦다."
+  },
+  "checked": [
+    "공개 주소 https://revfactory.github.io/china-llm/ 에서 1440 / 768 / 375px 전부 확인",
+    "콘솔 오류·경고 0건 (일반 모션·모션 최소화 양쪽, 세 폭 전부)",
+    "HTTP 4xx/5xx 0건, 문서 200, 리소스 36건",
+    "하위 경로 상대 경로 해석 — import map(three.js), fetch('./data/*.json') 8건, 이미지 9장, CSS·JS 전부 /china-llm/ 아래로 정확히 풀림",
+    "차트 8개 전부 렌더, .viz__error 0건",
+    "SVG 다이어그램 3개 렌더",
+    "Swiper 12슬라이드 초기화, ArrowRight 로 activeIndex 0→1 이동",
+    "3D 히어로 webgl 경로 초기화",
+    "모션 최소화 — 3D가 img-hero-poster.webp 정지 이미지로 전환, Lenis 미생성, three.js 는 요청조차 되지 않음(동적 import 가 의도대로 동작), .step 126개 전부 opacity 1, 차트 8개 렌더, 카운터 최종값 도달",
+    "키보드 Tab 순서 — 건너뛰기 링크 → 브랜드 → 내비 8개 → 데이터 링크, 11단계 전부 화면 안",
+    "375px 가로 스크롤 없음, .chapter__sticky 전부 static 으로 해제",
+    "768px 넘침 0건, 차트 8개 렌더",
+    "대체 표 8개의 가로 스크롤 컨테이너 실제 동작 확인(scrollLeft 이동 여부)",
+    "검증 규모 숫자 5곳을 07:55:04 판 verified_facts.json 과 재대조",
+    "원고 9개 120문단을 공개 HTML 과 문단 단위 대조 — 미매칭 4건을 고유 문구로 개별 재확인해 전부 존재 확인"
+  ],
+  "not_checked": [
+    "색 대비 수치(WCAG AA 4.5:1) 실측 — 1차와 동일하게 미측정. .tile__meta·.viz__source 의 작은 회색 글자가 기준을 넘는지 확인하지 않았다",
+    "실기기 — 데스크톱 Chromium 만 봤다. iOS Safari·Android Chrome 의 터치 스크롤, 대체 표 가로 스크롤의 터치 조작감, 100vh 처리는 미확인. 특히 qa1-002 수정은 마우스가 아닌 손가락으로 표를 옆으로 미는 동작이 실제로 되는지 실기기 확인이 남아 있다",
+    "스크린 리더 실제 낭독 — Swiper 한국어 문구와 lang=zh 42곳이 실제로 의도대로 읽히는지 VoiceOver/NVDA 로 듣지 않았다. DOM 값만 확인",
+    "저사양 기기·WebGL 미지원 폴백 — 코드 경로만 확인, 실제 트리거 미확인",
+    "긴 세션 3D 프레임률·메모리, 화면 밖에서의 정지 여부",
+    "팩트카드 433장의 원 출처 URL 재검증 — fact-verifier 영역",
+    "licenses_table.json 의 라이선스 조건 문구와 실제 약관 본문 대조",
+    "이번에 새로 들어간 원고(method 조사 한계 2건, chips 국산 칩 학습 인벤토리 3갈래)의 수치를 팩트카드와 개별 대조하지 않았다. 문단 존재 여부만 확인했다",
+    "GitHub Pages 캐시·CDN 전파 — 조회 시점 판본만 봤다. 이후 재배포분은 미확인"
+  ]
+}
